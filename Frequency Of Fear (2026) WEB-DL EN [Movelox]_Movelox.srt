@@ -1,0 +1,5636 @@
+﻿1
+00:01:33,440 --> 00:01:35,480
+<i>Take coffee, please.</i>
+
+2
+00:01:41,400 --> 00:01:43,359
+<i>- The boys are with you?</i>
+- Yes.
+
+3
+00:01:43,360 --> 00:01:45,279
+<i>- Where are you?</i>
+- I'm at the apartment.
+
+4
+00:01:45,280 --> 00:01:46,599
+<i>Anyone see you?</i>
+
+5
+00:01:46,600 --> 00:01:48,400
+No, no sir.
+
+6
+00:01:49,200 --> 00:01:50,440
+No one saw me arrive.
+
+7
+00:01:50,640 --> 00:01:51,760
+<i>Very good.</i>
+
+8
+00:01:52,080 --> 00:01:54,920
+Don't worry.
+All the arrangements are made.
+
+9
+00:01:55,280 --> 00:01:57,799
+<i>I knew I could
+count on you for this.</i>
+
+10
+00:01:57,800 --> 00:01:58,960
+Yes, sir.
+
+11
+00:01:59,360 --> 00:02:00,399
+We are only
+waiting for a...
+
+12
+00:02:01,400 --> 00:02:02,599
+<i>- Sadiq.</i>
+- Hello.
+
+13
+00:02:02,600 --> 00:02:04,160
+<i>- Sadiq, do you hear me?</i>
+- Hello?
+
+14
+00:02:04,800 --> 00:02:06,400
+<i>- Sadiq.</i>
+- Hello.
+
+15
+00:02:06,880 --> 00:02:08,239
+<i>Sadiq, do you hear me?</i>
+
+16
+00:02:08,240 --> 00:02:09,640
+<i>- Sadiq.</i>
+- Yeah.
+
+17
+00:02:10,160 --> 00:02:11,400
+Excuse me, sir.
+My apologies.
+
+18
+00:02:12,120 --> 00:02:17,199
+As I was saying, we are only
+waiting for a Qasim order.
+
+19
+00:02:17,200 --> 00:02:19,559
+<i>Qasim has given me the order,</i>
+
+20
+00:02:19,560 --> 00:02:21,479
+<i>and now I am giving it to you.</i>
+
+21
+00:02:22,520 --> 00:02:23,760
+<i>You got that?</i>
+
+22
+00:02:24,160 --> 00:02:25,560
+<i>- Sadiq.</i>
+- My apologies
+
+23
+00:02:26,880 --> 00:02:29,599
+I just thought I
+heard something.
+
+24
+00:02:29,600 --> 00:02:31,239
+<i>Are you sure you
+weren't followed?</i>
+
+25
+00:02:31,240 --> 00:02:32,719
+La, la, apologies.
+
+26
+00:02:32,720 --> 00:02:36,239
+- Hello?
+<i>- Sadiq.</i>
+
+27
+00:02:36,240 --> 00:02:37,439
+- <i>Ghazi?</i>
+- Sadiq.
+
+28
+00:02:44,560 --> 00:02:45,639
+<i>Good evening.</i>
+
+29
+00:02:45,640 --> 00:02:48,559
+<i>A brutal attack in Beirut by
+Lebanese terrorist group</i>
+
+30
+00:02:48,560 --> 00:02:51,439
+<i>Hezbollah leaves 241 U.S.
+Marines dead,</i>
+
+31
+00:02:51,440 --> 00:02:53,159
+<i>as well as several civilians.</i>
+
+32
+00:02:53,160 --> 00:02:55,799
+<i>We will keep you updated as
+this story continues.</i>
+
+33
+00:02:57,080 --> 00:02:58,599
+<i>Terrible
+news from Israel today as</i>
+
+34
+00:02:58,600 --> 00:03:00,879
+<i>Hamas launches a horrific
+attack on Israeli civilians.</i>
+
+35
+00:03:00,880 --> 00:03:02,439
+<i>...casualties
+is expected to rise.</i>
+
+36
+00:03:02,440 --> 00:03:03,719
+<i>This is
+truly unprecedented.</i>
+
+37
+00:03:03,720 --> 00:03:05,239
+<i>Reports are
+coming in of hostages</i>
+
+38
+00:03:05,240 --> 00:03:07,359
+<i>taken from their homes.</i>
+
+39
+00:03:07,360 --> 00:03:09,959
+<i>Tensions rise in the north while
+Israel is still reeling in the</i>
+
+40
+00:03:09,960 --> 00:03:11,199
+<i>attack in the south.</i>
+
+41
+00:03:11,200 --> 00:03:12,199
+<i>Hezbollah
+terrorists have begun</i>
+
+42
+00:03:12,200 --> 00:03:13,119
+<i>firing rockets</i>
+
+43
+00:03:13,120 --> 00:03:14,719
+<i>at Israeli towns
+across the border</i>
+
+44
+00:03:14,720 --> 00:03:16,519
+<i>that have been
+recently evacuated.</i>
+
+45
+00:03:16,520 --> 00:03:17,959
+<i>The United States has also</i>
+
+46
+00:03:17,960 --> 00:03:20,039
+<i>enhanced our military
+force posture in the region.</i>
+
+47
+00:03:20,040 --> 00:03:21,319
+<i>The entire region</i>
+
+48
+00:03:21,320 --> 00:03:22,680
+<i>is on the brink of war.</i>
+
+49
+00:03:45,840 --> 00:03:48,360
+(siren wailing
+
+50
+00:03:53,680 --> 00:03:55,359
+Are you sure you don't
+want to wait?
+
+51
+00:03:55,360 --> 00:03:56,879
+I know exactly what
+he's gonna say.
+
+52
+00:03:56,880 --> 00:03:58,159
+But let's see what he
+says in the meeting.
+
+53
+00:03:58,160 --> 00:03:59,560
+He's gonna say that
+we should wait.
+
+54
+00:04:00,960 --> 00:04:02,159
+What do you think
+he's gonna say
+
+55
+00:04:02,160 --> 00:04:04,559
+when we tell him that we
+shouldn't, hmm?
+
+56
+00:04:04,560 --> 00:04:07,520
+All he needs to do is listen,
+Oren. That's it.
+
+57
+00:04:08,760 --> 00:04:10,759
+Right. What can go wrong?
+
+58
+00:04:10,760 --> 00:04:11,880
+Right.
+
+59
+00:04:12,600 --> 00:04:14,439
+Sorry. Excuse me.
+Let me go.
+
+60
+00:04:14,440 --> 00:04:15,760
+Thank you.
+
+61
+00:04:16,440 --> 00:04:18,760
+Sorry. Excuse me.
+
+62
+00:04:38,680 --> 00:04:40,200
+Save it for the meeting,
+Isaac.
+
+63
+00:04:40,920 --> 00:04:42,520
+You don't know what I'm
+about to say.
+
+64
+00:04:43,080 --> 00:04:44,640
+You're going to tell me
+how to do my job.
+
+65
+00:04:44,920 --> 00:04:47,360
+Close, I want to tell you how
+I want to do mine.
+
+66
+00:04:47,920 --> 00:04:49,160
+The meeting's in two minutes.
+
+67
+00:04:49,400 --> 00:04:50,680
+That's all I need.
+
+68
+00:04:54,680 --> 00:04:56,120
+Okay. The clock is ticking.
+
+69
+00:04:56,680 --> 00:04:57,919
+Exactly.
+
+70
+00:04:57,920 --> 00:05:00,200
+We have almost two decades of
+intelligence here.
+
+71
+00:05:00,640 --> 00:05:02,040
+Weapons caches, bunkers,
+
+72
+00:05:02,520 --> 00:05:03,880
+operatives, informants.
+
+73
+00:05:04,240 --> 00:05:06,079
+If there's a stone in Lebanon
+that's out of place,
+
+74
+00:05:06,080 --> 00:05:07,359
+you can bet that we
+know about it.
+
+75
+00:05:07,360 --> 00:05:08,559
+I know what we have, Isaac.
+
+76
+00:05:08,560 --> 00:05:11,079
+I started this stack before you
+were even working here.
+
+77
+00:05:11,080 --> 00:05:12,839
+I know. It's good work.
+
+78
+00:05:12,840 --> 00:05:14,239
+I'm not, I'm not
+knocking your work.
+
+79
+00:05:14,240 --> 00:05:17,559
+All I'm saying that, now when
+the IDF is busy in the South,
+
+80
+00:05:17,560 --> 00:05:18,759
+we have a great opportunity
+
+81
+00:05:18,760 --> 00:05:20,759
+to finish what we
+started in the North.
+
+82
+00:05:20,760 --> 00:05:22,520
+Hezbollah is still our
+top priority.
+
+83
+00:05:23,120 --> 00:05:24,640
+- Is it?
+- Mm-hmm.
+
+84
+00:05:24,960 --> 00:05:27,319
+Because it feels like we have a
+perfect window here,
+
+85
+00:05:27,320 --> 00:05:29,840
+and instead of taking it, we're
+just sitting on our hands.
+
+86
+00:05:30,360 --> 00:05:31,719
+You want to start a war?
+
+87
+00:05:31,720 --> 00:05:33,280
+They already started one.
+
+88
+00:05:34,080 --> 00:05:35,960
+And now we need to finish it.
+
+89
+00:05:39,200 --> 00:05:40,320
+What about you?
+
+90
+00:05:42,400 --> 00:05:46,599
+I am, am here for
+emotional support.
+
+91
+00:05:48,160 --> 00:05:49,520
+Okay, time's up.
+
+92
+00:05:49,880 --> 00:05:51,360
+You know I'm right.
+
+93
+00:05:51,760 --> 00:05:53,840
+I agree that you have
+to do something,
+
+94
+00:05:54,240 --> 00:05:55,760
+but it has to be smart.
+
+95
+00:05:56,200 --> 00:05:58,439
+They caught us with our
+pants down, Noah,
+
+96
+00:05:58,440 --> 00:05:59,880
+and they fucked us.
+
+97
+00:06:00,520 --> 00:06:04,160
+And these weren't soldiers that
+they slaughtered and kidnapped.
+
+98
+00:06:04,560 --> 00:06:06,640
+These were innocent people.
+
+99
+00:06:07,040 --> 00:06:08,320
+Our people.
+
+100
+00:06:08,560 --> 00:06:09,879
+You have a short temper Isaac
+
+101
+00:06:09,880 --> 00:06:11,399
+but what you need to have
+is patience, okay?
+
+102
+00:06:11,400 --> 00:06:12,679
+How many more rockets do
+
+103
+00:06:12,680 --> 00:06:14,959
+they need to launch
+before we fight back?
+
+104
+00:06:14,960 --> 00:06:16,799
+How many more families needs to
+
+105
+00:06:16,800 --> 00:06:19,480
+evacuate their homes before
+we do something?
+
+106
+00:06:19,840 --> 00:06:21,880
+They're expecting us
+to retaliate.
+
+107
+00:06:22,320 --> 00:06:24,120
+So why disappoint them?
+
+108
+00:06:27,320 --> 00:06:29,400
+Guys, a response will come.
+
+109
+00:06:30,960 --> 00:06:32,520
+But the time must be right.
+
+110
+00:06:33,280 --> 00:06:35,480
+We need to keep our heads as
+clear as our goal.
+
+111
+00:06:36,160 --> 00:06:37,920
+So what is our goal then?
+
+112
+00:06:40,680 --> 00:06:42,480
+Complete decimation.
+
+113
+00:06:48,920 --> 00:06:50,160
+I'm late.
+
+114
+00:07:07,440 --> 00:07:08,720
+What are you doing?
+
+115
+00:07:09,240 --> 00:07:10,400
+My apologies.
+
+116
+00:07:10,920 --> 00:07:12,160
+Yalla, yalla.
+
+117
+00:07:16,400 --> 00:07:17,680
+What happened?
+
+118
+00:07:17,880 --> 00:07:19,560
+Sadiq. He's gone.
+
+119
+00:07:22,520 --> 00:07:23,520
+Killed.
+
+120
+00:07:23,800 --> 00:07:24,959
+Yes.
+
+121
+00:07:25,960 --> 00:07:27,080
+How?
+
+122
+00:07:27,360 --> 00:07:29,679
+- Airstrike.
+- How did they find him?
+
+123
+00:07:29,680 --> 00:07:31,919
+I don't know,
+the Israelis they're--
+
+124
+00:07:31,920 --> 00:07:33,879
+Someone is giving
+them information.
+
+125
+00:07:33,880 --> 00:07:35,960
+[Ghazi No one is giving
+them anything.
+
+126
+00:07:36,400 --> 00:07:39,760
+You spoke with Sadiq
+before the attack.
+
+127
+00:07:39,960 --> 00:07:42,080
+- I did.
+- On a cellphone.
+
+128
+00:07:46,760 --> 00:07:48,400
+That's how they're doing it.
+
+129
+00:07:50,320 --> 00:07:52,519
+I want us to move away
+from cell phones.
+
+130
+00:07:52,520 --> 00:07:54,079
+How will we communicate?
+
+131
+00:07:54,080 --> 00:07:56,160
+Messenger pigeons.
+I don't give a fuck.
+
+132
+00:07:58,160 --> 00:07:59,440
+Walkie-talkie?
+
+133
+00:07:59,960 --> 00:08:01,799
+Their range is too limited.
+
+134
+00:08:01,800 --> 00:08:03,479
+They are very effective on
+the battlefield,
+
+135
+00:08:03,480 --> 00:08:05,200
+but not if we need to
+reach further.
+
+136
+00:08:06,040 --> 00:08:07,520
+What about pagers?
+
+137
+00:08:08,520 --> 00:08:10,159
+They have been
+effective in the past,
+
+138
+00:08:10,160 --> 00:08:12,080
+and some are even
+using them still.
+
+139
+00:08:14,240 --> 00:08:17,960
+Who is this slick mouse
+standing over there
+
+140
+00:08:18,400 --> 00:08:19,840
+like a cockroach?
+
+141
+00:08:20,480 --> 00:08:22,399
+He's my new assistant,
+Seif.
+
+142
+00:08:22,400 --> 00:08:23,800
+He's my wife's cousin.
+
+143
+00:08:24,360 --> 00:08:26,479
+I told him to stand
+there and be quiet,
+
+144
+00:08:26,480 --> 00:08:28,560
+and usually he does
+what he's told.
+
+145
+00:08:29,000 --> 00:08:31,080
+Take your leg out of the chair!
+
+146
+00:08:36,280 --> 00:08:38,520
+Pagers are very
+poor devices, sir.
+
+147
+00:08:39,320 --> 00:08:42,599
+They're flimsy in battle and
+limited in what they can do.
+
+148
+00:08:42,600 --> 00:08:43,920
+But they're reliable.
+
+149
+00:08:44,400 --> 00:08:46,440
+They do not transmit
+information.
+
+150
+00:08:46,960 --> 00:08:49,320
+Only receive.
+They do as they're told.
+
+151
+00:08:49,960 --> 00:08:52,200
+Better than your
+cockroach over there.
+
+152
+00:08:55,520 --> 00:08:57,239
+There's a leak of information,
+
+153
+00:08:57,240 --> 00:08:59,600
+and the Israelis are taking
+advantage of it.
+
+154
+00:08:59,960 --> 00:09:01,880
+We have to find the source of
+it and plug it.
+
+155
+00:09:02,160 --> 00:09:03,280
+Understood.
+
+156
+00:09:03,600 --> 00:09:06,520
+Sadiq's removal might have been
+a blessing in disguise.
+
+157
+00:09:09,000 --> 00:09:10,640
+You will take his place.
+
+158
+00:09:13,080 --> 00:09:15,480
+You will lead
+our next attack.
+
+159
+00:09:29,400 --> 00:09:30,400
+Yeah.
+
+160
+00:09:30,520 --> 00:09:31,520
+Hello.
+
+161
+00:09:31,800 --> 00:09:32,800
+<i>Seif.</i>
+
+162
+00:09:33,400 --> 00:09:35,440
+I have something that
+you can use.
+
+163
+00:09:47,200 --> 00:09:48,640
+- Hi Isaac.
+- Hi guys.
+
+164
+00:09:49,240 --> 00:09:51,039
+- You forgot your files.
+- Thank you very much.
+
+165
+00:09:51,040 --> 00:09:53,200
+Please stay with us.
+Take a seat.
+
+166
+00:09:53,640 --> 00:09:56,440
+Okay, um, let's get started.
+
+167
+00:09:57,040 --> 00:09:59,439
+Okay guys, I want
+you all to meet
+
+168
+00:09:59,440 --> 00:10:01,760
+Agent Emma and Agent Maya.
+
+169
+00:10:01,960 --> 00:10:03,639
+They have information for us.
+
+170
+00:10:03,640 --> 00:10:05,480
+So please give them your
+full attention.
+
+171
+00:10:06,040 --> 00:10:07,240
+Okay all yours.
+
+172
+00:10:07,400 --> 00:10:08,840
+Thank you,
+Director Baum.
+
+173
+00:10:11,120 --> 00:10:14,439
+As you all know, we have
+operators and informants
+
+174
+00:10:14,440 --> 00:10:15,959
+working for us
+throughout the North.
+
+175
+00:10:15,960 --> 00:10:18,199
+However elaborate
+Hezbollah's network becomes,
+
+176
+00:10:18,200 --> 00:10:21,559
+our contacts make sure that our
+network of sources
+
+177
+00:10:21,560 --> 00:10:23,280
+remains equally elaborate.
+
+178
+00:10:24,200 --> 00:10:28,160
+Last night, Seif Ali had a
+meeting with these men,
+
+179
+00:10:28,640 --> 00:10:30,199
+Qasim Vora and Ghazi Haleem.
+
+180
+00:10:30,200 --> 00:10:32,520
+If you're not familiar with
+them, you soon will be.
+
+181
+00:10:33,600 --> 00:10:36,799
+A few days ago, this man,
+Sadiq Jaffari,
+
+182
+00:10:36,800 --> 00:10:39,600
+was killed in an airstrike in a
+small town near Beirut.
+
+183
+00:10:40,440 --> 00:10:43,799
+This, along with recent strikes
+on other high-level targets,
+
+184
+00:10:43,800 --> 00:10:45,239
+is causing Qasim to question
+
+185
+00:10:45,240 --> 00:10:47,679
+how is people's location
+being discovered?
+
+186
+00:10:47,680 --> 00:10:49,839
+Qasim informed us that they
+have already begun
+
+187
+00:10:49,840 --> 00:10:51,279
+limiting the use of cell phones,
+
+188
+00:10:51,280 --> 00:10:53,080
+believing that they're being
+tracked through them.
+
+189
+00:10:53,400 --> 00:10:54,639
+They are.
+
+190
+00:10:54,640 --> 00:10:57,799
+As of yet, they haven't been
+able to confirm that.
+
+191
+00:10:57,800 --> 00:11:00,839
+But the paranoia is at
+an all-time high
+
+192
+00:11:00,840 --> 00:11:03,359
+and is even making its way up to
+Hassan Nasrallah himself.
+
+193
+00:11:03,360 --> 00:11:05,280
+Good. We can use this.
+
+194
+00:11:05,880 --> 00:11:09,680
+Seif also said that a move to
+pagers is imminent.
+
+195
+00:11:09,960 --> 00:11:10,960
+Pagers.
+
+196
+00:11:11,160 --> 00:11:12,160
+Emma.
+
+197
+00:11:12,400 --> 00:11:15,959
+In 2013, an order was
+placed by Hezbollah
+
+198
+00:11:15,960 --> 00:11:18,440
+for 15,000
+walkie-talkies.
+
+199
+00:11:19,120 --> 00:11:21,399
+<i>We intercepted the supply chain</i>
+
+200
+00:11:21,400 --> 00:11:23,959
+<i>and fitted the
+walkie-talkies with trackers</i>
+
+201
+00:11:23,960 --> 00:11:26,720
+<i>and enough explosives to kill
+whoever was wearing them.</i>
+
+202
+00:11:27,400 --> 00:11:29,879
+The devices were meant to take
+out only enemy soldiers
+
+203
+00:11:29,880 --> 00:11:32,839
+during the next war,
+but the war never came.
+
+204
+00:11:32,840 --> 00:11:34,200
+Do they still work?
+
+205
+00:11:34,800 --> 00:11:36,080
+We can use them anyway.
+
+206
+00:11:36,520 --> 00:11:38,560
+Our targets are not
+just soldiers.
+
+207
+00:11:39,040 --> 00:11:41,920
+We need to find a way to get to
+every member of their network.
+
+208
+00:11:42,920 --> 00:11:45,320
+From their new recruits to their
+highest officials.
+
+209
+00:11:45,680 --> 00:11:48,079
+And keep the collateral damage
+down to a minimum.
+
+210
+00:11:48,080 --> 00:11:50,240
+We want to prevent a war,
+not start one.
+
+211
+00:11:50,640 --> 00:11:52,879
+So we intercept the
+pager shipment
+
+212
+00:11:52,880 --> 00:11:54,599
+and do the same thing, basically.
+
+213
+00:11:54,600 --> 00:11:57,719
+We've already put forth a pager
+operation last year.
+
+214
+00:11:57,720 --> 00:11:59,000
+It's not that simple.
+
+215
+00:11:59,920 --> 00:12:02,800
+Those are the pagers already
+being used across the region.
+
+216
+00:12:04,920 --> 00:12:07,159
+This pager, as you can see,
+
+217
+00:12:07,160 --> 00:12:08,959
+there's not much room to
+play with here.
+
+218
+00:12:08,960 --> 00:12:10,600
+They're also very fragile.
+
+219
+00:12:11,160 --> 00:12:12,360
+So we find new pager.
+
+220
+00:12:12,880 --> 00:12:14,599
+We can look for an
+adequate model,
+
+221
+00:12:14,600 --> 00:12:17,559
+but according to Seif, a new
+order might be placed very soon.
+
+222
+00:12:17,560 --> 00:12:18,680
+We don't have much time.
+
+223
+00:12:19,040 --> 00:12:22,960
+So if we blow them up with
+pagers instead,
+
+224
+00:12:23,960 --> 00:12:25,960
+how is it going to
+prevent a war?
+
+225
+00:12:26,080 --> 00:12:27,920
+If executed correctly,
+
+226
+00:12:28,440 --> 00:12:30,519
+this will create chaos
+and confusion
+
+227
+00:12:30,520 --> 00:12:31,919
+throughout their entire network.
+
+228
+00:12:31,920 --> 00:12:33,600
+They won't be able to mobilize.
+
+229
+00:12:33,840 --> 00:12:35,160
+It will cripple them.
+
+230
+00:12:35,560 --> 00:12:37,800
+It will all be over before
+it even starts.
+
+231
+00:12:38,320 --> 00:12:39,320
+Exactly.
+
+232
+00:12:39,720 --> 00:12:40,720
+Yeah.
+
+233
+00:12:41,520 --> 00:12:43,400
+Isaac, Oren, I want you on this.
+
+234
+00:12:44,040 --> 00:12:46,559
+Give Agent Maya and Emma
+whatever they need.
+
+235
+00:12:46,560 --> 00:12:48,999
+We pretty much have everything
+we need to get started,
+
+236
+00:12:49,000 --> 00:12:51,120
+but we can certainly
+use the help.
+
+237
+00:12:51,440 --> 00:12:53,560
+Great. So everyone on
+the same page.
+
+238
+00:12:54,160 --> 00:12:55,320
+Now get to work.
+
+239
+00:12:58,240 --> 00:12:59,400
+Thank you.
+
+240
+00:13:05,080 --> 00:13:08,120
+They order devices through a
+company named Diamond Athena.
+
+241
+00:13:08,960 --> 00:13:11,240
+So, if they order more pagers,
+
+242
+00:13:11,760 --> 00:13:14,480
+I think it's a safe bet to say
+that it'll be with them.
+
+243
+00:13:18,160 --> 00:13:19,840
+There's not a big selection, though.
+
+244
+00:13:20,800 --> 00:13:22,560
+That's an understatement.
+
+245
+00:13:23,760 --> 00:13:26,560
+All right. Yeah, I can
+see only two.
+
+246
+00:13:26,920 --> 00:13:29,240
+And the other one looks worse
+than that one, yeah.
+
+247
+00:13:32,200 --> 00:13:34,760
+- Ah, shh.
+- What if we make our own?
+
+248
+00:13:36,480 --> 00:13:39,599
+That might work.
+How we do that?
+
+249
+00:13:39,600 --> 00:13:41,640
+When I was tracking
+their supply chain,
+
+250
+00:13:42,120 --> 00:13:43,479
+I found a company that has been
+
+251
+00:13:43,480 --> 00:13:45,480
+dealing with Diamond
+Athena for years.
+
+252
+00:13:46,400 --> 00:13:47,479
+This one.
+
+253
+00:13:47,480 --> 00:13:49,639
+Manufactures and distributes
+
+254
+00:13:49,640 --> 00:13:52,199
+communication devices like
+headsets, cell phones.
+
+255
+00:13:52,200 --> 00:13:53,320
+Pagers?
+
+256
+00:13:53,440 --> 00:13:55,640
+It should have all the
+capabilities we need.
+
+257
+00:13:57,080 --> 00:14:00,080
+We can station ourselves there,
+undercover of course,
+
+258
+00:14:00,600 --> 00:14:03,280
+and set up a meeting with
+Diamond Athena from there.
+
+259
+00:14:03,520 --> 00:14:04,640
+Where is it?
+
+260
+00:14:06,440 --> 00:14:07,840
+Hungary.
+
+261
+00:14:09,280 --> 00:14:11,959
+Look, if we can partner
+Diamond Athena
+
+262
+00:14:11,960 --> 00:14:15,720
+and sell our own pagers,
+we won't need to intercept
+
+263
+00:14:15,920 --> 00:14:18,080
+the supply chain, we'll be
+able to control it.
+
+264
+00:14:18,560 --> 00:14:19,800
+It could work.
+
+265
+00:14:20,280 --> 00:14:22,400
+There's still
+one big issue.
+
+266
+00:14:24,800 --> 00:14:26,240
+There is no other pager.
+
+267
+00:14:35,720 --> 00:14:37,280
+David it needs
+to be bigger.
+
+268
+00:14:39,240 --> 00:14:40,240
+How much bigger?
+
+269
+00:14:40,480 --> 00:14:41,680
+Try 30%.
+
+270
+00:14:43,080 --> 00:14:45,600
+I think 30% may be a
+bit too much.
+
+271
+00:14:45,800 --> 00:14:46,920
+Maybe 20?
+
+272
+00:14:47,440 --> 00:14:49,320
+So how much room does
+that give us?
+
+273
+00:14:50,840 --> 00:14:53,000
+I can actually show you
+exactly how much room
+
+274
+00:14:53,720 --> 00:14:54,960
+we will be working with.
+
+275
+00:14:55,160 --> 00:14:56,280
+Look.
+
+276
+00:14:58,240 --> 00:14:59,680
+Can you bring out the battery?
+
+277
+00:15:00,080 --> 00:15:01,080
+Okay.
+
+278
+00:15:02,120 --> 00:15:03,639
+In order to
+avoid detection,
+
+279
+00:15:03,640 --> 00:15:04,959
+we're going to place
+the explosive
+
+280
+00:15:04,960 --> 00:15:06,320
+inside the battery casing.
+
+281
+00:15:06,640 --> 00:15:09,439
+What if we make the
+casing bigger
+
+282
+00:15:09,440 --> 00:15:10,960
+and the battery smaller?
+
+283
+00:15:11,280 --> 00:15:13,120
+- Exactly.
+- Maybe.
+
+284
+00:15:14,320 --> 00:15:15,880
+It looks like it'd
+be enough room.
+
+285
+00:15:17,120 --> 00:15:18,679
+The cost of battery life,
+though,
+
+286
+00:15:18,680 --> 00:15:20,040
+that might be a red flag.
+
+287
+00:15:21,720 --> 00:15:23,200
+I don't see another way.
+
+288
+00:15:25,040 --> 00:15:27,160
+How quickly can you get
+us a prototype?
+
+289
+00:16:23,040 --> 00:16:24,040
+Pfft.
+
+290
+00:16:26,600 --> 00:16:30,080
+She's a wonderful mistress but
+she makes terrible coffee.
+
+291
+00:16:30,720 --> 00:16:33,920
+It's like she's stirring
+shit with hot water.
+
+292
+00:16:35,720 --> 00:16:39,400
+You, you know how
+to make coffee?
+
+293
+00:16:40,360 --> 00:16:41,400
+Oh, I do.
+
+294
+00:16:42,040 --> 00:16:44,040
+Don't stand there, go
+make me some coffee.
+
+295
+00:16:44,520 --> 00:16:47,120
+And for your own good, it should
+be better than this horror.
+
+296
+00:16:52,160 --> 00:16:53,640
+Have you found a supplier yet?
+
+297
+00:16:53,800 --> 00:16:55,240
+We are narrowing it down.
+
+298
+00:16:55,440 --> 00:16:57,120
+We can't afford any missteps.
+
+299
+00:16:57,520 --> 00:16:58,679
+For once, you are right.
+
+300
+00:16:58,680 --> 00:17:01,999
+The last thing we need is more
+devices tracing our locations,
+
+301
+00:17:02,000 --> 00:17:03,120
+especially now.
+
+302
+00:17:03,440 --> 00:17:07,240
+Once the order comes in from
+Iran, we must move quickly.
+
+303
+00:17:25,400 --> 00:17:26,400
+You.
+
+304
+00:17:28,600 --> 00:17:30,760
+You will teach my mistress
+how to make coffee.
+
+305
+00:17:31,600 --> 00:17:32,640
+Now leave.
+
+306
+00:17:33,480 --> 00:17:34,920
+Take him for a walk.
+
+307
+00:18:09,160 --> 00:18:11,840
+I thought we weren't supposed
+to use our phones.
+
+308
+00:18:12,600 --> 00:18:15,200
+Just drive. I need to find
+a new supplier.
+
+309
+00:18:16,000 --> 00:18:17,120
+New supplier?
+
+310
+00:18:18,640 --> 00:18:20,360
+Do you think this is
+a good idea?
+
+311
+00:18:21,160 --> 00:18:23,560
+I don't know, but we've got
+to do something.
+
+312
+00:18:24,040 --> 00:18:26,400
+Qasim seems very impatient man.
+
+313
+00:18:27,160 --> 00:18:28,879
+Convincing him to use
+a new supplier
+
+314
+00:18:28,880 --> 00:18:30,560
+may take a lot more time.
+
+315
+00:18:31,520 --> 00:18:32,960
+Time he doesn't seems to have.
+
+316
+00:18:33,880 --> 00:18:35,320
+This is Qasim's idea.
+
+317
+00:18:35,880 --> 00:18:36,960
+Just drive.
+
+318
+00:18:48,120 --> 00:18:50,000
+No one is going to buy this.
+It's too big.
+
+319
+00:18:50,360 --> 00:18:53,159
+Well, they'll buy it if we put
+it as the, you know,
+
+320
+00:18:53,160 --> 00:18:54,999
+perfect choice for a group
+like Hezbollah.
+
+321
+00:18:55,000 --> 00:18:56,079
+How would you do that?
+
+322
+00:18:56,080 --> 00:18:59,959
+We market it as heavy duty,
+perfect for a harsh environment.
+
+323
+00:18:59,960 --> 00:19:01,719
+It does look like he could
+take a beating.
+
+324
+00:19:01,720 --> 00:19:03,559
+Yeah, it looks like he
+could give one, too.
+
+325
+00:19:03,560 --> 00:19:05,239
+It's a brick, not a pager.
+
+326
+00:19:05,240 --> 00:19:09,199
+Look, if we put it out there as
+the ultimate military
+
+327
+00:19:09,200 --> 00:19:12,560
+communication device, the
+order will come.
+
+328
+00:19:13,280 --> 00:19:14,960
+How much do you need
+to get started?
+
+329
+00:19:15,360 --> 00:19:16,399
+Well, I don't know.
+
+330
+00:19:16,400 --> 00:19:18,759
+First, we have to get the,
+a proper one made,
+
+331
+00:19:18,760 --> 00:19:20,799
+and then we have to get in
+front of the camera
+
+332
+00:19:20,800 --> 00:19:22,080
+and see what we get.
+
+333
+00:19:22,440 --> 00:19:24,359
+And we need to secure the
+distribution rights
+
+334
+00:19:24,360 --> 00:19:25,960
+in the Middle East from
+Diamond Athena.
+
+335
+00:19:26,640 --> 00:19:28,599
+We have a company in Hungary
+that has dealt with them
+
+336
+00:19:28,600 --> 00:19:29,559
+in the past.
+
+337
+00:19:29,560 --> 00:19:31,399
+It wouldn't be hard to set
+up a meeting.
+
+338
+00:19:31,400 --> 00:19:32,999
+We'll also need to do
+extensive testings
+
+339
+00:19:33,000 --> 00:19:34,320
+before that happens.
+
+340
+00:19:37,120 --> 00:19:38,600
+I'll get you a budget.
+
+341
+00:19:38,960 --> 00:19:40,119
+- Good.
+- That's good.
+
+342
+00:19:40,120 --> 00:19:43,400
+Good, good. All right.
+Let's go Oren.
+
+343
+00:20:01,760 --> 00:20:02,840
+All right.
+
+344
+00:20:08,400 --> 00:20:10,480
+We need to take out more
+than a few fingers.
+
+345
+00:20:11,000 --> 00:20:12,440
+How much more can you fit in?
+
+346
+00:20:12,640 --> 00:20:15,280
+We can maybe get double for
+the last one, but...
+
+347
+00:20:17,920 --> 00:20:20,360
+It may be tight, they will have
+difficulty closing.
+
+348
+00:20:20,960 --> 00:20:22,920
+They will be able to be close, right?
+
+349
+00:20:23,560 --> 00:20:25,280
+Maybe with a thinner battery?
+
+350
+00:20:26,440 --> 00:20:29,119
+If any of them pop open during
+transport, we're done.
+
+351
+00:20:29,120 --> 00:20:30,720
+Yeah, what about detection?
+
+352
+00:20:31,840 --> 00:20:34,520
+Regular Lego J3 machines
+shouldn't be a problem.
+
+353
+00:20:35,760 --> 00:20:37,440
+But we'll need to
+run more tests.
+
+354
+00:20:38,240 --> 00:20:39,480
+What about dogs?
+
+355
+00:20:40,160 --> 00:20:41,720
+We'll have to test that too.
+
+356
+00:21:03,560 --> 00:21:05,560
+Can we squeeze a
+little bit more in?
+
+357
+00:21:08,600 --> 00:21:10,400
+Not enough that'll make
+a difference.
+
+358
+00:21:10,680 --> 00:21:12,599
+What if we make the
+battery even smaller?
+
+359
+00:21:12,600 --> 00:21:14,080
+It's half the
+size as it is.
+
+360
+00:21:14,320 --> 00:21:17,120
+What if we make the battery
+casing even bigger?
+
+361
+00:21:17,600 --> 00:21:19,560
+That will mean the entire
+thing will get bigger.
+
+362
+00:21:19,800 --> 00:21:20,800
+Mm-hmm.
+
+363
+00:21:22,040 --> 00:21:23,160
+Including the explosion.
+
+364
+00:21:23,680 --> 00:21:25,279
+Exactly. Good.
+
+365
+00:21:25,280 --> 00:21:26,440
+Let's do it.
+
+366
+00:21:29,080 --> 00:21:30,959
+So this one's clean, right?
+
+367
+00:21:30,960 --> 00:21:32,120
+No explosives?
+
+368
+00:21:32,400 --> 00:21:33,399
+Positive.
+
+369
+00:21:33,400 --> 00:21:36,200
+It's programmed, so you have to
+press two buttons to answer it.
+
+370
+00:21:36,880 --> 00:21:37,880
+Great.
+
+371
+00:21:38,200 --> 00:21:39,960
+Go.
+
+372
+00:21:41,280 --> 00:21:42,480
+How did I do?
+
+373
+00:21:42,640 --> 00:21:44,440
+5.7 seconds.
+
+374
+00:21:44,680 --> 00:21:45,800
+That's good.
+
+375
+00:21:45,920 --> 00:21:47,679
+All right, let's try again, but,
+you know,
+
+376
+00:21:47,680 --> 00:21:49,279
+try to act natural, please.
+
+377
+00:21:49,280 --> 00:21:51,399
+- That was natural.
+- Not really, Oren.
+
+378
+00:21:51,400 --> 00:21:53,920
+Act as, if you're not
+answering a bomb, come on.
+
+379
+00:21:54,760 --> 00:21:55,880
+Ready?
+
+380
+00:21:56,400 --> 00:22:00,840
+One, two, three, go.
+
+381
+00:22:04,960 --> 00:22:06,120
+How much?
+
+382
+00:22:06,880 --> 00:22:08,759
+7.2 seconds.
+
+383
+00:22:08,760 --> 00:22:10,639
+I can set a delay for
+a bit longer,
+
+384
+00:22:10,640 --> 00:22:12,239
+but seven seconds
+seems about right.
+
+385
+00:22:12,240 --> 00:22:15,599
+What happens if,
+if they don't bring it in
+
+386
+00:22:15,600 --> 00:22:16,959
+within seven seconds?
+
+387
+00:22:16,960 --> 00:22:18,239
+That blows up anyway.
+
+388
+00:22:18,240 --> 00:22:19,439
+That's, that's good.
+
+389
+00:22:19,440 --> 00:22:21,839
+Guys, we need to be sure that
+they have enough time
+
+390
+00:22:21,840 --> 00:22:25,359
+to bring it close to their faces
+for maximum damage.
+
+391
+00:22:25,360 --> 00:22:26,840
+Come on, let's do it again.
+
+392
+00:22:34,640 --> 00:22:36,440
+There's still a problem
+with the delay.
+
+393
+00:22:37,080 --> 00:22:38,440
+What is the count at now?
+
+394
+00:22:39,240 --> 00:22:40,240
+Four seconds.
+
+395
+00:22:40,440 --> 00:22:42,200
+And that's without the
+two-button trigger.
+
+396
+00:22:42,760 --> 00:22:45,960
+Okay, but that's a good thing,
+as long as it gets its job done.
+
+397
+00:22:46,560 --> 00:22:49,479
+We just need to make sure that
+they have enough time
+
+398
+00:22:49,480 --> 00:22:50,719
+to bring it to their faces.
+
+399
+00:22:50,720 --> 00:22:51,880
+That's it.
+
+400
+00:22:52,240 --> 00:22:54,639
+Yeah. Maybe reducing the
+amount of explosive
+
+401
+00:22:54,640 --> 00:22:56,159
+will make it more stable.
+
+402
+00:22:56,160 --> 00:22:57,679
+We're just forgetting one thing.
+
+403
+00:22:57,680 --> 00:22:59,879
+It's, the, the targets won't be
+made of plastic.
+
+404
+00:22:59,880 --> 00:23:01,479
+It's, it's skull.
+
+405
+00:23:01,480 --> 00:23:02,800
+It's bone.
+
+406
+00:23:16,000 --> 00:23:18,760
+Am I crazy or is it even
+bigger than the last one?
+
+407
+00:23:19,920 --> 00:23:21,039
+Slightly.
+
+408
+00:23:21,040 --> 00:23:23,319
+And how is this going to be
+their perfect choice?
+
+409
+00:23:23,320 --> 00:23:24,840
+We're gonna shoot
+a commercial.
+
+410
+00:23:25,400 --> 00:23:29,239
+And put it in ads, social
+media, newspapers, et cetera.
+
+411
+00:23:29,240 --> 00:23:32,320
+With enough exposure,
+this will be the pager.
+
+412
+00:23:32,800 --> 00:23:33,839
+She's right.
+
+413
+00:23:33,840 --> 00:23:35,240
+This is already
+getting expensive.
+
+414
+00:23:35,400 --> 00:23:36,399
+If you want to make an omelette,
+
+415
+00:23:36,400 --> 00:23:38,200
+you have to break through
+bank accounts.
+
+416
+00:23:47,880 --> 00:23:50,039
+I received confirmation that
+we're good to go
+
+417
+00:23:50,040 --> 00:23:52,160
+with the Hungarian company.
+
+418
+00:23:52,720 --> 00:23:53,799
+Great.
+
+419
+00:23:53,800 --> 00:23:55,599
+Fly out in two weeks.
+
+420
+00:23:55,600 --> 00:23:56,879
+No, that's not enough time.
+
+421
+00:23:56,880 --> 00:23:58,239
+We still need to do more tests.
+
+422
+00:23:58,240 --> 00:23:59,559
+And the commercial.
+
+423
+00:23:59,560 --> 00:24:00,879
+We'll set up a
+meeting with the rep
+
+424
+00:24:00,880 --> 00:24:01,919
+from Diamond Athena.
+
+425
+00:24:01,920 --> 00:24:03,239
+She's looking forward to meeting
+
+426
+00:24:03,240 --> 00:24:05,079
+the German
+businessmen and women
+
+427
+00:24:05,080 --> 00:24:07,200
+who will present her with
+the new pager.
+
+428
+00:24:07,800 --> 00:24:09,600
+Perfect for any harsh
+environment.
+
+429
+00:24:10,120 --> 00:24:11,280
+It won't be ready.
+
+430
+00:24:11,640 --> 00:24:12,760
+It'll have to.
+
+431
+00:24:13,880 --> 00:24:15,959
+Your new identities and all
+related documents
+
+432
+00:24:15,960 --> 00:24:17,439
+are in those envelopes.
+
+433
+00:24:17,440 --> 00:24:18,599
+Max Dalman.
+
+434
+00:24:18,600 --> 00:24:21,240
+Kerstin Strobel, nice
+to meet you.
+
+435
+00:24:21,680 --> 00:24:23,239
+Charlotte Gruber.
+
+436
+00:24:23,240 --> 00:24:24,759
+Eric Hencke.
+
+437
+00:24:24,760 --> 00:24:26,239
+How good is your German?
+
+438
+00:24:26,240 --> 00:24:27,959
+Ah, don't ask about it.
+
+439
+00:24:27,960 --> 00:24:30,479
+Don't worry. The meeting
+will be in English.
+
+440
+00:24:30,480 --> 00:24:32,400
+Who do they think they'll
+meet exactly?
+
+441
+00:24:32,800 --> 00:24:35,119
+You are the new partners
+at FPC Global,
+
+442
+00:24:35,120 --> 00:24:37,959
+interested in expanding
+distribution to the Middle East.
+
+443
+00:24:37,960 --> 00:24:40,479
+Wait, you want us to operate
+directly from the company?
+
+444
+00:24:40,480 --> 00:24:42,039
+You will have your own
+private floor
+
+445
+00:24:42,040 --> 00:24:43,560
+away from the current staff.
+
+446
+00:24:43,840 --> 00:24:45,599
+It's important that
+while in Hungary,
+
+447
+00:24:45,600 --> 00:24:46,879
+you keep appearances.
+
+448
+00:24:46,880 --> 00:24:49,199
+And production will take
+place in Hungary.
+
+449
+00:24:49,200 --> 00:24:51,759
+The shipment is to not only
+look legitimate,
+
+450
+00:24:51,760 --> 00:24:53,439
+it has to be legitimate.
+
+451
+00:24:53,440 --> 00:24:55,199
+Once we receive the order,
+
+452
+00:24:55,200 --> 00:24:57,239
+we'll need to have all the
+necessary materials
+
+453
+00:24:57,240 --> 00:24:58,439
+shipped there for assembly.
+
+454
+00:24:58,440 --> 00:24:59,639
+Whatever you need.
+
+455
+00:24:59,640 --> 00:25:01,360
+What if they don't
+order from us?
+
+456
+00:25:01,960 --> 00:25:03,439
+Make sure that
+commercial doesn't give
+
+457
+00:25:03,440 --> 00:25:05,120
+them any reason not to.
+
+458
+00:25:06,960 --> 00:25:08,120
+All right.
+
+459
+00:25:08,760 --> 00:25:10,680
+- Let's go to work.
+- Fly it.
+
+460
+00:25:16,320 --> 00:25:17,640
+It's ugly.
+
+461
+00:25:18,800 --> 00:25:19,960
+But beautiful.
+
+462
+00:25:20,640 --> 00:25:24,160
+It's purpose is simple,
+but yet complicated.
+
+463
+00:25:24,640 --> 00:25:26,120
+- Look, we need to show--
+- Shh.
+
+464
+00:25:27,280 --> 00:25:30,440
+You need to capture its soul,
+its essence.
+
+465
+00:25:31,320 --> 00:25:32,439
+It's just a pager.
+
+466
+00:25:32,440 --> 00:25:35,400
+You need to show that it can
+take beatings, that's it.
+
+467
+00:25:36,960 --> 00:25:40,480
+Now it's just a pager, but
+when I'm finished with it,
+
+468
+00:25:40,880 --> 00:25:42,680
+it will be "the" pager.
+
+469
+00:25:44,080 --> 00:25:45,320
+I like your attitude.
+
+470
+00:25:45,840 --> 00:25:47,120
+I think we're in good hands.
+
+471
+00:25:47,280 --> 00:25:49,200
+Yep. Do your magic.
+
+472
+00:26:00,880 --> 00:26:02,520
+It's waterproof, right?
+
+473
+00:26:02,960 --> 00:26:04,119
+Water resistant.
+
+474
+00:26:04,120 --> 00:26:05,800
+I wouldn't be
+concerned about water.
+
+475
+00:26:20,720 --> 00:26:21,960
+Do you think they'll be
+ready in time?
+
+476
+00:26:22,560 --> 00:26:24,920
+As long as they pass testing,
+it should be good.
+
+477
+00:26:35,200 --> 00:26:36,200
+How are we looking?
+
+478
+00:26:37,520 --> 00:26:39,800
+Still needs work, but
+we're getting there.
+
+479
+00:26:40,120 --> 00:26:42,159
+You're leaving for Hungary
+tomorrow, you know that, right?
+
+480
+00:26:42,160 --> 00:26:44,039
+We set up a team that will
+continue the testing
+
+481
+00:26:44,040 --> 00:26:45,159
+while we're gone.
+
+482
+00:26:45,160 --> 00:26:47,400
+Yeah, we have a complete
+prototype to present.
+
+483
+00:26:47,880 --> 00:26:49,320
+We're confident they're
+gonna like it.
+
+484
+00:26:49,640 --> 00:26:51,040
+They need to love it.
+
+485
+00:26:51,840 --> 00:26:53,280
+Did you tell them yet?
+
+486
+00:26:54,880 --> 00:26:56,120
+Tell us what?
+
+487
+00:26:56,960 --> 00:26:58,520
+Seif made contact again.
+
+488
+00:27:00,240 --> 00:27:02,240
+There's the talk of an
+upcoming attack.
+
+489
+00:27:02,840 --> 00:27:03,919
+Now you're telling us?
+
+490
+00:27:03,920 --> 00:27:06,160
+It's not confirmed, but it's
+definitely on the horizon.
+
+491
+00:27:06,720 --> 00:27:08,319
+How reliable is this guy?
+
+492
+00:27:08,320 --> 00:27:10,119
+Seif is our top informant.
+
+493
+00:27:10,120 --> 00:27:12,040
+So we don't have time for
+patience, huh?
+
+494
+00:27:13,960 --> 00:27:15,680
+Go to Hungary, get it done.
+
+495
+00:27:39,040 --> 00:27:40,360
+Okay, come after me.
+
+496
+00:27:42,360 --> 00:27:45,480
+I apologize again for the
+rather cold welcome.
+
+497
+00:27:45,800 --> 00:27:48,119
+We were notified quite suddenly.
+
+498
+00:27:48,120 --> 00:27:49,800
+We had no time to prepare.
+
+499
+00:27:50,120 --> 00:27:51,959
+I'll arrange a proper
+welcome this week.
+
+500
+00:27:51,960 --> 00:27:52,919
+I'll get a cake.
+
+501
+00:27:52,920 --> 00:27:54,319
+That's very kind but
+there's no need.
+
+502
+00:27:54,320 --> 00:27:57,319
+As requested, the entire
+floor will be yours,
+
+503
+00:27:57,320 --> 00:27:58,559
+dedicated to--
+
+504
+00:27:58,560 --> 00:28:00,119
+Research and development.
+
+505
+00:28:00,120 --> 00:28:01,159
+Right.
+
+506
+00:28:01,160 --> 00:28:03,959
+Well, should you need anything
+from the rest of our team,
+
+507
+00:28:03,960 --> 00:28:05,320
+we are right downstairs.
+
+508
+00:28:05,600 --> 00:28:06,800
+Thank you.
+
+509
+00:28:09,880 --> 00:28:11,199
+I like Martin.
+
+510
+00:28:11,200 --> 00:28:13,079
+Our rep from Diamond Athena
+will be here soon.
+
+511
+00:28:13,080 --> 00:28:15,400
+We have to get this place up and
+running immediately.
+
+512
+00:28:16,120 --> 00:28:17,400
+Already on it.
+
+513
+00:28:24,200 --> 00:28:26,039
+- Hello.
+- Miss Strobel?
+
+514
+00:28:26,040 --> 00:28:27,879
+Kerstin, please.
+Miss Liu.
+
+515
+00:28:27,880 --> 00:28:29,959
+Ah, Rebecca, Mrs. Liu.
+But Rebecca's fine.
+
+516
+00:28:29,960 --> 00:28:31,239
+- Rebecca.
+- Hi.
+
+517
+00:28:31,240 --> 00:28:32,679
+These are my colleagues,
+Eric Hencke.
+
+518
+00:28:32,680 --> 00:28:33,719
+- Pleasure.
+- Pleasure.
+
+519
+00:28:33,720 --> 00:28:35,759
+- Charlotte Gruber.
+- Hi, it's so good to meet you.
+
+520
+00:28:35,760 --> 00:28:37,319
+- You look so lovely.
+- Max Dalman.
+
+521
+00:28:37,320 --> 00:28:38,560
+Thank you. Hi.
+
+522
+00:28:39,560 --> 00:28:40,800
+Thank you.
+
+523
+00:28:42,040 --> 00:28:43,239
+Thank you.
+
+524
+00:28:43,240 --> 00:28:45,639
+The redesign consists of a
+reinforced shell,
+
+525
+00:28:45,640 --> 00:28:48,399
+waterproof coating,
+and a stronger screen.
+
+526
+00:28:48,400 --> 00:28:50,639
+Despite its size,
+it's relatively light
+
+527
+00:28:50,640 --> 00:28:52,480
+due to the redesigned battery.
+
+528
+00:28:54,080 --> 00:28:55,119
+Relatively.
+
+529
+00:28:55,120 --> 00:28:56,120
+Yeah.
+
+530
+00:28:57,040 --> 00:28:58,799
+This is not a Diamond
+Athena product.
+
+531
+00:28:58,800 --> 00:29:00,080
+But it could be.
+
+532
+00:29:00,520 --> 00:29:01,519
+Yeah.
+
+533
+00:29:01,520 --> 00:29:02,759
+It is still your pager.
+
+534
+00:29:02,760 --> 00:29:06,960
+Only a more robust version for a
+more specific clientele.
+
+535
+00:29:07,320 --> 00:29:08,719
+More aggressive one.
+
+536
+00:29:08,720 --> 00:29:10,999
+Well, that's not very specific.
+
+537
+00:29:11,000 --> 00:29:14,479
+It would be ideal for people in
+construction, law enforcement,
+
+538
+00:29:14,480 --> 00:29:16,839
+firefightings, wherever
+the environment
+
+539
+00:29:16,840 --> 00:29:18,439
+can prove to be challenging
+
+540
+00:29:18,440 --> 00:29:20,039
+for delicate technology.
+
+541
+00:29:20,040 --> 00:29:22,640
+Not to mention the potential
+between the military.
+
+542
+00:29:23,680 --> 00:29:25,240
+It's a huge market.
+
+543
+00:29:26,000 --> 00:29:28,439
+So you're requesting a
+licensing agreement?
+
+544
+00:29:28,440 --> 00:29:30,560
+And the distribution rights
+to the Middle East.
+
+545
+00:29:31,160 --> 00:29:33,280
+We'll handle the production.
+
+546
+00:29:33,840 --> 00:29:35,119
+And what about the marketing?
+
+547
+00:29:35,120 --> 00:29:36,880
+We've taken care of
+that as well.
+
+548
+00:29:37,280 --> 00:29:39,480
+Please watch what we've
+prepared for you.
+
+549
+00:29:42,240 --> 00:29:43,359
+<i>In today's world,</i>
+
+550
+00:29:43,360 --> 00:29:45,919
+<i>communication is more
+important than ever.</i>
+
+551
+00:29:45,920 --> 00:29:47,879
+<i>But getting a message to
+where it needs to be,</i>
+
+552
+00:29:47,880 --> 00:29:50,279
+<i>can often times prove to be
+very difficult.</i>
+
+553
+00:29:50,280 --> 00:29:52,319
+<i>So here at Diamond Athena,</i>
+
+554
+00:29:52,320 --> 00:29:55,559
+<i>we've created a pager that can
+withstand those difficulties.</i>
+
+555
+00:29:55,560 --> 00:29:56,919
+<i>And a whole lot more.</i>
+
+556
+00:29:56,920 --> 00:30:01,119
+<i>Water resistant, impact
+resistant, and able to endure</i>
+
+557
+00:30:01,120 --> 00:30:02,719
+<i>harsh environments.</i>
+
+558
+00:30:02,720 --> 00:30:05,159
+<i>Our new pager is the
+perfect choice</i>
+
+559
+00:30:05,160 --> 00:30:07,599
+<i>for all your
+communication needs.</i>
+
+560
+00:30:07,600 --> 00:30:11,320
+<i>Diamond Athena,
+where quality is the message.</i>
+
+561
+00:30:13,120 --> 00:30:16,439
+That was a very interesting
+presentation, thank you.
+
+562
+00:30:16,440 --> 00:30:19,599
+We also have dozens of ads ready
+to go on social media
+
+563
+00:30:19,600 --> 00:30:21,560
+and multiple print outlets.
+
+564
+00:30:23,120 --> 00:30:25,640
+I actually think this can be a
+great partnership.
+
+565
+00:30:25,960 --> 00:30:27,959
+I know it will.
+
+566
+00:30:27,960 --> 00:30:29,839
+I'm so sorry,
+I don't mean to rush.
+
+567
+00:30:29,840 --> 00:30:32,199
+I really have to urgently
+take this call,
+
+568
+00:30:32,200 --> 00:30:33,399
+but thank you so much
+for your time.
+
+569
+00:30:33,400 --> 00:30:34,479
+I really appreciate it.
+
+570
+00:30:34,480 --> 00:30:36,360
+Great presentation and
+we'll be in touch.
+
+571
+00:30:36,560 --> 00:30:37,960
+Danke.
+
+572
+00:30:54,360 --> 00:30:56,199
+With mounting fears
+and suspicions
+
+573
+00:30:56,200 --> 00:30:59,359
+surrounding Israel's ability to
+monitor their communications,
+
+574
+00:30:59,360 --> 00:31:01,599
+Hassan Nasrallah, the
+leader of Hezbollah,
+
+575
+00:31:01,600 --> 00:31:04,239
+has ordered the immediate
+removal of every cellular phone
+
+576
+00:31:04,240 --> 00:31:05,520
+in his organization.
+
+577
+00:31:05,880 --> 00:31:07,719
+Mounting attention around
+the Middle East
+
+578
+00:31:07,720 --> 00:31:10,440
+since October 7th have left the
+region in high alert.
+
+579
+00:31:10,640 --> 00:31:11,879
+Ugh.
+
+580
+00:31:15,480 --> 00:31:16,800
+Where are they?
+
+581
+00:31:21,640 --> 00:31:22,640
+Phones.
+
+582
+00:31:23,120 --> 00:31:24,639
+- Sure phones.
+- Phones.
+
+583
+00:31:24,640 --> 00:31:25,680
+Well look.
+
+584
+00:31:25,960 --> 00:31:27,400
+Ghazi, we need to talk.
+
+585
+00:31:28,360 --> 00:31:30,720
+You. You will teach her how
+to make coffee.
+
+586
+00:31:30,920 --> 00:31:32,400
+Zahra, yalla.
+
+587
+00:31:34,240 --> 00:31:35,560
+Yalla, yalla.
+
+588
+00:31:48,880 --> 00:31:51,080
+I just received words from Iran.
+
+589
+00:31:51,800 --> 00:31:53,160
+When do we mobilize?
+
+590
+00:31:53,360 --> 00:31:54,320
+Soon.
+
+591
+00:31:55,720 --> 00:31:58,560
+But Nasrallah's new orders are
+complicating everything.
+
+592
+00:31:58,920 --> 00:31:59,960
+Yeah.
+
+593
+00:32:01,480 --> 00:32:03,679
+How are we looking
+regarding the pagers?
+
+594
+00:32:03,680 --> 00:32:05,920
+I'm hesitating between a
+few companies.
+
+595
+00:32:06,160 --> 00:32:08,079
+I'm running additional
+background checks on them.
+
+596
+00:32:08,080 --> 00:32:10,439
+We're running and running but
+we are running out of time.
+
+597
+00:32:10,440 --> 00:32:13,440
+Precisely why we should be
+extra cautious.
+
+598
+00:32:14,960 --> 00:32:17,040
+We have to confiscate
+all cell phones.
+
+599
+00:32:17,960 --> 00:32:21,240
+Communication has already become
+increasingly dangerous.
+
+600
+00:32:21,600 --> 00:32:23,160
+Place the fucking order.
+
+601
+00:32:23,960 --> 00:32:28,840
+I suppose, I can use our
+previous supplier.
+
+602
+00:32:29,680 --> 00:32:31,560
+Is there any reason not
+to trust them?
+
+603
+00:32:33,160 --> 00:32:34,280
+Not yet.
+
+604
+00:32:34,720 --> 00:32:37,439
+What if you go and meet
+them in person?
+
+605
+00:32:37,440 --> 00:32:39,199
+They're in
+Hungary.
+
+606
+00:32:40,520 --> 00:32:42,720
+Then take your men and
+go to Hungary.
+
+607
+00:32:43,360 --> 00:32:45,600
+<i>Get rid of your
+doubts and place the order.</i>
+
+608
+00:32:46,240 --> 00:32:48,680
+<i>What if I find reason
+not to trust them?</i>
+
+609
+00:32:49,920 --> 00:32:52,400
+<i>What do we do with
+those we cannot trust?</i>
+
+610
+00:32:55,680 --> 00:32:58,440
+It will be one supplier
+to choose from.
+
+611
+00:33:02,240 --> 00:33:04,120
+Once it begins to foam...
+
+612
+00:33:10,080 --> 00:33:12,840
+That's it.
+Now you try the next one.
+
+613
+00:33:17,160 --> 00:33:18,840
+We're all his whores, you know.
+
+614
+00:33:20,400 --> 00:33:21,600
+What?
+
+615
+00:33:21,960 --> 00:33:23,080
+All of us.
+
+616
+00:33:23,360 --> 00:33:25,360
+He's just fucking us in
+different ways.
+
+617
+00:33:26,080 --> 00:33:29,199
+Not again,
+she's always complaining.
+
+618
+00:33:29,200 --> 00:33:31,680
+He is fucking you harder
+than anybody else.
+
+619
+00:33:34,840 --> 00:33:36,080
+Just make the coffee.
+
+620
+00:33:40,240 --> 00:33:42,000
+I make it shit on purpose.
+
+621
+00:33:46,960 --> 00:33:48,360
+What are you doing with that?
+
+622
+00:33:48,920 --> 00:33:50,720
+He takes everything
+away from me.
+
+623
+00:33:50,960 --> 00:33:53,359
+If he take this too, I will
+jump from the first open window
+
+624
+00:33:53,360 --> 00:33:54,600
+I could find.
+
+625
+00:33:57,600 --> 00:33:58,680
+Yalla.
+
+626
+00:34:00,920 --> 00:34:01,920
+Shukran.
+
+627
+00:34:15,480 --> 00:34:16,639
+<i>Are you all there?</i>
+
+628
+00:34:16,640 --> 00:34:17,999
+- Yeah, we're all here.
+- Yeah.
+
+629
+00:34:18,000 --> 00:34:19,200
+What do you have for me?
+
+630
+00:34:20,040 --> 00:34:22,799
+Qasim's right hand man,
+Ghazi Haleem,
+
+631
+00:34:22,800 --> 00:34:24,600
+is on his way to Hungary.
+
+632
+00:34:24,880 --> 00:34:26,039
+That's not good.
+
+633
+00:34:26,040 --> 00:34:28,440
+<i>He wants to meet the
+team behind the new pagers.</i>
+
+634
+00:34:28,840 --> 00:34:30,400
+Make sure they're on
+the up and up.
+
+635
+00:34:30,960 --> 00:34:32,200
+<i>When are you expecting him.</i>
+
+636
+00:34:32,760 --> 00:34:34,200
+Within the next couple of days,
+
+637
+00:34:35,160 --> 00:34:36,399
+Seif hasn't confirmed we're
+
+638
+00:34:36,400 --> 00:34:38,480
+keeping communication to a
+minimum right now.
+
+639
+00:34:40,320 --> 00:34:41,480
+Don't screw this up.
+
+640
+00:34:43,640 --> 00:34:47,360
+Agent Harris, what brings
+you to Israel?
+
+641
+00:34:47,520 --> 00:34:49,600
+I always loved
+your sense of humor.
+
+642
+00:34:50,640 --> 00:34:52,400
+- How you doing, Noah?
+- Good.
+
+643
+00:34:55,920 --> 00:34:57,039
+Because of our history,
+
+644
+00:34:57,040 --> 00:34:58,640
+they asked me to come down
+and talk to you.
+
+645
+00:34:59,120 --> 00:35:01,960
+Maybe talk some sense into you,
+get it to the higher-ups.
+
+646
+00:35:02,840 --> 00:35:04,039
+You could have just called,
+
+647
+00:35:04,040 --> 00:35:06,200
+I thought it would be better to
+do it face to face.
+
+648
+00:35:07,560 --> 00:35:10,159
+Look, the tragedies of
+October 7th were
+
+649
+00:35:10,160 --> 00:35:12,840
+a devastation,
+no doubt about it.
+
+650
+00:35:13,760 --> 00:35:16,440
+But we just can't help
+but think that
+
+651
+00:35:17,400 --> 00:35:20,080
+the response was a little
+disproportionate, huh?
+
+652
+00:35:24,040 --> 00:35:25,240
+You have children?
+
+653
+00:35:25,960 --> 00:35:27,680
+- Yeah.
+- How many?
+
+654
+00:35:28,680 --> 00:35:29,680
+Three.
+
+655
+00:35:30,280 --> 00:35:31,840
+A son, two daughters.
+
+656
+00:35:32,320 --> 00:35:33,880
+- Daughters?
+- Yeah.
+
+657
+00:35:34,760 --> 00:35:37,040
+I want you to picture your
+daughters and son
+
+658
+00:35:37,800 --> 00:35:39,360
+playing in your backyard.
+
+659
+00:35:40,400 --> 00:35:43,240
+Just playing, being children,
+having fun.
+
+660
+00:35:44,560 --> 00:35:46,280
+It's easy to imagine, right?
+
+661
+00:35:47,240 --> 00:35:48,240
+Sure.
+
+662
+00:35:49,360 --> 00:35:50,639
+Now I want you to picture a man
+
+663
+00:35:50,640 --> 00:35:52,679
+break into your white
+picket fence
+
+664
+00:35:52,680 --> 00:35:54,720
+with machine guns and grenades.
+
+665
+00:35:55,680 --> 00:35:57,399
+Sending fire into your home,
+
+666
+00:35:57,400 --> 00:36:00,120
+beating your son to within an
+inch of his life.
+
+667
+00:36:02,440 --> 00:36:03,960
+Raping your daughters,
+
+668
+00:36:05,440 --> 00:36:06,639
+then killing one of them
+
+669
+00:36:06,640 --> 00:36:09,480
+and then dragging them away to
+the house across the street.
+
+670
+00:36:11,760 --> 00:36:14,200
+A little harder to imagine,
+but you can see it, right?
+
+671
+00:36:16,240 --> 00:36:17,239
+Yeah.
+
+672
+00:36:17,240 --> 00:36:18,839
+My question to you,
+Agent Harris,
+
+673
+00:36:18,840 --> 00:36:21,279
+is what would you do to that
+house across the street
+
+674
+00:36:21,280 --> 00:36:22,799
+where you know they're
+keeping your children
+
+675
+00:36:22,800 --> 00:36:24,560
+but you don't know
+anything else?
+
+676
+00:36:26,480 --> 00:36:28,360
+You don't know what
+they're doing to them.
+
+677
+00:36:28,920 --> 00:36:30,879
+You don't know what they're
+planning for them.
+
+678
+00:36:30,880 --> 00:36:33,400
+Either they're dead or alive.
+
+679
+00:36:34,360 --> 00:36:37,160
+I can see it in your eyes,
+Agent Harris.
+
+680
+00:36:38,440 --> 00:36:40,119
+You would go to that house
+
+681
+00:36:40,120 --> 00:36:43,279
+and do whatever it took to get
+your children back.
+
+682
+00:36:43,280 --> 00:36:47,319
+And I guarantee that what would
+you do to that man
+
+683
+00:36:47,320 --> 00:36:49,280
+that harmed and
+slaughtered your children
+
+684
+00:36:49,920 --> 00:36:51,960
+would definitely be
+disproportionate.
+
+685
+00:36:52,800 --> 00:36:54,239
+We're trying to prevent a war.
+
+686
+00:36:54,240 --> 00:36:56,639
+Are we trying to prevent a war
+without getting involved?
+
+687
+00:36:56,640 --> 00:36:57,679
+You know we can't do that.
+
+688
+00:36:59,040 --> 00:37:00,720
+Go home, Mike.
+
+689
+00:37:01,800 --> 00:37:03,919
+Tell them that the time for
+talking has passed.
+
+690
+00:37:03,920 --> 00:37:04,999
+They're not going to like that.
+
+691
+00:37:05,000 --> 00:37:06,480
+Tell them I don't
+like it either.
+
+692
+00:37:11,280 --> 00:37:12,479
+Is it a bad time, sir?
+
+693
+00:37:12,480 --> 00:37:14,200
+No, no, it's perfect
+timing actually.
+
+694
+00:37:15,080 --> 00:37:17,639
+I'm gonna stick around for a
+little bit, okay?
+
+695
+00:37:17,640 --> 00:37:19,360
+Just don't
+get in the way.
+
+696
+00:37:20,320 --> 00:37:21,680
+You won't even know I'm here.
+
+697
+00:37:22,160 --> 00:37:23,280
+Thank you for your time.
+
+698
+00:37:25,800 --> 00:37:29,280
+So sorry about it, sir.
+They needed you on the phone.
+
+699
+00:37:40,000 --> 00:37:41,999
+<i>Funerals
+took place for some of the</i>
+
+700
+00:37:42,000 --> 00:37:46,119
+<i>12 children Saturday evening in
+the northern Golan Heights town</i>
+
+701
+00:37:46,120 --> 00:37:48,439
+<i>of Majdal Shams.</i>
+
+702
+00:37:48,440 --> 00:37:50,719
+<i>The Druze community and Israel</i>
+
+703
+00:37:50,720 --> 00:37:53,799
+<i>are in shock and mourning at
+the scale of the loss.</i>
+
+704
+00:37:53,800 --> 00:37:57,960
+<i>The largest civilian casualty
+event since the 7th of October</i>
+
+705
+00:37:58,920 --> 00:38:00,679
+<i>This is a Hezbollah rocket</i>
+
+706
+00:38:00,680 --> 00:38:03,319
+<i>and whoever fires such a rocket
+at a built-up area</i>
+
+707
+00:38:03,320 --> 00:38:06,640
+<i>wants to kill civilians,
+wants to kill children.</i>
+
+708
+00:38:12,960 --> 00:38:14,600
+All right, here we are, so.
+
+709
+00:38:15,240 --> 00:38:16,760
+- Oh.
+- Yeah.
+
+710
+00:38:18,160 --> 00:38:19,559
+Here they come.
+
+711
+00:38:21,920 --> 00:38:22,920
+Isaac.
+
+712
+00:38:23,720 --> 00:38:25,840
+Mr. Haleem, here we are.
+
+713
+00:38:26,680 --> 00:38:28,199
+Miss Kerstin Strobel.
+
+714
+00:38:28,200 --> 00:38:29,840
+Nice to meet you, Mr. Haleem.
+
+715
+00:38:30,400 --> 00:38:31,880
+Mr. Max Dalman.
+
+716
+00:38:32,840 --> 00:38:34,360
+Miss Charlotte Gruber.
+
+717
+00:38:35,440 --> 00:38:37,280
+And Mr. Eric Hencke.
+
+718
+00:38:37,680 --> 00:38:38,760
+Good day.
+
+719
+00:38:38,960 --> 00:38:40,680
+Mr. Haleem, please take a seat.
+
+720
+00:38:51,080 --> 00:38:54,320
+So Mr. Haleem is very
+interested in our new pager
+
+721
+00:38:54,840 --> 00:38:57,639
+and wishes to place a
+considerable order,
+
+722
+00:38:57,640 --> 00:38:58,919
+but he wanted to meet the team
+
+723
+00:38:58,920 --> 00:39:01,920
+that will be working on this,
+so here we are.
+
+724
+00:39:02,920 --> 00:39:04,639
+Mr. Haleem, if you're ready,
+
+725
+00:39:04,640 --> 00:39:07,040
+we have a special
+presentation for you.
+
+726
+00:39:08,280 --> 00:39:09,959
+Without further ado,
+
+727
+00:39:09,960 --> 00:39:11,640
+Miss Strobel, if you may.
+
+728
+00:39:15,240 --> 00:39:16,679
+<i>In today's world,</i>
+
+729
+00:39:16,680 --> 00:39:19,120
+<i>communication is more
+important than ever.</i>
+
+730
+00:39:19,520 --> 00:39:21,399
+<i>But getting a message to
+where it needs to be,</i>
+
+731
+00:39:21,400 --> 00:39:23,800
+<i>can often times prove...</i>
+
+732
+00:39:26,960 --> 00:39:29,039
+<i>So here at Diamond Athena,</i>
+
+733
+00:39:29,040 --> 00:39:32,479
+<i>we've created a pager that can
+withstand those difficulties.</i>
+
+734
+00:39:32,480 --> 00:39:34,040
+<i>And a whole lot more.</i>
+
+735
+00:39:34,440 --> 00:39:38,439
+<i>Water resistant, impact
+resistant, and able to endure</i>
+
+736
+00:39:38,440 --> 00:39:40,159
+<i>harsh environments.</i>
+
+737
+00:39:40,160 --> 00:39:42,759
+<i>Our new pager is the
+perfect choice</i>
+
+738
+00:39:42,760 --> 00:39:44,839
+<i>for all your
+communication needs,</i>
+
+739
+00:39:44,840 --> 00:39:46,440
+<i>and a whole lot more.</i>
+
+740
+00:39:47,600 --> 00:39:51,480
+<i>Diamond Athena,
+where quality is the message.</i>
+
+741
+00:40:00,960 --> 00:40:04,119
+Rebecca tells me you are
+from Germany, yes?
+
+742
+00:40:04,120 --> 00:40:05,199
+Mm-hmm.
+
+743
+00:40:05,200 --> 00:40:08,920
+Where in Germany are you from,
+if you don't mind me asking?
+
+744
+00:40:09,240 --> 00:40:10,280
+Dusseldorf.
+
+745
+00:40:11,400 --> 00:40:12,799
+I'm from Berlin.
+
+746
+00:40:12,800 --> 00:40:16,240
+We have a great basketball team.
+
+747
+00:40:16,640 --> 00:40:19,160
+How long have you all
+worked together?
+
+748
+00:40:20,040 --> 00:40:22,560
+What is your concern,
+exactly, Mr. Haleem?
+
+749
+00:40:23,320 --> 00:40:24,680
+Straight to the point.
+
+750
+00:40:25,600 --> 00:40:26,680
+I like that.
+
+751
+00:40:30,360 --> 00:40:31,400
+Trust.
+
+752
+00:40:32,160 --> 00:40:34,240
+Trust is my only concern,
+
+753
+00:40:34,680 --> 00:40:36,320
+if we are to do business.
+
+754
+00:40:37,320 --> 00:40:39,800
+Then there's nothing to be
+concerned about.
+
+755
+00:40:45,440 --> 00:40:48,080
+I like knowing who I'm
+working with.
+
+756
+00:40:48,920 --> 00:40:51,560
+Of course. That's why
+we're all here today.
+
+757
+00:40:51,800 --> 00:40:54,400
+And any questions you may have,
+I'm sure can be answered.
+
+758
+00:40:55,160 --> 00:40:57,280
+I only have one question.
+
+759
+00:40:58,840 --> 00:41:01,959
+Miss Strobel, I would be honored
+
+760
+00:41:01,960 --> 00:41:05,120
+if you joined me for
+dinner tonight.
+
+761
+00:41:06,080 --> 00:41:08,280
+I'm flattered, Mr. Haleem.
+
+762
+00:41:08,960 --> 00:41:09,919
+But I--
+
+763
+00:41:09,920 --> 00:41:12,000
+I would not accept no
+for an answer.
+
+764
+00:41:18,280 --> 00:41:21,160
+Miss Strobel is free to make
+up her own mind.
+
+765
+00:41:21,400 --> 00:41:22,720
+I agree.
+
+766
+00:41:28,640 --> 00:41:31,400
+Dinner sounds lovely,
+Mr. Haleem.
+
+767
+00:41:31,840 --> 00:41:32,960
+Excellent.
+
+768
+00:41:33,280 --> 00:41:35,400
+May Miss Gruber join us as well?
+
+769
+00:41:35,800 --> 00:41:36,800
+Of course.
+
+770
+00:41:36,920 --> 00:41:38,200
+I would love that.
+
+771
+00:41:38,960 --> 00:41:41,320
+May your invitation
+extend to us as well?
+
+772
+00:41:41,760 --> 00:41:43,560
+Sorry. No.
+
+773
+00:41:46,000 --> 00:41:50,040
+You can begin preparing
+the paperwork.
+
+774
+00:41:50,560 --> 00:41:51,640
+Great.
+
+775
+00:41:51,960 --> 00:41:53,639
+Well, if there's
+no other questions,
+
+776
+00:41:53,640 --> 00:41:55,160
+I think we're done here.
+
+777
+00:41:58,360 --> 00:41:59,360
+Mr. Haleem?
+
+778
+00:42:05,440 --> 00:42:06,480
+Yalla.
+
+779
+00:42:23,640 --> 00:42:25,320
+How worried should we be?
+
+780
+00:42:25,960 --> 00:42:27,960
+<i>He's up to
+something, for sure.</i>
+
+781
+00:42:28,480 --> 00:42:29,960
+You think you're compromised?
+
+782
+00:42:30,600 --> 00:42:33,960
+Look, we would be dead by
+now if we were.
+
+783
+00:42:34,440 --> 00:42:37,440
+I just... I just have
+a bad feeling.
+
+784
+00:42:37,600 --> 00:42:39,519
+Yeah, you have bad feelings
+about everything.
+
+785
+00:42:39,520 --> 00:42:41,760
+<i>Look, it's Maya I'm
+worried about, okay?</i>
+
+786
+00:42:42,520 --> 00:42:44,240
+Maya can hold her own.
+
+787
+00:42:44,520 --> 00:42:46,600
+<i>I don't know, she was pretty
+shaken in the meeting.</i>
+
+788
+00:42:47,080 --> 00:42:49,079
+<i>And another thing...</i>
+
+789
+00:42:49,080 --> 00:42:51,160
+<i>Emma's going to the
+dinner as well.</i>
+
+790
+00:42:52,080 --> 00:42:54,279
+Okay, I have to go.
+Keep me posted.
+
+791
+00:42:54,280 --> 00:42:55,960
+Hey!
+
+792
+00:42:56,720 --> 00:42:58,160
+Hey, Mike, I hope we're
+not boring you.
+
+793
+00:42:58,440 --> 00:42:59,840
+Actually, not at all.
+
+794
+00:43:00,280 --> 00:43:01,959
+I was hoping we could
+chat for a minute.
+
+795
+00:43:01,960 --> 00:43:04,640
+I don't really have time to chat
+right now. I'm busy.
+
+796
+00:43:06,760 --> 00:43:08,520
+What are you people
+doing in Budapest?
+
+797
+00:43:10,000 --> 00:43:11,640
+I know they're not on vacation.
+
+798
+00:43:13,520 --> 00:43:15,160
+They're on a special assignment.
+
+799
+00:43:15,520 --> 00:43:17,520
+Special assignment? Yeah, I
+know what that means.
+
+800
+00:43:17,720 --> 00:43:20,280
+Then you know what it means if
+you mess this up with them?
+
+801
+00:43:21,000 --> 00:43:24,680
+No, listen. I did some digging.
+Off the books, of course.
+
+802
+00:43:25,080 --> 00:43:27,720
+We chased a big amount of money
+coming from Iran to Hezbollah.
+
+803
+00:43:28,240 --> 00:43:29,560
+- Something's coming.
+- I know.
+
+804
+00:43:30,240 --> 00:43:32,359
+So if you're gonna do something,
+do it quick, okay?
+
+805
+00:43:32,360 --> 00:43:33,560
+I know that too.
+
+806
+00:43:33,760 --> 00:43:35,680
+I'm gonna let you go.
+I see that you're busy.
+
+807
+00:43:36,240 --> 00:43:37,560
+I'll come back, we'll chat.
+
+808
+00:43:37,840 --> 00:43:40,120
+Calm down, everything
+will be fine, okay?
+
+809
+00:43:41,560 --> 00:43:43,440
+A war's about to fucking start.
+
+810
+00:43:47,200 --> 00:43:48,960
+<i>Testing, one, two,
+three.</i>
+
+811
+00:43:50,120 --> 00:43:52,760
+Testing, one, two, one, two, three.
+
+812
+00:43:53,400 --> 00:43:54,920
+What's the range on this?
+
+813
+00:43:56,200 --> 00:43:58,480
+About a hundred feet,
+should be good.
+
+814
+00:44:04,440 --> 00:44:06,239
+Looking good.
+
+815
+00:44:06,240 --> 00:44:07,400
+Oh, wow.
+
+816
+00:44:09,480 --> 00:44:10,560
+You all miked?
+
+817
+00:44:10,840 --> 00:44:11,840
+Yeah.
+
+818
+00:44:13,280 --> 00:44:14,280
+Listen to me.
+
+819
+00:44:16,920 --> 00:44:18,480
+Are you sure you
+want to do this?
+
+820
+00:44:19,200 --> 00:44:20,280
+No.
+
+821
+00:44:20,920 --> 00:44:22,960
+But we need to take him
+off our backs.
+
+822
+00:44:25,080 --> 00:44:26,960
+We also need, like, a safe word.
+
+823
+00:44:27,840 --> 00:44:31,319
+Just in case something happens,
+just to signal us.
+
+824
+00:44:31,320 --> 00:44:32,960
+How about pineapple?
+
+825
+00:44:35,120 --> 00:44:36,560
+Pineapple it is.
+
+826
+00:44:37,560 --> 00:44:39,760
+We're good. Come on, let's go.
+
+827
+00:45:02,520 --> 00:45:04,760
+Why are we having dinner
+with these women?
+
+828
+00:45:06,120 --> 00:45:07,960
+I am having dinner with them.
+
+829
+00:45:08,960 --> 00:45:10,680
+You are just staying attentive.
+
+830
+00:45:12,040 --> 00:45:13,240
+I apologize.
+
+831
+00:45:20,160 --> 00:45:21,880
+One of them looks familiar.
+
+832
+00:45:23,600 --> 00:45:24,679
+Familiar?
+
+833
+00:45:24,680 --> 00:45:27,320
+Something is telling me she
+might be Israeli.
+
+834
+00:45:28,200 --> 00:45:29,200
+Israeli?
+
+835
+00:45:31,560 --> 00:45:36,760
+I'm not certain, but back at the
+meeting, those scars,
+
+836
+00:45:37,560 --> 00:45:42,120
+those eyes, they were
+telling me something.
+
+837
+00:45:44,480 --> 00:45:47,760
+I want to see what those eyes
+will tell me tonight.
+
+838
+00:45:49,520 --> 00:45:52,240
+And if my suspicions
+are confirmed,
+
+839
+00:45:52,640 --> 00:45:55,040
+I'll be within reach of
+breaking her neck.
+
+840
+00:46:02,520 --> 00:46:04,520
+Last mic check, one, two, three.
+
+841
+00:46:06,280 --> 00:46:07,280
+Got it.
+
+842
+00:46:08,960 --> 00:46:10,200
+We're good to go.
+
+843
+00:46:19,400 --> 00:46:21,240
+Miss Strobel, welcome.
+
+844
+00:46:21,400 --> 00:46:22,600
+Kerstin, please.
+
+845
+00:46:22,960 --> 00:46:25,880
+Delighted to see you,
+Kerstin, please sit.
+
+846
+00:46:26,600 --> 00:46:29,239
+I'm glad you could join as well,
+Charlotte.
+
+847
+00:46:29,240 --> 00:46:30,960
+Miss Gruber is fine.
+
+848
+00:46:31,440 --> 00:46:33,720
+Please, sit.
+
+849
+00:46:43,240 --> 00:46:45,640
+Please, help yourselves.
+
+850
+00:46:46,080 --> 00:46:47,400
+You're not having any?
+
+851
+00:46:48,120 --> 00:46:49,560
+I am Muslim.
+
+852
+00:46:50,200 --> 00:46:51,639
+I don't drink.
+
+853
+00:46:51,640 --> 00:46:54,640
+<i>For us, even touching the
+bottle is forbidden.</i>
+
+854
+00:46:54,880 --> 00:46:56,520
+<i>Then we don't
+drink either.</i>
+
+855
+00:47:00,960 --> 00:47:02,120
+Thank you.
+
+856
+00:47:13,760 --> 00:47:15,719
+Not a very busy night.
+
+857
+00:47:15,720 --> 00:47:18,960
+I thought it better if we
+have some privacy.
+
+858
+00:47:29,520 --> 00:47:31,799
+Forgive me for staring but,
+
+859
+00:47:31,800 --> 00:47:35,520
+I can't help but feel like
+we've met before.
+
+860
+00:47:39,280 --> 00:47:40,960
+I can't say we have.
+
+861
+00:47:45,440 --> 00:47:47,920
+May I ask about your scars?
+
+862
+00:47:53,040 --> 00:47:55,839
+She was in an accident when
+she was a child.
+
+863
+00:47:55,840 --> 00:47:58,680
+Those scars look more recent.
+
+864
+00:47:59,800 --> 00:48:01,280
+It was a bad accident.
+
+865
+00:48:08,960 --> 00:48:12,880
+Do you want to know what I
+think, Kerstin?
+
+866
+00:48:15,280 --> 00:48:16,320
+Yes, I do.
+
+867
+00:48:18,200 --> 00:48:19,919
+I think your silence
+
+868
+00:48:19,920 --> 00:48:23,600
+is concealing something
+I need to know.
+
+869
+00:48:31,880 --> 00:48:33,079
+I'm going in.
+
+870
+00:48:33,080 --> 00:48:34,320
+Give it more time.
+
+871
+00:48:35,360 --> 00:48:37,199
+I don't think they had water.
+
+872
+00:48:37,200 --> 00:48:39,480
+I think we should try that wine.
+
+873
+00:48:42,480 --> 00:48:46,240
+Do you want to know what I
+think, Mr. Haleem?
+
+874
+00:48:46,840 --> 00:48:48,080
+Ghazi.
+
+875
+00:48:49,480 --> 00:48:50,520
+Thank you.
+
+876
+00:49:04,200 --> 00:49:08,080
+I think that for a host,
+
+877
+00:49:10,160 --> 00:49:11,640
+you're being rather rude,
+
+878
+00:49:13,640 --> 00:49:15,720
+asking your guests
+about their scars.
+
+879
+00:49:19,320 --> 00:49:22,480
+If you'll excuse me, I must use
+the ladies' room.
+
+880
+00:49:23,720 --> 00:49:24,880
+Me too.
+
+881
+00:49:31,600 --> 00:49:34,000
+You can work on your
+dinner etiquette...
+
+882
+00:49:34,800 --> 00:49:35,920
+...while we're gone.
+
+883
+00:49:38,800 --> 00:49:40,000
+Excuse us.
+
+884
+00:49:51,960 --> 00:49:54,239
+We go back to the table,
+and you go back to the car.
+
+885
+00:49:54,240 --> 00:49:56,079
+Listen up, if anything happens.
+
+886
+00:49:56,080 --> 00:49:57,719
+I won't have time
+to get to you.
+
+887
+00:49:57,720 --> 00:49:58,960
+So, give me your gun.
+
+888
+00:50:15,320 --> 00:50:16,600
+Just a minute!
+
+889
+00:50:17,920 --> 00:50:19,799
+Yalla! What are you doing?
+Hey!
+
+890
+00:50:19,800 --> 00:50:21,120
+Go.
+
+891
+00:50:21,560 --> 00:50:22,880
+What are you doing here?
+
+892
+00:50:23,200 --> 00:50:24,520
+Waiting just for me?
+
+893
+00:50:25,760 --> 00:50:26,960
+Yalla, yalla.
+
+894
+00:50:42,880 --> 00:50:43,880
+Oh!
+
+895
+00:50:46,280 --> 00:50:47,560
+I see the food is here.
+
+896
+00:50:48,040 --> 00:50:49,240
+Perfect timing.
+
+897
+00:50:51,440 --> 00:50:53,439
+I, uh...
+
+898
+00:50:53,440 --> 00:50:56,240
+apologize for my
+lack of manners.
+
+899
+00:51:00,520 --> 00:51:02,040
+<i>I was born in war.</i>
+
+900
+00:51:02,600 --> 00:51:06,240
+<i>I don't remember a day as a
+child without gunfire.</i>
+
+901
+00:51:07,480 --> 00:51:13,919
+But I do remember one day when
+I came face to face
+
+902
+00:51:13,920 --> 00:51:17,120
+with the enemy, a woman.
+
+903
+00:51:24,440 --> 00:51:26,680
+She had just been in
+an explosion.
+
+904
+00:51:28,200 --> 00:51:30,680
+<i>Her team obliterated.</i>
+
+905
+00:51:30,960 --> 00:51:31,960
+That's not good.
+
+906
+00:51:33,040 --> 00:51:35,760
+She managed to get herself away.
+
+907
+00:51:37,760 --> 00:51:39,240
+Her scars...
+
+908
+00:51:40,680 --> 00:51:41,880
+her injuries...
+
+909
+00:51:42,640 --> 00:51:44,800
+very similar to yours.
+
+910
+00:51:52,560 --> 00:51:54,359
+- Pineapple.
+- What? What're you doing?
+
+911
+00:51:54,360 --> 00:51:55,680
+Pineapple, Maya.
+
+912
+00:52:02,240 --> 00:52:03,520
+Was she German?
+
+913
+00:52:05,040 --> 00:52:06,120
+No.
+
+914
+00:52:06,840 --> 00:52:07,920
+Israeli.
+
+915
+00:52:11,360 --> 00:52:12,800
+Why didn't you kill her?
+
+916
+00:52:15,920 --> 00:52:17,320
+Her reinforcements arrived.
+
+917
+00:52:19,040 --> 00:52:20,440
+There was no time.
+
+918
+00:52:21,520 --> 00:52:22,960
+I'm going back in.
+
+919
+00:52:23,400 --> 00:52:24,559
+Wait, wait, wait.
+
+920
+00:52:24,560 --> 00:52:27,640
+<i>If there's one thing
+I know about it's regret.</i>
+
+921
+00:52:29,080 --> 00:52:31,720
+<i>Replaying a moment in your life,</i>
+
+922
+00:52:31,960 --> 00:52:34,079
+where you should have done
+something differently,
+
+923
+00:52:34,080 --> 00:52:36,520
+replaying it, reliving it,
+
+924
+00:52:38,120 --> 00:52:41,120
+I bet you see that woman and
+every woman with a scar
+
+925
+00:52:41,960 --> 00:52:43,760
+or every Israeli without one.
+
+926
+00:52:49,360 --> 00:52:50,760
+You should have killed her.
+
+927
+00:52:51,520 --> 00:52:52,600
+I agree.
+
+928
+00:52:55,960 --> 00:52:57,680
+But why do you say that?
+
+929
+00:53:01,720 --> 00:53:05,240
+It would have made for a
+better dinner story.
+
+930
+00:53:07,040 --> 00:53:09,480
+We know who you are,
+Mr. Haleem.
+
+931
+00:53:10,920 --> 00:53:12,320
+We know what you do.
+
+932
+00:53:13,320 --> 00:53:16,239
+You think we would sell
+you our products
+
+933
+00:53:16,240 --> 00:53:18,600
+if we had any issues
+with your war?
+
+934
+00:53:23,960 --> 00:53:26,360
+Here, is to new partnerships.
+
+935
+00:53:29,080 --> 00:53:31,559
+And to dying Israelis.
+
+936
+00:53:31,560 --> 00:53:32,919
+I'll drink to that.
+
+937
+00:53:48,600 --> 00:53:49,600
+Pull over.
+
+938
+00:53:51,480 --> 00:53:52,679
+Pull over!
+
+939
+00:54:22,640 --> 00:54:23,920
+Where is Qasim?
+
+940
+00:54:25,120 --> 00:54:26,840
+Oh, how was Hungary?
+
+941
+00:54:27,680 --> 00:54:30,840
+The order was placed and
+being prepared as we speak.
+
+942
+00:54:31,120 --> 00:54:32,760
+Very good, I'm coming down.
+
+943
+00:54:41,960 --> 00:54:42,960
+You...
+
+944
+00:54:43,800 --> 00:54:45,239
+give her more lessons
+with coffee.
+
+945
+00:54:45,240 --> 00:54:47,280
+Yesterday, she put salt
+in the coffee.
+
+946
+00:54:56,080 --> 00:54:57,080
+How long?
+
+947
+00:54:57,320 --> 00:54:58,959
+They committed to a week.
+
+948
+00:54:58,960 --> 00:55:00,400
+I believe they will deliver.
+
+949
+00:55:00,720 --> 00:55:01,839
+Very good.
+
+950
+00:55:01,840 --> 00:55:04,120
+Because there are big things
+coming up in the horizon.
+
+951
+00:55:07,360 --> 00:55:10,399
+The order came in from Iran.
+
+952
+00:55:10,400 --> 00:55:11,400
+Finally.
+
+953
+00:55:12,720 --> 00:55:15,079
+With the Israelis' busy in the
+South with Hamas,
+
+954
+00:55:15,080 --> 00:55:16,639
+we can fuck them from the North.
+
+955
+00:55:16,640 --> 00:55:17,640
+When?
+
+956
+00:55:17,840 --> 00:55:21,399
+As soon as we send word
+throughout our entire network
+
+957
+00:55:21,400 --> 00:55:23,640
+and get our people where we
+need them to be.
+
+958
+00:55:27,120 --> 00:55:30,840
+If you are unhappy,
+why don't you just leave?
+
+959
+00:55:31,960 --> 00:55:32,959
+Shh.
+
+960
+00:55:32,960 --> 00:55:34,520
+A barista and a comedian.
+
+961
+00:55:35,320 --> 00:55:36,680
+Interesting combination.
+
+962
+00:55:38,200 --> 00:55:39,200
+I'm serious.
+
+963
+00:55:42,080 --> 00:55:44,040
+Do you know who you're
+making the coffee for?
+
+964
+00:55:45,080 --> 00:55:46,080
+Yes.
+
+965
+00:55:47,080 --> 00:55:48,119
+No, I don't think you do.
+
+966
+00:55:48,120 --> 00:55:50,520
+Otherwise, you wouldn't make
+stupid questions.
+
+967
+00:55:50,880 --> 00:55:52,040
+Do you want to leave?
+
+968
+00:56:02,480 --> 00:56:04,080
+Of course I want to leave.
+
+969
+00:56:05,440 --> 00:56:07,120
+What if I can help you leave?
+
+970
+00:56:18,640 --> 00:56:20,400
+Because stupid
+people don't listen.
+
+971
+00:56:20,560 --> 00:56:21,800
+Excuse me.
+
+972
+00:56:22,520 --> 00:56:24,160
+Can I use the bathroom?
+
+973
+00:56:25,960 --> 00:56:27,160
+Upstairs.
+
+974
+00:56:42,200 --> 00:56:43,400
+Unknown number.
+
+975
+00:56:44,520 --> 00:56:45,520
+Hello?
+
+976
+00:56:45,720 --> 00:56:46,879
+Yeah, it's me.
+
+977
+00:56:46,880 --> 00:56:47,920
+<i>What's going on?</i>
+
+978
+00:56:48,920 --> 00:56:50,760
+I made contact with
+Qasim mistress.
+
+979
+00:56:51,880 --> 00:56:52,880
+Nice.
+
+980
+00:56:53,560 --> 00:56:54,560
+She wants out.
+
+981
+00:56:55,200 --> 00:56:56,159
+Out?
+
+982
+00:56:56,160 --> 00:56:57,199
+<i>Yes.</i>
+
+983
+00:56:57,200 --> 00:56:59,280
+She wants to get out of Lebanon,
+away from Qasim.
+
+984
+00:56:59,920 --> 00:57:01,200
+<i>What have
+you told her?</i>
+
+985
+00:57:02,360 --> 00:57:05,120
+That I can help her for
+the right price.
+
+986
+00:57:05,560 --> 00:57:06,560
+Money?
+
+987
+00:57:07,160 --> 00:57:08,160
+<i>Information.</i>
+
+988
+00:57:08,360 --> 00:57:09,800
+Will you be compromised?
+
+989
+00:57:12,120 --> 00:57:13,120
+No.
+
+990
+00:57:13,920 --> 00:57:15,480
+<i>Who does
+she think you are?</i>
+
+991
+00:57:16,440 --> 00:57:18,000
+Someone who wants out too.
+
+992
+00:57:18,960 --> 00:57:22,080
+How much does she
+know about Qasim?
+
+993
+00:57:23,960 --> 00:57:25,400
+She knows everything.
+
+994
+00:57:28,960 --> 00:57:30,239
+Okay, Seif, thank you very much.
+
+995
+00:57:30,240 --> 00:57:32,200
+We'll get back to you soon.
+Keep safe.
+
+996
+00:57:36,720 --> 00:57:38,880
+I'm sorry, how do you
+pronounce it?
+
+997
+00:57:39,160 --> 00:57:40,679
+Svet, Svet...
+
+998
+00:57:40,680 --> 00:57:41,720
+Svetlana.
+
+999
+00:57:42,080 --> 00:57:44,439
+Yes, you come
+highly recommended,
+
+1000
+00:57:44,440 --> 00:57:47,599
+but I'm afraid it may not
+be enough work
+
+1001
+00:57:47,600 --> 00:57:49,920
+for someone of your caliber.
+
+1002
+00:57:50,760 --> 00:57:52,080
+I clean very good.
+
+1003
+00:57:52,560 --> 00:57:54,160
+Yes.
+
+1004
+00:57:56,920 --> 00:57:58,359
+- Mr. Dalman.
+- Martin.
+
+1005
+00:57:58,360 --> 00:58:00,400
+- How are you?
+- Good, good.
+
+1006
+00:58:03,640 --> 00:58:04,639
+Who's this?
+
+1007
+00:58:04,640 --> 00:58:06,040
+This is Svetlana.
+
+1008
+00:58:06,280 --> 00:58:07,760
+- She cleans--
+- Very good.
+
+1009
+00:58:08,120 --> 00:58:09,120
+Yes.
+
+1010
+00:58:09,560 --> 00:58:11,079
+Svetlana is looking for work
+
+1011
+00:58:11,080 --> 00:58:12,039
+and I was just
+telling her that--
+
+1012
+00:58:12,040 --> 00:58:13,240
+Oh, that's great.
+
+1013
+00:58:13,920 --> 00:58:15,920
+We can use someone to
+clean upstairs.
+
+1014
+00:58:18,040 --> 00:58:19,959
+But you'll have to come
+after hours though.
+
+1015
+00:58:19,960 --> 00:58:21,200
+Is that all right?
+
+1016
+00:58:22,160 --> 00:58:23,920
+- That is good.
+- Good.
+
+1017
+00:58:24,280 --> 00:58:25,960
+Good. Martin will
+give you a key.
+
+1018
+00:58:26,200 --> 00:58:28,480
+- Yes, but--
+- That's just great.
+
+1019
+00:58:28,880 --> 00:58:29,960
+Good.
+
+1020
+00:58:30,360 --> 00:58:33,520
+Welcome aboard.
+Wunderbar.
+
+1021
+00:58:36,000 --> 00:58:37,120
+Martin.
+
+1022
+00:58:43,320 --> 00:58:44,600
+Cleaning crew is here.
+
+1023
+00:58:48,560 --> 00:58:50,200
+The shipment is our
+number one priority.
+
+1024
+00:58:51,880 --> 00:58:53,880
+This team is highly trained
+and specialized.
+
+1025
+00:58:54,480 --> 00:58:55,960
+They'll take care of everything.
+
+1026
+00:58:57,920 --> 00:59:01,080
+All we need to do is just stay
+out of their way.
+
+1027
+00:59:13,520 --> 00:59:14,680
+How's it going, guys?
+
+1028
+00:59:16,360 --> 00:59:17,360
+Shall we?
+
+1029
+00:59:23,760 --> 00:59:24,719
+That looks great.
+
+1030
+00:59:24,720 --> 00:59:26,120
+Looks can be deceiving.
+
+1031
+00:59:26,640 --> 00:59:28,079
+Isn't that the whole point?
+
+1032
+00:59:28,080 --> 00:59:30,799
+Look, as long as it works,
+that's what matters.
+
+1033
+00:59:30,800 --> 00:59:32,519
+Okay, in order to fit
+more explosive,
+
+1034
+00:59:32,520 --> 00:59:34,399
+we had to use an even
+smaller battery.
+
+1035
+00:59:34,400 --> 00:59:36,519
+- Even smaller?
+- Yeah.
+
+1036
+00:59:36,520 --> 00:59:39,720
+How about we just get rid of the
+battery at this point?
+
+1037
+00:59:42,120 --> 00:59:43,319
+How small?
+
+1038
+00:59:43,320 --> 00:59:44,759
+If it wasn't before,
+
+1039
+00:59:44,760 --> 00:59:46,560
+the battery life may be
+an issue now.
+
+1040
+00:59:46,760 --> 00:59:49,160
+- Great.
+- Overheating as well.
+
+1041
+00:59:50,600 --> 00:59:53,440
+If there's any reason for them
+to question these pagers,
+
+1042
+00:59:54,520 --> 00:59:56,960
+this entire operation will
+be jeopardized.
+
+1043
+00:59:57,160 --> 00:59:59,280
+They've been questioning
+them from the start.
+
+1044
+00:59:59,720 --> 01:00:02,600
+Well, they all flew to Hungary
+to question them themselves.
+
+1045
+01:00:03,840 --> 01:00:05,120
+There's something else.
+
+1046
+01:00:12,920 --> 01:00:14,120
+Shit.
+
+1047
+01:00:14,400 --> 01:00:16,040
+That's not good.
+
+1048
+01:00:16,360 --> 01:00:19,079
+Okay, the pagers will
+pass X-rays,
+
+1049
+01:00:19,080 --> 01:00:21,119
+but may not pass more
+advanced scans.
+
+1050
+01:00:21,120 --> 01:00:25,640
+Look guys, we have no time
+to go back, okay?
+
+1051
+01:00:28,960 --> 01:00:30,400
+We're moving forward.
+
+1052
+01:00:31,800 --> 01:00:33,280
+How much longer
+will you need?
+
+1053
+01:00:33,680 --> 01:00:35,959
+Can't say,
+only working nights,
+
+1054
+01:00:35,960 --> 01:00:37,839
+it could be a few more days,
+maybe a week.
+
+1055
+01:00:37,840 --> 01:00:39,040
+That's tight.
+
+1056
+01:00:40,880 --> 01:00:44,080
+Come on, guys.
+Come on, let's go back to work.
+
+1057
+01:00:49,560 --> 01:00:51,760
+<i>They look good from far,
+but if anyone looks closer,</i>
+
+1058
+01:00:52,320 --> 01:00:55,080
+<i>there is a good chance that they
+will find something.</i>
+
+1059
+01:00:55,240 --> 01:00:56,399
+<i>Let's pray
+that they get to</i>
+
+1060
+01:00:56,400 --> 01:00:58,159
+<i>their destination before that.</i>
+
+1061
+01:00:58,160 --> 01:00:59,680
+<i>There's also
+one more thing.</i>
+
+1062
+01:01:00,040 --> 01:01:01,159
+<i>What is it?</i>
+
+1063
+01:01:01,160 --> 01:01:04,440
+On their own, the pagers don't
+pose much of a threat.
+
+1064
+01:01:04,880 --> 01:01:06,759
+But bundled like this,
+
+1065
+01:01:06,760 --> 01:01:09,760
+we cannot guarantee that
+detection won't be an issue.
+
+1066
+01:01:10,960 --> 01:01:13,000
+Do you think dogs
+will be an issue?
+
+1067
+01:01:14,240 --> 01:01:15,640
+<i>We can't be certain.</i>
+
+1068
+01:01:18,600 --> 01:01:20,120
+Who wants to lead the prayer?
+
+1069
+01:01:40,960 --> 01:01:43,439
+Shipment is on it's way.
+We have eyes on every truck.
+
+1070
+01:01:43,440 --> 01:01:45,039
+Once they reach their
+destination,
+
+1071
+01:01:45,040 --> 01:01:46,519
+it shouldn't take long
+for the pagers
+
+1072
+01:01:46,520 --> 01:01:49,079
+to be distributed and activated.
+
+1073
+01:01:49,080 --> 01:01:50,159
+Okay.
+
+1074
+01:01:50,160 --> 01:01:52,519
+We will continue monitoring
+Hezbollah's activities,
+
+1075
+01:01:52,520 --> 01:01:55,119
+but for this to work, the timing
+needs to be perfect.
+
+1076
+01:01:55,120 --> 01:01:56,480
+It's on you guys now.
+
+1077
+01:01:57,400 --> 01:02:01,519
+You're all very cute, but I'm
+going to sleep for a week now.
+
+1078
+01:02:01,520 --> 01:02:04,280
+Yeah, but there is ah,
+there is one more thing.
+
+1079
+01:02:04,760 --> 01:02:06,280
+There always is.
+
+1080
+01:02:07,480 --> 01:02:09,320
+We have an address for
+the mistress.
+
+1081
+01:02:11,880 --> 01:02:14,400
+She lives in an apartment a few
+miles from the border.
+
+1082
+01:02:15,160 --> 01:02:18,760
+When Qasim returns to his
+family, she's there all alone.
+
+1083
+01:02:19,880 --> 01:02:21,200
+That's our window.
+
+1084
+01:02:24,880 --> 01:02:26,520
+Has Seif made any more contact?
+
+1085
+01:02:26,960 --> 01:02:27,960
+Limited.
+
+1086
+01:02:30,240 --> 01:02:31,560
+They can call her?
+
+1087
+01:02:32,320 --> 01:02:33,640
+Have her pack her bags?
+
+1088
+01:02:34,080 --> 01:02:36,600
+Thought there wasn't enough time
+to put a team together?
+
+1089
+01:02:37,040 --> 01:02:38,320
+There isn't.
+
+1090
+01:02:39,600 --> 01:02:40,600
+Not for a new one.
+
+1091
+01:02:40,800 --> 01:02:41,800
+Ah.
+
+1092
+01:02:42,520 --> 01:02:43,760
+Now, guys, if...
+
+1093
+01:02:44,160 --> 01:02:45,999
+if we cross the border at night,
+
+1094
+01:02:46,000 --> 01:02:47,520
+we can avoid detection.
+
+1095
+01:02:48,080 --> 01:02:49,079
+Okay?
+
+1096
+01:02:49,080 --> 01:02:50,320
+If we do it right,
+
+1097
+01:02:50,840 --> 01:02:51,959
+we can pick her up.
+
+1098
+01:02:51,960 --> 01:02:53,440
+We'll be back in a few hours.
+
+1099
+01:02:55,280 --> 01:02:56,679
+It's your call.
+
+1100
+01:02:56,680 --> 01:02:59,720
+If this mistress has any info,
+on Qasim,
+
+1101
+01:03:00,440 --> 01:03:02,560
+this will be a huge
+asset for us.
+
+1102
+01:03:03,080 --> 01:03:04,360
+What do you say?
+
+1103
+01:03:06,920 --> 01:03:08,920
+Can vacation wait for a
+few more hours?
+
+1104
+01:03:10,800 --> 01:03:12,440
+Who needs sleep. right?
+
+1105
+01:03:14,400 --> 01:03:16,960
+All right. We're good to go.
+
+1106
+01:03:20,840 --> 01:03:22,120
+Let's go, guys.
+
+1107
+01:03:41,680 --> 01:03:42,920
+Let's go get her.
+
+1108
+01:03:43,360 --> 01:03:46,120
+Can't afford a shootout, we'll
+draw too much attention.
+
+1109
+01:03:52,320 --> 01:03:53,959
+We can't wait longer.
+
+1110
+01:03:53,960 --> 01:03:55,400
+<i>Ameer is here.</i>
+
+1111
+01:03:55,840 --> 01:03:56,840
+Who's Ameer?
+
+1112
+01:03:57,280 --> 01:03:58,800
+<i>Qasim's bodyguard.</i>
+
+1113
+01:03:59,840 --> 01:04:01,520
+Can you leave without
+him noticing?
+
+1114
+01:04:01,920 --> 01:04:02,920
+<i>I don't know.</i>
+
+1115
+01:04:03,600 --> 01:04:04,600
+<i>Hold on.</i>
+
+1116
+01:04:04,720 --> 01:04:05,880
+<i>He's in the other room.</i>
+
+1117
+01:04:09,400 --> 01:04:10,399
+Go, now.
+
+1118
+01:04:31,080 --> 01:04:32,279
+Where are you going to?
+
+1119
+01:04:32,280 --> 01:04:33,840
+I'm going to get
+some fresh air.
+
+1120
+01:04:36,760 --> 01:04:38,720
+I told you to come here.
+
+1121
+01:04:39,040 --> 01:04:40,399
+No!
+
+1122
+01:05:39,840 --> 01:05:41,200
+That's the last of them.
+
+1123
+01:05:41,840 --> 01:05:44,119
+Along with the other locations,
+I would say we reached about
+
+1124
+01:05:44,120 --> 01:05:46,559
+90% from our target area.
+
+1125
+01:05:46,560 --> 01:05:47,920
+That's good.
+
+1126
+01:05:48,760 --> 01:05:49,759
+One-nil.
+
+1127
+01:05:49,760 --> 01:05:50,840
+Now we wait.
+
+1128
+01:05:51,920 --> 01:05:53,239
+Patience, huh?
+
+1129
+01:05:53,240 --> 01:05:54,839
+We need to make
+sure the devices
+
+1130
+01:05:54,840 --> 01:05:57,080
+get to as many hands and
+hips as they can.
+
+1131
+01:05:57,440 --> 01:05:59,880
+You did a great job,
+but it's not over yet.
+
+1132
+01:06:00,760 --> 01:06:02,240
+Any word from Seif?
+
+1133
+01:06:02,720 --> 01:06:04,279
+How did Qasim react?
+
+1134
+01:06:04,280 --> 01:06:07,040
+He thinks his mistress ran off
+with his bodyguard.
+
+1135
+01:06:07,320 --> 01:06:10,999
+He was angry, but apparently
+not very surprised.
+
+1136
+01:06:11,000 --> 01:06:13,920
+Yeah, probably has replacements
+for both of them already.
+
+1137
+01:06:15,280 --> 01:06:18,000
+How about Zahra? Did she
+prove to be valuable?
+
+1138
+01:06:18,640 --> 01:06:19,679
+Extremely.
+
+1139
+01:06:19,680 --> 01:06:20,680
+Good.
+
+1140
+01:06:21,360 --> 01:06:23,760
+We've had enough
+excitement for one lifetime.
+
+1141
+01:06:49,600 --> 01:06:51,080
+Who do you work for?
+
+1142
+01:06:54,960 --> 01:06:56,480
+I don't understand.
+
+1143
+01:06:57,840 --> 01:07:00,720
+Who do you work for?
+
+1144
+01:07:01,720 --> 01:07:03,279
+I work for Ghazi, sir.
+
+1145
+01:07:03,280 --> 01:07:05,960
+You work for me.
+
+1146
+01:07:10,360 --> 01:07:13,960
+Those pagers you found
+are garbage.
+
+1147
+01:07:16,960 --> 01:07:21,360
+Battery life is too short, and
+the thing weighs almost like me.
+
+1148
+01:07:21,960 --> 01:07:22,960
+You feel that?
+
+1149
+01:07:23,480 --> 01:07:24,800
+Can you feel that heat?
+
+1150
+01:07:26,840 --> 01:07:28,880
+Should the battery generate
+that much heat?
+
+1151
+01:07:31,440 --> 01:07:32,960
+I apologize.
+
+1152
+01:07:34,080 --> 01:07:36,039
+Apologies are worth nothing.
+
+1153
+01:07:36,040 --> 01:07:38,120
+Like you and your
+fucking pagers.
+
+1154
+01:07:38,480 --> 01:07:40,439
+We spent a lot of money
+on buying them
+
+1155
+01:07:40,440 --> 01:07:42,919
+and now we have to spend even
+more to replace them.
+
+1156
+01:07:42,920 --> 01:07:44,840
+Oh no, I will fix this.
+
+1157
+01:07:45,240 --> 01:07:47,319
+I'll have my men
+inspect them thoroughly.
+
+1158
+01:07:47,320 --> 01:07:49,600
+Maybe there is a way we can
+still salvage them.
+
+1159
+01:07:54,360 --> 01:07:56,600
+Get the fuck out of my sight.
+
+1160
+01:08:12,000 --> 01:08:13,720
+You embarrassed me in there.
+
+1161
+01:08:14,000 --> 01:08:15,080
+I apologize.
+
+1162
+01:08:15,400 --> 01:08:17,320
+Your apologies are
+a disgrace.
+
+1163
+01:08:19,880 --> 01:08:21,519
+Fix this or I will.
+
+1164
+01:08:21,520 --> 01:08:24,120
+And I promise you, you won't
+like my solution.
+
+1165
+01:08:24,640 --> 01:08:26,040
+I will fix this.
+
+1166
+01:08:32,120 --> 01:08:34,760
+Hopefully they'll last for a few
+more days at least.
+
+1167
+01:08:35,960 --> 01:08:36,960
+What, hold on.
+
+1168
+01:08:37,560 --> 01:08:38,680
+Why a few more days?
+
+1169
+01:08:45,880 --> 01:08:47,920
+We are coordinating an attack.
+
+1170
+01:08:49,000 --> 01:08:50,360
+An important one.
+
+1171
+01:08:51,160 --> 01:08:52,720
+That will change everything.
+
+1172
+01:08:54,600 --> 01:08:55,600
+Fix it!
+
+1173
+01:09:08,360 --> 01:09:09,359
+Yep.
+
+1174
+01:09:09,360 --> 01:09:11,239
+<i>Isaac, I got
+Seif for you on the line.</i>
+
+1175
+01:09:11,240 --> 01:09:12,520
+Hold on a sec. Hold.
+
+1176
+01:09:12,960 --> 01:09:14,480
+Noah. Noah!
+
+1177
+01:09:15,040 --> 01:09:16,920
+Hold on a sec. Put him through.
+
+1178
+01:09:19,440 --> 01:09:20,440
+Seif.
+
+1179
+01:09:20,680 --> 01:09:21,719
+Hello.
+
+1180
+01:09:21,720 --> 01:09:22,759
+<i>Seif.</i>
+
+1181
+01:09:22,760 --> 01:09:24,239
+You have a problem.
+
+1182
+01:09:24,240 --> 01:09:25,959
+You mean we have a problem?
+
+1183
+01:09:25,960 --> 01:09:27,239
+<i>There is no more "we".</i>
+
+1184
+01:09:27,240 --> 01:09:28,680
+They are planning an attack.
+
+1185
+01:09:29,240 --> 01:09:30,279
+- What?
+- What?
+
+1186
+01:09:30,280 --> 01:09:31,439
+Where? When?
+
+1187
+01:09:31,440 --> 01:09:32,999
+<i>I don't know any more details,</i>
+
+1188
+01:09:33,000 --> 01:09:34,599
+<i>but they are going to open
+the pager as well.</i>
+
+1189
+01:09:34,600 --> 01:09:36,079
+The batteries are shit.
+
+1190
+01:09:36,080 --> 01:09:37,559
+<i>If they open them...</i>
+
+1191
+01:09:37,560 --> 01:09:38,920
+It's over.
+
+1192
+01:09:39,680 --> 01:09:40,840
+That's right.
+
+1193
+01:09:44,360 --> 01:09:45,520
+Seif!
+
+1194
+01:09:46,200 --> 01:09:47,640
+- Seif!
+- Seif!
+
+1195
+01:10:01,160 --> 01:10:03,039
+Look, if they're
+planning an attack,
+
+1196
+01:10:03,040 --> 01:10:04,759
+the pager's our only move.
+
+1197
+01:10:04,760 --> 01:10:06,120
+We have to blow them up now.
+
+1198
+01:10:10,960 --> 01:10:13,560
+Okay, looks like waiting
+isn't an option.
+
+1199
+01:10:15,440 --> 01:10:16,720
+I'll go make the call.
+
+1200
+01:11:10,560 --> 01:11:11,959
+Are you all right?
+
+1201
+01:11:11,960 --> 01:11:13,919
+- What's going on?
+- We're being attacked.
+
+1202
+01:11:13,920 --> 01:11:16,600
+- How?
+- We must go. Now!
+
+1203
+01:11:19,680 --> 01:11:21,599
+<i>After the
+recent pager attacks that</i>
+
+1204
+01:11:21,600 --> 01:11:24,039
+<i>killed and injured hundreds
+of Hezbollah members,</i>
+
+1205
+01:11:24,040 --> 01:11:27,039
+<i>there has been another attack,
+this time during the funeral</i>
+
+1206
+01:11:27,040 --> 01:11:29,679
+<i>procession of those
+that were killed.</i>
+
+1207
+01:11:29,680 --> 01:11:32,159
+<i>But instead of pagers,
+it was walkie-talkies</i>
+
+1208
+01:11:32,160 --> 01:11:34,519
+<i>that were detonated
+resulting in the death</i>
+
+1209
+01:11:34,520 --> 01:11:38,199
+<i>and injury of countless higher
+ranking Hezbollah officials.</i>
+
+1210
+01:11:38,200 --> 01:11:41,119
+<i>The walkie-talkies are said to
+have been purchased years ago,</i>
+
+1211
+01:11:41,120 --> 01:11:45,120
+<i>but only now used as a secondary
+blow to Hezbollah's regime.</i>
+
+1212
+01:11:46,040 --> 01:11:48,599
+<i>Israel has not claimed
+responsibility for the attacks,</i>
+
+1213
+01:11:48,600 --> 01:11:50,959
+<i>but it's suspected that this
+is in retaliation</i>
+
+1214
+01:11:50,960 --> 01:11:53,880
+<i>to the massacre that
+happened on October 7th.</i>
+
+1215
+01:11:59,520 --> 01:12:02,879
+<i>Oren, it's Steve.
+I have something for you.</i>
+
+1216
+01:12:02,880 --> 01:12:04,159
+What do you got?
+
+1217
+01:12:04,160 --> 01:12:06,239
+<i>They're all meeting
+tonight at a garage.</i>
+
+1218
+01:12:06,240 --> 01:12:07,679
+<i>I'm sending the address.</i>
+
+1219
+01:12:07,680 --> 01:12:08,719
+Good.
+
+1220
+01:12:08,720 --> 01:12:10,119
+<i>Noah already knows.</i>
+
+1221
+01:12:10,120 --> 01:12:11,200
+Thanks.
+
+1222
+01:12:12,640 --> 01:12:14,639
+Coordinating with
+the Air Force.
+
+1223
+01:12:14,640 --> 01:12:16,520
+We're only going to get one
+chance at this.
+
+1224
+01:12:17,920 --> 01:12:19,039
+Hezbollah's in chaos.
+
+1225
+01:12:19,040 --> 01:12:21,159
+Like chickens' running with
+their heads cut off.
+
+1226
+01:12:21,160 --> 01:12:23,479
+Uh-huh, they can't trust any
+of their devices,
+
+1227
+01:12:23,480 --> 01:12:25,839
+so the only way to
+communicate is face to face.
+
+1228
+01:12:25,840 --> 01:12:27,000
+How many in there?
+
+1229
+01:12:27,520 --> 01:12:29,280
+- Most of them.
+- Good.
+
+1230
+01:12:29,680 --> 01:12:31,040
+What about Nasrallah?
+
+1231
+01:12:31,640 --> 01:12:32,640
+Highly doubtful.
+
+1232
+01:12:33,280 --> 01:12:36,399
+If we pull this off, Nasrallah
+most likely goes into hiding.
+
+1233
+01:12:36,400 --> 01:12:38,120
+I wouldn't be
+concerned about him.
+
+1234
+01:12:38,600 --> 01:12:39,559
+Why not?
+
+1235
+01:12:39,560 --> 01:12:41,320
+Because we know exactly
+where to find him.
+
+1236
+01:14:17,520 --> 01:14:18,760
+Look at us.
+
+1237
+01:14:20,080 --> 01:14:22,680
+Reduced to hiding
+like cockroaches.
+
+1238
+01:14:24,720 --> 01:14:26,320
+Hiding is showing fear.
+
+1239
+01:14:27,680 --> 01:14:29,280
+Are you afraid, Ghazi?
+
+1240
+01:14:29,600 --> 01:14:30,600
+Huh?
+
+1241
+01:14:31,280 --> 01:14:32,880
+Do you think they fear us?
+
+1242
+01:14:34,320 --> 01:14:36,239
+What happened on October 7th
+
+1243
+01:14:36,240 --> 01:14:38,760
+will be nothing compared to
+what is coming.
+
+1244
+01:14:40,200 --> 01:14:43,200
+They will never recover from
+our next strike.
+
+1245
+01:14:45,480 --> 01:14:49,359
+Death will sweep through
+Israel like a storm,
+
+1246
+01:14:49,360 --> 01:14:51,479
+like a plague upon the land.
+
+1247
+01:14:51,480 --> 01:14:54,080
+Endless, relentless, merciless.
+
+1248
+01:14:55,960 --> 01:14:58,959
+All-consuming,
+
+1249
+01:14:58,960 --> 01:15:02,599
+devouring every man,
+woman and child
+
+1250
+01:15:02,600 --> 01:15:06,880
+left alive will tremble by the
+mention of our name.
+
+1251
+01:15:08,560 --> 01:15:11,960
+If they don't fear us yet,
+they will.
+
+1252
+01:15:14,800 --> 01:15:16,120
+They will.
+
+1253
+01:15:18,520 --> 01:15:19,760
+Take him.
+
+1254
+01:15:37,760 --> 01:15:38,880
+Yeah!
+
+1255
+01:15:42,720 --> 01:15:44,399
+Good work, everyone.
+
+1256
+01:15:44,400 --> 01:15:45,960
+Conference room, one hour.
+
+1257
+01:15:46,680 --> 01:15:47,760
+Yes!
+
+1258
+01:15:49,760 --> 01:16:19,760
+<font color="#ffff00">SUBTITLED BY</font>
+<font color="#ff0000">MOVELOX TEAM</font>
+
