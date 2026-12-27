@@ -1,0 +1,4446 @@
+﻿1
+00:00:01,458 --> 00:00:03,875
+<i>Flight control. Countdown confirmed.</i>
+
+2
+00:00:04,042 --> 00:00:07,542
+<i>...seven, six, five...</i>
+
+3
+00:00:07,708 --> 00:00:11,791
+<i>...four, three, two, one.</i>
+
+4
+00:00:11,958 --> 00:00:13,833
+<i>Fire!</i>
+
+5
+00:00:31,708 --> 00:00:34,166
+<i>Help! The Villain of villains is here!</i>
+
+6
+00:00:34,333 --> 00:00:37,250
+<i>Don't panic.
+Fantastica is on her way.</i>
+
+7
+00:00:57,750 --> 00:01:02,208
+{\an8}- Die, die, die, die!
+- Honey... Hush.
+
+8
+00:01:07,000 --> 00:01:08,000
+Next.
+
+9
+00:01:12,000 --> 00:01:16,000
+Hello. I'd like to withdraw some cash,
+if that's alright.
+
+10
+00:01:16,917 --> 00:01:18,334
+- Sure thing.
+- Awesome!
+
+11
+00:01:22,792 --> 00:01:25,875
+On the floor! Nobody move!
+
+12
+00:01:26,042 --> 00:01:27,375
+On the floor...
+
+13
+00:01:31,042 --> 00:01:32,917
+Stays still, you'll be fine!
+
+14
+00:01:37,833 --> 00:01:42,166
+Seriously! Open the vault! Get the money!
+
+15
+00:01:42,333 --> 00:01:45,708
+Open the vault!
+
+16
+00:01:47,167 --> 00:01:51,167
+Cash! Hurry up!
+
+17
+00:01:56,458 --> 00:01:59,125
+- What the heck?!
+- Stay here. I'll be right back, okay?
+
+18
+00:02:15,458 --> 00:02:18,791
+- Fantastica?
+- No...
+
+19
+00:02:18,958 --> 00:02:20,791
+Balls!
+
+20
+00:02:22,708 --> 00:02:24,166
+It's just you guys?
+
+21
+00:02:24,333 --> 00:02:28,291
+- Gang of losers.
+- Do something! Shoot her!
+
+22
+00:02:33,708 --> 00:02:36,333
+Oopsie. A Jean Claude van Damme.
+
+23
+00:02:36,500 --> 00:02:38,208
+In other words, a super split.
+
+24
+00:02:40,000 --> 00:02:44,042
+- Stop... I have a family. Don't...
+- Look what I've got.
+
+25
+00:02:44,208 --> 00:02:46,916
+- A bazooka...
+- No... Don't...
+
+26
+00:02:51,542 --> 00:02:53,084
+Kill me.
+
+27
+00:02:57,375 --> 00:03:00,375
+- No!
+- Hit her.
+
+28
+00:03:12,625 --> 00:03:14,292
+I'm okay.
+
+29
+00:03:22,625 --> 00:03:25,083
+No...!
+
+30
+00:03:38,708 --> 00:03:40,166
+- Hi there.
+- Hi.
+
+31
+00:03:48,708 --> 00:03:50,583
+Hello. My name is Tietie.
+
+32
+00:03:51,333 --> 00:03:53,458
+I'm gonna crush your face now.
+
+33
+00:04:05,875 --> 00:04:08,417
+<i>All kids probably think
+their moms are superheroes...</i>
+
+34
+00:04:08,583 --> 00:04:11,375
+You saved us!
+Thank you!
+
+35
+00:04:13,833 --> 00:04:17,750
+<i>...but in my case,
+it was a little more literal.</i>
+
+36
+00:04:17,917 --> 00:04:25,125
+VILLAIN OF VILLAINS
+
+37
+00:04:39,542 --> 00:04:43,500
+- She's coming.
+- Who?
+
+38
+00:04:43,667 --> 00:04:46,209
+The Villain of villains.
+
+39
+00:04:46,958 --> 00:04:50,166
+- I have to handle this.
+- I want to go with you.
+
+40
+00:04:51,958 --> 00:04:57,541
+My little hero, I have a mission for you.
+Take your little brother home to Dad.
+
+41
+00:04:59,167 --> 00:05:01,542
+You're so brave.
+
+42
+00:05:02,958 --> 00:05:04,458
+I love you.
+
+43
+00:05:23,458 --> 00:05:24,333
+I love you.
+
+44
+00:05:41,125 --> 00:05:44,375
+<i>I didn't see her again.</i>
+
+45
+00:05:45,625 --> 00:05:49,375
+<i>Mom gave her life to save the world
+from the Villain of villains.</i>
+
+46
+00:05:49,542 --> 00:05:51,875
+Oh, Fantastica...
+
+47
+00:05:52,042 --> 00:05:55,334
+<i>But I haven't let her death get me down.</i>
+
+48
+00:05:56,833 --> 00:06:02,000
+<i>Instead, I chose to become like her
+and applied for... Hero School.</i>
+
+49
+00:06:02,167 --> 00:06:05,667
+<i>Want to explore your superpowers...</i>
+
+50
+00:06:05,833 --> 00:06:08,291
+<i>...and sharpen your skills?</i>
+
+51
+00:06:08,458 --> 00:06:12,041
+<i>Think you've got
+what it takes to save the world?</i>
+
+52
+00:06:12,208 --> 00:06:14,750
+<i>Apply to Hero School.</i>
+
+53
+00:06:15,458 --> 00:06:18,208
+<i>I'm Stephanie.
+I'm 12 and very explosive.</i>
+
+54
+00:06:18,375 --> 00:06:22,125
+{\an8}<i>I'm target oriented
+- very target-oriented.</i>
+
+55
+00:06:22,292 --> 00:06:25,084
+{\an8}<i>I have psychic powers,
+like my mom had.</i>
+
+56
+00:06:25,250 --> 00:06:29,583
+I know my powers
+have great potential to develop.
+
+57
+00:06:34,167 --> 00:06:36,084
+HERO SCHOOL
+UPLOAD YOUR VIDEO
+
+58
+00:06:37,833 --> 00:06:40,333
+SUBMIT
+
+59
+00:06:46,167 --> 00:06:47,584
+THANKS FOR APPLYING!
+
+60
+00:06:55,458 --> 00:06:58,541
+{\an8}- One crustless sandwich for my sweetheart.
+- Thanks, Dad.
+
+61
+00:06:58,708 --> 00:06:59,833
+{\an8}3 DAYS LATER
+
+62
+00:07:00,000 --> 00:07:05,875
+- I was invited to take the entrance exam!
+- Congratulations, honey. Fantastic!
+
+63
+00:07:06,042 --> 00:07:10,000
+Hooray for Stephanie!
+She'll be a powerful hero, just like me!
+
+64
+00:07:10,167 --> 00:07:14,875
+Maybe not as strong, but still.
+Great job, Stephanie!
+
+65
+00:07:15,042 --> 00:07:19,542
+I'm so happy for you that I don't know
+how to contain my emotions.
+
+66
+00:07:19,708 --> 00:07:22,500
+I'll let them out through violence!
+
+67
+00:07:22,667 --> 00:07:26,459
+- Where'd you get that?
+- In your room.
+
+68
+00:07:26,625 --> 00:07:30,125
+- It's as ugly as you are.
+- You idiot! Mom gave me it!
+
+69
+00:07:30,292 --> 00:07:33,542
+It's as ugly as you are, Stephanie!
+
+70
+00:07:33,708 --> 00:07:35,666
+You're really ugly!
+
+71
+00:07:36,458 --> 00:07:42,083
+Hey! Stop it, Stephanie.
+Pelle-Buster, take your pacifier.
+
+72
+00:07:42,250 --> 00:07:44,875
+Remember what the school counselor said?
+
+73
+00:07:45,042 --> 00:07:49,750
+If you're to attend Hero School,
+you have to learn some anger management.
+
+74
+00:07:49,917 --> 00:07:54,084
+- Fine!
+- Take a deep breath and we'll count.
+
+75
+00:07:55,958 --> 00:08:01,291
+- Ten, nine, eight, seven, six...
+- Fuck you, Stephanie.
+
+76
+00:08:01,458 --> 00:08:03,083
+Pelle-Buster. Four...
+
+77
+00:08:16,042 --> 00:08:17,875
+Stop peeking.
+
+78
+00:08:18,042 --> 00:08:23,542
+Hey, Stephanie. You're great at math.
+No need to cheat.
+
+79
+00:08:23,708 --> 00:08:27,916
+- You could study math in college.
+- I'm going to Hero School.
+
+80
+00:08:28,083 --> 00:08:31,041
+- Oh, you'll do great.
+- Kajsa...
+
+81
+00:08:31,208 --> 00:08:35,791
+I just think it's a shame that her mother
+didn't pass on any of her powers.
+
+82
+00:08:43,958 --> 00:08:47,750
+Well, I guess I'll see you
+at the entrance exam tomorrow.
+
+83
+00:09:15,333 --> 00:09:17,958
+Mom, look! I'm doing just like you!
+
+84
+00:09:19,375 --> 00:09:21,167
+Come on!
+
+85
+00:09:24,042 --> 00:09:29,667
+- Hey, it's almost bedtime.
+- I need to practice.
+
+86
+00:09:31,375 --> 00:09:33,833
+- If it doesn't work out...
+- It has to!
+
+87
+00:09:34,583 --> 00:09:39,041
+The school counselor said this can happen
+if you experience trauma.
+
+88
+00:09:39,208 --> 00:09:41,958
+I know I can get my powers back.
+
+89
+00:09:42,958 --> 00:09:45,458
+- You don't have to...
+- I do!
+
+90
+00:09:45,625 --> 00:09:48,500
+This is my only chance
+to prove everyone wrong.
+
+91
+00:09:48,667 --> 00:09:52,875
+- That I can become a hero like her.
+- Dad, forget about her.
+
+92
+00:09:53,042 --> 00:09:59,500
+Whatever happens,
+I want you to know I'm very proud of you.
+
+93
+00:09:59,667 --> 00:10:01,875
+- Okay?
+- Dad?
+
+94
+00:10:02,042 --> 00:10:03,584
+Stephanie!
+
+95
+00:10:03,750 --> 00:10:07,792
+- Make sure you crush those bastards!
+- Pelle-Buster!
+
+96
+00:10:07,958 --> 00:10:11,291
+- Watch your language.
+- What'll you do about it?
+
+97
+00:10:11,458 --> 00:10:13,625
+- You can't beat kids.
+- Go brush your teeth.
+
+98
+00:10:13,792 --> 00:10:17,834
+No! I've barely gotten any teeth.
+And milk teeth fall out anyway.
+
+99
+00:10:18,000 --> 00:10:20,792
+- Pelle-Buster!
+- So why brush them?
+
+100
+00:10:20,958 --> 00:10:22,500
+- Time to go to bed.
+- No!
+
+101
+00:10:22,667 --> 00:10:26,584
+I'd jump in our yard
+if we could afford a trampoline!
+
+102
+00:10:56,333 --> 00:10:57,291
+Bye, Dad.
+
+103
+00:11:13,750 --> 00:11:17,583
+- Have you made anything float lately?
+- Yes.
+
+104
+00:11:20,958 --> 00:11:22,666
+Oh!
+
+105
+00:11:24,333 --> 00:11:26,875
+- What are you? Five?
+- Stephanie?
+
+106
+00:11:28,375 --> 00:11:29,542
+Hi.
+
+107
+00:11:34,333 --> 00:11:36,250
+Don't bother, you...
+
+108
+00:11:38,958 --> 00:11:41,041
+- Stephanie?
+- Hi.
+
+109
+00:11:41,208 --> 00:11:42,166
+Sup, Torkel.
+
+110
+00:11:43,167 --> 00:11:45,625
+It'll be nice to see
+what you're made of.
+
+111
+00:11:45,792 --> 00:11:49,709
+With even a fraction
+of your mom's powers, you'll go far.
+
+112
+00:11:49,875 --> 00:11:51,917
+Without her, we might not be here.
+
+113
+00:11:52,083 --> 00:11:57,166
+The villain of villains might've survived
+and succeeded in taking over the world.
+
+114
+00:11:57,333 --> 00:12:03,541
+But toodeloodetrudy.
+Here we are. Great, right? Excited?
+
+115
+00:12:03,708 --> 00:12:05,625
+- I'm rooting for you.
+- Thanks.
+
+116
+00:12:05,792 --> 00:12:07,750
+See you out there. - Torkel.
+
+117
+00:12:08,875 --> 00:12:12,083
+Yes! Let's do this! I'm freaking pumped!
+
+118
+00:12:13,750 --> 00:12:17,708
+<i>Welcome to the Hero School entrance exam.</i>
+
+119
+00:12:17,875 --> 00:12:24,208
+<i>But first, allow me to present
+the principal of Hero School, Hera!</i>
+
+120
+00:12:24,375 --> 00:12:26,417
+Welcome everyone!
+
+121
+00:12:37,333 --> 00:12:39,500
+I need to smash something. Hey?
+
+122
+00:12:41,708 --> 00:12:42,708
+Oh!
+
+123
+00:12:45,458 --> 00:12:47,750
+Thank you!
+
+124
+00:12:48,667 --> 00:12:52,750
+<i>Now, allow me to present Metamorfos!</i>
+
+125
+00:12:52,917 --> 00:12:58,417
+<i>The master of transformation,
+and his magical crystal.</i>
+
+126
+00:13:33,375 --> 00:13:36,958
+<i>Let's proceed with the tryouts.</i>
+
+127
+00:13:37,125 --> 00:13:40,625
+<i>First up: the fitness test.
+Good luck.</i>
+
+128
+00:13:40,792 --> 00:13:43,834
+Come on, kitty. Come on!
+
+129
+00:13:44,000 --> 00:13:46,500
+Get down, you gosh-darn crazy...
+
+130
+00:13:46,667 --> 00:13:53,417
+<i>- You failed to save the cat and are out.
+- Put me down, you gorilla!</i>
+
+131
+00:13:53,583 --> 00:13:57,708
+<i>Next contestant: Kajsa Blixt.</i>
+
+132
+00:13:57,875 --> 00:14:01,500
+<i>The time to beat is two minutes
+and thirty seconds.</i>
+
+133
+00:14:03,583 --> 00:14:05,875
+<i>The track is as follows:</i>
+
+134
+00:14:07,958 --> 00:14:13,625
+<i>To the obstacle, through the woods,
+and up to the smoking official,</i>
+
+135
+00:14:13,792 --> 00:14:15,542
+<i>and back to save the cat.</i>
+
+136
+00:14:16,708 --> 00:14:17,750
+<i>Good luck.</i>
+
+137
+00:14:34,875 --> 00:14:38,875
+<i>Off she goes! Amazing!</i>
+
+138
+00:15:02,583 --> 00:15:03,666
+Smoking kills.
+
+139
+00:15:27,792 --> 00:15:32,500
+Holy frick-a-doodle-doo! Yeah!
+
+140
+00:15:32,667 --> 00:15:34,542
+I love cats!
+
+141
+00:15:34,708 --> 00:15:40,375
+<i>Holy smokes!
+A new track record from Kajsa Blixt.</i>
+
+142
+00:15:40,542 --> 00:15:42,584
+<i>35 seconds!</i>
+
+143
+00:15:43,500 --> 00:15:47,083
+<i>Next contestant: Stephanie Mindler!</i>
+
+144
+00:15:49,792 --> 00:15:51,417
+Her mom was a legend.
+
+145
+00:15:52,458 --> 00:15:55,333
+<i>Contestant ready.</i>
+
+146
+00:15:58,000 --> 00:15:59,708
+Good luck, loser.
+
+147
+00:16:03,417 --> 00:16:05,209
+<i>And there she goes.</i>
+
+148
+00:16:15,375 --> 00:16:17,500
+"Up and over."
+Come on!
+
+149
+00:16:19,708 --> 00:16:21,416
+<i>Half the time has passed.</i>
+
+150
+00:16:21,583 --> 00:16:23,750
+<i>Just one minute left!</i>
+
+151
+00:16:23,917 --> 00:16:25,917
+Somebody shoot me... Yes!
+
+152
+00:16:31,500 --> 00:16:33,500
+<i>Here she comes on the final stretch.</i>
+
+153
+00:16:35,625 --> 00:16:38,958
+<i>10 seconds left.
+Will she make it?</i>
+
+154
+00:16:39,125 --> 00:16:42,583
+Nine... eight... seven...
+
+155
+00:16:42,750 --> 00:16:45,083
+...six... five...
+
+156
+00:16:47,042 --> 00:16:48,917
+Yes!
+
+157
+00:16:49,083 --> 00:16:52,125
+<i>Too bad.
+You're disqualified for cheating.</i>
+
+158
+00:16:52,292 --> 00:16:54,084
+Are you kidding me? I beat the time.
+
+159
+00:16:54,250 --> 00:16:55,667
+Murderer!
+
+160
+00:16:55,833 --> 00:16:58,583
+They didn't say
+I had to get it down alive.
+
+161
+00:16:58,750 --> 00:17:00,333
+You idiots!
+
+162
+00:17:00,500 --> 00:17:06,292
+Beating the clock doesn't matter
+if you cheat and the cat dies. Get it?
+
+163
+00:17:06,458 --> 00:17:08,208
+It's not dead.
+
+164
+00:17:09,292 --> 00:17:10,209
+It's half-dead.
+
+165
+00:17:11,667 --> 00:17:15,625
+- But please, give me another shot.
+- Not another word.
+
+166
+00:17:15,792 --> 00:17:19,209
+Didn't you hear her, freak? Get lost.
+
+167
+00:17:20,833 --> 00:17:23,458
+You never were nor will ever be a hero.
+
+168
+00:17:23,625 --> 00:17:28,500
+Ten, nine, eight, seven...
+
+169
+00:17:29,333 --> 00:17:32,458
+- ...six, five...
+- Your mom would be ashamed.
+
+170
+00:17:38,250 --> 00:17:39,583
+What...
+
+171
+00:17:56,958 --> 00:17:59,000
+They're so damn stupid...
+
+172
+00:18:00,500 --> 00:18:01,833
+Ouch! Balls!
+
+173
+00:18:02,000 --> 00:18:08,125
+Shit! Oh my days.
+Where did it go...
+
+174
+00:18:09,125 --> 00:18:10,958
+There. Here we go...
+
+175
+00:18:14,875 --> 00:18:18,542
+It's so damn cold...
+
+176
+00:18:25,458 --> 00:18:27,041
+Frick...
+
+177
+00:18:31,875 --> 00:18:33,875
+Psst! Hey!
+
+178
+00:18:34,833 --> 00:18:37,333
+Hey, I liked your work over there.
+
+179
+00:18:38,125 --> 00:18:40,833
+Sorry, but who are you?
+
+180
+00:18:42,125 --> 00:18:45,750
+My name is A-K.
+I work for Villain School.
+
+181
+00:18:45,917 --> 00:18:49,375
+- Villain School?
+- Get down here and I'll elaborate.
+
+182
+00:18:49,542 --> 00:18:53,417
+You're either a troll or a pedophile.
+
+183
+00:18:53,583 --> 00:18:59,166
+I'm not a pedophile, nor am I a troll.
+Could you just get down here?
+
+184
+00:18:59,917 --> 00:19:04,875
+- What's Villain School?
+- Do you like cutting class?
+
+185
+00:19:05,042 --> 00:19:07,584
+Fighting? Stealing things?
+
+186
+00:19:07,750 --> 00:19:10,625
+Unlimited screen time?
+
+187
+00:19:11,333 --> 00:19:16,708
+All prominent villains started
+their life of crime at our school.
+
+188
+00:19:16,875 --> 00:19:21,875
+And I think you would be a great fit.
+
+189
+00:19:22,042 --> 00:19:26,375
+- No thanks.
+- Take it. In case you change your mind.
+
+190
+00:19:28,083 --> 00:19:32,833
+<i>Hi, sweeties! I just wanna let you know
+that I got into Hero School.</i>
+
+191
+00:19:33,000 --> 00:19:35,833
+<i>I'm starting there now.
+Oh my god, it's gonna be...</i>
+
+192
+00:19:40,250 --> 00:19:41,292
+Stop smiling.
+
+193
+00:19:43,375 --> 00:19:47,042
+Hey... Honey...
+
+194
+00:19:48,625 --> 00:19:51,625
+Even though
+it might not feel like it right now,
+
+195
+00:19:51,792 --> 00:19:56,709
+you can have a great and pretty cool life
+
+196
+00:19:56,875 --> 00:19:59,167
+without being a hero.
+
+197
+00:19:59,333 --> 00:20:02,125
+I mean, just look at me.
+
+198
+00:20:02,292 --> 00:20:08,959
+I have a good job that's...
+safe and nice.
+
+199
+00:20:09,125 --> 00:20:14,042
+<i>- I have two amazing kids.
+- Stephanie! You're a loser!</i>
+
+200
+00:20:14,208 --> 00:20:16,791
+<i>- Do you hear me? You're a loser!
+- Shut up!</i>
+
+201
+00:20:16,958 --> 00:20:20,625
+I'm ready! I'm ready to become
+the head of the family!
+
+202
+00:20:20,792 --> 00:20:22,542
+Don't mind him.
+
+203
+00:20:23,917 --> 00:20:27,875
+Daddy?
+There were bubbles in the water, Dad!
+
+204
+00:20:28,042 --> 00:20:32,667
+<i>Stephanie's doing it!
+She's trying to poison me!</i>
+
+205
+00:20:32,833 --> 00:20:37,791
+<i>- Dad, there's something in the water!
+- I'll be right back, honey. Just gotta...</i>
+
+206
+00:20:37,958 --> 00:20:41,750
+Some unfortunate things
+happened at the tryouts.
+
+207
+00:20:41,917 --> 00:20:45,917
+- Is Stephanie home?
+- Can I retake the entrance exam...?
+
+208
+00:20:46,083 --> 00:20:50,416
+Great idea! Pack your bags and let's go.
+No, that's not why we're here.
+
+209
+00:20:50,583 --> 00:20:54,375
+- What's going on?
+- It's weird. This is Metamorfos.
+
+210
+00:20:54,542 --> 00:20:57,500
+His powers come
+from the crystal he wears.
+
+211
+00:20:57,667 --> 00:21:00,209
+But it was stolen at the tryouts.
+
+212
+00:21:00,375 --> 00:21:04,708
+Before he could turn himself back
+to his old self.
+
+213
+00:21:04,875 --> 00:21:09,042
+- So he's stuck as a donkey for now.
+- Oh.
+
+214
+00:21:09,208 --> 00:21:11,958
+It's a little urgent.
+He'd love to borrow your bathroom.
+
+215
+00:21:12,125 --> 00:21:13,917
+Our bathroom?
+
+216
+00:21:14,083 --> 00:21:16,166
+- Sure. Door on the left.
+- Very kind.
+
+217
+00:21:17,458 --> 00:21:19,291
+- Shall I take him?
+- Yes, help him.
+
+218
+00:21:19,458 --> 00:21:24,416
+- What about the hooves? Can he flush?
+- You'll work it out.
+
+219
+00:21:24,583 --> 00:21:26,791
+- Off you go.
+- This way.
+
+220
+00:21:28,375 --> 00:21:30,042
+Stephanie, listen.
+
+221
+00:21:30,208 --> 00:21:35,000
+This is very serious. In the wrong hands,
+the crystal can do a lot of damage.
+
+222
+00:21:35,167 --> 00:21:41,125
+Purely hypothetically,
+if I found and returned the crystal,
+
+223
+00:21:41,292 --> 00:21:43,834
+would I be accepted to Hero School?
+
+224
+00:21:45,500 --> 00:21:47,208
+Did you see something?
+
+225
+00:21:48,875 --> 00:21:50,583
+<i>Ouch! Balls!</i>
+
+226
+00:21:51,792 --> 00:21:52,667
+No.
+
+227
+00:21:54,667 --> 00:21:58,875
+Well, if you hypothetically found
+and returned the crystal,
+
+228
+00:21:59,042 --> 00:22:02,250
+you have my word
+that you'll be accepted to Hero School.
+
+229
+00:22:03,708 --> 00:22:09,333
+But if... it turns out there's something
+you're not telling me...
+
+230
+00:22:10,833 --> 00:22:14,625
+- ...you're in deep trouble. You hear me?
+- Yes.
+
+231
+00:22:16,000 --> 00:22:23,083
+What...? No... No!
+
+232
+00:22:27,167 --> 00:22:31,750
+DEAR VILLAIN
+
+233
+00:22:31,917 --> 00:22:35,417
+Stephanie! You'll no longer be my sister
+if you become a villain!
+
+234
+00:22:35,583 --> 00:22:36,666
+You don't get it.
+
+235
+00:22:36,833 --> 00:22:39,166
+I'll just pretend to be a villain.
+
+236
+00:22:39,333 --> 00:22:43,750
+I'll go to Villain School
+and find out who stole the crystal,
+
+237
+00:22:43,917 --> 00:22:48,500
+find it, return it to Metamorfos,
+go to Hero School and become a hero.
+
+238
+00:22:48,667 --> 00:22:52,042
+Wow, great idea, Stephanie! Not!
+
+239
+00:22:52,208 --> 00:22:57,791
+I don't know... It sounds like
+a vague plan and incredibly dangerous.
+
+240
+00:22:57,958 --> 00:23:00,625
+You said you're proud of me
+no matter what.
+
+241
+00:23:00,792 --> 00:23:03,459
+- Yeah...
+- No! He's lying!
+
+242
+00:23:03,625 --> 00:23:06,583
+Stephanie, promise me... that you'll die!
+
+243
+00:23:06,750 --> 00:23:10,125
+Shut up! We heard you! Okay?
+
+244
+00:23:10,833 --> 00:23:13,875
+Alright...
+
+245
+00:23:14,042 --> 00:23:16,167
+- But promise me you'll be...
+- Hey.
+
+246
+00:23:17,125 --> 00:23:19,875
+- Over here.
+- Oh... Sorry.
+
+247
+00:23:22,833 --> 00:23:24,666
+Promise me you'll be careful.
+
+248
+00:23:24,833 --> 00:23:27,791
+- Yes, Dad. Don't worry.
+- Good.
+
+249
+00:23:28,500 --> 00:23:29,625
+Come here.
+
+250
+00:23:30,417 --> 00:23:34,959
+- Daddy's little tootsie pants.
+- Please, don't call me that.
+
+251
+00:23:35,125 --> 00:23:36,125
+Tootsie pants.
+
+252
+00:23:42,500 --> 00:23:44,333
+"Dear Villain."
+
+253
+00:23:45,375 --> 00:23:50,083
+"Get on train Villain 3000
+to Villain School from Molnby
+
+254
+00:23:50,250 --> 00:23:52,458
+on August 18th at 9:34 a.m."
+
+255
+00:23:53,708 --> 00:23:56,916
+"Say goodbye to morals, ethics,
+
+256
+00:23:57,083 --> 00:24:00,583
+and above all,
+respect for other people's property."
+
+257
+00:24:04,000 --> 00:24:07,417
+<i>- What's up?
+- Get lost, Sven. Freaking dork.</i>
+
+258
+00:24:07,583 --> 00:24:09,625
+<i>- I'll call you later.
+- No, don't.</i>
+
+259
+00:24:13,542 --> 00:24:16,625
+- I'm Sven.
+- Stephanie.
+
+260
+00:24:16,792 --> 00:24:19,375
+- Sup, Steffi?
+- Nothing, "Svenni".
+
+261
+00:24:23,208 --> 00:24:26,125
+<i>Train Villain 3000 is arriving...</i>
+
+262
+00:24:28,875 --> 00:24:31,167
+If we miss the train, we're screwed!
+
+263
+00:24:41,833 --> 00:24:43,375
+Faster!
+
+264
+00:24:46,667 --> 00:24:49,375
+You can do it, Stephanie!
+
+265
+00:24:55,000 --> 00:24:56,292
+Thanks.
+
+266
+00:24:56,458 --> 00:25:00,083
+I knew I'd make a friend
+at Villain School, just not this fast.
+
+267
+00:25:00,250 --> 00:25:01,708
+I'm not your friend.
+
+268
+00:25:01,875 --> 00:25:03,083
+{\an8}VILLAIN?
+HOW WELL DO YOU LIE?
+
+269
+00:25:03,250 --> 00:25:06,917
+<i>Good morning... Love and joy.</i>
+
+270
+00:25:07,083 --> 00:25:10,875
+<i>My name is Spif,
+and I'll take you to Villain School.</i>
+
+271
+00:25:11,042 --> 00:25:13,959
+<i>I also want to say...</i>
+
+272
+00:25:14,125 --> 00:25:17,417
+<i>I forgot what I was gonna say.
+Booyakasha.</i>
+
+273
+00:25:18,833 --> 00:25:21,666
+This is gonna be so fun,
+but I am a little nervous.
+
+274
+00:25:21,833 --> 00:25:24,000
+My whole family went to Villain School.
+
+275
+00:25:25,042 --> 00:25:27,959
+Oh my fricking god!
+
+276
+00:25:28,125 --> 00:25:30,208
+Look who's over here!
+
+277
+00:25:30,375 --> 00:25:34,208
+It's Rosmilda Miltenton!
+Her dad is a legend!
+
+278
+00:25:34,375 --> 00:25:35,625
+Oops!
+
+279
+00:25:35,792 --> 00:25:38,750
+- Sorry. Was my head in the way?
+- You could say that.
+
+280
+00:25:39,417 --> 00:25:43,167
+The frick are you looking at? Jesus.
+
+281
+00:25:43,333 --> 00:25:47,916
+What's up, my brother from another mother?
+
+282
+00:26:06,125 --> 00:26:07,667
+I'M NO HERO!
+
+283
+00:26:10,708 --> 00:26:13,916
+{\an8}STEAL BIKES HERE
+ALWAYS OPEN!
+
+284
+00:26:29,792 --> 00:26:34,250
+<i>This is the end of the line.
+Good luck, kids. Booyakasha.</i>
+
+285
+00:26:34,417 --> 00:26:37,167
+Holy moly! I did it!
+
+286
+00:26:47,292 --> 00:26:50,709
+Form a line, everyone. Form a line.
+
+287
+00:26:51,375 --> 00:26:54,958
+Welcome to Villain School.
+
+288
+00:26:55,667 --> 00:27:00,709
+This used to be a prison
+where they locked up people like us.
+
+289
+00:27:00,875 --> 00:27:05,125
+But now, us villains run it
+and have made it ours!
+
+290
+00:27:05,292 --> 00:27:07,542
+Frick yeah!
+
+291
+00:27:10,292 --> 00:27:13,000
+<i>Keep going forward.</i>
+
+292
+00:27:14,208 --> 00:27:16,125
+Be sure to cut class a lot.
+
+293
+00:27:16,292 --> 00:27:19,667
+Too high attendance
+gets you the torture chamber.
+
+294
+00:27:19,833 --> 00:27:23,750
+<i>Keep going forward.
+Anyone who steps out of line will be shot.</i>
+
+295
+00:27:44,583 --> 00:27:48,458
+Allow me to introduce: pure evil.
+
+296
+00:27:48,625 --> 00:27:52,375
+The Villain Principal! Musical Maestro!
+
+297
+00:28:06,375 --> 00:28:12,458
+Welcome to your first day
+at Villain School.
+
+298
+00:28:12,625 --> 00:28:16,625
+This is where it's decided
+if you have what it takes
+
+299
+00:28:16,792 --> 00:28:20,292
+to become a true villain.
+
+300
+00:28:21,125 --> 00:28:22,250
+But first...
+
+301
+00:28:23,000 --> 00:28:28,917
+...I've been informed
+that there's a traitor amongst us.
+
+302
+00:28:30,208 --> 00:28:36,416
+One of you is apparently a hero-hugger.
+
+303
+00:28:37,125 --> 00:28:38,667
+Here he is.
+
+304
+00:28:38,833 --> 00:28:41,250
+A hero comic!
+
+305
+00:28:43,667 --> 00:28:49,459
+So you like reading about villains
+being abused and degraded?
+
+306
+00:28:49,625 --> 00:28:52,375
+- I didn't know.
+- You didn't know that?
+
+307
+00:28:52,542 --> 00:28:53,584
+Sword!
+
+308
+00:28:59,833 --> 00:29:04,500
+Say goodbye to your pathetic life.
+
+309
+00:29:18,042 --> 00:29:21,542
+- Take him away, Charles!
+- Go away!
+
+310
+00:29:21,708 --> 00:29:24,041
+Don't touch me!
+
+311
+00:29:24,208 --> 00:29:26,916
+- This year...
+- I overdid it at the gym earlier.
+
+312
+00:29:27,083 --> 00:29:30,291
+...it's finally time for the battle
+
+313
+00:29:30,458 --> 00:29:34,416
+of villains against heroes.
+
+314
+00:29:35,542 --> 00:29:42,500
+We will select two of you junior students
+
+315
+00:29:42,667 --> 00:29:46,584
+to be champions of Villain School.
+
+316
+00:29:47,417 --> 00:29:52,542
+So fight well!
+And don't hold back.
+
+317
+00:29:52,708 --> 00:29:58,083
+We will crush them!
+
+318
+00:30:02,958 --> 00:30:06,041
+<i>We will crush them
+We will crush them, crush them</i>
+
+319
+00:30:06,208 --> 00:30:09,125
+<i>Crush, crush them
+We will, we will crush them</i>
+
+320
+00:30:09,292 --> 00:30:12,459
+<i>We will crush them
+We will, we will crush them</i>
+
+321
+00:30:12,625 --> 00:30:15,625
+<i>Crush, crush, crush them
+Crush, crush, crush them</i>
+
+322
+00:30:15,792 --> 00:30:18,584
+<i>We will crush them
+We will crush them, crush them</i>
+
+323
+00:30:18,750 --> 00:30:21,083
+<i>Crush, crush, crush them
+We will, we will...</i>
+
+324
+00:30:21,833 --> 00:30:25,166
+This is where we store loot.
+Help yourselves.
+
+325
+00:30:25,333 --> 00:30:28,916
+Play as violent games as you like.
+This is the arsenal.
+
+326
+00:30:29,083 --> 00:30:32,041
+- Here, we experiment with nuclear weapons.
+- Hi!
+
+327
+00:30:49,042 --> 00:30:51,584
+- NO ENTRY!
+- EXECUTIONER!
+
+328
+00:30:51,750 --> 00:30:55,625
+Welcome to the dormitory
+where you'll be staying.
+
+329
+00:30:55,792 --> 00:30:58,042
+The room you manage to break into...
+
+330
+00:31:00,083 --> 00:31:03,750
+...will be yours.
+You have two and a half minutes.
+
+331
+00:31:03,917 --> 00:31:08,042
+If you don't have a room by then,
+you'll end up in the execution chamber.
+
+332
+00:31:12,292 --> 00:31:14,417
+<i>Uno, dos, tres...</i>
+
+333
+00:31:22,958 --> 00:31:25,666
+{\an8}ROOM #120, COMFORT - PUBLIC RESTROOM
+ASSIGNED - ODREIDAR
+
+334
+00:31:34,708 --> 00:31:37,833
+ROOM #116, COMFORT - NOT TOO SHABBY
+ASSIGNED - ROSMILDA
+
+335
+00:31:41,958 --> 00:31:43,958
+Oh, no!
+
+336
+00:31:50,583 --> 00:31:53,083
+<i>- One, two, three. Point.
+- Yes!</i>
+
+337
+00:31:53,250 --> 00:31:54,708
+<i>I will kick you in the balls.</i>
+
+338
+00:31:54,875 --> 00:31:58,167
+{\an8}ROOM #114, COMFORT - SUPER CHILL
+ASSIGNED - STEPHANIE
+
+339
+00:31:58,333 --> 00:32:01,541
+- Thanks for the help.
+- They're cheating!
+
+340
+00:32:01,708 --> 00:32:02,958
+Good job, boys.
+
+341
+00:32:05,000 --> 00:32:07,417
+{\an8}ROOM #114, COMFORT - SUPER CHILL
+ASSIGNED - WALDEMAR & NILS
+
+342
+00:32:07,583 --> 00:32:09,666
+Ten seconds left.
+
+343
+00:32:09,833 --> 00:32:14,208
+Nine, eight, seven, six...
+
+344
+00:32:14,375 --> 00:32:17,500
+<i>...five, four, dos ...</i>
+
+345
+00:32:17,667 --> 00:32:20,584
+<i>- What are you doing?
+- Dos? Tres!</i>
+
+346
+00:32:20,750 --> 00:32:22,708
+- It won't open.
+- It opens outward, moron!
+
+347
+00:32:22,875 --> 00:32:26,667
+Dos... Uno! Time's up!
+
+348
+00:32:28,833 --> 00:32:32,083
+What's up, roomie? Gimme a hug!
+
+349
+00:32:32,250 --> 00:32:35,125
+ROOM #013, COMFORT - TOTALLY USELESS
+ASSIGNED - STEPHANIE & SVEN
+
+350
+00:32:35,292 --> 00:32:36,584
+Get off me.
+
+351
+00:32:39,042 --> 00:32:40,834
+This is gonna be so cozy.
+
+352
+00:32:41,000 --> 00:32:43,500
+We can have movie nights,
+slumber parties...
+
+353
+00:32:43,667 --> 00:32:46,625
+How about shabby chic decor?
+
+354
+00:32:51,875 --> 00:32:55,292
+- Where are you going?
+- To the bathroom.
+
+355
+00:32:55,458 --> 00:32:58,333
+But there's a super nice toilet
+right here.
+
+356
+00:33:00,917 --> 00:33:03,125
+No? Well, I'll give it a spin.
+
+357
+00:33:03,292 --> 00:33:09,500
+<i>Hello. If anyone is injured
+we have Band-Aids, snake poison...</i>
+
+358
+00:33:41,042 --> 00:33:46,000
+- Are you looking for something?
+- Um... The bathroom.
+
+359
+00:33:55,667 --> 00:33:58,959
+My name is Illvar.
+
+360
+00:33:59,125 --> 00:34:03,125
+The world's foremost infiltration expert.
+
+361
+00:34:07,625 --> 00:34:12,708
+I can smell a liar from miles away.
+
+362
+00:34:13,667 --> 00:34:16,375
+I need to go to the bathroom.
+
+363
+00:34:20,708 --> 00:34:25,250
+{\an8}<i>-How old was she?
+- Maybe five or six?</i>
+
+364
+00:34:25,417 --> 00:34:26,709
+What the hell?
+
+365
+00:34:26,875 --> 00:34:30,792
+<i>- Hi! How nice that you've made a friend.
+- Death to all villains!</i>
+
+366
+00:34:30,958 --> 00:34:32,291
+<i>- No?
+- Die!</i>
+
+367
+00:34:33,042 --> 00:34:35,459
+- Why are you on my laptop?
+- They called.
+
+368
+00:34:35,625 --> 00:34:38,417
+Tell me everything
+about Metamorfos' crystal.
+
+369
+00:34:39,625 --> 00:34:42,958
+Your brother said you're looking for it.
+Why?
+
+370
+00:34:43,125 --> 00:34:45,000
+Well, um...
+
+371
+00:34:45,792 --> 00:34:49,125
+Because... I want to steal... Or...
+
+372
+00:34:49,292 --> 00:34:54,875
+I wanted to find out who stole it
+and then steal it from the thief
+
+373
+00:34:55,042 --> 00:34:58,375
+to prove I'm an even better thief,
+I mean villain.
+
+374
+00:35:01,000 --> 00:35:05,417
+That's genius! We steal from thieves!
+I'm a bad boy!
+
+375
+00:35:05,583 --> 00:35:08,583
+Frick, dude. I gotta poop.
+
+376
+00:35:08,750 --> 00:35:10,292
+Turn around.
+
+377
+00:35:10,458 --> 00:35:12,500
+I take dumps like a grown man.
+
+378
+00:35:21,917 --> 00:35:23,750
+What?
+
+379
+00:35:23,917 --> 00:35:27,209
+I left Doggie at home.
+My furry little friend.
+
+380
+00:35:27,375 --> 00:35:31,333
+- I can't sleep without him.
+- We're at Villain School.
+
+381
+00:35:31,500 --> 00:35:34,875
+You'll have to do without
+furry friends here.
+
+382
+00:35:38,750 --> 00:35:41,292
+You have to be kidding...
+
+383
+00:35:41,458 --> 00:35:45,500
+If you keep quiet,
+I'll tell you about my plan.
+
+384
+00:35:48,000 --> 00:35:49,167
+What's your plan?
+
+385
+00:35:50,542 --> 00:35:55,125
+Fine, I don't have one. But I know how
+the villain sounds when he hurts himself.
+
+386
+00:35:55,292 --> 00:35:56,500
+How?
+
+387
+00:35:57,750 --> 00:35:59,625
+He says, "Ouch! Balls!"
+
+388
+00:36:01,792 --> 00:36:03,584
+That's foul.
+
+389
+00:36:10,000 --> 00:36:11,917
+- Good night.
+- Good night.
+
+390
+00:36:18,292 --> 00:36:20,750
+We will, we will crush them!
+
+391
+00:36:22,167 --> 00:36:27,125
+{\an8}<i>If a single young bastard even looks
+at my car, their head will roll. Okay?</i>
+
+392
+00:36:27,292 --> 00:36:28,500
+{\an8}RESERVED FOR THE PRINCIPAL
+
+393
+00:36:28,667 --> 00:36:29,750
+{\an8}<i>Yeah.</i>
+
+394
+00:36:29,917 --> 00:36:33,459
+{\an8}Listen closely.
+I'm an old-timer.
+
+395
+00:36:34,208 --> 00:36:37,083
+Guns are for cowards.
+
+396
+00:36:37,250 --> 00:36:41,417
+Real villains fight with style.
+
+397
+00:36:41,583 --> 00:36:44,583
+So pick a weapon you like.
+
+398
+00:36:47,667 --> 00:36:49,125
+Look!
+
+399
+00:37:00,042 --> 00:37:03,334
+These are nunchucks.
+
+400
+00:37:04,292 --> 00:37:09,334
+It's not about the weapon,
+but how you use it.
+
+401
+00:37:14,167 --> 00:37:15,125
+Woah...
+
+402
+00:37:20,708 --> 00:37:23,875
+<i>Mademoiselle. Here you go.</i>
+
+403
+00:37:29,792 --> 00:37:31,709
+Eyes on the opponent.
+
+404
+00:37:33,875 --> 00:37:35,292
+Try again.
+
+405
+00:37:38,000 --> 00:37:39,708
+Shoulders.
+
+406
+00:37:42,500 --> 00:37:45,333
+Holy crap! What a bang!
+
+407
+00:37:50,458 --> 00:37:52,750
+- Chill.
+- Please... Stop...
+
+408
+00:37:52,917 --> 00:37:54,834
+- Lower the cannon.
+- No, no!
+
+409
+00:37:55,000 --> 00:37:57,833
+- Fire!
+- Are you a complete idiot?
+
+410
+00:37:58,000 --> 00:38:02,042
+Ouch! What is your problem?
+Show some respect!
+
+411
+00:38:02,208 --> 00:38:04,083
+Respect? Try showing some.
+
+412
+00:38:04,250 --> 00:38:07,792
+How'd you like it
+if I shoved that cannon up your butt?
+
+413
+00:38:07,958 --> 00:38:10,125
+No cannons in any butts.
+
+414
+00:38:10,292 --> 00:38:13,125
+That's some temper you've got there.
+
+415
+00:38:13,292 --> 00:38:16,375
+- I love it.
+- What? But she hit me!
+
+416
+00:38:17,083 --> 00:38:19,333
+What do you mean, "love it"?
+
+417
+00:38:19,500 --> 00:38:23,917
+I get that it got you in trouble
+at your old school, but here...
+
+418
+00:38:24,083 --> 00:38:27,916
+At Villain School, we think differently.
+
+419
+00:38:28,083 --> 00:38:32,916
+What others consider flaws,
+we consider strengths.
+
+420
+00:38:33,792 --> 00:38:40,792
+What you get bullied for is often
+what becomes your villain superpower.
+
+421
+00:38:40,958 --> 00:38:43,958
+Villain superpower?
+Does everyone have one?
+
+422
+00:38:44,125 --> 00:38:45,333
+Kinda.
+
+423
+00:38:45,500 --> 00:38:48,708
+I have vast darkness inside me
+waiting to emerge.
+
+424
+00:38:48,875 --> 00:38:53,292
+But until then, I use my dorky smile
+to hypnotize people.
+
+425
+00:38:56,042 --> 00:39:00,834
+I was ashamed of my acne until I realized
+what a great weapon it was.
+
+426
+00:39:01,000 --> 00:39:03,917
+<i>Prepare for takeoff.
+Ready. Set. Go!</i>
+
+427
+00:39:06,708 --> 00:39:07,833
+<i>Target down!</i>
+
+428
+00:39:08,000 --> 00:39:09,167
+Stephanie...
+
+429
+00:39:09,333 --> 00:39:16,416
+If you learn to use your anger
+the right way, it can become your power.
+
+430
+00:39:16,583 --> 00:39:19,375
+- I can turn invisible.
+- What?
+
+431
+00:39:19,542 --> 00:39:21,792
+But there's a "but", right?
+
+432
+00:39:21,958 --> 00:39:25,791
+- But only if I keep my eyes closed.
+- And another small detail.
+
+433
+00:39:26,708 --> 00:39:29,666
+I have to be naked.
+
+434
+00:39:32,917 --> 00:39:34,750
+<i>Ouch! Balls!
+It's so damn cold...</i>
+
+435
+00:39:37,208 --> 00:39:39,958
+Ouch! Balls! Why'd you do that?
+
+436
+00:39:40,125 --> 00:39:41,125
+Away with you!
+
+437
+00:39:41,958 --> 00:39:44,875
+- It's Nils.
+- What about him?
+
+438
+00:39:45,042 --> 00:39:47,167
+He took Metamorfos' crystal!
+
+439
+00:39:48,125 --> 00:39:49,167
+Hurry up!
+
+440
+00:39:50,083 --> 00:39:55,208
+- Why are you outside my room?
+- Hey, Nisse! My man! What's up, dude?
+
+441
+00:39:58,292 --> 00:39:59,459
+Moron...
+
+442
+00:40:03,458 --> 00:40:05,833
+<i>Do you need a Band-Aid?</i>
+
+443
+00:40:10,958 --> 00:40:12,041
+Where is it?
+
+444
+00:40:14,500 --> 00:40:17,500
+- Where's the crystal?
+- What are you talking about?
+
+445
+00:40:37,375 --> 00:40:40,667
+- Where is it?
+- I'll never tell you.
+
+446
+00:40:40,833 --> 00:40:43,708
+Ouch...
+Okay, I'll tell you where it is.
+
+447
+00:40:43,875 --> 00:40:46,625
+- It's in the catacombs.
+- Why'd you steal it?
+
+448
+00:40:46,792 --> 00:40:49,459
+To get into Villain School.
+
+449
+00:40:49,625 --> 00:40:53,625
+I got a letter that said if I stole...
+
+450
+00:40:53,792 --> 00:40:58,584
+...Metamorfos' crystal,
+and took it to the school, I'd get in.
+
+451
+00:40:58,750 --> 00:41:01,000
+- Who wrote the letter?
+- No idea.
+
+452
+00:41:01,167 --> 00:41:05,000
+It just said I was to leave
+the crystal in room 666,
+
+453
+00:41:05,167 --> 00:41:07,334
+in a wooden box on the table.
+
+454
+00:41:13,708 --> 00:41:16,125
+Okay. We need to be quiet.
+
+455
+00:41:16,292 --> 00:41:19,042
+- NO ENTRY!
+- EXECUTIONER!
+
+456
+00:41:21,458 --> 00:41:24,375
+What are you doing? Get a grip.
+
+457
+00:41:30,000 --> 00:41:33,667
+- I need new underwear when we get back.
+- Ew!
+
+458
+00:41:33,833 --> 00:41:34,791
+Keep looking.
+
+459
+00:41:43,667 --> 00:41:44,875
+This is it.
+
+460
+00:41:49,000 --> 00:41:50,375
+Okay...
+
+461
+00:41:57,958 --> 00:41:58,875
+We're too late.
+
+462
+00:42:02,125 --> 00:42:04,708
+<i>Fine, then we can head back.</i>
+
+463
+00:42:04,875 --> 00:42:07,708
+<i>No, I need to find it!</i>
+
+464
+00:42:09,125 --> 00:42:10,458
+What was that?
+
+465
+00:42:20,208 --> 00:42:21,208
+Mommy...
+
+466
+00:42:24,208 --> 00:42:28,291
+Run! Run! Faster!
+
+467
+00:42:35,750 --> 00:42:36,917
+Open it!
+
+468
+00:43:03,833 --> 00:43:07,250
+<i>Daddy, I want to be a gardener
+when I grow up.</i>
+
+469
+00:43:07,417 --> 00:43:12,542
+<i>You will be an executioner like me,
+your grandfather and his father...</i>
+
+470
+00:43:13,875 --> 00:43:16,333
+I did it! I hypnotized him!
+
+471
+00:43:18,625 --> 00:43:20,500
+- I didn't do it, did I?
+- Duck!
+
+472
+00:43:28,667 --> 00:43:31,917
+Oops, I guess I was too scared.
+
+473
+00:43:36,125 --> 00:43:39,875
+Eh... We were on our way
+to class and got lost.
+
+474
+00:43:43,583 --> 00:43:49,916
+He thinks he's a gardener! Huh?
+
+475
+00:43:50,625 --> 00:43:57,083
+Our mindless, bloodthirsty executioner
+won't decapitate any more people!
+
+476
+00:43:57,250 --> 00:44:00,125
+He just wants to trim flowers.
+
+477
+00:44:01,083 --> 00:44:03,125
+How nice.
+
+478
+00:44:04,250 --> 00:44:09,500
+I ought to kill you both for this.
+
+479
+00:44:10,208 --> 00:44:11,875
+Give me the sword!
+
+480
+00:44:15,542 --> 00:44:16,750
+Out of my way!
+
+481
+00:44:16,917 --> 00:44:20,750
+- You're both expelled!
+- Please! My last school was horrible.
+
+482
+00:44:20,917 --> 00:44:25,125
+- Get lost.
+- Let's go, Sven. This school sucks.
+
+483
+00:44:25,292 --> 00:44:26,667
+Buzz off.
+
+484
+00:44:28,292 --> 00:44:32,792
+A Villain School where you have to adhere
+to some stupid sign.
+
+485
+00:44:33,708 --> 00:44:36,666
+What's next? Stopping at red lights?
+
+486
+00:44:36,833 --> 00:44:39,250
+Asking nicely
+before taking someone's wallet?
+
+487
+00:44:39,417 --> 00:44:42,042
+What does the Villain principal think?
+
+488
+00:44:42,208 --> 00:44:46,625
+Or should I say Wimp Principal?
+
+489
+00:44:46,792 --> 00:44:50,334
+No, you're right, Stephanie.
+
+490
+00:44:51,125 --> 00:44:53,958
+You get a second chance.
+But it was my idea.
+
+491
+00:44:54,125 --> 00:44:56,875
+- Thank you!
+- You're welcome.
+
+492
+00:44:58,625 --> 00:45:00,083
+You're hiding something.
+
+493
+00:45:06,833 --> 00:45:08,708
+Drinks?
+
+494
+00:45:43,542 --> 00:45:49,584
+<i>Everyone thinks the Executioner's scary</i>
+
+495
+00:45:50,583 --> 00:45:56,500
+<i>But deep inside, he's ordinary</i>
+
+496
+00:45:58,375 --> 00:46:03,667
+<i>Once he was a bloody killer</i>
+
+497
+00:46:05,667 --> 00:46:10,542
+<i>Now he's just the garden tiller</i>
+
+498
+00:46:13,083 --> 00:46:16,583
+<i>Heads once rolled, all red and gory</i>
+
+499
+00:46:16,750 --> 00:46:19,958
+<i>Now his tulips tell the story</i>
+
+500
+00:46:20,125 --> 00:46:25,958
+<i>So don't be scared,
+he's soft and mild</i>
+
+501
+00:46:27,792 --> 00:46:30,542
+<i>But act a fool</i>
+
+502
+00:46:32,792 --> 00:46:36,875
+<i>He'll rip your tongue</i>
+
+503
+00:46:38,792 --> 00:46:44,334
+<i>Executioner, Executioner, Executioner</i>
+
+504
+00:46:49,250 --> 00:46:51,500
+<i>Be quiet!</i>
+
+505
+00:46:52,458 --> 00:46:53,500
+<i>I said, quiet!</i>
+
+506
+00:46:54,792 --> 00:46:58,750
+- What are you doing?
+- Hacking the school's security cameras.
+
+507
+00:46:58,917 --> 00:47:00,584
+To see who took the crystal.
+
+508
+00:47:02,042 --> 00:47:04,459
+- Where'd you learn how to do that?
+- Darknet.
+
+509
+00:47:07,917 --> 00:47:11,375
+The school's network is slower
+than a snail on benzo.
+
+510
+00:47:11,542 --> 00:47:13,500
+It'll take weeks.
+
+511
+00:47:22,792 --> 00:47:25,459
+As soon as I get the crystal,
+
+512
+00:47:25,625 --> 00:47:31,833
+I'll finish the most evil weapon
+the world has ever seen.
+
+513
+00:47:32,000 --> 00:47:37,833
+It will make Oppenheimer's bombs
+look like party confetti.
+
+514
+00:47:42,042 --> 00:47:44,167
+Who am I talking to?
+
+515
+00:47:44,333 --> 00:47:46,166
+Myself...
+
+516
+00:47:53,458 --> 00:47:56,666
+Is it at all possible
+that I may have something else?
+
+517
+00:47:56,833 --> 00:47:58,791
+Have a seat. Go.
+
+518
+00:47:58,958 --> 00:48:00,291
+- Thank you.
+- Next!
+
+519
+00:48:02,125 --> 00:48:03,500
+Sven.
+
+520
+00:48:07,958 --> 00:48:10,583
+I heard you had to see the principal.
+Cool.
+
+521
+00:48:10,750 --> 00:48:12,250
+We're pretty cool, actually.
+
+522
+00:48:12,417 --> 00:48:16,000
+Is there nowhere at this school
+one can get real food?
+
+523
+00:48:16,167 --> 00:48:21,000
+There is a shop,
+run by the evil Hans von Peng.
+
+524
+00:48:21,167 --> 00:48:24,417
+His low prices
+put everyone out of business.
+
+525
+00:48:24,583 --> 00:48:28,416
+When he was the only one left,
+he hiked his prices.
+
+526
+00:48:28,583 --> 00:48:31,541
+- People had no other choice.
+- Shoplifting is impossible.
+
+527
+00:48:31,708 --> 00:48:36,666
+He's built a crazy robot, Gigantico,
+that guards the place.
+
+528
+00:48:37,708 --> 00:48:40,833
+Good morning, freaks!
+Today, we'll raise hell!
+
+529
+00:48:47,917 --> 00:48:53,000
+The art of infiltration
+is about this one singular thing.
+
+530
+00:48:53,167 --> 00:48:55,959
+Believability.
+
+531
+00:48:56,125 --> 00:48:59,917
+Hey, teacher, you spelled it wrong!
+
+532
+00:49:04,833 --> 00:49:07,541
+Who said that?
+
+533
+00:49:07,708 --> 00:49:09,625
+I did.
+
+534
+00:49:15,833 --> 00:49:20,916
+If you yourself don't believe
+your character
+
+535
+00:49:21,083 --> 00:49:22,583
+you can easily...
+
+536
+00:49:25,000 --> 00:49:27,083
+...be seen right through.
+
+537
+00:49:36,333 --> 00:49:38,000
+Allow me to demonstrate.
+
+538
+00:49:43,083 --> 00:49:46,500
+Stephanie. Come on up.
+
+539
+00:49:46,667 --> 00:49:47,667
+Why me?
+
+540
+00:49:57,792 --> 00:49:59,875
+Are you a little coward?
+
+541
+00:50:01,792 --> 00:50:02,917
+Fine.
+
+542
+00:50:10,542 --> 00:50:13,875
+I know you're hiding something.
+
+543
+00:50:14,042 --> 00:50:20,209
+Now, it's time for me
+to find out what it is.
+
+544
+00:50:21,958 --> 00:50:24,208
+- Raise your hands.
+- What do you mean?
+
+545
+00:50:24,375 --> 00:50:28,167
+Raise your hands.
+
+546
+00:50:30,917 --> 00:50:33,209
+Let's start off simple.
+
+547
+00:50:33,375 --> 00:50:36,417
+- What is your name?
+- Stephanie.
+
+548
+00:50:36,583 --> 00:50:39,333
+For how long have you wanted
+to be a villain?
+
+549
+00:50:40,667 --> 00:50:43,084
+- Since I was little.
+- Lie.
+
+550
+00:50:44,250 --> 00:50:49,708
+You're sweating.
+Rookie infiltration mistake.
+
+551
+00:50:49,875 --> 00:50:51,125
+Raise your hands!
+
+552
+00:50:51,292 --> 00:50:53,375
+- But it hurts.
+- Up!
+
+553
+00:50:54,208 --> 00:50:57,791
+Raise them!
+Let's try again.
+
+554
+00:50:57,958 --> 00:51:01,458
+For how long have you wanted
+to be a villain?
+
+555
+00:51:02,458 --> 00:51:03,625
+A few years?
+
+556
+00:51:04,750 --> 00:51:07,875
+- She's telling the truth!
+- No, she's not.
+
+557
+00:51:08,042 --> 00:51:11,667
+Her pupils are constricted, like a liar's.
+
+558
+00:51:11,833 --> 00:51:13,750
+- Raise your hands.
+- But...
+
+559
+00:51:14,458 --> 00:51:18,208
+Are you a villain
+or do you work for the enemy?
+
+560
+00:51:18,375 --> 00:51:25,042
+Who are you, Ste... pha... nie...?
+
+561
+00:51:25,208 --> 00:51:27,875
+Ten, nine...
+
+562
+00:51:28,042 --> 00:51:31,375
+...eight, seven, six...
+
+563
+00:51:32,083 --> 00:51:33,083
+Answer!
+
+564
+00:51:38,292 --> 00:51:39,625
+Was that you?
+
+565
+00:51:41,208 --> 00:51:45,833
+<i>If you're to attend Hero School,
+you have to learn some anger management.</i>
+
+566
+00:51:46,000 --> 00:51:51,333
+<i>You never were nor will ever be a hero.
+Your mom would be ashamed.</i>
+
+567
+00:51:52,250 --> 00:51:56,125
+Holy cow on a roof!
+I didn't know you had such powers!
+
+568
+00:51:58,250 --> 00:52:00,375
+- What are you doing?
+- Do it again.
+
+569
+00:52:00,542 --> 00:52:03,500
+- What?
+- Set it on fire, like before.
+
+570
+00:52:03,667 --> 00:52:04,750
+No.
+
+571
+00:52:04,917 --> 00:52:08,375
+Maybe you need to be angry
+for it to work.
+
+572
+00:52:08,542 --> 00:52:12,209
+- Ow! You nincompoop! Why'd you do that?
+- Go on!
+
+573
+00:52:15,708 --> 00:52:20,375
+- No, it's not working.
+- Stop getting angry because you get angry.
+
+574
+00:52:20,542 --> 00:52:22,292
+Just be angry.
+
+575
+00:52:23,042 --> 00:52:25,542
+- What's up!
+- Move, freak!
+
+576
+00:52:25,708 --> 00:52:29,375
+- You lied to us. You're no villain.
+- Am too!
+
+577
+00:52:29,542 --> 00:52:31,417
+You're a traitor!
+
+578
+00:52:31,583 --> 00:52:35,833
+- What? Of course I'm a villain.
+- Prove it then. Or can't you?
+
+579
+00:52:40,417 --> 00:52:44,250
+Oh crap. Don't do it, Stephanie.
+Gigantico will kill you.
+
+580
+00:53:11,667 --> 00:53:14,500
+<i>Today we have a special offer
+on baguettes.</i>
+
+581
+00:53:14,667 --> 00:53:17,125
+<i>Buy one, pay for three.</i>
+
+582
+00:53:17,292 --> 00:53:20,417
+<i>And for heaven's sake,
+don't miss our apples,</i>
+
+583
+00:53:20,583 --> 00:53:23,333
+<i>only 5,000 per kilo!</i>
+
+584
+00:53:29,083 --> 00:53:33,375
+<i>Gigantico! Gigantico! Gigantico!</i>
+
+585
+00:53:40,458 --> 00:53:42,125
+<i>Gigantico.</i>
+
+586
+00:53:43,167 --> 00:53:44,875
+<i>Turn around.</i>
+
+587
+00:53:46,958 --> 00:53:48,708
+Oh crap!
+
+588
+00:53:50,958 --> 00:53:53,250
+<i>What's in your pocket?</i>
+
+589
+00:53:54,083 --> 00:53:55,916
+Some fresh fruit!
+
+590
+00:53:57,417 --> 00:54:00,417
+<i>It's on sale.</i>
+
+591
+00:54:08,417 --> 00:54:10,875
+<i>Say hello to my little friend.</i>
+
+592
+00:54:13,083 --> 00:54:14,458
+<i>Gigantico.</i>
+
+593
+00:54:24,542 --> 00:54:26,167
+<i>Gigantico.</i>
+
+594
+00:54:27,417 --> 00:54:30,792
+<i>You won't get away.</i>
+
+595
+00:54:36,750 --> 00:54:38,542
+<i>You won't get away.</i>
+
+596
+00:54:40,667 --> 00:54:43,750
+<i>Gigantico has a butt of steel.</i>
+
+597
+00:54:43,917 --> 00:54:44,917
+<i>- Seriously?
+- Yes.</i>
+
+598
+00:54:47,292 --> 00:54:48,292
+<i>Terminate.</i>
+
+599
+00:55:09,958 --> 00:55:10,875
+What?
+
+600
+00:55:15,750 --> 00:55:17,500
+Come!
+
+601
+00:55:27,708 --> 00:55:29,583
+- More.
+- Yes!
+
+602
+00:55:30,875 --> 00:55:32,792
+Chips!
+
+603
+00:55:39,542 --> 00:55:41,625
+Chips!
+
+604
+00:55:43,917 --> 00:55:45,250
+Holy crap...
+
+605
+00:55:47,125 --> 00:55:48,708
+Oh, shit!
+
+606
+00:56:04,208 --> 00:56:06,625
+- Bye, Gigantico.
+- Thank you.
+
+607
+00:56:22,292 --> 00:56:26,459
+The Villains vs. Heroes Tournament
+is drawing close.
+
+608
+00:56:26,625 --> 00:56:33,417
+It's time to reveal which of you will
+die... I mean compete for Villain School.
+
+609
+00:56:33,583 --> 00:56:36,791
+I will be revealing it on my
+
+610
+00:56:36,958 --> 00:56:41,375
+80-inch, ultra HD, 4K+ OLED TV!
+
+611
+00:56:46,042 --> 00:56:51,917
+Well... And the ones to receive
+this prestigious task are...
+
+612
+00:56:53,542 --> 00:56:58,709
+Waldemar and Nils! Just kidding.
+Stephanie!
+
+613
+00:56:58,875 --> 00:57:01,958
+- Yeah!
+- What the heck!
+
+614
+00:57:04,750 --> 00:57:09,417
+- Stephanie? I have to put my foot down.
+- Shut your trap, Illvar!
+
+615
+00:57:10,167 --> 00:57:13,459
+Are you the principal?
+You want to be principal?
+
+616
+00:57:13,625 --> 00:57:16,667
+- Then be the principal.
+- No...
+
+617
+00:57:17,417 --> 00:57:20,834
+- Maybe I could...
+- Forget it! You're not the principal.
+
+618
+00:57:21,000 --> 00:57:22,625
+You did a piss-poor job.
+
+619
+00:57:22,792 --> 00:57:26,125
+Well... You'll face tough opposition.
+
+620
+00:57:26,292 --> 00:57:31,042
+Hero School has chosen
+two very strong students.
+
+621
+00:57:36,292 --> 00:57:41,750
+<i>You never were nor will ever be a hero.
+Your mother would be ashamed.</i>
+
+622
+00:57:41,917 --> 00:57:44,292
+Wait for me!
+What are you doing?
+
+623
+00:57:45,125 --> 00:57:49,417
+- I need to know who took the crystal!
+- Why? You're basically king of school.
+
+624
+00:57:51,292 --> 00:57:52,250
+Wow!
+
+625
+00:57:53,250 --> 00:57:56,792
+<i>And the V.
+It's important that you capture the V.</i>
+
+626
+00:57:58,083 --> 00:58:01,375
+<i>Yes! Principal Illvar...</i>
+
+627
+00:58:21,958 --> 00:58:24,083
+A-K...
+
+628
+00:58:29,833 --> 00:58:34,375
+- I'm scared.
+- Maybe stay out here and stand guard.
+
+629
+00:58:34,542 --> 00:58:36,834
+What do I do if someone comes?
+
+630
+00:58:37,000 --> 00:58:41,708
+- Just say, "Someone's coming"?
+- Too obvious. What about a bird call?
+
+631
+00:58:42,417 --> 00:58:44,917
+- Fine.
+- What bird?
+
+632
+00:58:46,292 --> 00:58:48,250
+I don't know. A cockatoo?
+
+633
+00:58:49,125 --> 00:58:50,042
+Alright...
+
+634
+00:58:52,875 --> 00:58:54,667
+How do cockatoos sound?
+
+635
+00:59:17,458 --> 00:59:23,958
+<i>Stephanie! Stephanie! Stephanie!</i>
+
+636
+00:59:34,167 --> 00:59:35,334
+No!
+
+637
+00:59:38,000 --> 00:59:38,750
+Give it to me!
+
+638
+00:59:41,042 --> 00:59:43,709
+Go to sleep, you little shit!
+
+639
+00:59:49,125 --> 00:59:52,417
+<i>- I have to handle this.
+- I want to go with you.</i>
+
+640
+00:59:53,750 --> 00:59:57,167
+<i>You're so brave.
+I love you.</i>
+
+641
+01:00:09,875 --> 01:00:13,375
+<i>"Do not press"? I'm pressing.</i>
+
+642
+01:00:15,625 --> 01:00:17,083
+<i>Door open.</i>
+
+643
+01:00:20,458 --> 01:00:22,083
+<i>Welcome, Fantastica.</i>
+
+644
+01:00:29,000 --> 01:00:31,250
+{\an8}SWEDEN'S PRIME MINISTER
+
+645
+01:00:37,708 --> 01:00:39,000
+{\an8}VILLAIN OF VILLAINS
+
+646
+01:00:50,875 --> 01:00:53,958
+<i>Cockatoo! Cockatoo!</i>
+
+647
+01:00:54,125 --> 01:00:56,208
+Stephanie? Hello? Stephanie?
+
+648
+01:00:56,375 --> 01:01:00,458
+- Cockatoo! Cockatoo! Wake up.
+- Villain of villains.
+
+649
+01:01:00,625 --> 01:01:03,750
+- What?
+- Why are you here?
+
+650
+01:01:03,917 --> 01:01:08,750
+Sorry. I saw A-K leave
+and found you lying here.
+
+651
+01:01:08,917 --> 01:01:10,084
+I got scared.
+
+652
+01:01:10,250 --> 01:01:13,500
+Why are you raving on about
+the Villain of villains?
+
+653
+01:01:13,667 --> 01:01:16,042
+- I think she's alive.
+- What? That'd be crazy!
+
+654
+01:01:16,208 --> 01:01:19,458
+- She's working with A-K.
+- We've got to tell the principal.
+
+655
+01:01:19,625 --> 01:01:22,208
+Absolutely not.
+We don't know who to trust.
+
+656
+01:01:23,292 --> 01:01:25,417
+I know where
+the Villain of villains' lair is.
+
+657
+01:01:26,583 --> 01:01:27,958
+How do you know that?
+
+658
+01:01:28,958 --> 01:01:32,958
+Because...
+Never mind. It's not important. Listen.
+
+659
+01:01:33,125 --> 01:01:37,208
+If the Villain of villains
+gets the crystal, we're all doomed.
+
+660
+01:01:37,375 --> 01:01:39,542
+We have to stop them.
+
+661
+01:01:39,708 --> 01:01:44,666
+Wait a minute.
+"We" as in you, you and me?
+
+662
+01:01:46,208 --> 01:01:48,333
+You're right. We need help.
+
+663
+01:01:56,458 --> 01:01:58,333
+<i>Executioner.</i>
+
+664
+01:02:07,458 --> 01:02:09,833
+It's the principal's car.
+
+665
+01:02:10,625 --> 01:02:13,875
+- Executioner, can you drive?
+- Executioner, Executioner.
+
+666
+01:02:14,042 --> 01:02:15,542
+- I'll drive.
+- What?
+
+667
+01:02:17,292 --> 01:02:19,375
+I've played tons of GTA.
+
+668
+01:02:20,375 --> 01:02:21,750
+Okay...
+
+669
+01:02:33,708 --> 01:02:34,625
+Alright.
+
+670
+01:02:36,458 --> 01:02:37,875
+GANGSTA
+
+671
+01:02:49,000 --> 01:02:50,667
+Let go of my face!
+
+672
+01:03:28,083 --> 01:03:31,333
+- Everyone alright?
+- That was the coolest thing ever.
+
+673
+01:03:44,417 --> 01:03:45,542
+Oops.
+
+674
+01:03:46,542 --> 01:03:49,292
+Aren't these places
+full of lethal radiation?
+
+675
+01:04:06,583 --> 01:04:09,500
+It'll take forever
+to find anything in here.
+
+676
+01:04:13,542 --> 01:04:14,875
+Where's Sven?
+
+677
+01:04:25,792 --> 01:04:27,834
+Hello?
+
+678
+01:04:29,875 --> 01:04:33,208
+- Stephanie?
+- Yo. Psst!
+
+679
+01:04:33,375 --> 01:04:35,542
+- Down here.
+- Oh shit.
+
+680
+01:04:35,708 --> 01:04:36,916
+Oh shit!
+
+681
+01:04:37,083 --> 01:04:39,708
+- Who are you?
+- I'm your mom, dude.
+
+682
+01:04:40,458 --> 01:04:42,291
+Mom? What are you doing here?
+
+683
+01:04:43,167 --> 01:04:48,125
+You moron.
+No, I am Particle-Shunnon.
+
+684
+01:04:49,125 --> 01:04:51,542
+- Particle-Shunnan?
+- Particle-Shunnon.
+
+685
+01:04:51,708 --> 01:04:54,791
+- Particle-Shunnon.
+- Yes, Particle-Shunnon!
+
+686
+01:04:54,958 --> 01:04:59,416
+Since the power plant shut down,
+I've waited for someone to touch me.
+
+687
+01:04:59,583 --> 01:05:02,041
+Now, you are my slave.
+
+688
+01:05:02,208 --> 01:05:07,208
+With your help,
+I'm going to mess with the world!
+
+689
+01:05:07,375 --> 01:05:12,625
+Hey! Stop it!
+You got a death wish?
+
+690
+01:05:12,792 --> 01:05:14,125
+- No.
+- Then stop!
+
+691
+01:05:14,292 --> 01:05:16,792
+- Who are you talking to?
+- No one.
+
+692
+01:05:16,958 --> 01:05:19,250
+Exactly, no one.
+
+693
+01:05:20,250 --> 01:05:22,500
+Oh shit. They heard me, didn't they?
+
+694
+01:05:25,375 --> 01:05:27,875
+- Ew!
+- Right back at you, idiot.
+
+695
+01:05:28,042 --> 01:05:31,209
+Slave! Hold me closer to her.
+
+696
+01:05:31,375 --> 01:05:34,333
+Not that close! Right there.
+
+697
+01:05:35,250 --> 01:05:38,917
+You don't want to mess with me.
+
+698
+01:05:39,083 --> 01:05:41,958
+- Die!
+- I can't breathe.
+
+699
+01:05:43,125 --> 01:05:46,833
+- Where is the Villain of villains?
+- Don't know. Slave! Run!
+
+700
+01:05:47,792 --> 01:05:50,459
+- I'll strangle you!
+- Air!
+
+701
+01:05:51,625 --> 01:05:53,958
+- Where is she?
+- I don't know.
+
+702
+01:05:54,125 --> 01:05:57,292
+- Slave! Run! Quick!
+- I'm not your slave.
+
+703
+01:05:59,042 --> 01:06:03,000
+Ew, that's disgusting...
+What did you eat?
+
+704
+01:06:03,167 --> 01:06:06,959
+Tell us where she is
+or you're going up Executioner's butt!
+
+705
+01:06:07,125 --> 01:06:10,083
+- Executioner.
+- Please, not up the butt.
+
+706
+01:06:10,250 --> 01:06:14,500
+I don't know who you're talking about,
+but I saw activity in the smokestack.
+
+707
+01:06:14,667 --> 01:06:16,834
+I tried to get there but I have no legs.
+
+708
+01:06:17,625 --> 01:06:19,083
+The smokestack...
+
+709
+01:06:19,250 --> 01:06:21,167
+- How do I get rid of you?
+- Moron.
+
+710
+01:06:22,458 --> 01:06:24,375
+- Executioner?
+- No!
+
+711
+01:06:24,542 --> 01:06:26,917
+- Wait.
+- Oh shit.
+
+712
+01:06:27,083 --> 01:06:29,708
+- Hand sanitizer.
+- Please, not hand sanitizer!
+
+713
+01:06:29,875 --> 01:06:32,208
+Please, not that!
+
+714
+01:06:32,375 --> 01:06:36,292
+You may take my life,
+but can never take my freedom!
+
+715
+01:06:42,458 --> 01:06:43,625
+I love you.
+
+716
+01:06:45,083 --> 01:06:47,166
+Umm... Okay...
+
+717
+01:06:47,333 --> 01:06:49,291
+I gotta get to the smokestack.
+
+718
+01:07:01,917 --> 01:07:03,917
+Holy shit.
+
+719
+01:07:05,958 --> 01:07:09,041
+- Is the Villain of villains down there?
+- Executioner!
+
+720
+01:07:09,875 --> 01:07:12,292
+I don't know.
+
+721
+01:07:35,250 --> 01:07:38,083
+HEROES VS. VILLAINS TOURNAMENT
+
+722
+01:07:44,958 --> 01:07:47,250
+- Help me...
+- Someone's in the cage.
+
+723
+01:07:47,417 --> 01:07:49,209
+- Executioner!
+- Wait!
+
+724
+01:07:57,083 --> 01:08:00,833
+- A-K? Where is the Villain of villains?
+- Executioner.
+
+725
+01:08:01,833 --> 01:08:05,958
+We were to conquer the world together.
+She promised me vast powers.
+
+726
+01:08:06,125 --> 01:08:09,458
+But when she got the crystal,
+she discarded me.
+
+727
+01:08:10,833 --> 01:08:13,083
+What did she need the crystal for?
+
+728
+01:08:13,250 --> 01:08:16,667
+She has created the most
+powerful weapon in the world.
+
+729
+01:08:16,833 --> 01:08:20,583
+Combined with the crystal,
+the weapon gains terrifying powers.
+
+730
+01:08:20,750 --> 01:08:24,458
+With it, she's going to wipe out
+all villains and heroes,
+
+731
+01:08:24,625 --> 01:08:28,000
+and spread chaos
+and anarchy across the world.
+
+732
+01:08:28,833 --> 01:08:32,166
+- Stephanie...
+- Today, at the tournament...
+
+733
+01:08:32,333 --> 01:08:34,750
+- It's the tournament.
+- I told you so.
+
+734
+01:08:34,917 --> 01:08:38,042
+Damn! She's gonna use
+the weapon at the tournament.
+
+735
+01:08:38,208 --> 01:08:40,666
+- She's going to strike today.
+- It's today.
+
+736
+01:08:40,833 --> 01:08:42,625
+I told you so.
+
+737
+01:08:43,333 --> 01:08:47,750
+Executioner, take A-K to your old cell.
+We have work to do.
+
+738
+01:08:47,917 --> 01:08:49,750
+What? Wait... No!
+No, no, no!
+
+739
+01:08:49,917 --> 01:08:52,917
+No, no, no!
+
+740
+01:08:53,083 --> 01:08:56,833
+Stop it! Let me go!
+Get back here, you little shits!
+
+741
+01:09:05,667 --> 01:09:10,000
+Metamorfos!
+What's up? Care to comment?
+
+742
+01:09:10,167 --> 01:09:12,959
+How are you today? Great?
+See you around!
+
+743
+01:09:23,292 --> 01:09:25,875
+<i>Testing, testing. Testicle 1. Testicle 2.</i>
+
+744
+01:09:26,042 --> 01:09:29,709
+Testing, testing. Testicle 1. Testicle 2.
+
+745
+01:09:29,875 --> 01:09:34,000
+Perfect. Testicle. Testicle.
+
+746
+01:09:34,167 --> 01:09:38,292
+Look! There you are, Stephanie!
+
+747
+01:09:38,458 --> 01:09:41,083
+- Where the hell were you?
+- We gotta stop it.
+
+748
+01:09:41,250 --> 01:09:45,000
+- The Villain of villain is...
+- Focus! Or you'll face the torture cell.
+
+749
+01:09:45,167 --> 01:09:49,459
+- And you two, into the stands!
+- But she's right!
+
+750
+01:09:49,625 --> 01:09:52,500
+I'm this close to losing my shit, okay?
+
+751
+01:09:52,667 --> 01:09:56,959
+Into the stands! Shoo!
+
+752
+01:09:57,125 --> 01:10:00,708
+- You too.
+- Hey! Why aren't you listening?
+
+753
+01:10:00,875 --> 01:10:04,458
+We will crush them!
+
+754
+01:10:06,417 --> 01:10:10,292
+What the hell was that?
+Again.
+
+755
+01:10:12,042 --> 01:10:13,459
+That's my reaction.
+
+756
+01:10:14,250 --> 01:10:16,000
+Where have you been?
+
+757
+01:10:16,167 --> 01:10:20,875
+You've gone and become a villain?
+It suits you very well.
+
+758
+01:10:21,042 --> 01:10:24,084
+I so look forward to crushing you.
+
+759
+01:10:24,250 --> 01:10:27,458
+- A word?
+- Sure.
+
+760
+01:10:27,625 --> 01:10:29,917
+She has Metamorfos' crystal.
+She's planning an attack.
+
+761
+01:10:30,083 --> 01:10:32,125
+She's built a damn weapon.
+
+762
+01:10:32,292 --> 01:10:35,959
+We have to stop the tournament.
+Everyone is in danger.
+
+763
+01:10:36,125 --> 01:10:38,458
+Why should I trust you?
+
+764
+01:10:38,625 --> 01:10:41,125
+- You're a villain.
+- Not for real!
+
+765
+01:10:41,875 --> 01:10:44,625
+I'm just pretending, to find the crystal.
+
+766
+01:10:47,000 --> 01:10:49,333
+Oh!
+
+767
+01:10:50,542 --> 01:10:53,834
+That's... clever.
+
+768
+01:10:57,250 --> 01:10:59,000
+Get lost.
+
+769
+01:10:59,167 --> 01:11:03,334
+But... We have to stop the tournament
+and get everyone out.
+
+770
+01:11:03,500 --> 01:11:05,500
+- Why won't you listen.
+- I said go!
+
+771
+01:11:06,708 --> 01:11:08,625
+Fine.
+
+772
+01:11:18,917 --> 01:11:22,584
+Welcome to this grand tournament!
+
+773
+01:11:22,750 --> 01:11:26,292
+Villains vs. Heroes!
+
+774
+01:11:26,458 --> 01:11:30,500
+It will be decided with three events.
+
+775
+01:11:31,292 --> 01:11:34,750
+The first event: Nail dodgeball!
+
+776
+01:11:38,167 --> 01:11:41,875
+The second event: MMA!
+
+777
+01:11:42,042 --> 01:11:45,959
+Biting and kicks in the balls allowed,
+for those who have balls.
+
+778
+01:11:46,125 --> 01:11:48,000
+Right in the balls!
+
+779
+01:11:48,167 --> 01:11:53,459
+The third event,
+a real classic and thriller:
+
+780
+01:11:54,292 --> 01:11:56,000
+Thumb war!
+
+781
+01:11:56,167 --> 01:12:02,959
+Our referee is the reigning champion,
+Donald Thumb!
+
+782
+01:12:25,042 --> 01:12:28,542
+- Stop the tournament! We need to evacuate!
+- Hey!
+
+783
+01:12:28,708 --> 01:12:32,083
+- What's going on, Daddy?
+- I don't know.
+
+784
+01:12:32,250 --> 01:12:36,417
+{\an8}This little coward
+is just scared to compete.
+
+785
+01:12:36,583 --> 01:12:38,083
+Easy, everyone!
+
+786
+01:12:38,250 --> 01:12:40,917
+You're embarrassing me
+in front of everyone!
+
+787
+01:12:41,083 --> 01:12:43,208
+Listen, our lives may be in danger.
+
+788
+01:12:43,375 --> 01:12:47,167
+Or do you just not want to compete
+for us villains?
+
+789
+01:12:47,875 --> 01:12:52,250
+Since you want to be a hero.
+
+790
+01:12:52,417 --> 01:12:54,625
+- What?
+- Just like mommy Fantastica.
+
+791
+01:12:54,792 --> 01:12:57,084
+What are you talking about?
+
+792
+01:12:58,000 --> 01:13:04,083
+<i>I'm just pretending to be a villain.
+To find the crystal.</i>
+
+793
+01:13:04,250 --> 01:13:10,667
+{\an8}No... An infiltrator.
+That can't be true.
+
+794
+01:13:10,833 --> 01:13:13,708
+- Sorry...
+- Stephanie...
+
+795
+01:13:15,208 --> 01:13:16,666
+Why...?
+
+796
+01:13:16,833 --> 01:13:20,375
+Listen. The Villain of villains
+is planning to attack...
+
+797
+01:13:20,542 --> 01:13:25,584
+Honor your mother who gave her life
+for us instead of making stuff up!
+
+798
+01:13:25,750 --> 01:13:28,708
+The Villain of villains is dead.
+Everyone knows that.
+
+799
+01:13:28,875 --> 01:13:33,125
+You lying little traitor!
+
+800
+01:13:33,292 --> 01:13:36,750
+- You're hereby expelled.
+- But...
+
+801
+01:13:36,917 --> 01:13:39,459
+Furthermore... - Sword!
+
+802
+01:13:41,750 --> 01:13:44,375
+Actually, never mind.
+Charles, take her away!
+
+803
+01:13:44,542 --> 01:13:47,042
+- No!
+- Shoo!
+
+804
+01:13:47,208 --> 01:13:50,916
+- I'm telling the truth!
+- Shoo, Stephanie!
+
+805
+01:13:53,875 --> 01:13:58,667
+I promise you. Please. Let me go!
+
+806
+01:13:59,917 --> 01:14:01,792
+Screw you!
+
+807
+01:14:03,708 --> 01:14:05,333
+Honey!
+
+808
+01:14:06,792 --> 01:14:08,584
+Stephanie.
+
+809
+01:14:12,375 --> 01:14:15,250
+Hey! Stephanie, open the door.
+
+810
+01:14:21,667 --> 01:14:23,042
+Open the door.
+
+811
+01:14:23,750 --> 01:14:25,500
+<i>Villain-villain.</i>
+
+812
+01:14:26,458 --> 01:14:28,541
+Whose car is this?
+
+813
+01:14:28,708 --> 01:14:31,458
+- The principal's.
+- He lets you use it?
+
+814
+01:14:32,125 --> 01:14:36,500
+- Everyone's right. I'm a nobody.
+- No. Look...
+
+815
+01:14:37,292 --> 01:14:41,209
+That's not true. Absolutely not.
+
+816
+01:14:41,375 --> 01:14:45,667
+- You're amazing and I'm so proud...
+- Stop it!
+
+817
+01:14:47,125 --> 01:14:51,250
+It doesn't matter what I do.
+Everything is good enough for you.
+
+818
+01:14:51,417 --> 01:14:56,042
+You never challenge me.
+Not even with constructive criticism.
+
+819
+01:14:56,208 --> 01:15:01,083
+If you had pushed like Mom did,
+my powers would still work!
+
+820
+01:15:01,250 --> 01:15:06,333
+- You don't have any powers.
+- What are you talking about? I do!
+
+821
+01:15:06,500 --> 01:15:11,833
+When Mom was alive,
+I could lift balls, move chairs and stuff.
+
+822
+01:15:12,000 --> 01:15:15,208
+Why do you think it only worked
+when she was around?
+
+823
+01:15:18,000 --> 01:15:21,708
+<i>- She was the one doing it.
+- Look, Mom!</i>
+
+824
+01:15:24,167 --> 01:15:26,959
+<i>- Look, Mom!
+- I'm looking.</i>
+
+825
+01:15:32,250 --> 01:15:39,208
+- You're lying.
+- Look, honey... You're not her.
+
+826
+01:15:40,542 --> 01:15:42,542
+But you are you.
+
+827
+01:15:42,708 --> 01:15:47,000
+- You have to find your own way.
+- I hate you.
+
+828
+01:15:48,625 --> 01:15:50,333
+Get out.
+
+829
+01:15:51,958 --> 01:15:53,666
+I said get out!
+
+830
+01:15:55,417 --> 01:15:56,959
+Alright.
+
+831
+01:16:40,625 --> 01:16:44,583
+Here we go!
+
+832
+01:17:10,458 --> 01:17:14,708
+He turned into a sausage!
+
+833
+01:17:15,625 --> 01:17:20,375
+Surprise, motherfuckers.
+
+834
+01:17:20,542 --> 01:17:21,875
+Oh, bad word.
+
+835
+01:17:22,042 --> 01:17:26,375
+The villain of villains is back.
+
+836
+01:17:26,542 --> 01:17:29,375
+And yes, you saw correctly.
+
+837
+01:17:29,542 --> 01:17:35,709
+My dreadful weapon will turn you into...
+
+838
+01:17:36,542 --> 01:17:38,334
+...sausages.
+
+839
+01:17:39,500 --> 01:17:44,417
+Exactly what you
+pathetic little pigs deserve.
+
+840
+01:17:46,292 --> 01:17:48,792
+Oink, oink, oink.
+
+841
+01:17:49,875 --> 01:17:55,208
+Let the sausage feast begin!
+
+842
+01:18:05,000 --> 01:18:05,875
+Crap!
+
+843
+01:18:11,583 --> 01:18:14,666
+Dad! Dad!
+
+844
+01:18:39,000 --> 01:18:43,458
+- Dad!
+- She'll turn you into sausages! Run!
+
+845
+01:18:50,250 --> 01:18:54,625
+It's the Lizard Man. Open the door!
+The Villain of villains is out there.
+
+846
+01:18:54,792 --> 01:18:59,209
+Dad! Shit!
+Dad! Pelle-Buster!
+
+847
+01:18:59,917 --> 01:19:01,334
+Dad!
+
+848
+01:19:03,042 --> 01:19:05,917
+Sven! Rosmilda! And Kajsa...
+
+849
+01:19:06,083 --> 01:19:08,458
+Come on! There's a door over here!
+
+850
+01:19:08,625 --> 01:19:10,292
+- Come...
+- Run!
+
+851
+01:19:20,042 --> 01:19:22,167
+<i>Are you scared of me?</i>
+
+852
+01:19:24,167 --> 01:19:27,000
+- My mom's still in there!
+- It's all your fault!
+
+853
+01:19:27,750 --> 01:19:30,167
+We'll get them back. I promise.
+
+854
+01:19:30,333 --> 01:19:34,000
+"We"? I'm the only one here
+with superpowers.
+
+855
+01:19:34,167 --> 01:19:37,209
+You're just super freaks.
+We don't stand a chance.
+
+856
+01:19:37,375 --> 01:19:38,958
+Know what your problem is?
+
+857
+01:19:39,125 --> 01:19:44,708
+You've had your head so far up your ass
+that you don't know what freaks can do.
+
+858
+01:19:44,875 --> 01:19:48,125
+Sven and Rosmilda have
+the coolest superpowers ever.
+
+859
+01:19:48,292 --> 01:19:51,334
+They're the best friends ever.
+
+860
+01:19:51,500 --> 01:19:54,083
+If we can just drop
+the heroes vs. villains thing,
+
+861
+01:19:54,250 --> 01:19:59,667
+we can work as a team
+and defeat this gangster.
+
+862
+01:20:03,875 --> 01:20:05,875
+I trust you.
+
+863
+01:20:06,750 --> 01:20:10,458
+Well, I don't want
+to be turned into a chorizo.
+
+864
+01:20:14,250 --> 01:20:15,750
+Well?
+
+865
+01:20:17,750 --> 01:20:22,958
+Fine, Dork of all dorks.
+What's the plan?
+
+866
+01:20:26,958 --> 01:20:31,208
+Villains? Heroes?
+
+867
+01:20:31,375 --> 01:20:37,125
+They're all gone.
+No one can defeat me!
+
+868
+01:20:37,292 --> 01:20:39,459
+Hey, ratface!
+
+869
+01:20:42,542 --> 01:20:45,042
+<i>You forgot about me, biatch.</i>
+
+870
+01:20:51,083 --> 01:20:55,708
+<i>Okay, listen.
+We need a video monitor and a camera.</i>
+
+871
+01:20:58,167 --> 01:21:01,459
+A nasty little fish-faced freak...
+
+872
+01:21:01,625 --> 01:21:05,500
+<i>- How fast can you be, Kajsa?
+- Fast enough.</i>
+
+873
+01:21:06,292 --> 01:21:08,375
+<i>You know what you have to do, Sven?</i>
+
+874
+01:21:08,542 --> 01:21:10,209
+<i>- Yes.
+- Okay. Let's go!</i>
+
+875
+01:21:10,375 --> 01:21:12,458
+<i>Beer, beer, beer!
+Cheers, cheers, cheers!</i>
+
+876
+01:21:14,667 --> 01:21:18,750
+- I can't. I'm too scared.
+- Think of something that makes you happy.
+
+877
+01:21:18,917 --> 01:21:20,042
+Action!
+
+878
+01:21:21,125 --> 01:21:24,333
+What do you think you're gonna do?
+
+879
+01:21:24,500 --> 01:21:27,458
+<i>Hasta la vista, fish-face.</i>
+
+880
+01:21:31,458 --> 01:21:34,500
+Action! Sven, now!
+
+881
+01:21:41,792 --> 01:21:46,542
+Show me your happiest face.
+Go to your happiest place.
+
+882
+01:21:52,292 --> 01:21:54,250
+Check this out.
+
+883
+01:21:54,958 --> 01:21:57,208
+Wow, Sven. Quite the sixpack.
+
+884
+01:21:57,375 --> 01:21:59,083
+I know, baby. I know.
+
+885
+01:22:03,208 --> 01:22:05,750
+I'm getting hypnotized.
+
+886
+01:22:07,625 --> 01:22:09,458
+It's working!
+
+887
+01:22:15,208 --> 01:22:20,541
+Did you really think your
+pathetic tricks would work on me? Huh?
+
+888
+01:22:20,708 --> 01:22:25,166
+Turn into sausages now.
+Turn into sausages!
+
+889
+01:22:27,583 --> 01:22:28,625
+Move!
+
+890
+01:22:32,667 --> 01:22:34,792
+<i>Flight control. Countdown confirmed.</i>
+
+891
+01:22:35,958 --> 01:22:42,875
+<i>...seven, six, five,
+four, three, two, one.</i>
+
+892
+01:22:43,042 --> 01:22:44,584
+<i>Fire!</i>
+
+893
+01:22:44,750 --> 01:22:49,208
+<i>Target locked. Split.
+Three seconds to impact.</i>
+
+894
+01:22:49,375 --> 01:22:52,583
+<i>Three, two, one. Impact!</i>
+
+895
+01:22:56,000 --> 01:23:00,333
+- Turn them back to people!
+- I don't know how it works!
+
+896
+01:23:00,500 --> 01:23:03,583
+So gross! You little pigs!
+
+897
+01:23:03,750 --> 01:23:06,583
+- There has to be a reverse button.
+- Come on!
+
+898
+01:23:06,750 --> 01:23:09,708
+- Give me that. I'll show you.
+- I'm trying!
+
+899
+01:23:09,875 --> 01:23:11,667
+She's coming!
+
+900
+01:23:14,833 --> 01:23:17,041
+Hold your breath!
+
+901
+01:23:21,917 --> 01:23:24,625
+Is she gone?
+
+902
+01:23:44,250 --> 01:23:49,250
+Pigs!
+
+903
+01:24:00,458 --> 01:24:01,916
+No!
+
+904
+01:24:10,333 --> 01:24:12,875
+I killed your mother.
+
+905
+01:24:13,042 --> 01:24:14,792
+Now it's your turn.
+
+906
+01:24:16,167 --> 01:24:17,959
+<i>Stephanie!</i>
+
+907
+01:24:21,042 --> 01:24:22,625
+Run!
+
+908
+01:24:24,667 --> 01:24:28,042
+- Sausage-four-eyes...
+- No!
+
+909
+01:24:38,958 --> 01:24:40,333
+No!
+
+910
+01:24:54,042 --> 01:24:56,000
+What do you want?
+
+911
+01:25:14,583 --> 01:25:17,416
+Well, hello there!
+
+912
+01:25:19,042 --> 01:25:22,500
+I don't know if you're brave
+or just stupid...
+
+913
+01:25:23,208 --> 01:25:26,958
+...just like your mom.
+
+914
+01:25:29,250 --> 01:25:30,500
+Are you ready...
+
+915
+01:25:30,667 --> 01:25:33,250
+- ...to face your destiny?
+- Never!
+
+916
+01:25:33,417 --> 01:25:35,000
+Ow! Let me go!
+
+917
+01:25:35,917 --> 01:25:40,875
+No one hurts my sister! But me!
+
+918
+01:26:00,333 --> 01:26:02,916
+Stephanie...
+
+919
+01:26:03,625 --> 01:26:07,792
+If there's a time
+for you to become a hero, it's now.
+
+920
+01:26:33,542 --> 01:26:34,667
+Bring it on.
+
+921
+01:26:41,875 --> 01:26:42,917
+Oh, no.
+
+922
+01:26:43,083 --> 01:26:45,791
+Pathetic!
+
+923
+01:26:49,125 --> 01:26:52,458
+- Holy crap!
+- Six arms.
+
+924
+01:26:52,625 --> 01:26:56,333
+You're no hero.
+You'll never be one.
+
+925
+01:26:57,708 --> 01:27:01,208
+Now you'll get a taste of six arms.
+
+926
+01:27:20,750 --> 01:27:24,000
+<i>- Look, Mom!
+- I'm looking.</i>
+
+927
+01:27:30,708 --> 01:27:35,708
+- Why'd you trick me?
+- I wanted you to keep trying.
+
+928
+01:27:35,875 --> 01:27:40,792
+- I don't have your powers.
+- No, not mine, but yours.
+
+929
+01:27:40,958 --> 01:27:43,125
+Why won't you listen to your dad?
+
+930
+01:27:44,375 --> 01:27:46,583
+Just dare to let them out.
+
+931
+01:27:46,750 --> 01:27:49,375
+- How?
+- You know how.
+
+932
+01:27:51,208 --> 01:27:53,041
+Close your eyes.
+
+933
+01:27:55,875 --> 01:27:57,125
+What do you feel?
+
+934
+01:27:58,167 --> 01:28:02,667
+I'm angry... that you're gone.
+
+935
+01:28:03,333 --> 01:28:05,166
+It's okay to be angry.
+
+936
+01:28:05,333 --> 01:28:09,291
+Don't hold back.
+
+937
+01:28:10,167 --> 01:28:14,500
+<i>You have to find your own way.</i>
+
+938
+01:28:14,667 --> 01:28:19,792
+<i>...what becomes your villain superpower.</i>
+
+939
+01:28:19,958 --> 01:28:21,000
+<i>Just be angry.</i>
+
+940
+01:28:49,042 --> 01:28:54,000
+Did you see? I died.
+Stephanie?
+
+941
+01:29:11,083 --> 01:29:13,833
+- What happened?
+- Is everyone alright?
+
+942
+01:29:22,250 --> 01:29:25,333
+You're... You're back!
+
+943
+01:29:29,625 --> 01:29:33,208
+And that's all thanks to me
+- Pelle-Buster!
+
+944
+01:29:34,000 --> 01:29:39,292
+I defeated the Villain of villains!
+I have her toe as proof!
+
+945
+01:29:39,458 --> 01:29:41,875
+I defeated...
+
+946
+01:29:43,792 --> 01:29:47,542
+Well... She helped a little bit.
+
+947
+01:29:49,875 --> 01:29:52,083
+- Dad!
+- My dear ones!
+
+948
+01:29:52,250 --> 01:29:53,708
+Stephanie!
+
+949
+01:29:55,375 --> 01:29:57,625
+Are you okay?
+
+950
+01:30:00,625 --> 01:30:02,250
+God, you're burning up.
+
+951
+01:30:07,417 --> 01:30:11,459
+Help!
+Can we get some help?
+
+952
+01:30:11,625 --> 01:30:13,667
+We need help over here!
+
+953
+01:30:25,125 --> 01:30:28,917
+- Hi, honey!
+- What happened?
+
+954
+01:30:29,083 --> 01:30:33,291
+You had a really bad fever,
+but it has subsided.
+
+955
+01:30:33,458 --> 01:30:36,916
+- Is everyone okay?
+- Yeah. Everyone's okay.
+
+956
+01:30:37,083 --> 01:30:42,375
+- All thanks to you.
+- And thanks to you as well.
+
+957
+01:30:42,542 --> 01:30:47,917
+You were right. I'm not her. I'm me.
+
+958
+01:30:49,250 --> 01:30:52,333
+- Daddy's little tootsie pants.
+- Don't call me that.
+
+959
+01:30:53,167 --> 01:30:54,209
+There...
+
+960
+01:30:55,417 --> 01:30:57,875
+It's nice to have you home.
+
+961
+01:31:22,875 --> 01:31:25,042
+She's here?
+
+962
+01:31:28,083 --> 01:31:30,541
+Executioner? Why the heck are you here?
+
+963
+01:31:30,708 --> 01:31:32,958
+Executioner, Executioner!
+
+964
+01:31:41,042 --> 01:31:44,250
+Your face!
+You got freaking owned, Stephanie!
+
+965
+01:31:53,875 --> 01:32:01,000
+Hey, Stephanie! It was the villains!
+They tied me up!
+
+966
+01:32:01,875 --> 01:32:03,375
+Stephanie!
+
+967
+01:32:03,542 --> 01:32:05,125
+Stephanie!
+
+968
+01:32:05,917 --> 01:32:10,084
+Stephanie?
+Come. Someone would like to meet you.
+
+969
+01:32:10,250 --> 01:32:14,625
+- Who the hell let you in here?
+- Shut your piehole.
+
+970
+01:32:14,792 --> 01:32:16,500
+Hi, Stephanie.
+
+971
+01:32:16,667 --> 01:32:19,042
+- You saved us all.
+- Yeah.
+
+972
+01:32:19,208 --> 01:32:21,458
+Just like your mom did.
+
+973
+01:32:22,458 --> 01:32:27,166
+And I want to welcome you to Hero School.
+
+974
+01:32:27,333 --> 01:32:29,458
+As soon as you've recovered.
+
+975
+01:32:30,125 --> 01:32:34,792
+We have a great new psychiatrist
+who can help you with your anger issues.
+
+976
+01:32:34,958 --> 01:32:37,750
+- Oh? Um...
+- Yeah.
+
+977
+01:32:40,083 --> 01:32:42,250
+But Stephanie... What...
+
+978
+01:32:43,458 --> 01:32:45,666
+- Oh...
+- Are you okay?
+
+979
+01:32:49,583 --> 01:32:53,875
+Have you thought this through?
+You'll get no third chance.
+
+980
+01:32:55,875 --> 01:32:59,083
+I can take a hint.
+Quiet!
+
+981
+01:32:59,250 --> 01:33:03,000
+Out!
+
+982
+01:33:16,708 --> 01:33:17,666
+WE WILL CRUSH THEM
+
+983
+01:33:17,833 --> 01:33:20,375
+{\an8}WE WILL CRUSH
+
+984
+01:33:20,542 --> 01:33:22,084
+{\an8}THEM
+
+985
+01:33:23,083 --> 01:33:24,125
+WE WILL CRUSH THEM
+
+986
+01:33:59,958 --> 01:34:01,750
+Psst! Psst!
+
+987
+01:34:02,708 --> 01:34:07,416
+- Who's there? Show yourself.
+- Down here, sister.
+
+988
+01:34:07,583 --> 01:34:09,125
+Who are you?
+
+989
+01:34:09,292 --> 01:34:13,834
+I'm your mom, moron.
+No, I'm Particle-Shunnon.
+
+990
+01:34:14,000 --> 01:34:16,542
+- Particle...
+- Particle-Shunnon.
+
+991
+01:34:16,708 --> 01:34:19,291
+- Particle...
+- Particle-Shunnon!
+
+992
+01:34:20,000 --> 01:34:25,833
+With your help, I will conquer the world.
+
+993
+01:34:26,000 --> 01:34:28,833
+Yes. Yes. Yes!
+
+994
+01:34:30,833 --> 01:35:00,833
+<font color="#ffff00">SUBTITLED BY</font>
+<font color="#ff0000">MOVELOX TEAM</font>
+

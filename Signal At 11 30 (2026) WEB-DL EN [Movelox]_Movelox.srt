@@ -1,0 +1,7860 @@
+﻿1
+00:00:00,500 --> 00:00:15,500
+SIGNAL AT 11 30 (2026)
+
+2
+00:01:37,458 --> 00:01:38,458
+'Tell me, siddharth'
+
+3
+00:01:42,000 --> 00:01:42,958
+'I don't know what happened, Doctor.'
+
+4
+00:01:44,083 --> 00:01:45,958
+'Suddenly, I got a terrible headache.'
+
+5
+00:01:47,333 --> 00:01:49,708
+'Everything around me
+slowly started spinning.'
+
+6
+00:01:50,208 --> 00:01:51,208
+'I couldn't see anything.'
+
+7
+00:01:54,333 --> 00:01:57,375
+'Have you ever had
+this kind of pain before?'
+
+8
+00:01:59,833 --> 00:02:00,833
+'Siddharth...'
+
+9
+00:02:01,375 --> 00:02:02,375
+'Siddharth...'
+
+10
+00:02:03,833 --> 00:02:04,833
+'Doctor'
+
+11
+00:02:06,708 --> 00:02:09,500
+'Have you ever had
+this kind of pain before?'
+
+12
+00:02:11,208 --> 00:02:12,625
+'I don't remember clearly, Doctor.'
+
+13
+00:02:13,208 --> 00:02:15,458
+'I don't remember anything.'
+
+14
+00:02:16,583 --> 00:02:18,958
+'Tell me what else you remember.'
+
+15
+00:02:23,625 --> 00:02:24,625
+'Thara'
+
+16
+00:02:26,208 --> 00:02:26,583
+'Hmm'
+
+17
+00:02:27,125 --> 00:02:28,125
+'Thara'
+
+18
+00:02:28,583 --> 00:02:29,583
+'Who is thara?'
+
+19
+00:02:31,500 --> 00:02:32,958
+'You know everything, Doctor.'
+
+20
+00:02:36,750 --> 00:02:39,208
+'Do you remember what happened that night?'
+
+21
+00:02:41,250 --> 00:02:42,250
+'Siddharth...'
+
+22
+00:03:45,125 --> 00:03:46,500
+'What are you doing here, Watchman?'
+
+23
+00:03:46,583 --> 00:03:48,208
+'The light was ON,
+that's why I came, Madam.'
+
+24
+00:03:48,333 --> 00:03:49,333
+'You haven't left yet?'
+
+25
+00:03:49,833 --> 00:03:50,958
+'I have some important work.'
+
+26
+00:03:50,958 --> 00:03:51,458
+'It'll be finished.'
+
+27
+00:03:51,625 --> 00:03:52,083
+'Then I'll leave.'
+
+28
+00:03:52,625 --> 00:03:53,125
+'Okay, Madam.'
+
+29
+00:04:40,166 --> 00:04:41,416
+'Why are you standing
+here like this, Watchman?'
+
+30
+00:04:41,916 --> 00:04:42,416
+'Sorry, Madam.'
+
+31
+00:04:42,833 --> 00:04:43,416
+'Where is Sir?'
+
+32
+00:04:43,916 --> 00:04:45,000
+'That's what I came to tell you, Madam.'
+
+33
+00:04:45,125 --> 00:04:46,166
+'I saw him in the canteen, Madam.'
+
+34
+00:04:47,041 --> 00:04:47,333
+'Oh.'
+
+35
+00:04:48,041 --> 00:04:48,500
+'Okay.'
+
+36
+00:05:01,166 --> 00:05:01,416
+'Sir.'
+
+37
+00:05:02,416 --> 00:05:02,708
+'Hmm'
+
+38
+00:05:03,041 --> 00:05:03,791
+'The contract is ready'
+
+39
+00:05:04,625 --> 00:05:04,958
+'sign'
+
+40
+00:05:45,541 --> 00:05:45,875
+'Tch'
+
+41
+00:06:02,208 --> 00:06:03,208
+'Waiting for someone?'
+
+42
+00:06:03,541 --> 00:06:03,916
+'Ahh'
+
+43
+00:06:04,083 --> 00:06:05,083
+I book the cab.
+
+44
+00:06:05,833 --> 00:06:06,166
+Get in.
+
+45
+00:06:06,541 --> 00:06:07,291
+I will drop you.
+
+46
+00:06:07,791 --> 00:06:08,333
+'Okay Sir'
+
+47
+00:06:22,791 --> 00:06:23,208
+'Sir, sir...'
+
+48
+00:06:23,458 --> 00:06:24,000
+'This is the place, Sir'
+
+49
+00:06:25,458 --> 00:06:26,541
+'That... yellow building'
+
+50
+00:06:28,958 --> 00:06:29,500
+Thank you sir.
+
+51
+00:06:30,291 --> 00:06:30,708
+'Hmm'
+
+52
+00:06:51,666 --> 00:06:53,666
+'To all the listeners of the sweet voice
+of the night
+
+53
+00:06:53,666 --> 00:06:55,291
+'Your Idhaya varshini.'
+
+54
+00:06:55,291 --> 00:06:57,916
+'As it is nearing exactly eleven-thirty, '
+
+55
+00:06:58,166 --> 00:06:59,708
+'On this beautiful
+night, I will now present...
+
+56
+00:06:59,791 --> 00:07:01,333
+...the last song for
+you'
+
+57
+00:07:01,416 --> 00:07:02,833
+'...and take my leave.'
+
+58
+00:09:28,833 --> 00:09:29,833
+'Hey'
+
+59
+00:09:48,333 --> 00:09:48,791
+'Hey'
+
+60
+00:11:28,041 --> 00:11:29,041
+'Hmm'
+
+61
+00:11:57,458 --> 00:12:00,291
+'The number you are trying to call is
+currently not reachable'
+
+62
+00:12:13,666 --> 00:12:16,458
+'The number you are trying to call is
+currently not reachable'
+
+63
+00:12:16,458 --> 00:12:17,541
+'Where did you go?'
+
+64
+00:12:17,541 --> 00:12:18,541
+call again later...
+
+65
+00:12:29,833 --> 00:12:30,541
+'Ahh'
+
+66
+00:13:08,041 --> 00:13:09,166
+'Hello'
+-Hello uncle
+
+67
+00:13:09,166 --> 00:13:10,166
+'Where are you, dear?'
+
+68
+00:13:10,333 --> 00:13:12,291
+'I've been trying to reach
+you for a long time.'
+
+69
+00:13:12,291 --> 00:13:13,666
+'Where is Hasni, dear?'
+
+70
+00:13:14,458 --> 00:13:16,041
+'Uncle, I'm not at the office.'
+
+71
+00:13:16,166 --> 00:13:17,666
+'I've come to Bangalore for a shoot.'
+
+72
+00:13:17,666 --> 00:13:18,666
+'What happened?'
+
+73
+00:13:18,791 --> 00:13:20,541
+'Nothing, dear. Hasni
+still hasn't come home.'
+
+74
+00:13:21,416 --> 00:13:23,416
+'When I call her,
+her phone is switched off.'
+
+75
+00:13:23,916 --> 00:13:25,708
+'Uncle, maybe she is in
+the editing room.'
+
+76
+00:13:25,916 --> 00:13:27,916
+'Sometimes, calls don't connect
+when she's there.'
+
+77
+00:13:28,208 --> 00:13:29,666
+'Shall I call the
+office and ask?'
+
+78
+00:13:29,791 --> 00:13:32,666
+'No, no, no. Don't, dear.'
+'I've almost reached your office.'
+
+79
+00:13:33,166 --> 00:13:34,166
+'I'll go and check.'
+
+80
+00:13:34,166 --> 00:13:35,333
+'Are you sure, Uncle?'
+
+81
+00:13:35,541 --> 00:13:36,208
+'Yes, dear, sure.'
+
+82
+00:13:36,291 --> 00:13:37,291
+'No problem, no problem.'
+
+83
+00:13:37,291 --> 00:13:38,333
+'Okay, bye, Uncle.'
+
+84
+00:13:38,333 --> 00:13:39,291
+'Bye'
+
+85
+00:14:22,916 --> 00:14:23,500
+'Morning'
+-Morning
+
+86
+00:14:25,083 --> 00:14:26,625
+'I'm mathavan, Hasini's father.'
+
+87
+00:14:27,291 --> 00:14:28,250
+'Ah, yes, Sir.'
+
+88
+00:14:28,375 --> 00:14:29,583
+'But you have come at this hour.'
+
+89
+00:14:30,333 --> 00:14:31,333
+'I'm here to see Hasini.'
+
+90
+00:14:31,333 --> 00:14:33,208
+'Hasini left last night, Sir.'
+
+91
+00:14:33,875 --> 00:14:34,708
+'She left last night?'
+
+92
+00:14:34,708 --> 00:14:35,833
+'But she still hasn't come home.'
+
+93
+00:14:36,208 --> 00:14:38,541
+'Did she go somewhere for another project?'
+
+94
+00:14:38,750 --> 00:14:40,000
+'One second, Sir.'
+-Ahh
+
+95
+00:14:41,791 --> 00:14:42,583
+'Sir, Good morning, Sir.'
+
+96
+00:14:42,958 --> 00:14:44,291
+'Good morning'
+-What brings you here so suddenly?'
+
+97
+00:14:44,583 --> 00:14:45,375
+'Why have you come to the office?'
+
+98
+00:14:46,416 --> 00:14:47,958
+'Everyone left after the program, Sir.'
+
+99
+00:14:48,375 --> 00:14:49,458
+'But Hasini hasn't come.'
+
+100
+00:14:49,958 --> 00:14:50,458
+'She hasn't?'
+
+101
+00:14:51,833 --> 00:14:52,625
+'Please come in.'
+
+102
+00:14:55,291 --> 00:14:55,625
+'Please sit down.'
+
+103
+00:14:57,791 --> 00:14:59,416
+'Would you like some coffee or tea?'
+
+104
+00:14:59,875 --> 00:15:00,833
+'No, that's okay, Sir.'
+
+105
+00:15:01,000 --> 00:15:01,458
+'Ahh'
+
+106
+00:15:01,833 --> 00:15:02,750
+'Where is my daughter, Sir?'
+
+107
+00:15:03,583 --> 00:15:05,583
+'You said she left after work last night.'
+
+108
+00:15:06,166 --> 00:15:07,541
+'But she still hasn't reached home.'
+
+109
+00:15:08,291 --> 00:15:10,041
+'I've been trying her phone,
+but it's switched off.'
+
+110
+00:15:10,250 --> 00:15:10,750
+'No, Sir.'
+
+111
+00:15:10,791 --> 00:15:12,458
+'After the program ended last night,'
+
+112
+00:15:12,583 --> 00:15:14,333
+'...the whole team left for their
+respective homes.'
+
+113
+00:15:14,500 --> 00:15:15,875
+'But your daughter alone...'
+
+114
+00:15:15,958 --> 00:15:16,833
+'She hasn't come home, Sir.'
+
+115
+00:15:23,291 --> 00:15:23,500
+'Tch'
+
+116
+00:15:31,291 --> 00:15:33,541
+'The number you are trying to
+call is either switched off'
+
+117
+00:15:33,541 --> 00:15:35,000
+'It's nothing, Sir. There's no signal.'
+
+118
+00:15:41,791 --> 00:15:42,541
+'Hey, Orange Candy.'
+
+119
+00:15:42,791 --> 00:15:43,791
+'This is your TL'
+
+120
+00:15:44,625 --> 00:15:46,666
+'Why has everyone
+switched off their phones?'
+
+121
+00:15:47,541 --> 00:15:49,250
+'What time did you leave
+after the program?'
+
+122
+00:15:50,791 --> 00:15:51,708
+'Why are you so quiet?'
+
+123
+00:15:52,875 --> 00:15:54,833
+'Okay, who did Hasini leave with?'
+
+124
+00:15:55,666 --> 00:15:55,916
+'Ah.'
+
+125
+00:15:57,125 --> 00:15:58,458
+'Mansoor? Maran?'
+
+126
+00:15:59,291 --> 00:16:00,208
+'Ah, okay, okay.'
+
+127
+00:16:00,833 --> 00:16:01,416
+'Ah, tell me.'
+
+128
+00:16:03,125 --> 00:16:03,875
+'What are you saying?'
+
+129
+00:16:05,583 --> 00:16:06,583
+'Ah.'
+
+130
+00:16:08,291 --> 00:16:08,875
+'Okay, okay.'
+
+131
+00:16:09,375 --> 00:16:11,250
+'What time did Hasini leave?'
+
+132
+00:16:11,500 --> 00:16:11,791
+'Hmm.'
+
+133
+00:16:13,541 --> 00:16:13,958
+'Okay, hang up.'
+
+134
+00:16:15,750 --> 00:16:16,625
+'Hang up.'
+
+135
+00:16:16,791 --> 00:16:17,708
+'I told you to hang up.'
+
+136
+00:16:18,375 --> 00:16:19,166
+'What happened, Sir?'
+
+137
+00:16:19,541 --> 00:16:20,791
+'It's a small problem, Sir.'
+
+138
+00:16:21,041 --> 00:16:21,791
+'It's...'
+
+139
+00:16:22,916 --> 00:16:24,500
+'You could find out if you asked
+those two, right, Sir?'
+
+140
+00:16:24,708 --> 00:16:25,125
+'No, Sir.'
+
+141
+00:16:25,125 --> 00:16:26,541
+'They were the first ones I called.'
+
+142
+00:16:26,791 --> 00:16:27,916
+'Their phones were switched off.'
+
+143
+00:16:28,458 --> 00:16:29,625
+'Sir, don't panic.'
+
+144
+00:16:29,875 --> 00:16:31,041
+'Try calling once again now.'
+
+145
+00:16:32,458 --> 00:16:33,791
+'They might have been somewhere
+without phone signal.'
+
+146
+00:16:34,000 --> 00:16:35,625
+'I'm still trying, Sir.'
+
+147
+00:16:36,250 --> 00:16:37,375
+'It still says switched off.'
+
+148
+00:16:42,708 --> 00:16:43,583
+'No, Sir.'
+
+149
+00:16:44,291 --> 00:16:44,708
+'Ahh'
+
+150
+00:16:45,458 --> 00:16:46,541
+'Sir, Don't be afraid, Sir.'
+
+151
+00:16:46,875 --> 00:16:48,000
+'Maybe the phone ran out of charge.'
+
+152
+00:16:48,250 --> 00:16:49,208
+'She may have gone home by now.'
+
+153
+00:16:49,625 --> 00:16:50,708
+'Please go and check again.'
+
+154
+00:16:52,875 --> 00:16:53,625
+'It's nothing, Sir.'
+
+155
+00:16:53,708 --> 00:16:54,375
+'Please go and check.'
+
+156
+00:16:55,166 --> 00:16:56,291
+'She couldn't have gone anywhere else.'
+
+157
+00:16:56,291 --> 00:16:57,000
+'Go confidently, Sir.'
+
+158
+00:16:57,916 --> 00:16:58,625
+'Okay, Sir.'
+
+159
+00:17:01,750 --> 00:17:02,291
+'Sir.'
+
+160
+00:17:03,708 --> 00:17:04,416
+'One minute, Sir.'
+
+161
+00:17:05,583 --> 00:17:07,083
+'Please take my phone number, Sir.'
+
+162
+00:17:07,833 --> 00:17:08,708
+'If Hasini is at home,'
+
+163
+00:17:08,708 --> 00:17:09,416
+'please call me.'
+
+164
+00:17:09,666 --> 00:17:10,708
+'Or If I receive any other information,'
+
+165
+00:17:10,708 --> 00:17:11,375
+'I'll call you.'
+
+166
+00:17:11,375 --> 00:17:12,041
+'Tell me the number.'
+
+167
+00:17:12,291 --> 00:17:17,583
+9045455003.
+
+168
+00:17:19,708 --> 00:17:20,333
+'Okay, Sir.'
+-Okay, Sir
+
+169
+00:17:21,083 --> 00:17:21,875
+'She must have come home for sure.'
+
+170
+00:17:22,083 --> 00:17:22,708
+'Ahh'
+-Ahh
+
+171
+00:18:52,083 --> 00:18:52,583
+'Sir, phone.'
+
+172
+00:18:52,666 --> 00:18:54,916
+'Yeah'
+-Oh shit
+
+173
+00:18:55,208 --> 00:18:55,875
+'Sorry, man.'
+
+174
+00:18:56,166 --> 00:18:57,208
+'I am extremely sorry.'
+
+175
+00:18:57,291 --> 00:18:57,666
+'Idiot.'
+
+176
+00:19:00,375 --> 00:19:01,125
+'I said sorry.'
+
+177
+00:19:05,000 --> 00:19:05,458
+'Siddharth.'
+
+178
+00:19:08,666 --> 00:19:11,208
+'AI is a tool that should continue...'
+
+179
+00:19:11,291 --> 00:19:13,541
+'...to be used for certain situations'
+
+180
+00:19:13,791 --> 00:19:15,833
+'But not as a wholesale replacement...'
+
+181
+00:19:15,958 --> 00:19:17,041
+'...for all the problems.'
+
+182
+00:19:17,625 --> 00:19:18,000
+'Thank you.'
+
+183
+00:19:18,541 --> 00:19:19,791
+'Where is Miss Thara Manoharan?'
+
+184
+00:19:21,125 --> 00:19:22,125
+'Yes, where is she?'
+
+185
+00:19:24,125 --> 00:19:25,250
+'I'm so sorry.'
+
+186
+00:19:25,291 --> 00:19:25,666
+'Sorry.'
+
+187
+00:19:25,958 --> 00:19:27,250
+'Sorry, everyone, for the delay.'
+
+188
+00:19:38,000 --> 00:19:38,750
+'Hi, everyone.'
+
+189
+00:19:38,958 --> 00:19:39,875
+'It's a big honor to be here.'
+
+190
+00:19:40,416 --> 00:19:41,666
+'Ahh, Without further delay...'
+
+191
+00:19:41,875 --> 00:19:42,875
+'Let me start my presentation.'
+
+192
+00:19:43,875 --> 00:19:47,708
+'My biggest hope and optimism is about...'
+
+193
+00:19:47,833 --> 00:19:49,625
+'...unfreezing moments using technology.'
+
+194
+00:19:51,125 --> 00:19:52,125
+'A few years ago'
+
+195
+00:19:52,833 --> 00:19:54,666
+'My professor said something Mockery'
+
+196
+00:19:55,875 --> 00:19:57,416
+'He said that doctors are the only ones'
+
+197
+00:19:57,416 --> 00:19:58,541
+'who still use fax machines.'
+
+198
+00:19:59,208 --> 00:20:01,250
+'But I didn't take it as a Jest.'
+
+199
+00:20:02,041 --> 00:20:04,000
+'Because it's true.'
+
+200
+00:20:04,791 --> 00:20:07,291
+'But Telemedicine is now bridging the gap'
+
+201
+00:20:07,750 --> 00:20:09,250
+'...and bringing the world closer'
+
+202
+00:20:09,750 --> 00:20:11,166
+'Making quality healthcare'
+
+203
+00:20:11,583 --> 00:20:12,833
+'...available to everyone.
+
+204
+00:20:13,750 --> 00:20:15,083
+'But in the medical field'
+
+205
+00:20:15,583 --> 00:20:19,083
+'I'm not sure how much of a
+possibility for telemedicine'
+
+206
+00:20:19,250 --> 00:20:21,250
+'There is something good
+in everything bad.'
+
+207
+00:20:22,041 --> 00:20:24,583
+'One good thing that
+came out of COVID is...'
+
+208
+00:20:24,958 --> 00:20:26,416
+'...it has unlocked technology'
+
+209
+00:20:26,833 --> 00:20:29,125
+'Such as video visits, specifically'
+
+210
+00:20:29,291 --> 00:20:31,000
+'Between physicians and patients.'
+
+211
+00:20:39,416 --> 00:20:41,000
+'Siddharth, Siddharth.'
+
+212
+00:20:41,750 --> 00:20:45,583
+'Mr. Siddharth, as an investor,
+what do you think?'
+
+213
+00:20:46,875 --> 00:20:47,208
+'Hmm'
+
+214
+00:20:50,708 --> 00:20:51,791
+'Four years ago...'
+
+215
+00:20:52,291 --> 00:20:54,791
+'If someone had told me that telemedicine
+was going to be the future...'
+
+216
+00:20:55,083 --> 00:20:56,166
+'I would have said the same thing as you.'
+
+217
+00:20:57,500 --> 00:20:59,375
+'But as Doctor Thara mentioned,'
+
+218
+00:20:59,666 --> 00:21:01,458
+'The COVID pandemic changed everything.'
+
+219
+00:21:02,333 --> 00:21:04,125
+'For example, online classes'
+
+220
+00:21:04,791 --> 00:21:07,708
+'Like Work from home, hybrid work
+all of these became normal.'
+
+221
+00:21:08,166 --> 00:21:10,291
+'In the future, telemedicine will
+also become normal'
+
+222
+00:21:10,416 --> 00:21:12,041
+'My company research team
+has concluded this.'
+
+223
+00:21:12,916 --> 00:21:13,416
+'So'
+
+224
+00:21:14,708 --> 00:21:17,791
+'Once we collect their thesis
+and review it once,'
+
+225
+00:21:18,375 --> 00:21:20,458
+'Our next meeting will be
+about the terms and conditions.'
+
+226
+00:21:21,166 --> 00:21:21,375
+'Yeah.'
+
+227
+00:21:24,541 --> 00:21:24,916
+'Thank you so much.'
+
+228
+00:21:24,916 --> 00:21:25,458
+'Thank you'
+
+229
+00:21:25,458 --> 00:21:26,333
+'Thank you so much.'
+-Thank you
+
+230
+00:21:26,541 --> 00:21:27,000
+-Thank you
+
+231
+00:21:29,416 --> 00:21:32,875
+'Hey, Thara, your presentation was good.'
+
+232
+00:21:34,000 --> 00:21:34,958
+'Thank you, Mr. Siddharth.'
+
+233
+00:21:35,916 --> 00:21:38,750
+'But because of you, my
+presentation was late today.'
+
+234
+00:21:39,500 --> 00:21:40,791
+'You are such a big businessman.'
+
+235
+00:21:41,166 --> 00:21:42,500
+'But you need to be a little patient.'
+
+236
+00:21:43,375 --> 00:21:43,625
+'Why?'
+
+237
+00:21:44,291 --> 00:21:46,208
+'Would you just walk past without
+even noticing who is coming?'
+
+238
+00:21:47,166 --> 00:21:48,833
+'I am extremely sorry, okay.'
+
+239
+00:21:49,500 --> 00:21:50,166
+'It's alright.'
+
+240
+00:21:50,791 --> 00:21:52,208
+'Hey, do you have a minute?'
+
+241
+00:21:52,208 --> 00:21:53,375
+'Siddharth'
+-One minute
+
+242
+00:21:54,000 --> 00:21:54,916
+'Tell them I will be there shortly.'
+
+243
+00:21:55,541 --> 00:21:55,916
+'Hey... hey''
+
+244
+00:21:57,416 --> 00:21:57,916
+'Oh, God!'
+
+245
+00:21:58,708 --> 00:21:59,791
+'Sir, she has left, Sir.'
+
+246
+00:21:59,916 --> 00:22:00,291
+'What happened?'
+
+247
+00:22:00,833 --> 00:22:02,500
+'Doctor Thara?'
+-Yes, she has left, Sir'
+
+248
+00:22:02,541 --> 00:22:05,375
+So, can you ask her if she can
+come for coffee or something?'
+
+249
+00:22:05,416 --> 00:22:05,875
+'Sure sir'
+
+250
+00:22:05,916 --> 00:22:07,208
+'I'll go and ask her.'
+-Okay, thanks
+
+251
+00:22:28,583 --> 00:22:28,958
+'Sir.'
+
+252
+00:22:29,916 --> 00:22:31,750
+'Thara mam has left for Kodaikanal, Sir.'
+
+253
+00:22:33,083 --> 00:22:34,333
+'Kodaikanal?'
+-Yes sir
+
+254
+00:22:34,875 --> 00:22:35,916
+'So, she is not from here?'
+
+255
+00:22:36,458 --> 00:22:36,958
+'No, Sir.'
+
+256
+00:22:37,458 --> 00:22:41,708
+'Thara mam works in a village called
+Poombarai, in Kodaikanal.'
+
+257
+00:22:48,833 --> 00:22:49,458
+'Poombarai.'
+
+258
+00:22:53,375 --> 00:22:53,916
+'Poombarai.'
+
+259
+00:22:55,250 --> 00:22:55,791
+'Thanks for the information.'
+
+260
+00:22:58,333 --> 00:23:00,666
+'Sir, if you don't mind,'
+
+261
+00:23:00,708 --> 00:23:01,708
+'can I ask you something?'
+
+262
+00:23:02,625 --> 00:23:03,583
+'I know what you're going to ask.'
+
+263
+00:23:04,250 --> 00:23:06,791
+'You're wondering why I'm still so calm
+even after everything you've told me, right?'
+
+264
+00:23:07,000 --> 00:23:07,416
+'Yes, Sir.'
+
+265
+00:23:11,416 --> 00:23:13,666
+'If Thara had come for coffee
+right after you told me this,'
+
+266
+00:23:14,000 --> 00:23:17,708
+'Maybe I wouldn't have been
+interested in her anymore.'
+
+267
+00:23:18,125 --> 00:23:22,291
+'Sir, is it just interest, or...'
+-Shh
+
+268
+00:23:53,666 --> 00:23:54,625
+'Has she still not come?'
+
+269
+00:23:58,333 --> 00:23:58,916
+'Sir.'
+
+270
+00:24:05,208 --> 00:24:06,458
+'She still hasn't come, Sir.'
+
+271
+00:24:07,916 --> 00:24:08,791
+'Nothing must have happened to her, Sir.'
+
+272
+00:24:09,666 --> 00:24:11,750
+'She might be staying somewhere
+at her friend's house.'
+
+273
+00:24:12,250 --> 00:24:14,625
+'She might even be in a situation where
+she can't answer her phone.'
+
+274
+00:24:15,166 --> 00:24:16,208
+'That's exactly what I'm afraid of, Sir.'
+
+275
+00:24:17,583 --> 00:24:18,291
+'Let's do one thing, Sir.'
+
+276
+00:24:18,458 --> 00:24:20,250
+'Let's go and check
+at her friend's house as well.'
+
+277
+00:24:20,916 --> 00:24:21,583
+'Don't worry, Sir.'
+
+278
+00:24:21,583 --> 00:24:22,916
+'Please come, Come.'
+
+279
+00:24:29,291 --> 00:24:31,000
+'Sir, we can go in my vehicle.'
+
+280
+00:24:31,333 --> 00:24:32,500
+'It'll be more convenient for the quest.'
+
+281
+00:24:33,750 --> 00:24:34,208
+'Hmm'
+
+282
+00:25:16,875 --> 00:25:17,250
+'Sir.'
+
+283
+00:25:18,583 --> 00:25:19,541
+'Yes, Sir.'
+
+284
+00:25:21,333 --> 00:25:22,291
+'He's with me.'
+
+285
+00:25:22,500 --> 00:25:22,958
+'Okay, Sir.'
+
+286
+00:25:24,250 --> 00:25:25,791
+'Sir, HR says they would like to see...'
+
+287
+00:25:28,166 --> 00:25:29,250
+'It's not a problem, Muneesh.'
+
+288
+00:25:29,250 --> 00:25:30,125
+'You can leave,
+I'll take care of it.'
+
+289
+00:25:30,208 --> 00:25:32,000
+'No, Sir. He says he
+wants to see you, Sir.'
+
+290
+00:25:35,500 --> 00:25:35,958
+'Where?'
+
+291
+00:25:36,083 --> 00:25:37,375
+It's right here nearby, sir.
+
+292
+00:25:44,250 --> 00:25:45,250
+'Sir, HR is here.'
+
+293
+00:25:49,125 --> 00:25:50,083
+'Sir, please come.'
+
+294
+00:25:50,125 --> 00:25:51,125
+'Come here'
+-Ahh
+
+295
+00:25:51,708 --> 00:25:52,708
+'What happened, Munish?'
+
+296
+00:25:53,916 --> 00:25:54,208
+'Sir.'
+
+297
+00:25:54,458 --> 00:25:55,541
+'Hasni didn’t go home.'
+
+298
+00:25:56,333 --> 00:25:57,541
+'She’s actually mislaid, Sir.'
+
+299
+00:25:57,958 --> 00:25:59,416
+'Why are you saying it so casually?'
+
+300
+00:26:00,208 --> 00:26:01,083
+'It was your program...'
+
+301
+00:26:01,125 --> 00:26:01,541
+'Oh, no.'
+
+302
+00:26:01,666 --> 00:26:02,041
+'No, Sir.'
+
+303
+00:26:02,166 --> 00:26:04,000
+'The program ended and
+she left straight home.'
+
+304
+00:26:04,166 --> 00:26:05,833
+'Something must have happened on the way.'
+
+305
+00:26:06,250 --> 00:26:07,291
+'Did you try calling her?'
+
+306
+00:26:07,416 --> 00:26:08,833
+'What did the guys who went with her say?'
+
+307
+00:26:08,833 --> 00:26:10,166
+'Her phone is switched off, Sir.'
+
+308
+00:26:11,000 --> 00:26:12,375
+'Did you call everyone in
+her circle of friends?'
+
+309
+00:26:12,375 --> 00:26:13,666
+'I've asked all her friends, sir.'
+
+310
+00:26:13,666 --> 00:26:15,041
+'They all say that she went home.'
+
+311
+00:26:16,208 --> 00:26:16,625
+'Okay.'
+
+312
+00:26:16,625 --> 00:26:17,333
+'Where is Hasni’s father?'
+
+313
+00:26:17,500 --> 00:26:18,083
+'He is there.'
+
+314
+00:26:18,333 --> 00:26:19,958
+'He’s very scared and disquieted.'
+
+315
+00:26:20,166 --> 00:26:21,291
+'Okay, I’ll handle it.'
+-Come
+
+316
+00:26:23,916 --> 00:26:25,083
+'Sir, He is HR'
+
+317
+00:26:25,833 --> 00:26:26,958
+'He wants to speak with you.'
+
+318
+00:26:28,208 --> 00:26:28,958
+'Sorry, Sir.'
+
+319
+00:26:29,208 --> 00:26:31,291
+Your daughter Hasni is a
+very plucky girl, Sir.'
+
+320
+00:26:31,875 --> 00:26:32,958
+'Nothing must have happened to her, Sir.'
+
+321
+00:26:33,000 --> 00:26:33,750
+'I told you, Sir.'
+
+322
+00:26:33,958 --> 00:26:35,500
+'She might have gone to a friend’s house.'
+
+323
+00:26:35,541 --> 00:26:36,666
+'Or she might have gone
+to someone she knows.'
+
+324
+00:26:36,708 --> 00:26:37,083
+'Yes, Sir.'
+
+325
+00:26:37,166 --> 00:26:39,000
+'We can file a police complaint...'
+
+326
+00:26:39,833 --> 00:26:40,833
+'Sir'
+
+327
+00:26:41,041 --> 00:26:41,791
+'What is it?'
+
+328
+00:26:41,958 --> 00:26:42,958
+'Ahh'
+
+329
+00:26:44,333 --> 00:26:45,333
+'Sir, sir'
+
+330
+00:26:45,666 --> 00:26:46,666
+'One minute, Sir.'
+
+331
+00:26:46,958 --> 00:26:48,041
+'As HR said...'
+
+332
+00:26:48,041 --> 00:26:49,625
+'What exactly is your HR going to say?'
+
+333
+00:26:49,833 --> 00:26:50,666
+'Don’t worry.'
+
+334
+00:26:50,833 --> 00:26:52,375
+'Hasni is a very plucky girl.'
+
+335
+00:26:52,458 --> 00:26:53,666
+'She’ll definitely come home.'
+
+336
+00:26:54,041 --> 00:26:55,791
+'That’s what you’ve been saying
+since morning and sitting here.'
+
+337
+00:26:55,833 --> 00:26:57,375
+'But my daughter still hasn’t come home.'
+
+338
+00:26:57,416 --> 00:27:00,166
+'Actually, Hasni is very plucky...'
+'Oh no, not again!'
+
+339
+00:27:00,333 --> 00:27:01,333
+'No, Sir.'
+
+340
+00:27:01,541 --> 00:27:02,625
+'As he suggested, '
+
+341
+00:27:02,750 --> 00:27:04,041
+'Let’s file a police complaint.'
+
+342
+00:27:04,333 --> 00:27:05,333
+'Oh, go away'
+
+343
+00:27:06,041 --> 00:27:07,041
+'Sir, sir'
+
+344
+00:27:07,666 --> 00:27:09,208
+'She’s a girl who is supposed
+to get married.'
+
+345
+00:27:09,250 --> 00:27:11,416
+'Going to a police station
+like this won’t look good.'
+
+346
+00:27:11,458 --> 00:27:12,583
+'Sir, I understand.'
+
+347
+00:27:13,250 --> 00:27:14,750
+'But let’s search on our own as well.'
+
+348
+00:27:14,833 --> 00:27:17,458
+'If we file a complaint the police
+will search with a Massive Force.'
+
+349
+00:27:18,333 --> 00:27:19,541
+'We shouldn’t waste time, Sir.'
+
+350
+00:27:19,583 --> 00:27:20,583
+'Trust me, Sir.'
+
+351
+00:27:21,333 --> 00:27:22,833
+'Your daughter is what matters, Sir.'
+
+352
+00:27:22,958 --> 00:27:24,458
+'Let’s go to the police station, Sir.'
+
+353
+00:27:25,750 --> 00:27:26,750
+'Please, Sir. Come.'
+
+354
+00:27:26,958 --> 00:27:27,958
+'Come.'
+
+355
+00:27:32,541 --> 00:27:33,041
+'Hello, Sir.'
+
+356
+00:27:33,166 --> 00:27:34,166
+'Yes'
+
+357
+00:27:36,416 --> 00:27:37,416
+'Hey, it's not even hot.'
+
+358
+00:27:37,708 --> 00:27:39,250
+'The owner is the one who’s heated up.'
+
+359
+00:27:39,333 --> 00:27:41,291
+'He says you haven't
+paid for tea for two months.'
+
+360
+00:27:41,625 --> 00:27:43,041
+'Get lost! Talking too much.'
+
+361
+00:27:46,041 --> 00:27:47,041
+'Tea.'
+
+362
+00:27:47,708 --> 00:27:48,708
+'Hmm'
+
+363
+00:27:57,041 --> 00:27:57,541
+'Hello, sir.'
+
+364
+00:27:57,916 --> 00:27:58,916
+'Hmm'
+
+365
+00:28:01,500 --> 00:28:02,541
+'Sorry, Mister Siddharth.'
+
+366
+00:28:02,666 --> 00:28:04,250
+'Have you been waiting for a long time?'
+
+367
+00:28:04,833 --> 00:28:05,833
+'It's okay, sir.'
+
+368
+00:28:08,000 --> 00:28:08,541
+'Sir...'
+
+369
+00:28:08,916 --> 00:28:10,625
+'Did you find out anything
+about those guys?'
+
+370
+00:28:10,666 --> 00:28:12,333
+'Just with the detail that
+they went on a bike, '
+
+371
+00:28:12,375 --> 00:28:13,791
+'we couldn't trace anything.'
+
+372
+00:28:13,958 --> 00:28:16,333
+'We are continuously keeping
+an eye on that area.'
+
+373
+00:28:16,791 --> 00:28:18,541
+'Maybe those guys...'
+
+374
+00:28:18,708 --> 00:28:20,041
+'...could be from another state.'
+
+375
+00:28:20,333 --> 00:28:21,625
+'Unfortunately, on that
+specific day in that area, '
+
+376
+00:28:21,666 --> 00:28:22,958
+'The CCTV wasn't working either.'
+
+377
+00:28:23,291 --> 00:28:25,791
+'Anyway, they can't escape
+from me for very long.'
+
+378
+00:28:26,250 --> 00:28:27,250
+'We'll see to it.'
+
+379
+00:28:27,708 --> 00:28:31,791
+'Also, if you have the bike number
+or any facial identification'
+
+380
+00:28:32,208 --> 00:28:33,583
+'It would be a bit easier for us.'
+
+381
+00:28:39,000 --> 00:28:40,000
+'Alright, sir.'
+
+382
+00:28:40,041 --> 00:28:41,041
+'Okay, sir.'
+
+383
+00:28:41,500 --> 00:28:42,083
+'Okay, Siddharth.'
+
+384
+00:28:42,375 --> 00:28:43,041
+'Don't worry.'
+
+385
+00:28:43,375 --> 00:28:44,541
+'We'll wrap this up somehow.'
+
+386
+00:28:44,875 --> 00:28:45,250
+'Thanks, sir.'
+
+387
+00:28:45,750 --> 00:28:46,750
+-Okay
+
+388
+00:28:54,208 --> 00:28:55,208
+'Hmm'
+
+389
+00:28:55,500 --> 00:28:56,500
+'Ahh'
+
+390
+00:29:01,625 --> 00:29:02,208
+'Please come inside.'
+
+391
+00:29:02,250 --> 00:29:03,250
+'Sir is calling you.'
+
+392
+00:29:03,916 --> 00:29:04,333
+'Come in, sir.'
+
+393
+00:29:04,583 --> 00:29:05,041
+'Don't be afraid.'
+
+394
+00:29:05,041 --> 00:29:06,041
+'Come in, sir.'
+
+395
+00:29:06,541 --> 00:29:07,541
+'Go on.'
+
+396
+00:29:16,791 --> 00:29:17,791
+'Sir, Good morning'
+
+397
+00:29:17,958 --> 00:29:18,958
+'A complaint...'
+
+398
+00:29:20,500 --> 00:29:21,500
+'Please sit down.'
+
+399
+00:29:24,500 --> 00:29:25,541
+'Sir, My name is Madhavan.'
+
+400
+00:29:26,666 --> 00:29:29,041
+'My daughter Hasini hasn't returned
+home since last night.'
+
+401
+00:29:29,416 --> 00:29:31,333
+'We thought she would come back
+as usual and waited to see.'
+
+402
+00:29:31,375 --> 00:29:32,375
+'She still hasn't come.'
+
+403
+00:29:32,583 --> 00:29:33,583
+'That's why...'
+
+404
+00:29:37,166 --> 00:29:39,625
+'Did you search at her friends'
+places and relatives' houses?'
+
+405
+00:29:39,958 --> 00:29:40,583
+'I searched, sir.'
+
+406
+00:29:40,958 --> 00:29:42,000
+'Nobody knows anything.'
+
+407
+00:29:43,208 --> 00:29:44,500
+'Where does your daughter work?'
+
+408
+00:29:44,541 --> 00:29:46,083
+'She works at our office, sir.'
+
+409
+00:29:46,833 --> 00:29:47,833
+'Which company?'
+
+410
+00:29:47,916 --> 00:29:49,500
+'Walkn Media Enterprises.'
+
+411
+00:29:49,708 --> 00:29:50,833
+'Oh, Media?'
+
+412
+00:29:51,041 --> 00:29:52,041
+'Yes, sir.'
+
+413
+00:29:52,666 --> 00:29:53,750
+'What position are you in?'
+
+414
+00:29:54,041 --> 00:29:55,791
+'I am her Team Leader, sir.'
+
+415
+00:29:55,875 --> 00:29:57,000
+'She works under me.'
+
+416
+00:29:59,291 --> 00:30:02,166
+'Do you have a photo of your daughter?'
+'Yes, sir.'
+
+417
+00:30:05,750 --> 00:30:06,750
+'Here it is, sir.'
+
+418
+00:30:08,041 --> 00:30:09,041
+'Hmm'
+
+419
+00:30:09,708 --> 00:30:11,000
+'How many years has she been
+working at your company?'
+
+420
+00:30:11,041 --> 00:30:11,458
+'Ahh'
+
+421
+00:30:11,625 --> 00:30:12,625
+'Five years, sir'
+
+422
+00:30:13,208 --> 00:30:14,208
+'Hmm'
+
+423
+00:30:14,458 --> 00:30:15,458
+'Do one thing.'
+
+424
+00:30:15,958 --> 00:30:17,666
+'Submit a missing complaint to the writer.'
+
+425
+00:30:17,833 --> 00:30:18,833
+'We will submit it, sir.'
+
+426
+00:30:19,166 --> 00:30:20,250
+'You will find her, right?'
+
+427
+00:30:21,125 --> 00:30:22,125
+'Don't be afraid at all.'
+
+428
+00:30:22,541 --> 00:30:25,291
+'For modern girls these days
+roaming outside is just a hobby.'
+
+429
+00:30:25,541 --> 00:30:26,541
+'Do you understand?'
+
+430
+00:30:26,625 --> 00:30:28,916
+'She must have gone somewhere
+and will return by evening.'
+
+431
+00:30:29,125 --> 00:30:30,500
+'If she doesn't come back by evening...'
+
+432
+00:30:30,541 --> 00:30:32,625
+'We can take action based on
+the complaint you submitted.'
+
+433
+00:30:32,666 --> 00:30:33,041
+'Alright?'
+
+434
+00:30:33,250 --> 00:30:34,458
+'Why get scared over this?'
+
+435
+00:30:35,125 --> 00:30:35,833
+'Be intrepid.'
+
+436
+00:30:36,000 --> 00:30:37,000
+'Your daughter wouldn't have
+gone anywhere far.'
+
+437
+00:30:37,041 --> 00:30:38,041
+'She'll be back.'
+
+438
+00:30:38,166 --> 00:30:39,625
+'You go on ahead without hesitation'
+
+439
+00:30:40,583 --> 00:30:41,125
+'Okay, sir.'
+
+440
+00:30:41,291 --> 00:30:41,875
+'Thank you, sir.'
+
+441
+00:30:42,208 --> 00:30:42,833
+'Hmm'
+-Hmm
+
+442
+00:30:42,958 --> 00:30:43,958
+'Okay.'
+
+443
+00:30:48,375 --> 00:30:48,958
+'Please, sir.'
+
+444
+00:30:48,958 --> 00:30:51,208
+'Please find her as quickly as
+possible and bring her back, sir.'
+
+445
+00:30:51,250 --> 00:30:52,416
+'She's not like other girls, sir.'
+
+446
+00:30:52,458 --> 00:30:53,916
+'You have already given
+the complaint, right?'
+
+447
+00:30:53,958 --> 00:30:55,250
+'Every case is the same to us.'
+
+448
+00:30:55,416 --> 00:30:56,541
+'We will handle everything.'
+
+449
+00:30:56,583 --> 00:30:57,916
+'Please don't ignore it
+like other cases, sir.'
+
+450
+00:30:57,958 --> 00:30:58,958
+'Please, sir.'
+
+451
+00:30:59,000 --> 00:30:59,791
+'Come on, Munish.'
+
+452
+00:30:59,875 --> 00:31:00,875
+'Let's go.'
+
+453
+00:31:01,208 --> 00:31:01,500
+'Sir.'
+
+454
+00:31:02,041 --> 00:31:02,708
+'I'll handle it, sir.'
+
+455
+00:31:02,708 --> 00:31:04,041
+'Looks like I might lose my job.'
+
+456
+00:31:07,166 --> 00:31:07,458
+'Sir.'
+
+457
+00:31:07,833 --> 00:31:09,583
+'Just as you said I filed
+the complaint, sir.'
+
+458
+00:31:09,625 --> 00:31:10,625
+'They accepted it, sir.'
+
+459
+00:31:11,833 --> 00:31:12,458
+'Ahh, Okay sir'
+
+460
+00:31:12,791 --> 00:31:13,833
+'I'm trying to call, sir.'
+
+461
+00:31:16,625 --> 00:31:17,625
+'Ramesh.'
+
+462
+00:31:18,333 --> 00:31:19,333
+'Ah.'
+
+463
+00:31:19,875 --> 00:31:21,041
+'Isn't picking up the phone?'
+
+464
+00:31:22,041 --> 00:31:23,250
+'Then go ask in person, man.'
+
+465
+00:31:23,875 --> 00:31:24,041
+-Ahh
+
+466
+00:31:24,833 --> 00:31:25,833
+'Ask and tell me.'
+
+467
+00:31:26,500 --> 00:31:26,750
+'Ahh'
+
+468
+00:31:27,000 --> 00:31:28,375
+'I am waiting for your call, man.'
+
+469
+00:31:30,125 --> 00:31:31,125
+'Hmm'
+
+470
+00:31:31,583 --> 00:31:32,583
+'Okay'
+
+471
+00:31:33,291 --> 00:31:34,291
+'Ahh'
+
+472
+00:31:35,166 --> 00:31:36,166
+'Ohh'
+
+473
+00:31:36,916 --> 00:31:37,916
+'Ah, okay man.'
+
+474
+00:31:38,000 --> 00:31:38,500
+'Oh.'
+
+475
+00:31:38,500 --> 00:31:39,833
+'If we leave him alone...'
+
+476
+00:31:42,916 --> 00:31:45,083
+'Sir, nothing will have
+happened to her, sir.'
+
+477
+00:31:46,000 --> 00:31:47,000
+'Let's think positively.'
+
+478
+00:31:47,041 --> 00:31:48,041
+'Hmm'
+-Sir
+
+479
+00:31:50,708 --> 00:31:52,166
+'We can find out where she is, sir.'
+
+480
+00:31:52,666 --> 00:31:53,666
+'Have some coffee'
+-Okay
+
+481
+00:32:03,916 --> 00:32:05,041
+'Close your eyes and sleep.'
+
+482
+00:32:06,583 --> 00:32:07,583
+'Hmm'
+
+483
+00:32:07,916 --> 00:32:08,916
+'Good girl.'
+
+484
+00:32:12,750 --> 00:32:13,750
+'Dad.'
+
+485
+00:32:14,333 --> 00:32:14,625
+'Ahh'
+
+486
+00:32:14,750 --> 00:32:15,750
+'What is it, dear?'
+
+487
+00:32:16,625 --> 00:32:20,041
+'Just like Mom left me and went to God, '
+-Hmm
+
+488
+00:32:20,458 --> 00:32:23,291
+'...Will you also leave me and go to God?'
+
+489
+00:32:25,833 --> 00:32:27,125
+'Dad won't go like that at all.'
+
+490
+00:32:27,750 --> 00:32:29,500
+'You need to grow up.'
+
+491
+00:32:30,041 --> 00:32:31,625
+'You need to study well.'
+
+492
+00:32:32,375 --> 00:32:34,916
+'Get a good job, buy yourself...'
+
+493
+00:32:34,958 --> 00:32:38,333
+'...a car, buy a big bungalow, '
+
+494
+00:32:38,333 --> 00:32:39,791
+'buy puppies...'
+
+495
+00:32:40,500 --> 00:32:43,291
+'...and after you get
+settled splendidly in life, '
+
+496
+00:32:43,791 --> 00:32:47,250
+'I will get really old, become a grandpa
+and only then go to God.'
+
+497
+00:32:48,208 --> 00:32:49,208
+'Pinky promise.'
+
+498
+00:32:49,666 --> 00:32:50,041
+'Yes.'
+
+499
+00:32:50,625 --> 00:32:51,625
+'Pinky promise.'
+
+500
+00:32:52,458 --> 00:32:52,666
+'Okay.'
+
+501
+00:32:53,416 --> 00:32:56,041
+'Now close your eyes and
+sleep like a good girl'
+
+502
+00:32:56,833 --> 00:32:57,833
+'Hmm'
+
+503
+00:33:36,041 --> 00:33:41,125
+♪Jo Jo Ma♪
+♪You are the princess I was blessed with♪
+
+504
+00:33:41,166 --> 00:33:45,666
+♪Jo Jo Ma♪
+♪You are the breath that keeps me alive♪
+
+505
+00:33:45,708 --> 00:33:49,958
+♪Jo Jo Ma♪
+♪You are everything in my life♪
+
+506
+00:33:50,000 --> 00:33:54,583
+♪You are my sky♪
+
+507
+00:33:55,375 --> 00:33:59,791
+♪Jo Jo Ma♪
+♪The love you show me is all I need♪
+
+508
+00:34:00,333 --> 00:34:04,791
+♪Jo Jo Ma♪
+♪All my sorrows fade away♪
+
+509
+00:34:05,000 --> 00:34:09,416
+♪Jo Jo Ma♪
+♪Your love lives within my heart♪
+
+510
+00:34:09,958 --> 00:34:13,708
+♪That is enough, more than enough♪
+
+511
+00:34:14,750 --> 00:34:23,416
+♪Even if I don't see you For just a little while♪
+♪Something inside my heart Feels strangely empty♪
+
+512
+00:34:24,583 --> 00:34:26,916
+♪Even your shadow
+Feels like another daughter of mine♪
+
+513
+00:34:26,958 --> 00:34:29,500
+♪What more can I say?♪
+
+514
+00:34:29,750 --> 00:34:33,166
+♪You make me want to live for you♪
+
+515
+00:34:33,625 --> 00:34:38,000
+♪Even your little fights your stubborn ways♪
+♪They are beautiful to me♪
+
+516
+00:34:38,166 --> 00:34:52,958
+♪For in them I see the reflection of your mother♪
+♪Right before my eyes♪
+♪Jo Jo Ma♪
+♪You are the princess I was blessed with♪
+♪Jo Jo Ma♪
+♪You are the breath that keeps me alive♪
+
+517
+00:34:52,958 --> 00:34:58,000
+♪Jo Jo Ma♪
+♪You are everything in my life♪
+
+518
+00:34:58,041 --> 00:35:01,875
+♪You are my sky♪
+
+519
+00:35:02,041 --> 00:35:04,875
+'What happened, dear? What's wrong?'
+♪Jo Jo Ma♪
+
+520
+00:35:05,791 --> 00:35:08,458
+'Arun said, "I love you...'
+
+521
+00:35:08,750 --> 00:35:10,208
+'...and I am crazy about you."'
+
+522
+00:35:11,041 --> 00:35:12,041
+'Oh.'
+
+523
+00:35:12,791 --> 00:35:13,791
+'Do you love him?'
+
+524
+00:35:14,500 --> 00:35:15,916
+'No, he's just a friend to me.'
+
+525
+00:35:17,000 --> 00:35:18,291
+'I don't have the same feeling.'
+
+526
+00:35:20,666 --> 00:35:21,916
+'Then you could have told him.'
+
+527
+00:35:22,375 --> 00:35:23,708
+'I didn't know how to say it.'
+
+528
+00:35:27,000 --> 00:35:28,000
+'Okay.'
+
+529
+00:35:28,750 --> 00:35:29,833
+'Dad will take care of it.'
+
+530
+00:35:30,166 --> 00:35:33,041
+'You would also feel badly, right, dad?'
+'Not really.'
+
+531
+00:35:33,791 --> 00:35:34,791
+'I will take care.'
+
+532
+00:35:35,041 --> 00:35:36,041
+'I will tell him.'
+
+533
+00:35:36,500 --> 00:35:37,500
+'Hmm'
+
+534
+00:35:38,250 --> 00:35:39,083
+'Give me Arun's number.'
+
+535
+00:35:39,208 --> 00:35:40,208
+'Hmm'
+
+536
+00:35:41,125 --> 00:35:42,125
+'Go to sleep now.'
+
+537
+00:35:42,708 --> 00:35:43,708
+'Okay?'
+
+538
+00:35:44,166 --> 00:35:45,166
+'Good night.'
+
+539
+00:36:05,250 --> 00:36:10,000
+♪My daughter, your future♪
+♪Unfolds right before my eyes♪
+
+540
+00:36:10,125 --> 00:36:14,875
+♪And oh, that future♪
+♪Is the dream I hold in my heart♪
+
+541
+00:36:14,875 --> 00:36:19,500
+♪May you always live♪
+♪With a smile beside the one you love.♪
+
+542
+00:36:19,708 --> 00:36:23,541
+♪The day I get to see that♪
+♪Will be a blessing to me♪
+
+543
+00:36:23,625 --> 00:36:27,958
+♪I became a mother♪
+
+544
+00:36:28,041 --> 00:36:29,041
+'Arun.'
+
+545
+00:36:29,291 --> 00:36:31,166
+'Why, Dad?'
+'Have some coffee.'
+
+546
+00:36:31,291 --> 00:36:32,291
+'No, It's okay, sir.'
+
+547
+00:36:34,791 --> 00:36:35,333
+'Tell me, dear.'
+
+548
+00:36:35,666 --> 00:36:36,666
+'Dad.'
+
+549
+00:36:37,500 --> 00:36:38,333
+'I'm here, dear.'
+
+550
+00:36:38,375 --> 00:36:38,833
+'Tell him'
+
+551
+00:36:39,125 --> 00:36:42,625
+'Arun, actually I didn't
+see you like that at all.'
+
+552
+00:36:43,208 --> 00:36:44,208
+'You just a friend'
+
+553
+00:36:44,916 --> 00:36:50,291
+'I hope you understand, sorry'
+♪I wish I could be born again, As your son♪
+♪Jo Jo Ma♪
+
+554
+00:36:50,375 --> 00:36:51,375
+'Sorry, sir.'
+
+555
+00:36:51,583 --> 00:36:51,875
+'Hey'
+
+556
+00:36:51,916 --> 00:36:52,583
+'Sorry, Hasni'
+
+557
+00:36:52,833 --> 00:36:53,833
+'It's okay'
+
+558
+00:36:54,541 --> 00:36:56,208
+'You expressed what was on your mind.'
+
+559
+00:36:57,541 --> 00:36:59,416
+'Hasni expressed what was on her mind.'
+
+560
+00:37:00,708 --> 00:37:04,041
+'Beyond this, make sure there's
+no further disturbance in this matter.'
+
+561
+00:37:04,041 --> 00:37:04,416
+'No, sir.'
+
+562
+00:37:04,500 --> 00:37:06,125
+'Nothing like that will happen, sir.'
+-Hmm
+
+563
+00:37:06,250 --> 00:37:07,250
+'I'm leaving, sir.'
+
+564
+00:37:07,583 --> 00:37:08,958
+'Bye, Hasni'
+-Bye
+
+565
+00:37:11,125 --> 00:37:12,125
+'Ah.'
+
+566
+00:37:16,125 --> 00:37:20,750
+♪Even if I don't see you For just a little while♪
+
+567
+00:37:20,833 --> 00:37:25,208
+♪Something inside my heart♪
+
+568
+00:37:25,458 --> 00:37:29,958
+♪Even your shadow Feels like another daughter
+of mine What more can I say?♪
+
+569
+00:37:30,375 --> 00:37:34,125
+♪You make me want to live for you♪
+
+570
+00:37:34,333 --> 00:37:39,125
+♪Even your little fights Your stubborn ways♪
+♪They are beautiful to me♪
+
+571
+00:37:39,333 --> 00:37:44,333
+♪For in them ♪I see the reflection of your mother♪
+♪Right before my eyes♪
+
+572
+00:37:48,250 --> 00:37:52,791
+♪Jo Jo Ma♪
+♪You are the princess I was blessed with♪
+
+573
+00:37:53,208 --> 00:37:57,916
+♪Jo Jo Ma♪
+♪You are the breath that keeps me alive♪
+
+574
+00:37:57,958 --> 00:38:02,416
+♪Jo Jo Ma♪
+♪You are everything in my life♪
+
+575
+00:38:02,791 --> 00:38:05,500
+♪You are my sky♪
+
+576
+00:38:06,958 --> 00:38:16,041
+♪Even if I don't see you For just a little while♪
+♪Something inside my heart Feels strangely empty♪
+
+577
+00:38:17,375 --> 00:38:19,583
+♪Even your shadow
+Feels like another daughter of mine♪
+
+578
+00:38:19,625 --> 00:38:22,166
+♪What more can I say?♪
+
+579
+00:38:22,291 --> 00:38:25,875
+♪You make me want to live for you♪
+
+580
+00:38:26,208 --> 00:38:31,083
+♪Even your little fights your stubborn ways♪
+♪They are beautiful to me♪
+
+581
+00:38:31,166 --> 00:38:36,208
+♪For in them I see the reflection of your mother♪
+♪Right before my eyes♪
+
+582
+00:38:36,208 --> 00:38:38,666
+♪Jo Jo Ma♪
+
+583
+00:38:41,041 --> 00:38:44,208
+♪Jo Jo Ma♪
+
+584
+00:38:45,875 --> 00:38:48,250
+♪Jo Jo Ma♪
+
+585
+00:38:50,750 --> 00:38:59,166
+♪Jo Jo Jo Jo Ma♪
+
+586
+00:39:16,833 --> 00:39:17,833
+'Doctor.'
+-Hmm
+
+587
+00:39:17,916 --> 00:39:19,125
+'Someone has come to see you.'
+
+588
+00:39:19,208 --> 00:39:20,083
+'Did you ask who it is?'
+
+589
+00:39:20,208 --> 00:39:20,875
+'I asked, Doctor.'
+
+590
+00:39:20,958 --> 00:39:21,958
+'He didn't say anything.'
+
+591
+00:39:23,166 --> 00:39:23,500
+'Alright.'
+
+592
+00:39:23,666 --> 00:39:24,625
+'Tell them to wait.'
+
+593
+00:39:24,625 --> 00:39:25,666
+'I'm coming.'
+-Okay, Doctor
+
+594
+00:39:27,250 --> 00:39:28,250
+'You are all cured.'
+
+595
+00:39:28,625 --> 00:39:28,958
+'Okay?'
+
+596
+00:39:29,166 --> 00:39:30,458
+'I will discharge you tomorrow.'
+
+597
+00:39:30,625 --> 00:39:34,583
+'Doctor'
+-Hmm..
+'When will I recover, Doctor?'
+'When can I go home, Doctor?'
+
+598
+00:39:34,708 --> 00:39:36,125
+'The accident happened just today.'
+
+599
+00:39:36,250 --> 00:39:37,500
+'You need one week of bed rest.'
+-Oh no
+
+600
+00:39:37,541 --> 00:39:38,208
+'Take rest.'
+
+601
+00:39:38,333 --> 00:39:39,333
+'Doctor...'
+
+602
+00:39:42,125 --> 00:39:43,333
+'Tell me, what's the problem?'
+
+603
+00:39:43,666 --> 00:39:45,458
+'Ah, that's what I should ask you.'
+
+604
+00:39:47,125 --> 00:39:48,541
+'I already asked you sorry, right?'
+
+605
+00:39:49,291 --> 00:39:50,416
+Mr.Siddharth, is that you?'
+
+606
+00:39:50,583 --> 00:39:51,833
+'Yes.'
+-How... how are you here?
+
+607
+00:39:52,166 --> 00:39:53,958
+'When I invited you for coffee
+you didn't come.'
+
+608
+00:39:54,000 --> 00:39:57,333
+'So, I came directly to ask you
+why you didn't come.'
+
+609
+00:39:57,666 --> 00:40:00,333
+'To ask this, did you come all the way
+from Chennai to Kodaikanal?'
+
+610
+00:40:00,875 --> 00:40:04,500
+'Yeah' -But, it wasn't you
+who invited me for coffee.'
+
+611
+00:40:04,750 --> 00:40:07,125
+'It was your secretary.'
+-Hmm, yes
+
+612
+00:40:07,583 --> 00:40:08,583
+'That was my mistake.'
+
+613
+00:40:08,708 --> 00:40:09,958
+'I apologize once again.'
+
+614
+00:40:10,208 --> 00:40:11,916
+'That's why I came in person to ask...'
+
+615
+00:40:12,125 --> 00:40:13,916
+'Can you come to have coffee with me?'
+
+616
+00:40:14,208 --> 00:40:15,208
+'Ah...'
+
+617
+00:40:16,041 --> 00:40:17,708
+'Sorry, this is my dinner time.'
+
+618
+00:40:17,875 --> 00:40:18,875
+'Not coffee time.'
+
+619
+00:40:19,041 --> 00:40:19,666
+'Then it's fine.'
+
+620
+00:40:19,875 --> 00:40:20,875
+'Let's go have dinner.'
+
+621
+00:40:23,000 --> 00:40:25,625
+'Hello, Doctor Thara Manohar.'
+
+622
+00:40:25,916 --> 00:40:27,500
+'What reason are you going to give now?'
+
+623
+00:40:27,583 --> 00:40:30,833
+'Are you going to say that I asked
+but my secretary didn't ask?'
+
+624
+00:40:31,041 --> 00:40:33,916
+'Actually, today
+I have a night shift.'
+
+625
+00:40:35,916 --> 00:40:37,791
+'Look how far I've come just for you.'
+
+626
+00:40:38,208 --> 00:40:39,208
+'Please.'
+
+627
+00:40:40,291 --> 00:40:43,125
+'Should I come after helping you
+with some of your work?'
+'Oh no'
+
+628
+00:40:43,625 --> 00:40:45,333
+'No need for all that I will come.'
+
+629
+00:40:46,416 --> 00:40:47,708
+'Sure?'
+-Yeah
+
+630
+00:40:47,833 --> 00:40:48,291
+'Promise?'
+
+631
+00:40:48,708 --> 00:40:49,833
+'Promise'
+
+632
+00:40:50,333 --> 00:40:51,875
+'Odies, table number twenty-two.'
+
+633
+00:40:51,875 --> 00:40:52,875
+'See you at eight.'
+
+634
+00:40:53,166 --> 00:40:54,166
+'Bye.'
+-Bye
+
+635
+00:40:55,625 --> 00:40:56,625
+-Bye
+
+636
+00:40:57,583 --> 00:40:59,375
+'Hey, watch your step.'
+-Yeah
+
+637
+00:40:59,833 --> 00:41:00,833
+'Bye, See you soon.'
+
+638
+00:41:19,583 --> 00:41:20,708
+'So cute'
+
+639
+00:41:21,208 --> 00:41:23,333
+'Seeing things like this
+nowadays is very rare, isn't it?'
+
+640
+00:41:23,375 --> 00:41:24,375
+'Yeah'
+
+641
+00:41:25,958 --> 00:41:26,458
+'By the way...'
+
+642
+00:41:26,958 --> 00:41:28,250
+'Are you single or married?'
+
+643
+00:41:28,708 --> 00:41:29,708
+'How does it look?'
+
+644
+00:41:29,875 --> 00:41:30,875
+'You tell me.'
+
+645
+00:41:30,958 --> 00:41:34,000
+'What is this? Whatever I ask you keep
+saying "you tell me", "you tell me".'
+
+646
+00:41:34,083 --> 00:41:35,708
+'Don't you know how to
+give a straight answer?'
+
+647
+00:41:35,750 --> 00:41:36,458
+'I'll tell you straight.'
+
+648
+00:41:36,708 --> 00:41:38,458
+'Before that, tell me what
+you are thinking.'
+
+649
+00:41:40,208 --> 00:41:41,750
+'If you ask me, I'd say married.'
+
+650
+00:41:42,375 --> 00:41:42,833
+'How?'
+
+651
+00:41:43,250 --> 00:41:43,958
+'How brilliant!'
+
+652
+00:41:44,333 --> 00:41:45,333
+'I know face reading.'
+
+653
+00:41:45,750 --> 00:41:46,750
+'Oh'
+-Hmm
+
+654
+00:41:47,625 --> 00:41:48,625
+'Thanks'
+
+655
+00:41:49,708 --> 00:41:50,208
+'Anything else?'
+
+656
+00:41:50,458 --> 00:41:51,458
+'No, I am done'
+
+657
+00:41:52,250 --> 00:41:52,583
+'Hmm'
+
+658
+00:41:53,125 --> 00:41:54,125
+'Shall we leave?'
+-Okay.
+
+659
+00:41:57,958 --> 00:41:58,958
+-Hmm
+
+660
+00:42:07,583 --> 00:42:09,083
+'Tonight this night is so beautiful.'
+
+661
+00:42:11,833 --> 00:42:15,708
+'In life, I always had a fear
+that I would end up all alone.'
+
+662
+00:42:16,375 --> 00:42:18,000
+'So, isn't it there now?'
+
+663
+00:42:19,708 --> 00:42:20,708
+'No.'
+
+664
+00:42:21,500 --> 00:42:22,875
+'Have you watched the movie Mozhi?'
+
+665
+00:42:24,458 --> 00:42:26,333
+'Prithviraj would have said in that...'
+
+666
+00:42:26,750 --> 00:42:28,583
+'We should find a girl
+to our heart's liking.'
+
+667
+00:42:28,833 --> 00:42:31,833
+'In a way that she becomes our whole life.'
+
+668
+00:42:33,083 --> 00:42:35,458
+'Why are you looking at me
+like Prakash Raj in that movie?'
+
+669
+00:42:35,583 --> 00:42:36,583
+'No, no, continue.'
+
+670
+00:42:37,458 --> 00:42:38,750
+'What I was coming to say is...'
+
+671
+00:42:38,958 --> 00:42:42,958
+'I used to think I might pass away without
+ever finding a girl to my heart's liking.'
+
+672
+00:42:43,500 --> 00:42:46,583
+'So, have you found that girl
+to your heart's liking now?'
+
+673
+00:42:47,125 --> 00:42:48,125
+-Hmm
+
+674
+00:42:48,208 --> 00:42:49,208
+'I found her.'
+
+675
+00:42:49,375 --> 00:42:52,583
+'Having found her, I've decided
+I'm going to spend my life with her.'
+
+676
+00:42:53,625 --> 00:42:54,625
+'But, '
+
+677
+00:42:55,125 --> 00:42:57,208
+'She hasn't looked at me that way yet.'
+
+678
+00:43:03,250 --> 00:43:05,000
+'What? You've found her, '
+
+679
+00:43:05,208 --> 00:43:06,375
+'but she hasn't looked at you?'
+
+680
+00:43:06,833 --> 00:43:07,875
+'I don't quite understand.'
+
+681
+00:43:08,458 --> 00:43:11,875
+'As far as I know, you must not have
+expressed your love to her properly.'
+
+682
+00:43:12,708 --> 00:43:13,708
+'Is that so?'
+
+683
+00:43:13,875 --> 00:43:14,125
+'Hmm'
+
+684
+00:43:14,208 --> 00:43:15,375
+'Then how should I say it?'
+
+685
+00:43:21,625 --> 00:43:22,625
+'Come'
+
+686
+00:43:24,583 --> 00:43:25,583
+'Ahh'
+
+687
+00:43:27,000 --> 00:43:28,000
+'Hmm'
+
+688
+00:43:29,000 --> 00:43:30,208
+'You should go to that girl, '
+
+689
+00:43:31,625 --> 00:43:34,750
+'hold her hands, look
+directly into her eyes, '
+
+690
+00:43:35,833 --> 00:43:38,583
+'and tell her that the rest of your life
+will be spent with her.'
+
+691
+00:43:47,375 --> 00:43:48,375
+'Why did you get up?'
+
+692
+00:43:48,583 --> 00:43:49,583
+'Please'
+
+693
+00:43:50,875 --> 00:43:51,875
+'Hmm'
+
+694
+00:44:00,125 --> 00:44:00,583
+'Thara.'
+
+695
+00:44:00,750 --> 00:44:01,958
+'If what I'm saying is wrong, '
+
+696
+00:44:02,625 --> 00:44:03,625
+'forgive me.'
+
+697
+00:44:06,208 --> 00:44:08,583
+'I felt like telling you
+everything that's in my heart.'
+
+698
+00:44:09,875 --> 00:44:11,333
+'From the very first day I saw you, '
+
+699
+00:44:11,583 --> 00:44:12,583
+'I've liked you a lot.'
+
+700
+00:44:14,333 --> 00:44:18,083
+'Only when I'm with you
+am I truly happy.'
+
+701
+00:44:21,208 --> 00:44:23,458
+'I feel like telling you
+everything about me.'
+
+702
+00:44:24,958 --> 00:44:27,458
+'I feel like I've found a partner
+to live my life with.'
+
+703
+00:44:29,458 --> 00:44:29,958
+'No'
+
+704
+00:44:30,083 --> 00:44:31,958
+'I don't believe in love at first sight.'
+
+705
+00:44:33,625 --> 00:44:35,833
+'But technically this is our fourth meet'
+
+706
+00:44:37,375 --> 00:44:37,875
+'Siddharth.'
+
+707
+00:44:38,208 --> 00:44:39,250
+'I'm talking seriously.'
+
+708
+00:44:39,500 --> 00:44:40,500
+'This is not a joke.'
+
+709
+00:44:41,458 --> 00:44:42,458
+'Thara.'
+
+710
+00:44:42,583 --> 00:44:44,500
+If you don't mind, 'may I know why?'
+
+711
+00:44:47,000 --> 00:44:49,208
+'Because it's not just
+love at first sight;'
+
+712
+00:44:49,750 --> 00:44:51,083
+'I don't believe in love at all.'
+
+713
+00:44:53,083 --> 00:44:54,083
+'Ahh'
+
+714
+00:44:54,958 --> 00:44:55,208
+'Thara.'
+
+715
+00:44:55,833 --> 00:44:56,833
+'Thara.'
+
+716
+00:44:57,000 --> 00:44:58,500
+'At least tell me why before you go.'
+
+717
+00:45:03,458 --> 00:45:05,625
+'My parents also fell
+in love and got married.'
+
+718
+00:45:06,583 --> 00:45:09,333
+'But within a few days of marriage, '
+
+719
+00:45:10,375 --> 00:45:12,833
+'between them there were a
+lot of misunderstandings...'
+
+720
+00:45:13,208 --> 00:45:14,333
+'...lack of communication, '
+
+721
+00:45:15,375 --> 00:45:18,000
+'...unnecessary expectations, etc., etc.'
+
+722
+00:45:18,583 --> 00:45:22,083
+'In the cold war happening between them
+they dumped me in a foreign country.'
+
+723
+00:45:24,000 --> 00:45:25,708
+'At first, it was very difficult for me.'
+
+724
+00:45:26,833 --> 00:45:28,708
+'I couldn't understand anything.'
+
+725
+00:45:29,875 --> 00:45:33,583
+'After that, bit by bit
+I understood everything on my own.'
+
+726
+00:45:34,833 --> 00:45:37,708
+'Most of the time, I managed
+to calm myself down.'
+
+727
+00:45:39,583 --> 00:45:42,458
+'But one thing became very clear to me.'
+
+728
+00:45:43,750 --> 00:45:45,833
+'We shouldn't love anyone too much.'
+
+729
+00:45:47,625 --> 00:45:49,208
+'Because if the thing we loved'
+
+730
+00:45:50,125 --> 00:45:51,208
+'leaves us...'
+
+731
+00:45:52,625 --> 00:45:54,458
+'That pain feels like
+it takes our life away.'
+
+732
+00:45:56,458 --> 00:45:57,458
+'I don't want that pain.'
+
+733
+00:46:07,750 --> 00:46:08,750
+'And yeah,
+
+734
+00:46:09,250 --> 00:46:10,250
+'Thanks for the dinner'
+
+735
+00:46:11,333 --> 00:46:12,333
+'After a long time'
+
+736
+00:46:13,083 --> 00:46:14,208
+'I had dinner with someone'
+
+737
+00:46:17,375 --> 00:46:18,375
+'Brother.'
+
+738
+00:46:32,208 --> 00:46:33,208
+'One minute.'
+
+739
+00:46:36,708 --> 00:46:38,708
+'If the thing we loved goes
+far away from us'
+
+740
+00:46:40,333 --> 00:46:41,708
+'That pain will take our life away.'
+
+741
+00:46:45,958 --> 00:46:46,958
+'Thanks'
+
+742
+00:46:47,208 --> 00:46:48,208
+'Thanks for coming'
+
+743
+00:46:49,000 --> 00:46:50,000
+'I will still be waiting'
+
+744
+00:46:55,083 --> 00:46:56,083
+'Bye'
+
+745
+00:47:09,750 --> 00:47:10,750
+'Hmm'
+
+746
+00:47:30,458 --> 00:47:32,333
+'The office has turned into
+a police station.'
+
+747
+00:47:32,583 --> 00:47:32,833
+'Ahh'
+
+748
+00:47:33,250 --> 00:47:34,250
+'Ahh'
+
+749
+00:47:35,333 --> 00:47:36,333
+'Haa'
+
+750
+00:47:38,458 --> 00:47:41,000
+'I thought they were making us
+sit around for a cross-examination.'
+
+751
+00:47:41,083 --> 00:47:43,458
+'Oh god, I escaped!'
+
+752
+00:47:43,750 --> 00:47:44,750
+'HR got caught.'
+
+753
+00:47:45,083 --> 00:47:45,458
+'Haa'
+
+754
+00:47:45,958 --> 00:47:47,625
+'Hasni, where are you?'
+
+755
+00:47:48,250 --> 00:47:49,250
+'Come on girl'
+
+756
+00:47:49,625 --> 00:47:50,625
+'I can't take this, girl'
+
+757
+00:47:51,708 --> 00:47:53,083
+'I've hated the police
+ever since I was a kid.'
+
+758
+00:47:53,083 --> 00:47:53,583
+'TL'
+
+759
+00:47:53,833 --> 00:47:54,833
+'Hey'
+
+760
+00:47:55,333 --> 00:47:55,875
+'What is that?'
+
+761
+00:47:56,083 --> 00:47:58,208
+'Why am I sweating so much
+even in an AC room?'
+
+762
+00:47:58,333 --> 00:47:59,333
+'Wipe it off.'
+
+763
+00:47:59,625 --> 00:48:01,083
+'You keep it to wipe your own sweat.'
+
+764
+00:48:01,583 --> 00:48:03,125
+'They will call you in a little while.'
+
+765
+00:48:03,208 --> 00:48:04,208
+'You will sweat too.'
+
+766
+00:48:04,375 --> 00:48:05,125
+'Let me sweat.'
+
+767
+00:48:05,208 --> 00:48:06,708
+'Right now, you are the one sweating.'
+-Hey
+
+768
+00:48:06,708 --> 00:48:07,375
+'You should be the one wiping it.'
+
+769
+00:48:07,458 --> 00:48:09,083
+'Because you're the tiger here.'
+
+770
+00:48:09,583 --> 00:48:10,625
+'Keep quiet, man.'
+
+771
+00:48:12,458 --> 00:48:13,833
+'When HR came last night...'
+
+772
+00:48:14,375 --> 00:48:16,125
+'Aren't you the head of this program?'
+
+773
+00:48:16,333 --> 00:48:18,750
+'He was blabbering like
+You should take responsibility for this'
+
+774
+00:48:18,833 --> 00:48:21,500
+'I'm scared I might blabber
+that same thing to the police.'
+
+775
+00:48:21,958 --> 00:48:23,250
+'He said it just like that.'
+
+776
+00:48:23,708 --> 00:48:24,208
+'Shh.'
+
+777
+00:48:24,208 --> 00:48:26,583
+-Don't tell that
+'That you are an idiot.'
+
+778
+00:48:26,583 --> 00:48:27,583
+'Hey.'
+
+779
+00:48:28,458 --> 00:48:29,458
+'You stupid head.'
+
+780
+00:48:29,708 --> 00:48:30,583
+'Just stay quiet, man.'
+
+781
+00:48:30,625 --> 00:48:31,625
+'He is so Poor'
+
+782
+00:48:31,875 --> 00:48:32,875
+'Dear is sweating too.'
+
+783
+00:48:32,958 --> 00:48:33,833
+'I'm here, TL.'
+
+784
+00:48:33,875 --> 00:48:34,875
+'Wipe it off.'
+
+785
+00:48:35,333 --> 00:48:36,333
+'Let it finish, man.'
+
+786
+00:48:36,583 --> 00:48:37,583
+'I am wiping it.'
+
+787
+00:48:38,125 --> 00:48:39,583
+'I will wipe all of you out.'
+
+788
+00:48:40,083 --> 00:48:41,708
+'Everyone is making me furious'
+-Muneesha
+
+789
+00:48:41,958 --> 00:48:42,958
+'Ahh'
+
+790
+00:48:43,000 --> 00:48:44,333
+'Ma'am, they are calling you.'
+
+791
+00:48:44,625 --> 00:48:45,708
+'Hey Monisha, look here.'
+
+792
+00:48:46,083 --> 00:48:47,208
+'Answer all the questions
+they ask you correctly.'
+
+793
+00:48:47,250 --> 00:48:48,333
+'I'll give you the correct answer'
+
+794
+00:48:48,375 --> 00:48:48,750
+'Ah.'
+
+795
+00:48:49,083 --> 00:48:50,958
+'Oh no, what is she going to say?'
+
+796
+00:48:51,208 --> 00:48:53,375
+'I have already told the police
+that I am a team leader'
+
+797
+00:48:53,458 --> 00:48:54,083
+'Sakthi.'
+
+798
+00:48:54,333 --> 00:48:55,333
+'Hmm'
+
+799
+00:48:55,708 --> 00:48:56,708
+'Oh no.'
+
+800
+00:48:56,875 --> 00:48:57,958
+'Hey brother, sit down.'
+
+801
+00:48:59,500 --> 00:49:02,000
+'As a TL, I've disturbed you so much.'
+
+802
+00:49:02,958 --> 00:49:04,083
+'Keeping that in mind, '
+
+803
+00:49:04,083 --> 00:49:05,583
+'Don't tell non-existent lies'
+
+804
+00:49:05,583 --> 00:49:06,875
+'Don't get me in trouble'
+-No, no
+
+805
+00:49:07,625 --> 00:49:10,958
+'Think of me as your elder brother,
+or no, no, even just a neighbor.'
+
+806
+00:49:11,458 --> 00:49:12,458
+'Ahh'
+
+807
+00:49:12,583 --> 00:49:13,833
+'Don't worry about anything, TL.'
+
+808
+00:49:13,958 --> 00:49:16,208
+'Just watch how I go in and speak now.'
+
+809
+00:49:16,208 --> 00:49:17,208
+'How?'
+
+810
+00:49:21,333 --> 00:49:22,333
+'Anita.'
+
+811
+00:49:23,583 --> 00:49:24,708
+'Didn't say anything.'
+-All good
+
+812
+00:49:24,708 --> 00:49:24,958
+'Ahh'
+
+813
+00:49:25,333 --> 00:49:26,750
+'Didn't say anything.'
+-Don't be scared
+
+814
+00:49:26,833 --> 00:49:27,833
+'Hey, girl?'
+
+815
+00:49:30,458 --> 00:49:31,125
+'Oh no.'
+
+816
+00:49:31,125 --> 00:49:32,125
+'Orange candy.'
+
+817
+00:49:32,375 --> 00:49:32,833
+'Oh no.'
+
+818
+00:49:32,833 --> 00:49:34,875
+'TL, TL, Please give me
+your blessings.'
+
+819
+00:49:35,375 --> 00:49:36,750
+'It doesn't look like
+you are going to kneel down'
+
+820
+00:49:36,750 --> 00:49:38,333
+'I feel like you might trip me up'
+
+821
+00:49:38,833 --> 00:49:41,750
+"Don't blabber anything
+based on old vengeance."
+
+822
+00:49:42,000 --> 00:49:42,875
+'Don't worry, TL.'
+
+823
+00:49:42,875 --> 00:49:43,875
+'I'll take care of it.'
+
+824
+00:49:45,958 --> 00:49:46,958
+'Hmm'
+
+825
+00:49:52,083 --> 00:49:53,500
+'I have to die of fear every time.'
+
+826
+00:49:54,208 --> 00:49:55,958
+'Why are you so afraid of the police, man?'
+
+827
+00:49:57,125 --> 00:49:57,833
+'Don't be afraid.'
+
+828
+00:49:57,833 --> 00:49:59,875
+'Phew, the burden on
+my heart is finally gone.'
+
+829
+00:50:00,500 --> 00:50:01,083
+'Hmm'
+
+830
+00:50:01,208 --> 00:50:03,208
+'What are they even
+going to interrogate you about?'
+
+831
+00:50:03,708 --> 00:50:04,708
+'Hmm'
+-Ahh
+
+832
+00:50:05,208 --> 00:50:06,208
+-Ahh
+
+833
+00:50:06,625 --> 00:50:07,625
+'Hmm'
+-Ahh
+
+834
+00:50:08,333 --> 00:50:09,333
+'Haa'
+
+835
+00:50:09,458 --> 00:50:10,458
+'Muneesh Ilamaran.'
+
+836
+00:50:10,625 --> 00:50:11,625
+'Ahh'
+
+837
+00:50:12,875 --> 00:50:14,208
+'Why are they calling me, man?'
+
+838
+00:50:14,250 --> 00:50:16,250
+'They questioned me deeply inside.'
+
+839
+00:50:16,833 --> 00:50:19,500
+'But I told them that
+everything to us is our TL.'
+
+840
+00:50:19,583 --> 00:50:22,625
+'Not even an ant or a fly
+moves here without him.'
+
+841
+00:50:23,125 --> 00:50:24,250
+'What did they say to that?'
+
+842
+00:50:24,583 --> 00:50:27,333
+'Then they said, "I'll handle
+and question that guy myself."'
+
+843
+00:50:28,000 --> 00:50:30,500
+'Maybe that's why they
+are calling you now, I think.'
+
+844
+00:50:30,708 --> 00:50:31,458
+'You've really fix me in it, haven't you?'
+
+845
+00:50:31,708 --> 00:50:33,208
+'Oh, Is this what you call
+'trapping someone'?'
+
+846
+00:50:33,250 --> 00:50:33,833
+'No, man.'
+
+847
+00:50:33,833 --> 00:50:34,833
+'Trapping someone'
+
+848
+00:50:34,833 --> 00:50:35,833
+'Shut your mouth, man.'
+
+849
+00:50:36,083 --> 00:50:38,208
+'Oh no, it went away along
+with tea and coffee.'
+
+850
+00:50:38,833 --> 00:50:40,500
+'They are going to interrogate for hours.'
+
+851
+00:50:41,958 --> 00:50:42,958
+'Sir, greetings.'
+
+852
+00:50:43,583 --> 00:50:44,708
+'Haa.. it's me'
+
+853
+00:50:45,000 --> 00:50:46,208
+'Muneesh Ilamaran, right?'
+
+854
+00:50:46,750 --> 00:50:48,500
+'Just call me Muneesh,
+short and sweet, sir.'
+
+855
+00:50:49,083 --> 00:50:49,708
+'Sit down, Muneesh.'
+
+856
+00:50:49,833 --> 00:50:50,833
+'Ahh, here'
+
+857
+00:50:53,208 --> 00:50:54,208
+'What happened?'
+
+858
+00:50:54,583 --> 00:50:56,958
+'What happened? Which one should I tell?,
+What on earth can I say?'
+
+859
+00:50:57,000 --> 00:50:58,125
+'Tell it from the beginning.'
+
+860
+00:50:58,208 --> 00:51:00,333
+'Right from the beginning, from the start?'
+
+861
+00:51:01,333 --> 00:51:02,333
+'Tell me'
+
+862
+00:51:02,333 --> 00:51:03,458
+'If you ask, I will tell.'
+
+863
+00:51:03,583 --> 00:51:04,583
+'I'll tell you, sir.'
+
+864
+00:51:05,083 --> 00:51:07,333
+'Sir, there was a love couple
+named Prabhu and Chandra, sir.'
+
+865
+00:51:07,375 --> 00:51:10,500
+'In a very critical situation, at the
+Kundrathur Murugan Temple, '
+
+866
+00:51:10,708 --> 00:51:13,750
+'on the 5th day of the Tamil month
+of Avani, at the 9:30 auspicious time, '
+
+867
+00:51:13,958 --> 00:51:15,458
+'their love marriage took place, sir.'
+
+868
+00:51:15,583 --> 00:51:16,708
+'Exactly one year later, '
+
+869
+00:51:17,458 --> 00:51:19,583
+'Making everyone put their fingers
+on their noses in astonishment, '
+
+870
+00:51:19,583 --> 00:51:21,750
+'they were blessed with a
+beautiful baby boy, sir.'
+
+871
+00:51:22,333 --> 00:51:25,208
+'They named him Muneesh Ilamaran, sir.'
+
+872
+00:51:25,333 --> 00:51:25,583
+'Hey.'
+
+873
+00:51:26,083 --> 00:51:27,250
+'Isn't it good?'
+-Just stop it
+
+874
+00:51:28,083 --> 00:51:29,208
+'Who are you talking about?'
+
+875
+00:51:29,458 --> 00:51:30,083
+'Yes, sir.'
+
+876
+00:51:30,208 --> 00:51:30,958
+'It's not over yet.'
+
+877
+00:51:30,958 --> 00:51:31,583
+'There's a lot more.'
+
+878
+00:51:31,875 --> 00:51:33,208
+'What happened after that?'
+-Hey
+
+879
+00:51:33,333 --> 00:51:34,958
+'What did I ask?, What were you saying?'
+
+880
+00:51:35,208 --> 00:51:36,750
+'Didn't you say "from the beginning"?'
+
+881
+00:51:37,375 --> 00:51:38,583
+'Alright, should I start
+telling from the middle?'
+
+882
+00:51:38,625 --> 00:51:39,708
+'In this office...'
+
+883
+00:51:41,083 --> 00:51:42,083
+'Look here.'
+
+884
+00:51:42,750 --> 00:51:45,000
+'On the day that girl went missing, '
+
+885
+00:51:45,208 --> 00:51:46,833
+'Tell what happened
+right from the beginning.'
+
+886
+00:51:46,875 --> 00:51:48,208
+'Oh, that?'
+
+887
+00:51:48,333 --> 00:51:50,708
+'I even thought you were asking
+me to tell my autobiography.'
+
+888
+00:51:50,708 --> 00:51:52,208
+'I can tell all of this accurately, sir.'
+
+889
+00:51:52,208 --> 00:51:52,833
+'It's nothing, sir.'
+
+890
+00:51:53,083 --> 00:51:55,708
+'To do a program in this same room, '
+
+891
+00:51:55,958 --> 00:51:58,458
+'Everyone, including Hasni
+was sitting right here and talking.'
+
+892
+00:51:58,833 --> 00:52:02,250
+'Guys, why we have assembled
+here is because...'
+
+893
+00:52:03,333 --> 00:52:05,083
+'...The programs we've
+been doing in media, '
+
+894
+00:52:05,583 --> 00:52:07,500
+'then interviews, other shows, '
+
+895
+00:52:08,083 --> 00:52:10,000
+'everything is getting older day by day.'
+
+896
+00:52:10,208 --> 00:52:10,833
+'Shall I nod my head?'
+
+897
+00:52:11,083 --> 00:52:13,083
+'What we are taking up now
+is really getting old.'
+
+898
+00:52:13,708 --> 00:52:15,208
+'Because of that, viewers are decreasing.'
+
+899
+00:52:15,208 --> 00:52:16,875
+'There is no revenue corresponding to it.'
+
+900
+00:52:17,708 --> 00:52:21,583
+'If there are any new, fresh ideas
+only then will the viewership go up.'
+
+901
+00:52:21,625 --> 00:52:22,833
+'Our salaries will go up too.'
+
+902
+00:52:23,333 --> 00:52:23,833
+'Keep that in mind.'
+
+903
+00:52:23,958 --> 00:52:24,333
+'Hmm'
+
+904
+00:52:24,333 --> 00:52:25,833
+'That's why I arranged this meeting.'
+
+905
+00:52:26,208 --> 00:52:28,958
+'It should be a different program
+like no one else has done.'
+
+906
+00:52:29,333 --> 00:52:30,333
+'Give new ideas.'
+
+907
+00:52:30,625 --> 00:52:31,750
+'We will discuss them.'
+
+908
+00:52:32,208 --> 00:52:33,333
+'How would it be if we do
+a awesome prank show?'
+
+909
+00:52:33,333 --> 00:52:34,458
+'How would it be if we do
+a awesome prank show?'
+
+910
+00:52:35,000 --> 00:52:36,208
+'Hey, everyone has done that.'
+
+911
+00:52:36,208 --> 00:52:37,458
+'TL, let's do something else.'
+
+912
+00:52:37,833 --> 00:52:38,833
+'Get lost, man.'
+
+913
+00:52:38,958 --> 00:52:41,875
+'TL, what if a beautiful girl wears
+lots of jewelry on her neck...'
+
+914
+00:52:41,958 --> 00:52:44,625
+'...and walks in the middle of the
+road in the middle of the night?'
+
+915
+00:52:44,958 --> 00:52:45,625
+'Uh..'
+
+916
+00:52:45,625 --> 00:52:46,375
+'That's a good idea.'
+
+917
+00:52:46,375 --> 00:52:47,583
+'This is a good idea, right?'
+
+918
+00:52:47,708 --> 00:52:48,708
+'Hmm'
+
+919
+00:52:48,958 --> 00:52:49,708
+'Wait, wait, wait.'
+
+920
+00:52:49,958 --> 00:52:51,208
+'Night, jewels, okay.'
+
+921
+00:52:51,708 --> 00:52:53,208
+'What if we make that girl beg?'
+
+922
+00:52:53,458 --> 00:52:54,833
+'TL, are you crazy, TL?'
+
+923
+00:52:55,208 --> 00:52:56,208
+'Who begs nowadays?'
+
+924
+00:52:56,333 --> 00:52:56,958
+'That too at night.'
+
+925
+00:52:57,208 --> 00:53:00,083
+'Did the ambani adopt
+all the beggars, or what?'
+
+926
+00:53:00,458 --> 00:53:02,583
+'Or do you come to the office
+with your eyes closed?'
+
+927
+00:53:02,625 --> 00:53:04,458
+'Haven't you seen traffic signals?'
+-What, man?
+
+928
+00:53:04,875 --> 00:53:06,208
+'Look at his legs and head.'
+
+929
+00:53:06,583 --> 00:53:09,333
+'Hey, nowadays even during the day
+nobody stops at the signal'
+
+930
+00:53:09,375 --> 00:53:11,833
+'...and at night they put
+orange color signals'
+
+931
+00:53:12,083 --> 00:53:12,583
+'How can we do it there?'
+-Girl,
+
+932
+00:53:12,583 --> 00:53:12,958
+'TL'
+
+933
+00:53:13,208 --> 00:53:14,083
+'No, girl'
+
+934
+00:53:14,083 --> 00:53:15,083
+'What I'm saying is...'
+
+935
+00:53:15,708 --> 00:53:18,458
+'... we will stop at signals near
+IT companies working night shifts.'
+
+936
+00:53:19,000 --> 00:53:20,458
+'People will definitely come there.'
+
+937
+00:53:20,708 --> 00:53:22,333
+'I'm saying a big prank show will happen.'
+
+938
+00:53:22,958 --> 00:53:23,708
+-Haa
+'Wow!'
+
+939
+00:53:23,875 --> 00:53:25,333
+-Amazing
+'Is it a good idea?'
+
+940
+00:53:25,750 --> 00:53:26,458
+'Hmm, Okay'
+
+941
+00:53:26,458 --> 00:53:29,125
+'Looking at you all this is approved.'
+
+942
+00:53:29,875 --> 00:53:31,625
+'Second is the beautiful girl.'
+
+943
+00:53:31,833 --> 00:53:33,125
+'A beautiful girl.'
+-Program
+
+944
+00:53:33,708 --> 00:53:34,125
+'TL'
+
+945
+00:53:34,708 --> 00:53:36,083
+'If it's okay with all of you...'
+
+946
+00:53:36,208 --> 00:53:37,583
+'I will dress up as that girl myself.'
+
+947
+00:53:37,583 --> 00:53:39,250
+'Hey, Why man?'
+
+948
+00:53:39,750 --> 00:53:40,750
+Why, man?
+
+949
+00:53:40,833 --> 00:53:41,333
+'Ahh'
+
+950
+00:53:41,833 --> 00:53:42,833
+'Who is he?'
+
+951
+00:53:43,250 --> 00:53:44,875
+'We are talking about a beautiful girl.'
+
+952
+00:53:46,083 --> 00:53:47,083
+'Don't be shy'
+
+953
+00:53:47,208 --> 00:53:48,458
+'You are not up to that level.'
+
+954
+00:53:48,833 --> 00:53:50,083
+'That...'
+-Am I okay for that?
+
+955
+00:53:51,125 --> 00:53:52,208
+Hey, you too?
+
+956
+00:53:52,625 --> 00:53:53,625
+I'll kill you!
+
+957
+00:53:54,083 --> 00:53:56,458
+Why, Hasni?
+
+958
+00:53:56,625 --> 00:53:57,458
+'Ahh, Hasni'
+-Hey
+
+959
+00:53:57,583 --> 00:53:58,458
+No, no.
+
+960
+00:53:58,583 --> 00:53:59,750
+'I won't dress up at all.'
+
+961
+00:54:00,125 --> 00:54:00,958
+'Please, hey, hey'
+
+962
+00:54:01,000 --> 00:54:02,333
+'You should dress up.'
+
+963
+00:54:02,750 --> 00:54:03,833
+'One of you do it.'
+
+964
+00:54:04,375 --> 00:54:04,833
+'Hasni'
+
+965
+00:54:05,000 --> 00:54:05,333
+'Ha... s'
+
+966
+00:54:05,833 --> 00:54:06,458
+'Hasni'
+-No, no
+
+967
+00:54:06,458 --> 00:54:07,333
+'sir, please'
+
+968
+00:54:07,333 --> 00:54:07,958
+'We finalized it.'
+
+969
+00:54:07,958 --> 00:54:08,500
+'Look here.'
+
+970
+00:54:08,583 --> 00:54:09,250
+'A beautiful girl'
+
+971
+00:54:09,250 --> 00:54:10,250
+'A neck full of jewelry'
+
+972
+00:54:10,583 --> 00:54:12,333
+'You can choose this yourself
+in this ugly faces'
+
+973
+00:54:12,375 --> 00:54:14,583
+'Look here, everyone unanimously
+decided on this'
+
+974
+00:54:14,875 --> 00:54:16,958
+'Please, Has, Has...'
+
+975
+00:54:16,958 --> 00:54:18,458
+'Somehow, from our own mouth... Ahh'
+
+976
+00:54:18,708 --> 00:54:20,333
+'Alright'
+-Alright, super, super'
+
+977
+00:54:21,208 --> 00:54:23,333
+'But we need to get permission'
+-What?
+
+978
+00:54:23,458 --> 00:54:25,250
+'What Hasini, it's police
+permission, right?'
+
+979
+00:54:25,250 --> 00:54:26,750
+'Our TL will take care of all that.'
+
+980
+00:54:26,750 --> 00:54:27,083
+'Hey'
+
+981
+00:54:27,458 --> 00:54:29,208
+'Is it to hand you all over to the police?
+
+982
+00:54:29,833 --> 00:54:32,083
+'Look here, I will try asking
+the police for permission.'
+
+983
+00:54:32,750 --> 00:54:34,833
+'Suppose they don't give it
+we are media, right?'
+
+984
+00:54:34,958 --> 00:54:36,208
+'We will set up cameras and shoot anyway.'
+
+985
+00:54:36,250 --> 00:54:38,833
+'If they don't agree, offering them
+bribe of 100 or 200 and manage it'
+
+986
+00:54:38,875 --> 00:54:40,500
+'Oh no, It's not about police permission'
+
+987
+00:54:40,583 --> 00:54:41,750
+'I'm talking about my dad's permission'
+
+988
+00:54:41,750 --> 00:54:43,333
+'Has from uncle, right?'
+
+989
+00:54:43,833 --> 00:54:44,833
+'I will get that for you.'
+
+990
+00:54:45,000 --> 00:54:46,000
+'Who uncle?'
+
+991
+00:54:46,250 --> 00:54:47,250
+'Your father'
+
+992
+00:54:48,208 --> 00:54:49,000
+'Uncle...'
+
+993
+00:54:49,208 --> 00:54:51,708
+'Between my dad and you there's only
+a two or three-year age difference.'
+
+994
+00:54:51,708 --> 00:54:53,333
+'Well, there is a three-year
+difference, right?'
+
+995
+00:54:53,333 --> 00:54:54,833
+'That's why I'm calling him uncle.'
+
+996
+00:54:54,958 --> 00:54:57,250
+'TL, you shouldn't call him uncle,
+Call him brother.
+
+997
+00:54:57,333 --> 00:54:58,375
+'Whatever...'
+
+998
+00:54:58,458 --> 00:54:59,583
+'Are you trying to flirt?'
+
+999
+00:54:59,833 --> 00:55:02,708
+'I'll get permission
+from uncle/brother?'
+
+1000
+00:55:03,208 --> 00:55:03,750
+'Okay'
+
+1001
+00:55:03,958 --> 00:55:05,583
+'Everyone go get back to your work now.'
+
+1002
+00:55:05,833 --> 00:55:07,125
+'In the end, you trapped me.'
+
+1003
+00:55:07,458 --> 00:55:09,125
+'That's how we fixed the program, sir.'
+
+1004
+00:55:09,500 --> 00:55:11,458
+'And according to that
+they went to the spot too.'
+
+1005
+00:55:11,750 --> 00:55:14,125
+'That night, I called the guy
+over there and asked him, sir'
+
+1006
+00:55:14,583 --> 00:55:15,833
+'I asked how things were going.'
+
+1007
+00:55:16,458 --> 00:55:18,000
+'Sir, that guy panicked and said, '
+
+1008
+00:55:18,208 --> 00:55:21,083
+'Sir, we were setting up all the cameras
+a police vehicle arrived.'
+
+1009
+00:55:21,458 --> 00:55:22,583
+'We didn't know what to do.'
+
+1010
+00:55:22,708 --> 00:55:25,250
+'So we split up and ran in four
+different directions, sir, he said.'
+
+1011
+00:55:25,333 --> 00:55:26,333
+'Why?'
+
+1012
+00:55:26,458 --> 00:55:28,875
+'Like some technical fault
+because of that'
+
+1013
+00:55:28,958 --> 00:55:30,083
+'sir, it's nothing like that sir'
+
+1014
+00:55:30,125 --> 00:55:32,208
+'They went to shoot
+without getting permission, sir'
+
+1015
+00:55:34,958 --> 00:55:35,458
+'Is that so?'
+
+1016
+00:55:35,875 --> 00:55:37,333
+'That was the technical fault, sir.'
+
+1017
+00:55:39,000 --> 00:55:39,708
+'Tamil'
+-Sir
+
+1018
+00:55:39,833 --> 00:55:41,375
+'You do one thing,
+tell everyone to come inside.
+
+1019
+00:55:41,458 --> 00:55:41,875
+'Sir'
+-Okay, sir
+
+1020
+00:55:41,958 --> 00:55:42,958
+'You poured milk in
+my stomach.'
+
+1021
+00:55:42,958 --> 00:55:43,708
+'I will go bring them, sir.'
+
+1022
+00:55:43,708 --> 00:55:44,250
+'I was scared, sir.'
+-Hey
+
+1023
+00:55:44,708 --> 00:55:45,708
+'Sit down'
+
+1024
+00:55:46,958 --> 00:55:47,250
+'Tamil'
+
+1025
+00:55:47,625 --> 00:55:48,458
+'Sir'
+-You go and bring them.
+
+1026
+00:55:48,583 --> 00:55:49,000
+'Okay, sir'
+
+1027
+00:55:49,375 --> 00:55:50,583
+'Don't leave a single one.'
+
+1028
+00:55:50,583 --> 00:55:51,958
+'Everyone must be hiding
+and running around.'
+
+1029
+00:55:51,958 --> 00:55:53,208
+'Call if you have any doubts.'
+
+1030
+00:55:54,625 --> 00:55:55,625
+'For support.'
+
+1031
+00:55:56,833 --> 00:55:57,833
+'Where are they?'
+
+1032
+00:55:58,250 --> 00:55:59,250
+'Come, come.'
+
+1033
+00:55:59,875 --> 00:56:01,958
+'Instead of interrogating separately,
+he is interrogating everyone together.'
+
+1034
+00:56:01,958 --> 00:56:02,958
+'Come, Orange.'
+
+1035
+00:56:03,000 --> 00:56:04,208
+'Sir, he is the Orange Candy.'
+
+1036
+00:56:06,333 --> 00:56:07,333
+'Hmm'
+
+1037
+00:56:08,708 --> 00:56:09,833
+'Who gave this idea?'
+
+1038
+00:56:09,833 --> 00:56:10,958
+'They won't tell you, sir.'
+
+1039
+00:56:11,083 --> 00:56:12,083
+'They definitely won't say it.'
+
+1040
+00:56:12,083 --> 00:56:14,958
+'Even if they lose their lives,
+they won't give each other up, sir.'
+
+1041
+00:56:15,083 --> 00:56:16,083
+'That much unity.'
+
+1042
+00:56:16,458 --> 00:56:17,458
+'Hmm'
+
+1043
+00:56:20,625 --> 00:56:21,833
+'What, man?'
+
+1044
+00:56:21,958 --> 00:56:23,750
+'Why are you pointing your
+hands at my side, sir?'
+
+1045
+00:56:23,750 --> 00:56:24,750
+'Sir'
+
+1046
+00:56:24,875 --> 00:56:27,583
+'The way they are pointing,
+it was me, sir.'
+
+1047
+00:56:28,375 --> 00:56:29,375
+'Oh no'
+
+1048
+00:56:29,708 --> 00:56:30,708
+'It's all because of you.'
+
+1049
+00:56:30,708 --> 00:56:31,708
+'Hey, keep quiet.'
+
+1050
+00:56:31,958 --> 00:56:33,708
+'This has become a routine for all of you.'
+
+1051
+00:56:34,125 --> 00:56:36,375
+'Always carrying cameras
+going around disturbing the public.'
+
+1052
+00:56:36,375 --> 00:56:37,625
+'Do you see what happened now?'
+
+1053
+00:56:40,833 --> 00:56:42,625
+'Where did you see her last
+at which signal?'
+
+1054
+00:56:43,250 --> 00:56:45,000
+'Sir, I saw her at
+Sholinganallur signal, sir.
+
+1055
+00:56:45,083 --> 00:56:45,583
+'Which signal?'
+
+1056
+00:56:45,708 --> 00:56:46,708
+'Sholinganallur.'
+
+1057
+00:56:46,750 --> 00:56:47,750
+'Hey, constable.'
+
+1058
+00:56:48,833 --> 00:56:52,208
+'Write down their names, addresses,
+and phone numbers, everything.'
+
+1059
+00:56:52,458 --> 00:56:53,833
+'Here, I'll give mine first, sir.'
+
+1060
+00:56:55,208 --> 00:56:55,833
+'Forgive me, TL'
+
+1061
+00:56:55,875 --> 00:56:57,250
+'You have already fallen at my feet;
+how many times are you going to do so?'
+
+1062
+00:56:57,250 --> 00:56:58,250
+'Get lost'
+
+1063
+00:56:58,833 --> 00:56:59,333
+'Go, go'
+
+1064
+00:56:59,333 --> 00:57:00,333
+'Here, I'm going.'
+
+1065
+00:57:03,083 --> 00:57:05,208
+'The last place she was seen...'
+
+1066
+00:57:06,333 --> 00:57:07,875
+'Sholinganallur signal.'
+
+1067
+00:57:08,750 --> 00:57:11,833
+'Then what happened to those four guys?'
+
+1068
+00:58:04,250 --> 00:58:05,250
+'Shh'
+
+1069
+00:58:05,708 --> 00:58:06,708
+'Hmm'
+
+1070
+00:58:16,416 --> 00:58:17,416
+'Ahh'
+
+1071
+00:58:45,291 --> 00:58:45,750
+'Hmm'
+
+1072
+00:58:45,958 --> 00:58:47,250
+'It shows only five minutes'
+
+1073
+00:58:49,166 --> 00:58:49,791
+'I don't know'
+
+1074
+00:58:55,166 --> 00:58:55,875
+'Ma'am need any help?'
+
+1075
+00:58:57,000 --> 00:58:57,541
+'No thanks'
+
+1076
+00:58:57,791 --> 00:58:58,208
+'Not needed'
+
+1077
+00:59:00,958 --> 00:59:01,625
+'What happened?'
+
+1078
+00:59:01,625 --> 00:59:02,333
+'Won't the bike start?'
+
+1079
+00:59:02,416 --> 00:59:03,125
+'No, no, It's okay.'
+
+1080
+00:59:03,166 --> 00:59:03,625
+'I will take care'
+
+1081
+00:59:05,791 --> 00:59:07,333
+'No Ma'am, it's not safe here.'
+
+1082
+00:59:07,416 --> 00:59:08,541
+'If you don't mind, tell me your address.'
+
+1083
+00:59:08,583 --> 00:59:09,458
+'I will drop you myself.'
+
+1084
+00:59:09,666 --> 00:59:11,208
+'Sir, you please leave, I'll manage.
+
+1085
+00:59:12,708 --> 00:59:13,416
+'Ma'am, please listen.'
+
+1086
+00:59:13,416 --> 00:59:14,750
+'It's not safe here, Listen to me.'
+-Sir
+
+1087
+00:59:14,833 --> 00:59:15,625
+'Sir, just a minute.'
+
+1088
+00:59:15,750 --> 00:59:16,666
+'One minute please,'
+
+1089
+00:59:16,791 --> 00:59:17,583
+'please leave.'
+
+1090
+00:59:17,916 --> 00:59:19,208
+'Didn't I tell you I didn't
+need your help?'
+
+1091
+00:59:19,208 --> 00:59:19,875
+'You can trust me.'
+
+1092
+00:59:19,875 --> 00:59:20,541
+'I will drop you home'
+
+1093
+00:59:20,875 --> 00:59:21,583
+'Sir please'
+
+1094
+00:59:21,750 --> 00:59:22,583
+-Come
+'Sir please'
+
+1095
+00:59:22,708 --> 00:59:23,000
+'Sir'
+
+1096
+00:59:26,458 --> 00:59:26,791
+'Haa'
+
+1097
+00:59:27,375 --> 00:59:28,416
+'Can't you understand when spoken to?'
+
+1098
+00:59:30,208 --> 00:59:30,583
+'Sorry'
+
+1099
+00:59:31,541 --> 00:59:32,208
+'It's not safe here'
+
+1100
+00:59:32,250 --> 00:59:33,083
+'Listen to me, please come.'
+
+1101
+00:59:33,333 --> 00:59:33,958
+'Leave me.'
+
+1102
+00:59:34,375 --> 00:59:35,458
+'I am telling you to leave me, right?'
+
+1103
+00:59:48,541 --> 00:59:49,541
+'Hey, open your eyes.'
+
+1104
+00:59:50,541 --> 00:59:50,833
+'Look'
+
+1105
+00:59:51,458 --> 00:59:52,541
+'Hey, look here.'
+
+1106
+00:59:58,166 --> 00:59:59,625
+'Hey, who are you?'
+
+1107
+01:00:00,375 --> 01:00:01,375
+'Why did you bring me here?'
+
+1108
+01:00:02,625 --> 01:00:03,375
+'I'm asking you.'
+
+1109
+01:00:04,041 --> 01:00:04,500
+'Who are you?'
+
+1110
+01:00:06,750 --> 01:00:07,416
+'You're laughing.'
+
+1111
+01:00:08,000 --> 01:00:08,416
+'Hello'
+
+1112
+01:00:09,291 --> 01:00:09,583
+'Hello'
+
+1113
+01:00:12,333 --> 01:00:13,458
+'Can't you hear me asking?'
+
+1114
+01:00:14,083 --> 01:00:14,791
+'I'm asking you.'
+
+1115
+01:00:15,416 --> 01:00:15,708
+'Hello'
+
+1116
+01:00:16,000 --> 01:00:17,083
+'Hey, stop.'
+
+1117
+01:00:17,125 --> 01:00:18,166
+'I keep talking to myself.'
+
+1118
+01:00:18,458 --> 01:00:18,750
+'Hello'
+
+1119
+01:00:35,166 --> 01:00:35,500
+'Ahh'
+
+1120
+01:00:43,333 --> 01:00:44,291
+'Hello help'
+
+1121
+01:00:44,500 --> 01:00:44,708
+'Haa'
+
+1122
+01:00:58,916 --> 01:00:59,250
+'Sorry'
+
+1123
+01:01:01,000 --> 01:01:01,833
+'You must be really tired'
+
+1124
+01:01:02,625 --> 01:01:03,916
+'Sir, who are you, Sir?'
+
+1125
+01:01:03,916 --> 01:01:05,375
+'Why have you locked me up here?'
+
+1126
+01:01:06,041 --> 01:01:06,666
+'Have some coffee'
+
+1127
+01:01:12,125 --> 01:01:13,416
+'Please sit down.'
+
+1128
+01:01:19,166 --> 01:01:19,458
+'Drink.'
+
+1129
+01:01:21,750 --> 01:01:22,875
+'May I know your name?'
+
+1130
+01:01:24,458 --> 01:01:26,125
+'Sir, I don't know who you are, Sir.'
+
+1131
+01:01:26,541 --> 01:01:28,500
+'Why have you kidnapped me
+and brought me here, Sir?'
+
+1132
+01:01:31,791 --> 01:01:32,875
+'I'm asking you.'
+
+1133
+01:01:34,125 --> 01:01:36,125
+'I need to go home, please open that door.'
+
+1134
+01:01:39,083 --> 01:01:40,708
+'If I hadn't reached there
+at the right time,'
+
+1135
+01:01:42,291 --> 01:01:43,583
+'you wouldn't know what state you'd be in.'
+
+1136
+01:01:46,125 --> 01:01:46,708
+'What are you saying?'
+
+1137
+01:01:47,583 --> 01:01:48,666
+'I don't understand anything at all.'
+
+1138
+01:01:49,166 --> 01:01:50,583
+'Who was going to do what to me?'
+
+1139
+01:01:52,875 --> 01:01:54,208
+'Why did you go there alone at that time?'
+
+1140
+01:01:55,333 --> 01:01:56,250
+'Without even looking at the signal,'
+
+1141
+01:01:56,291 --> 01:01:57,458
+'you were going fast on your own.'
+
+1142
+01:01:58,250 --> 01:02:00,291
+'When I looked behind, four
+people were chasing you.'
+
+1143
+01:02:01,666 --> 01:02:02,291
+'Signal?'
+
+1144
+01:02:03,958 --> 01:02:05,166
+'Which signal are you talking about?'
+
+1145
+01:02:08,833 --> 01:02:11,875
+'Yesterday night, four people
+were following you, right?'
+
+1146
+01:02:20,375 --> 01:02:20,708
+'Sir'
+
+1147
+01:02:21,416 --> 01:02:22,791
+'It's not what you think'
+
+1148
+01:02:23,000 --> 01:02:24,041
+'We are all friends.'
+
+1149
+01:02:24,250 --> 01:02:26,208
+'We all work at the same media company.'
+
+1150
+01:02:26,291 --> 01:02:28,791
+'We were shooting near the signal
+without police permission.'
+
+1151
+01:02:29,000 --> 01:02:31,666
+'Because the police suddenly came,
+each of us ran in a different direction.'
+
+1152
+01:02:31,916 --> 01:02:33,541
+'It was my friends who were following me.'
+
+1153
+01:02:33,625 --> 01:02:34,875
+'You mistook it.'
+
+1154
+01:02:37,875 --> 01:02:38,041
+'Ahh'
+
+1155
+01:02:38,250 --> 01:02:41,041
+'Anyway, thanks for trying to help me'
+
+1156
+01:02:41,666 --> 01:02:42,000
+'No'
+
+1157
+01:02:42,166 --> 01:02:43,833
+'My father will be waiting and worrying for me.'
+-They wouldn't have gone.
+
+1158
+01:02:43,916 --> 01:02:44,375
+'Don't go'
+
+1159
+01:02:44,375 --> 01:02:45,750
+'I definitely have to go home soon.'
+
+1160
+01:02:46,208 --> 01:02:46,625
+'Hey'
+
+1161
+01:02:47,625 --> 01:02:48,458
+'Please, don't go'
+-Please leave me
+
+1162
+01:02:48,750 --> 01:02:49,541
+'They wouldn't have gone yet.'
+
+1163
+01:02:49,791 --> 01:02:51,125
+'Why should I listen to what you say?'
+
+1164
+01:02:52,083 --> 01:02:53,250
+'Open the door immediately'
+
+1165
+01:02:53,416 --> 01:02:54,333
+'Otherwise, I will call the police.'
+
+1166
+01:02:55,291 --> 01:02:56,625
+'I'm telling you not to go, right?'
+
+1167
+01:03:00,750 --> 01:03:01,666
+''What happened to Thara
+shouldn't happen to you...''
+
+1168
+01:03:01,666 --> 01:03:03,125
+'...That's why I'm trying to save you.
+
+1169
+01:03:03,958 --> 01:03:04,958
+'Why don't you understand?'
+
+1170
+01:03:22,458 --> 01:03:24,291
+'What happened to Thara
+shouldn't happen to you...'
+
+1171
+01:03:26,458 --> 01:03:27,541
+'...That's why I'm trying to save you.
+
+1172
+01:03:29,250 --> 01:03:30,083
+'Please try to understand.'
+
+1173
+01:03:38,375 --> 01:03:38,750
+'Please'
+
+1174
+01:03:44,291 --> 01:03:44,750
+'Thara'
+
+1175
+01:03:46,291 --> 01:03:46,958
+'Who is thara?'
+
+1176
+01:03:51,166 --> 01:03:51,458
+'Tell me'
+
+1177
+01:03:52,000 --> 01:03:52,833
+'What happened to Thara?'
+
+1178
+01:04:02,041 --> 01:04:02,375
+'Yes'
+
+1179
+01:04:02,833 --> 01:04:04,291
+'Sir, someone has come to see you.'
+
+1180
+01:04:05,500 --> 01:04:05,958
+'To see me?'
+
+1181
+01:04:06,000 --> 01:04:07,041
+'They mentioned your name, Sir.'
+
+1182
+01:04:07,041 --> 01:04:07,541
+'At this time?'
+
+1183
+01:04:12,541 --> 01:04:13,166
+'Where are they?'
+
+1184
+01:04:13,500 --> 01:04:14,208
+'They are over there, Sir.'
+
+1185
+01:04:16,250 --> 01:04:17,791
+'Thara, thanks'
+
+1186
+01:04:22,708 --> 01:04:23,000
+'Thara'
+
+1187
+01:04:23,833 --> 01:04:24,916
+'What are you doing here at this hour?'
+
+1188
+01:04:25,583 --> 01:04:25,958
+'All Okay?'
+
+1189
+01:04:26,708 --> 01:04:27,541
+'I need to speak with you.'
+
+1190
+01:04:28,166 --> 01:04:29,666
+'For that, if you had called me,
+I would have come myself.'
+
+1191
+01:04:29,708 --> 01:04:30,458
+'Why are you here?'
+
+1192
+01:04:30,625 --> 01:04:31,750
+'Nothing crossed my mind.'
+
+1193
+01:04:32,333 --> 01:04:33,625
+'I just felt like talking to you.'
+
+1194
+01:04:34,208 --> 01:04:34,583
+'So I came.'
+
+1195
+01:04:38,833 --> 01:04:39,333
+'Alright, come'
+
+1196
+01:04:45,208 --> 01:04:45,500
+'Sit down.'
+
+1197
+01:04:50,833 --> 01:04:51,041
+'Hmm'
+
+1198
+01:04:51,625 --> 01:04:51,875
+'Tell me.'
+
+1199
+01:04:53,750 --> 01:04:54,000
+'Okay'
+
+1200
+01:04:54,875 --> 01:04:55,708
+'Let me tell you first.'
+
+1201
+01:04:56,916 --> 01:04:58,416
+'Like I told you earlier'
+
+1202
+01:04:58,958 --> 01:05:00,875
+'I have no one in life.'
+
+1203
+01:05:02,250 --> 01:05:05,166
+'All the decisions I made in life,
+I made them myself.'
+
+1204
+01:05:06,458 --> 01:05:08,916
+'Whether right or wrong, I don't know.'
+
+1205
+01:05:09,875 --> 01:05:11,375
+'But I am happy with
+my life right now'
+
+1206
+01:05:13,166 --> 01:05:15,375
+'But like you said that day,'
+
+1207
+01:05:16,625 --> 01:05:21,666
+'I have this constant fear that
+I might end up being alone for life.'
+
+1208
+01:05:25,125 --> 01:05:26,250
+'I will fight a lot.'
+
+1209
+01:05:27,666 --> 01:05:29,375
+'I am extremely possessive.'
+
+1210
+01:05:30,333 --> 01:05:32,791
+'I will demand that your love
+should be for me alone.'
+
+1211
+01:05:34,166 --> 01:05:36,333
+'Every day, I will ask to
+hug you and sleep.'
+
+1212
+01:05:37,875 --> 01:05:40,875
+'I will set conditions that
+you shouldn't ever leave me.'
+
+1213
+01:05:44,083 --> 01:05:44,916
+'That's all fine.'
+
+1214
+01:05:45,583 --> 01:05:48,375
+'After telling all this,
+you won't leave me, right?'
+
+1215
+01:05:50,291 --> 01:05:50,833
+'I won't.'
+
+1216
+01:05:51,458 --> 01:05:52,458
+'I won't leave.'
+
+1217
+01:05:53,541 --> 01:05:57,375
+'Love looks not with the eyes,
+but with the mind.'
+
+1218
+01:05:58,166 --> 01:05:58,875
+'Sidhu'
+
+1219
+01:06:00,041 --> 01:06:03,250
+'Do you know what the most
+beautiful thing in this world is?'
+
+1220
+01:06:04,375 --> 01:06:04,833
+'What is it?'
+
+1221
+01:06:05,083 --> 01:06:05,625
+'Love'
+
+1222
+01:06:07,375 --> 01:06:12,208
+'But my parents misunderstood that love'
+
+1223
+01:06:12,875 --> 01:06:14,708
+'That's why that love ended in failure.'
+
+1224
+01:06:16,791 --> 01:06:19,083
+'But just because of the
+mistake they made'
+
+1225
+01:06:19,750 --> 01:06:22,541
+'why should I miss out on
+such a beautiful love?''
+
+1226
+01:06:23,333 --> 01:06:23,666
+'Hmm'
+
+1227
+01:06:23,875 --> 01:06:24,208
+'Yeah'
+
+1228
+01:06:24,750 --> 01:06:25,250
+'That's right.'
+
+1229
+01:06:25,791 --> 01:06:28,750
+'Then, shall we get married right now?'
+
+1230
+01:06:29,333 --> 01:06:29,625
+'Hmm'
+
+1231
+01:06:30,541 --> 01:06:30,791
+'Hmm'
+
+1232
+01:06:31,250 --> 01:06:33,041
+'You haven't answered the
+conditions I mentioned yet.'
+
+1233
+01:06:36,666 --> 01:06:37,125
+'Hmm'
+
+1234
+01:06:38,583 --> 01:06:39,333
+'My beloved lover.'
+
+1235
+01:06:40,458 --> 01:06:41,458
+'Not just what you said now...'
+
+1236
+01:06:41,875 --> 01:06:43,416
+'I give my heartfelt consent to...'
+
+1237
+01:06:44,583 --> 01:06:46,541
+'... all the conditions you're going
+to set in the future as well.''
+
+1238
+01:06:47,833 --> 01:06:48,500
+'Not just now.'
+
+1239
+01:06:49,000 --> 01:06:49,625
+'Always.'
+
+1240
+01:06:51,708 --> 01:06:52,583
+'I will love only you.'
+
+1241
+01:06:55,000 --> 01:06:55,500
+'One minute.'
+
+1242
+01:07:07,708 --> 01:07:08,541
+'Will you marry me?'
+
+1243
+01:07:10,041 --> 01:07:10,708
+'Yes'
+
+1244
+01:07:19,750 --> 01:07:20,375
+'You are happy, right?'
+
+1245
+01:07:38,916 --> 01:07:43,375
+♪Without you, what am I?♪
+
+1246
+01:07:43,416 --> 01:07:47,291
+♪In the days to come...♪
+
+1247
+01:07:47,416 --> 01:07:51,833
+♪Without you, what am I?♪
+
+1248
+01:07:51,875 --> 01:07:55,875
+♪In my life♪
+
+1249
+01:07:56,125 --> 01:08:00,416
+♪You live even in my dreams.♪
+
+1250
+01:08:00,416 --> 01:08:04,041
+♪In the tears of my eyes.♪
+
+1251
+01:08:04,666 --> 01:08:09,000
+♪In the path of a bird.♪
+
+1252
+01:08:09,000 --> 01:08:12,708
+♪I am going far away.♪
+
+1253
+01:08:13,083 --> 01:08:17,708
+♪Without you, what am I?♪
+
+1254
+01:08:17,875 --> 01:08:21,291
+♪In the days to come.♪
+
+1255
+01:08:21,666 --> 01:08:25,833
+♪Without you, what am I?♪
+
+1256
+01:08:25,916 --> 01:08:30,250
+♪In the union of two people.♪
+
+1257
+01:08:30,416 --> 01:08:34,416
+♪The mood of the waves.♪
+
+1258
+01:08:34,708 --> 01:08:38,500
+♪Bloomed at the feet.♪
+
+1259
+01:08:38,833 --> 01:08:43,083
+♪A painting drawn by shadows.♪
+
+1260
+01:08:43,208 --> 01:08:46,916
+♪Hands holding together.♪
+
+1261
+01:08:46,916 --> 01:08:47,333
+♪Oh...♪
+
+1262
+01:08:47,500 --> 01:08:51,666
+♪Without you, what am I?♪
+
+1263
+01:08:51,916 --> 01:08:55,375
+♪In the days to come.♪
+
+1264
+01:08:56,000 --> 01:09:00,125
+♪Without you, what am I?♪
+
+1265
+01:09:00,750 --> 01:09:04,375
+♪In my life.♪
+
+1266
+01:09:34,625 --> 01:09:37,583
+♪If you are beside me,♪
+
+1267
+01:09:38,250 --> 01:09:42,916
+♪She doesn't need the sky'♪
+
+1268
+01:09:43,208 --> 01:09:46,500
+♪If you are awake,♪
+
+1269
+01:09:46,791 --> 01:09:51,000
+♪He doesn't need the sky'♪
+
+1270
+01:09:51,916 --> 01:09:55,958
+♪Just as water is the
+mother’s milk to a fish♪
+
+1271
+01:09:56,000 --> 01:10:00,208
+♪You are the one who must quench my thirst♪
+
+1272
+01:10:00,916 --> 01:10:04,708
+♪What is a bee without its humming song?♪
+
+1273
+01:10:04,708 --> 01:10:09,041
+♪Its lips must meet mine
+and let love speak.♪
+
+1274
+01:10:09,041 --> 01:10:13,291
+♪Let the years pass by♪
+
+1275
+01:10:13,291 --> 01:10:17,541
+♪My love, I’ll always long to
+lean on your shoulder♪
+
+1276
+01:10:17,541 --> 01:10:20,916
+♪Shall we go to a town where no one goes?♪
+
+1277
+01:10:21,833 --> 01:10:26,125
+♪Without you, what am I?♪
+
+1278
+01:10:26,125 --> 01:10:30,166
+♪In the days to come,♪
+
+1279
+01:10:30,208 --> 01:10:34,583
+♪Without you, what am I?♪
+
+1280
+01:10:34,666 --> 01:10:39,625
+♪In her life.♪
+
+1281
+01:11:10,583 --> 01:11:11,958
+'Welcome sir'
+
+1282
+01:11:11,958 --> 01:11:12,625
+'Welcome sir'
+
+1283
+01:11:12,625 --> 01:11:13,750
+'Welcome'
+-Hai, man
+
+1284
+01:11:13,750 --> 01:11:15,166
+'Hi Thara, How are you?'
+-Hai
+
+1285
+01:11:15,958 --> 01:11:18,875
+'Dude, "The best businessman of the year",
+
+1286
+01:11:18,875 --> 01:11:20,208
+'...my friend Siddarth'
+
+1287
+01:11:20,458 --> 01:11:21,875
+'Do you know how happy I am?'
+
+1288
+01:11:22,500 --> 01:11:27,416
+'During college days, what mass speeches
+you used to give about life and business'
+
+1289
+01:11:27,666 --> 01:11:29,333
+'Look here, I got a surprise for you'
+
+1290
+01:11:31,875 --> 01:11:33,291
+'Hey, what's this?'
+
+1291
+01:11:33,416 --> 01:11:34,291
+'Come on, man.'
+
+1292
+01:11:38,375 --> 01:11:38,708
+'Thank you'
+
+1293
+01:11:38,708 --> 01:11:39,250
+'Thank you'
+
+1294
+01:11:39,250 --> 01:11:39,916
+'Thank you so much'
+
+1295
+01:11:39,916 --> 01:11:40,416
+'Thank you'
+
+1296
+01:11:40,416 --> 01:11:40,666
+'Thank you'
+
+1297
+01:11:42,250 --> 01:11:43,583
+'Nothing comes easy here without hard work'
+
+1298
+01:11:44,375 --> 01:11:47,125
+'It's not just me it's all of
+you and your hard work.'
+
+1299
+01:11:49,333 --> 01:11:52,041
+'On this occasion, I want to
+share two important things'
+
+1300
+01:11:52,375 --> 01:11:54,958
+'One is commitment
+and the other is consistency.'
+
+1301
+01:11:55,791 --> 01:11:57,583
+'Denzel Washington once quoted'
+
+1302
+01:11:58,666 --> 01:12:00,750
+"Without commitment, you can never start'
+
+1303
+01:12:01,083 --> 01:12:04,583
+'Most importantly, without consistency
+you can never finish"
+
+1304
+01:12:05,000 --> 01:12:07,416
+'So keep striving, keep working'
+
+1305
+01:12:07,708 --> 01:12:09,375
+'keep learning, keep growing'
+
+1306
+01:12:09,750 --> 01:12:10,500
+'...and inspire others'
+
+1307
+01:12:10,791 --> 01:12:11,500
+'But never give up'
+
+1308
+01:12:14,958 --> 01:12:15,625
+'Thanks'
+
+1309
+01:12:15,625 --> 01:12:16,208
+'Thanks'
+
+1310
+01:12:16,250 --> 01:12:17,541
+'This is for you'
+
+1311
+01:12:17,541 --> 01:12:18,458
+'Let's party'
+
+1312
+01:12:18,458 --> 01:12:19,125
+'Thank you'
+
+1313
+01:12:19,166 --> 01:12:19,750
+'Cheers'
+
+1314
+01:12:19,750 --> 01:12:20,375
+'Cheers'
+
+1315
+01:12:21,041 --> 01:12:22,083
+'How It was?'
+-Amazing.
+
+1316
+01:12:22,083 --> 01:12:22,458
+'Thanks'
+
+1317
+01:12:22,458 --> 01:12:23,125
+'Hello love birds'
+
+1318
+01:12:23,750 --> 01:12:25,833
+'This is for you and this is for you'
+
+1319
+01:12:26,291 --> 01:12:26,708
+'No thanks.'
+
+1320
+01:12:27,125 --> 01:12:27,500
+'Why?'
+
+1321
+01:12:28,500 --> 01:12:31,125
+'Hey, champagne is a good
+brand. Try it out.'
+
+1322
+01:12:31,666 --> 01:12:33,041
+'I don't have the habit, so no.'
+
+1323
+01:12:33,125 --> 01:12:33,666
+'Why?'
+
+1324
+01:12:35,125 --> 01:12:35,958
+'One more?'
+-Hmm?
+
+1325
+01:12:36,041 --> 01:12:36,541
+'Hey'
+
+1326
+01:12:36,791 --> 01:12:38,916
+'You both keep looking at each other,
+Say something, guys'
+
+1327
+01:12:41,750 --> 01:12:42,083
+'Hmm'
+
+1328
+01:12:42,625 --> 01:12:43,166
+'Is your stomach hurting?'
+
+1329
+01:12:45,583 --> 01:12:47,125
+'Hey, say something, man. What happened?'
+
+1330
+01:12:48,708 --> 01:12:49,625
+'Still haven't figured it out?'
+
+1331
+01:12:49,916 --> 01:12:50,208
+'Oh'
+
+1332
+01:12:50,791 --> 01:12:51,750
+'You sinner'
+
+1333
+01:12:51,916 --> 01:12:53,708
+'How many raw promotions
+have you kept?'
+
+1334
+01:12:53,791 --> 01:12:55,208
+'Come here, come,
+come, come.'
+
+1335
+01:12:55,583 --> 01:12:57,666
+'Hey Arun, one bottle isn't enough for me'
+
+1336
+01:12:57,708 --> 01:12:58,833
+'I need two bottles'
+
+1337
+01:12:58,833 --> 01:13:00,250
+Dude, book a cab when you leave'
+
+1338
+01:13:00,291 --> 01:13:01,583
+'And pay the amount yourself, okay?'
+
+1339
+01:13:05,750 --> 01:13:07,875
+'Hey guys, having fun?'
+
+1340
+01:13:07,875 --> 01:13:08,208
+'Hmm, hmm'
+
+1341
+01:13:08,708 --> 01:13:09,416
+'No, no, I'm good'
+
+1342
+01:13:09,416 --> 01:13:09,916
+'I'm good'
+
+1343
+01:13:09,916 --> 01:13:10,208
+'I'm done.'
+
+1344
+01:13:10,291 --> 01:13:10,708
+'Enough'
+
+1345
+01:13:11,333 --> 01:13:12,000
+'No, no, I'm good'
+
+1346
+01:13:12,000 --> 01:13:12,333
+'Seriously'
+
+1347
+01:13:13,125 --> 01:13:13,416
+'Have fun'
+
+1348
+01:13:14,208 --> 01:13:14,500
+'Yeah'
+
+1349
+01:13:15,750 --> 01:13:16,416
+'One more, man'
+
+1350
+01:13:16,416 --> 01:13:16,625
+'Cheers'
+
+1351
+01:13:16,625 --> 01:13:17,208
+'Cheers guys'
+
+1352
+01:13:17,208 --> 01:13:17,625
+'Only one'
+
+1353
+01:13:17,833 --> 01:13:18,166
+'Hmm'
+
+1354
+01:13:20,916 --> 01:13:21,875
+'Excuse me guys'
+
+1355
+01:13:21,875 --> 01:13:22,458
+'I'll be back'
+
+1356
+01:13:22,458 --> 01:13:22,916
+'Okay'
+
+1357
+01:13:26,875 --> 01:13:27,291
+'Hey'
+
+1358
+01:13:28,041 --> 01:13:28,458
+'All okay?'
+
+1359
+01:13:29,166 --> 01:13:29,791
+'Yeah'
+
+1360
+01:13:29,791 --> 01:13:31,375
+'Yeah, feeling a bit tired, that's all.'
+
+1361
+01:13:32,166 --> 01:13:32,791
+'Alright, come, let's go.'
+
+1362
+01:13:33,333 --> 01:13:33,666
+'Where?'
+
+1363
+01:13:34,750 --> 01:13:35,375
+'Home'
+
+1364
+01:13:36,416 --> 01:13:37,000
+'Are you mad?'
+
+1365
+01:13:37,500 --> 01:13:38,250
+'This is your party'
+
+1366
+01:13:38,958 --> 01:13:40,666
+'So many people are waiting for you'
+
+1367
+01:13:41,250 --> 01:13:42,833
+'You go, finish the party, and come'
+
+1368
+01:13:44,291 --> 01:13:44,875
+'Now who's mad?'
+
+1369
+01:13:45,833 --> 01:13:47,625
+'Asking me to leave you
+in this kind of situation?'
+
+1370
+01:13:47,833 --> 01:13:49,041
+'What kind of situation?'
+
+1371
+01:13:49,916 --> 01:13:50,333
+'Hello'
+
+1372
+01:13:51,125 --> 01:13:51,916
+'What did the doctor say?'
+
+1373
+01:13:53,083 --> 01:13:55,250
+' He told me to take good care
+of you in this situation, right?'
+
+1374
+01:13:55,666 --> 01:13:57,166
+'Are you saying this to a doctor?'
+
+1375
+01:13:57,833 --> 01:13:59,500
+'The doctor told you to take care of me'
+
+1376
+01:14:00,083 --> 01:14:01,791
+'But he never said I shouldn't go alone'
+
+1377
+01:14:03,208 --> 01:14:04,250
+'Sidhu'
+
+1378
+01:14:04,916 --> 01:14:07,375
+'There are still more than six months
+left for our baby to arrive'
+
+1379
+01:14:08,375 --> 01:14:09,041
+'I'll go'
+
+1380
+01:14:09,750 --> 01:14:11,500
+'You go, your friends are waiting'
+
+1381
+01:14:12,250 --> 01:14:12,750
+'Go'
+
+1382
+01:14:13,208 --> 01:14:13,583
+'Are you sure?'
+
+1383
+01:14:15,166 --> 01:14:16,458
+'Will you go safely?'
+-Hmm
+
+1384
+01:14:17,833 --> 01:14:18,791
+'Alright, drive slowly'
+
+1385
+01:14:19,291 --> 01:14:19,708
+'Hmm'
+
+1386
+01:14:20,125 --> 01:14:21,416
+-Okay
+'Call me if you need any help'
+
+1387
+01:14:21,833 --> 01:14:22,500
+'Okay?'
+-Sure
+
+1388
+01:14:24,041 --> 01:14:25,291
+'Alright, come, let's go.'
+-Hmm
+
+1389
+01:14:56,083 --> 01:14:59,000
+'Dude, the chick has come alone'
+
+1390
+01:15:02,875 --> 01:15:04,791
+'Hey lady, shall I come as company?'
+
+1391
+01:15:06,166 --> 01:15:07,833
+'People like this should be hanged'
+
+1392
+01:16:40,541 --> 01:16:41,750
+'Siddhu pick up'
+
+1393
+01:16:50,958 --> 01:16:52,666
+'Damn, it was so crazy'
+
+1394
+01:16:52,666 --> 01:16:54,083
+'Hope you all had a great time'
+
+1395
+01:16:55,166 --> 01:16:56,833
+'Just please pick up the phone, siddhu'
+
+1396
+01:17:01,041 --> 01:17:01,791
+'Yeah, Thara'
+
+1397
+01:17:01,791 --> 01:17:02,250
+'Siddhu'
+
+1398
+01:17:02,750 --> 01:17:03,291
+'Siddhu'
+
+1399
+01:17:03,458 --> 01:17:04,125
+'Siddhu'
+-Hello
+
+1400
+01:17:05,000 --> 01:17:05,875
+'Sorry, I couldn't hear you at all.'
+
+1401
+01:17:05,916 --> 01:17:06,833
+'Four guys are chasing me on the road.'
+
+1402
+01:17:06,833 --> 01:17:07,458
+'What happened?'
+
+1403
+01:17:07,458 --> 01:17:08,416
+'Hello siddhu'
+
+1404
+01:17:08,958 --> 01:17:09,583
+'Hello, hello'
+
+1405
+01:17:09,750 --> 01:17:10,625
+'Four guys are chasing you?'
+
+1406
+01:17:10,791 --> 01:17:11,333
+'Where are you?'
+
+1407
+01:17:11,500 --> 01:17:12,833
+'I'm on the way home.'
+
+1408
+01:17:12,833 --> 01:17:13,791
+'Alright, alright. Don't panic.'
+
+1409
+01:17:14,500 --> 01:17:15,541
+'I'm, I'm leaving now'
+
+1410
+01:17:15,833 --> 01:17:17,250
+'Tell me your exact location.'
+
+1411
+01:17:17,291 --> 01:17:17,750
+'Hey, I'll Bring the car'
+
+1412
+01:17:17,750 --> 01:17:18,583
+'I'm leaving, man'
+-Hello
+
+1413
+01:17:24,125 --> 01:17:25,666
+'Thara, listen to me'
+
+1414
+01:17:26,250 --> 01:17:27,458
+'Thara, don't panic'
+
+1415
+01:17:27,583 --> 01:17:29,791
+'Siddhu, can you hear me?'
+-See if there's any safe spot nearby
+
+1416
+01:17:30,166 --> 01:17:31,333
+'Can you hear what I'm saying?'
+
+1417
+01:17:31,333 --> 01:17:31,541
+'Ahh'
+
+1418
+01:17:31,583 --> 01:17:32,333
+'I've left now.'
+
+1419
+01:17:32,333 --> 01:17:33,000
+'Drive straight.'
+
+1420
+01:17:33,458 --> 01:17:34,250
+'Is everything okay?'
+-Yeah, yeah
+
+1421
+01:17:34,375 --> 01:17:35,583
+'Alright, can you go alone?'
+-Yeah, man
+
+1422
+01:17:35,708 --> 01:17:35,958
+'Yeah'
+
+1423
+01:17:36,000 --> 01:17:36,208
+'Siddhu'
+
+1424
+01:17:36,208 --> 01:17:37,166
+'Should I come along?'
+
+1425
+01:17:37,250 --> 01:17:38,291
+'You... finish everything and call me.'
+-Can you hear me?
+
+1426
+01:17:38,458 --> 01:17:39,291
+'Yeah?'
+-Okay.
+
+1427
+01:17:39,333 --> 01:17:39,708
+'Yeah'
+
+1428
+01:17:39,750 --> 01:17:40,541
+-Hello
+'I'm scared'
+
+1429
+01:17:44,875 --> 01:17:45,333
+'Ahh'
+
+1430
+01:17:48,458 --> 01:17:49,541
+'We shouldn't send her alone.'
+
+1431
+01:17:51,083 --> 01:17:51,541
+'Siddhu'
+
+1432
+01:17:53,250 --> 01:17:54,500
+'Hey, stop the car!'
+
+1433
+01:17:54,541 --> 01:17:54,833
+'Hey'
+
+1434
+01:17:54,875 --> 01:17:56,416
+'Siddhu, I'm very scared.'
+
+1435
+01:17:56,416 --> 01:17:58,125
+'Thara, don't... don't be scared'
+
+1436
+01:17:58,666 --> 01:17:59,208
+'Hey'
+
+1437
+01:17:59,291 --> 01:18:01,166
+'Without stopping the vehicle...'
+-Hey, hey stop
+
+1438
+01:18:01,208 --> 01:18:01,791
+'Hey'
+
+1439
+01:18:02,166 --> 01:18:03,958
+'Or see if you can get any help there'
+
+1440
+01:18:03,958 --> 01:18:04,875
+'Hey, hey'
+
+1441
+01:18:05,041 --> 01:18:05,833
+'Stop the vehicle!'
+
+1442
+01:18:05,833 --> 01:18:06,916
+'Hey, Grab her.'
+
+1443
+01:18:18,000 --> 01:18:18,750
+'Grab her, man'
+
+1444
+01:18:18,916 --> 01:18:20,125
+'Hey, hey'
+
+1445
+01:18:20,166 --> 01:18:21,458
+'I see a petrol bunk here.'
+
+1446
+01:18:22,333 --> 01:18:24,000
+'Slow down there,
+I'm on my way.'
+
+1447
+01:18:24,166 --> 01:18:24,708
+'Okay?'
+
+1448
+01:18:24,708 --> 01:18:25,583
+'Okay'
+
+1449
+01:18:50,708 --> 01:18:51,333
+'Thara, how is it?'
+
+1450
+01:18:52,708 --> 01:18:52,958
+'Hello'
+
+1451
+01:18:54,875 --> 01:18:55,541
+'God'
+-Thara
+
+1452
+01:18:56,333 --> 01:18:57,291
+'All safe?'
+-Siddhu
+
+1453
+01:18:58,208 --> 01:18:59,791
+'Just like you said, they left.'
+
+1454
+01:19:01,708 --> 01:19:02,083
+'Thank God'
+
+1455
+01:19:03,416 --> 01:19:04,791
+'The guys must have been fooling around.'
+
+1456
+01:19:05,625 --> 01:19:06,750
+'It's not safe for you to
+stand there either.'
+
+1457
+01:19:06,916 --> 01:19:07,833
+'Drive your vehicle slowly.'
+
+1458
+01:19:07,958 --> 01:19:08,666
+'I'll follow right behind.'
+
+1459
+01:19:09,291 --> 01:19:10,291
+'No, no, Sidhu'
+
+1460
+01:19:10,333 --> 01:19:11,041
+'I'll wait.'
+
+1461
+01:19:11,041 --> 01:19:11,458
+'You come.'
+
+1462
+01:19:12,333 --> 01:19:13,791
+'I haven't gotten over the fear yet.'
+
+1463
+01:19:14,291 --> 01:19:15,958
+'Thara, it's not safe to be
+there at this time.'
+
+1464
+01:19:16,375 --> 01:19:18,250
+'Keep driving your vehicle slowly.'
+
+1465
+01:19:18,250 --> 01:19:19,041
+'I'm on my way right behind.'
+
+1466
+01:19:19,166 --> 01:19:19,708
+'No, Sidhu.'
+
+1467
+01:19:19,750 --> 01:19:20,750
+'I'll wait.'
+
+1468
+01:19:21,041 --> 01:19:22,125
+'Please come.'
+
+1469
+01:19:22,291 --> 01:19:23,541
+'Thara, did you see the time?'
+
+1470
+01:19:24,000 --> 01:19:24,791
+'It's already eleven thirty'
+
+1471
+01:19:25,083 --> 01:19:25,916
+'Please leave from there.'
+
+1472
+01:19:26,125 --> 01:19:26,708
+'I'm coming.'
+
+1473
+01:19:29,708 --> 01:19:30,083
+'Alright.'
+
+1474
+01:19:30,625 --> 01:19:32,166
+'But please come a bit fast.'
+
+1475
+01:19:32,875 --> 01:19:33,666
+'Yeah, yeah thara'
+
+1476
+01:19:33,666 --> 01:19:34,375
+'I'm on the way there'
+
+1477
+01:24:51,541 --> 01:24:52,208
+'I'm really sorry'
+
+1478
+01:24:54,541 --> 01:24:55,500
+'What happened to Thara...'
+
+1479
+01:24:56,583 --> 01:24:57,875
+'...shouldn't happen to anyone'
+
+1480
+01:25:01,916 --> 01:25:03,291
+'I understand, sir.'
+
+1481
+01:25:03,833 --> 01:25:04,250
+'But'
+
+1482
+01:25:08,375 --> 01:25:10,166
+'I have to go'
+
+1483
+01:25:13,750 --> 01:25:14,625
+'Sir... I have to go.'
+
+1484
+01:25:16,000 --> 01:25:17,250
+'My father must be looking for me.'
+
+1485
+01:25:17,250 --> 01:25:18,750
+'Please, please open the door.'
+
+1486
+01:25:22,125 --> 01:25:23,250
+'They wouldn't have left yet.'
+
+1487
+01:25:24,541 --> 01:25:25,166
+'They're still here.'
+
+1488
+01:26:11,166 --> 01:26:11,958
+'Hey, hey'
+
+1489
+01:26:12,000 --> 01:26:12,333
+'Hey'
+
+1490
+01:26:12,583 --> 01:26:13,416
+'Listen to me'
+
+1491
+01:26:14,041 --> 01:26:15,083
+'Leave me, please'
+
+1492
+01:26:17,625 --> 01:26:18,458
+'Please'
+
+1493
+01:26:18,791 --> 01:26:19,333
+'Hey'
+
+1494
+01:26:25,541 --> 01:26:26,291
+'Karthi, Come here'
+
+1495
+01:26:27,291 --> 01:26:27,708
+'Hey.'
+
+1496
+01:26:27,791 --> 01:26:28,291
+'Leave him'
+
+1497
+01:26:28,458 --> 01:26:29,166
+'I'll take care of him.'
+
+1498
+01:26:29,291 --> 01:26:30,333
+'You go check on Hasni'
+
+1499
+01:26:30,541 --> 01:26:31,125
+'Hasni'
+
+1500
+01:26:31,333 --> 01:26:32,875
+'Ahh'
+
+1501
+01:26:32,916 --> 01:26:33,500
+'Hasni, open the door'
+
+1502
+01:26:35,791 --> 01:26:36,375
+'Hey'
+
+1503
+01:26:36,875 --> 01:26:37,541
+'Hey'
+
+1504
+01:26:38,625 --> 01:26:39,291
+'My god'
+
+1505
+01:26:44,208 --> 01:26:45,291
+'Hey, come on'
+
+1506
+01:26:46,791 --> 01:26:47,208
+'Oh mom'
+
+1507
+01:26:49,708 --> 01:26:50,583
+'Where is he?'
+
+1508
+01:26:51,458 --> 01:26:52,166
+'Listen to me'
+-Leave me
+
+1509
+01:26:52,291 --> 01:26:52,708
+'Get lost'
+
+1510
+01:26:54,333 --> 01:26:54,791
+'Get lost'
+
+1511
+01:26:58,125 --> 01:26:58,916
+'Hasni'
+
+1512
+01:27:00,375 --> 01:27:01,000
+'Hasni'
+
+1513
+01:27:07,125 --> 01:27:07,750
+'Vinoth...'
+
+1514
+01:27:18,000 --> 01:27:18,583
+'Hasni'
+
+1515
+01:27:18,875 --> 01:27:19,416
+'Haa'
+-Hasni
+
+1516
+01:27:31,083 --> 01:27:32,000
+'Hey'
+
+1517
+01:32:38,708 --> 01:32:39,500
+'Hi Siddharth'
+
+1518
+01:32:56,583 --> 01:32:57,291
+'Relax'
+
+1519
+01:32:57,458 --> 01:32:58,291
+'Relax'
+
+1520
+01:33:02,333 --> 01:33:03,958
+'But'
+-Why are you sweating?
+
+1521
+01:33:03,958 --> 01:33:04,750
+'Come, please sit'
+
+1522
+01:33:15,666 --> 01:33:16,833
+'How did you get here?'
+
+1523
+01:33:21,666 --> 01:33:22,166
+'Who are you?'
+
+1524
+01:33:23,125 --> 01:33:23,875
+'I'm Hasni.'
+
+1525
+01:33:24,000 --> 01:33:24,625
+'Your doctor.'
+
+1526
+01:33:25,041 --> 01:33:25,375
+'No'
+
+1527
+01:33:26,750 --> 01:33:27,041
+'No'
+
+1528
+01:33:28,333 --> 01:33:28,583
+'Hmm'
+
+1529
+01:33:29,458 --> 01:33:30,708
+'Those four men last night...'
+
+1530
+01:33:31,625 --> 01:33:32,291
+'Four men...?'
+
+1531
+01:33:33,000 --> 01:33:33,208
+'This...'
+
+1532
+01:33:34,208 --> 01:33:35,000
+'Relax'
+-This injury...
+
+1533
+01:33:35,000 --> 01:33:35,791
+'Please sit down'
+
+1534
+01:33:35,875 --> 01:33:36,583
+'Sit down, sit down'
+
+1535
+01:33:37,750 --> 01:33:38,125
+'That'
+
+1536
+01:33:38,541 --> 01:33:38,916
+'This injury...'
+
+1537
+01:33:38,916 --> 01:33:40,250
+'We have plenty of time'
+
+1538
+01:33:40,416 --> 01:33:40,916
+'Tell me'
+
+1539
+01:33:41,083 --> 01:33:42,375
+'What do you remember?'
+
+1540
+01:33:44,583 --> 01:33:47,333
+'Last night, when I was coming back
+after finishing work at the office...'
+
+1541
+01:33:47,708 --> 01:33:49,250
+'Four men were chasing you.'
+
+1542
+01:33:49,541 --> 01:33:49,958
+'Okay.'
+
+1543
+01:33:50,333 --> 01:33:52,250
+-Chased me...
+'I tried to save you.'
+
+1544
+01:33:53,416 --> 01:33:53,750
+'Hmm'
+
+1545
+01:33:53,750 --> 01:33:55,833
+'But I couldn't save you'
+
+1546
+01:33:57,416 --> 01:33:57,958
+'Okay'
+
+1547
+01:33:59,958 --> 01:34:00,541
+'Continue'
+
+1548
+01:34:07,666 --> 01:34:08,375
+'Siddharth'
+
+1549
+01:34:10,916 --> 01:34:11,791
+'Excuse me doctor'
+
+1550
+01:34:19,791 --> 01:34:20,291
+'He’s the one'
+
+1551
+01:34:20,500 --> 01:34:20,916
+'He’s the one'
+
+1552
+01:34:20,958 --> 01:34:21,375
+'Hey'
+
+1553
+01:34:21,375 --> 01:34:21,916
+'Siddharth'
+
+1554
+01:34:21,916 --> 01:34:22,500
+'No, Siddharth'
+
+1555
+01:34:22,500 --> 01:34:22,916
+'No'
+
+1556
+01:34:22,916 --> 01:34:23,375
+'Siddharth'
+
+1557
+01:34:24,083 --> 01:34:24,500
+'That is you.'
+
+1558
+01:34:24,583 --> 01:34:25,583
+'Siddharth, It's nothing'
+
+1559
+01:34:25,625 --> 01:34:26,375
+'Please.'
+
+1560
+01:34:26,375 --> 01:34:27,083
+'Siddharth, It's nothing'
+
+1561
+01:34:27,125 --> 01:34:27,458
+'Please'
+
+1562
+01:34:27,458 --> 01:34:28,166
+'Siddharth'
+
+1563
+01:34:28,166 --> 01:34:28,791
+'It's you, isn't it?'
+
+1564
+01:34:28,791 --> 01:34:29,791
+'Cool please'
+
+1565
+01:34:29,791 --> 01:34:30,208
+'Let him go.'
+
+1566
+01:34:30,208 --> 01:34:30,708
+'It's nothing.'
+
+1567
+01:34:31,000 --> 01:34:31,583
+'Let him go.'
+
+1568
+01:34:31,625 --> 01:34:32,375
+'Make him sit down.'
+
+1569
+01:34:32,416 --> 01:34:33,166
+It's okay
+-Make him sit down
+
+1570
+01:34:33,166 --> 01:34:33,833
+It's okay, Siddharth.
+
+1571
+01:34:33,875 --> 01:34:34,458
+'It's nothing'
+
+1572
+01:34:34,458 --> 01:34:34,958
+'Stay calm.'
+
+1573
+01:34:34,958 --> 01:34:35,458
+'Stay calm.'
+
+1574
+01:34:35,875 --> 01:34:36,875
+'Siddharth, please cool'
+
+1575
+01:34:36,875 --> 01:34:37,750
+'It's okay'
+-Stay calm
+
+1576
+01:34:37,958 --> 01:34:38,333
+'Cool'
+
+1577
+01:34:38,333 --> 01:34:38,833
+'Okay'
+
+1578
+01:34:38,833 --> 01:34:39,166
+'It's okay'
+
+1579
+01:34:41,583 --> 01:34:42,333
+'Let him free'
+
+1580
+01:34:42,375 --> 01:34:42,666
+'Okay'
+
+1581
+01:34:56,000 --> 01:34:56,333
+'Yeah'
+
+1582
+01:34:56,583 --> 01:34:56,875
+'This...'
+
+1583
+01:34:57,208 --> 01:34:57,458
+'Hmm'
+
+1584
+01:35:08,500 --> 01:35:08,916
+'Then...'
+
+1585
+01:35:13,375 --> 01:35:14,291
+'Hey, Catch him'
+
+1586
+01:35:15,000 --> 01:35:15,333
+'Siddharth'
+
+1587
+01:35:16,125 --> 01:35:16,541
+'Catch him'
+
+1588
+01:35:39,875 --> 01:35:42,500
+'Hey..., why are you handling
+him so harshly?'
+
+1589
+01:35:42,583 --> 01:35:44,208
+'We know enough about him, don't we?'
+
+1590
+01:35:46,375 --> 01:35:46,875
+'Ahh'
+
+1591
+01:35:47,166 --> 01:35:47,541
+'Ahh'
+
+1592
+01:35:47,875 --> 01:35:48,416
+'Ahh'
+
+1593
+01:35:50,166 --> 01:35:51,666
+'You shouldn't treat the
+patients like this'
+
+1594
+01:35:52,500 --> 01:35:53,333
+'How many times do I have to say it?'
+
+1595
+01:35:56,416 --> 01:35:57,541
+'Take him to the room.'
+
+1596
+01:35:58,875 --> 01:35:59,250
+'Slowly'
+
+1597
+01:35:59,541 --> 01:35:59,833
+'Careful.'
+
+1598
+01:36:13,125 --> 01:36:14,250
+'What place is this, Doctor?'
+
+1599
+01:36:14,916 --> 01:36:15,916
+'Why am I here?'
+
+1600
+01:36:17,250 --> 01:36:18,916
+'What... what am I doing here?'
+
+1601
+01:36:20,750 --> 01:36:21,916
+'I don't understand anything.'
+
+1602
+01:36:25,875 --> 01:36:26,875
+'Siddharth.'
+
+1603
+01:36:27,250 --> 01:36:28,875
+'What is the last thing you remember?'
+
+1604
+01:36:29,541 --> 01:36:30,666
+'What's your last memory?'
+
+1605
+01:36:38,000 --> 01:36:40,125
+'Last night at the office...'
+
+1606
+01:36:40,666 --> 01:36:42,375
+'...I signed the files
+for today's meeting...'
+
+1607
+01:36:42,375 --> 01:36:43,375
+'...and then I left.'
+
+1608
+01:36:45,625 --> 01:36:47,500
+'I already told you that Doctor.'
+
+1609
+01:36:48,500 --> 01:36:49,500
+'Then...'
+
+1610
+01:36:49,625 --> 01:36:51,750
+'At the traffic signal, a girl
+was driving fast.'
+
+1611
+01:36:52,375 --> 01:36:54,000
+'Four guys behind her were chasing her.'
+
+1612
+01:36:54,791 --> 01:36:56,500
+'I felt like she was in some danger.'
+
+1613
+01:36:57,375 --> 01:36:59,000
+'I got out and searched for her, Doctor.'
+
+1614
+01:36:59,541 --> 01:37:00,541
+'But that girl...'
+
+1615
+01:37:01,375 --> 01:37:02,500
+'...was nowhere to be found.'
+
+1616
+01:37:05,166 --> 01:37:06,166
+'Those four guys...'
+
+1617
+01:37:08,166 --> 01:37:09,916
+'I couldn't even see that girl, Doctor.'
+
+1618
+01:37:11,125 --> 01:37:12,541
+'What is today's date, Siddharth?'
+
+1619
+01:37:13,166 --> 01:37:14,625
+'Ahh, Today...'
+
+1620
+01:37:17,416 --> 01:37:19,666
+'31st August 2022.'
+
+1621
+01:37:27,625 --> 01:37:28,625
+'Hmm'
+
+1622
+01:37:28,791 --> 01:37:29,791
+'Look at this.'
+
+1623
+01:37:30,125 --> 01:37:32,625
+'Brutal murder of a woman
+and four young men.'
+
+1624
+01:37:33,125 --> 01:37:34,750
+'Businessman Siddharth arrested.'
+
+1625
+01:37:35,291 --> 01:37:37,375
+'You saw that girl that day, Siddharth.'
+
+1626
+01:37:38,750 --> 01:37:39,750
+'No, Doctor.'
+
+1627
+01:37:41,666 --> 01:37:42,666
+'No'
+
+1628
+01:37:43,250 --> 01:37:44,250
+'No'
+
+1629
+01:37:46,625 --> 01:37:48,000
+'Pick up, man, Pick up'
+
+1630
+01:37:52,375 --> 01:37:53,041
+'Is there any problem?'
+
+1631
+01:37:53,250 --> 01:37:54,250
+'Do you need any help?'
+
+1632
+01:37:54,500 --> 01:37:55,000
+'No, sir.'
+
+1633
+01:37:55,166 --> 01:37:56,166
+'I don't need any help.'
+
+1634
+01:37:56,416 --> 01:37:57,166
+'No, tell me.'
+
+1635
+01:37:57,291 --> 01:37:58,375
+'If you need any help, just tell me.'
+
+1636
+01:37:58,375 --> 01:37:59,250
+'I don't need any help.'
+
+1637
+01:37:59,375 --> 01:38:00,500
+'You may go,
+I'll handle it.'
+
+1638
+01:38:02,000 --> 01:38:03,291
+'Is there a problem with the vehicle?'
+
+1639
+01:38:03,375 --> 01:38:04,000
+'I can help you.'
+
+1640
+01:38:04,000 --> 01:38:05,000
+'Sir, please go.'
+
+1641
+01:38:05,125 --> 01:38:06,125
+'I'll handle it.'
+
+1642
+01:38:06,541 --> 01:38:07,875
+'I told you I'll handle it, right?'
+
+1643
+01:38:07,916 --> 01:38:09,750
+'It's not safe to be here at this time.'
+
+1644
+01:38:10,125 --> 01:38:10,875
+'Tell me your address.'
+
+1645
+01:38:10,875 --> 01:38:12,416
+'I will drop you off at your home myself.'
+
+1646
+01:38:12,500 --> 01:38:13,250
+'Just listen to me.'
+
+1647
+01:38:13,375 --> 01:38:14,750
+'Come with me.'
+-Let go of my hand
+
+1648
+01:38:16,541 --> 01:38:17,916
+'Won't you listen when I tell you?'
+
+1649
+01:38:21,500 --> 01:38:22,500
+'Hey'
+
+1650
+01:38:37,375 --> 01:38:38,375
+'Hey dude...'
+
+1651
+01:38:38,625 --> 01:38:40,041
+'... that looks like Anjali's bike'
+
+1652
+01:38:40,416 --> 01:38:41,166
+'It is Anjali's bike.'
+
+1653
+01:38:41,250 --> 01:38:42,250
+'Where is she?'
+
+1654
+01:38:42,416 --> 01:38:43,416
+'What is this?'
+
+1655
+01:38:43,666 --> 01:38:44,750
+'Dude, it's Anjali's bike'
+
+1656
+01:38:45,291 --> 01:38:45,625
+'Hey'
+
+1657
+01:38:45,875 --> 01:38:47,750
+'The bike is lying right here.'
+'Where is she?'
+
+1658
+01:38:48,125 --> 01:38:48,666
+'Hey, dude'
+
+1659
+01:38:48,916 --> 01:38:50,750
+'I saw a car leaving
+from here just now.'
+
+1660
+01:38:51,791 --> 01:38:52,791
+'Hey, they must have kidnapped her'
+
+1661
+01:38:52,875 --> 01:38:53,916
+'Take out the bike, man, man'
+'Dude, dude'
+
+1662
+01:38:54,250 --> 01:38:55,375
+'We can follow that car'
+-We can follow, man
+
+1663
+01:38:55,375 --> 01:38:56,041
+'Hey, hey'
+
+1664
+01:38:56,125 --> 01:38:56,750
+'Get the bike moving'
+
+1665
+01:38:56,875 --> 01:38:57,916
+'Hey, come on quickly, guys'
+
+1666
+01:39:40,500 --> 01:39:42,125
+'Sir, sir, is this the police station?'
+
+1667
+01:39:42,750 --> 01:39:44,541
+'Sir, someone abducted
+our friend Anjali, sir!'
+
+1668
+01:39:46,416 --> 01:39:47,500
+'Sir, four guys came, sir.'
+
+1669
+01:39:48,791 --> 01:39:50,125
+'Sir, please come quickly,
+sir, please sir!'
+
+1670
+01:39:50,166 --> 01:39:51,875
+'Sir, we have sent you the location.'
+
+1671
+01:42:07,791 --> 01:42:08,791
+'Hey'
+-Sir, leave him, sir
+
+1672
+01:42:08,875 --> 01:42:10,000
+'Why did you kill my daughter?'
+
+1673
+01:42:10,000 --> 01:42:10,541
+'Tell me'
+
+1674
+01:42:10,625 --> 01:42:11,625
+'Take him away'
+-You sinner
+
+1675
+01:42:11,666 --> 01:42:13,416
+'Please come, sir'
+-she was the only one
+
+1676
+01:42:13,625 --> 01:42:14,625
+'A motherless girl, man.'
+
+1677
+01:42:14,791 --> 01:42:15,916
+'You killed her so unjustly'
+
+1678
+01:42:16,291 --> 01:42:17,666
+'Will you ever live peacefully, man?'
+
+1679
+01:42:17,750 --> 01:42:18,250
+'Hey'
+
+1680
+01:42:18,500 --> 01:42:19,875
+'Just like you killed my daughter,
+
+1681
+01:42:20,000 --> 01:42:21,750
+'Someone will come,
+for your family too, man'
+
+1682
+01:42:21,750 --> 01:42:22,750
+'They will come, man!'
+
+1683
+01:42:31,625 --> 01:42:33,000
+'Accused in the fivefold murder case...'
+
+1684
+01:42:33,000 --> 01:42:35,875
+'...Siddharth, who stands in the dock'
+
+1685
+01:42:36,375 --> 01:42:38,750
+'He has been in police custody
+for the past two weeks.'
+
+1686
+01:42:39,250 --> 01:42:40,500
+'In these two weeks...'
+
+1687
+01:42:40,750 --> 01:42:42,750
+'...He has not spoken to anyone.'
+
+1688
+01:42:43,166 --> 01:42:45,000
+'Upon medical examination...'
+
+1689
+01:42:45,375 --> 01:42:48,375
+'...it is revealed that his mental health
+has been somewhat affected.'
+
+1690
+01:42:48,916 --> 01:42:49,583
+'Under these circumstances,
+
+1691
+01:42:49,583 --> 01:42:52,458
+'Since no interrogation
+can be conducted with him...'
+
+1692
+01:42:52,875 --> 01:42:56,375
+'...this case is adjourned
+to the upcoming 18th.'
+
+1693
+01:43:00,750 --> 01:43:02,666
+'Mr.Siddharth Vasudevan's
+medical report, sir.'
+
+1694
+01:43:11,500 --> 01:43:12,791
+'Siddharth is in a mental state...'
+
+1695
+01:43:12,875 --> 01:43:15,125
+'...where he cannot comprehend
+the events that occurred.'
+
+1696
+01:43:15,375 --> 01:43:16,875
+'This is noted in the medical records'
+
+1697
+01:43:17,125 --> 01:43:18,125
+'Therefore'
+
+1698
+01:43:18,166 --> 01:43:20,375
+'Until his mental condition
+returns to normal...'
+
+1699
+01:43:20,666 --> 01:43:21,916
+'...under police supervision...'
+
+1700
+01:43:22,250 --> 01:43:24,041
+'...to admit in a psychiatric hospital...'
+
+1701
+01:43:24,250 --> 01:43:25,916
+'...this court recommends'
+
+1702
+01:43:26,291 --> 01:43:28,125
+'Once his mental state improves...'
+
+1703
+01:43:28,541 --> 01:43:30,500
+'...the trial of this case in court...'
+
+1704
+01:43:30,625 --> 01:43:31,625
+'...will resume.'
+
+1705
+01:43:33,541 --> 01:43:34,541
+'No, none of this...'
+
+1706
+01:43:34,875 --> 01:43:36,291
+'...none of this is true, Doctor.'
+
+1707
+01:43:37,375 --> 01:43:38,375
+'No'
+
+1708
+01:43:38,541 --> 01:43:39,541
+'Siddharth'
+
+1709
+01:43:40,166 --> 01:43:41,500
+'Look at the date here.'
+
+1710
+01:43:43,916 --> 01:43:44,916
+'Doctor'
+
+1711
+01:43:45,000 --> 01:43:46,666
+'I was at the office last night, Doctor.'
+
+1712
+01:43:48,125 --> 01:43:49,125
+'Siddharth'
+
+1713
+01:43:49,750 --> 01:43:51,250
+'Siddharth, this is
+not twenty twenty-two...'
+
+1714
+01:43:51,291 --> 01:43:52,375
+'...twenty twenty-six.'
+
+1715
+01:43:53,916 --> 01:43:56,041
+'This newspaper came four years ago.'
+
+1716
+01:43:57,291 --> 01:43:59,375
+'You were not at the office last night.'
+
+1717
+01:44:05,000 --> 01:44:06,666
+'If I wasn't at the office last night...'
+
+1718
+01:44:07,750 --> 01:44:08,750
+'...then where was I?'
+
+1719
+01:44:10,916 --> 01:44:12,916
+'Then this injury?'
+— Siddharth
+
+1720
+01:44:13,000 --> 01:44:14,000
+'How did it happen?'
+
+1721
+01:44:34,250 --> 01:44:36,375
+'Hey, it's the Doctor, right?'
+
+1722
+01:44:37,250 --> 01:44:37,750
+'Hey'
+-Hey
+
+1723
+01:44:37,791 --> 01:44:38,166
+-Hey
+
+1724
+01:44:38,250 --> 01:44:38,750
+'Don't make noise'
+
+1725
+01:44:38,791 --> 01:44:39,625
+'Hey, Doctor...'
+
+1726
+01:44:39,666 --> 01:44:40,666
+'Doctor, doctor...'
+
+1727
+01:44:43,250 --> 01:44:43,875
+'Doctor'
+
+1728
+01:44:43,875 --> 01:44:44,666
+'What are you doing, Siddharth?'
+
+1729
+01:44:44,750 --> 01:44:45,166
+'Leave her, siddharth'
+
+1730
+01:44:45,750 --> 01:44:47,041
+'Siddharth, let go'
+-Oh no
+
+1731
+01:44:47,750 --> 01:44:48,125
+'Hey'
+
+1732
+01:44:48,750 --> 01:44:50,250
+'Hey, stop stop, Siddharth'
+
+1733
+01:44:53,500 --> 01:44:54,500
+'Hey, hey'
+
+1734
+01:44:55,000 --> 01:44:55,666
+'Don't hit him!'
+
+1735
+01:44:55,750 --> 01:44:57,916
+'Stop, just try to grab him,
+just try to catch him.'
+
+1736
+01:44:58,000 --> 01:44:58,541
+'Don't hit him!'
+
+1737
+01:45:00,875 --> 01:45:01,875
+'Siddharth.'
+
+1738
+01:45:20,666 --> 01:45:21,666
+'Siddharth, hey'
+
+1739
+01:45:26,125 --> 01:45:27,125
+'Hey, let go'
+
+1740
+01:45:29,166 --> 01:45:30,166
+'Lift him up'
+
+1741
+01:45:31,541 --> 01:45:32,666
+'Lift him up'
+
+1742
+01:45:33,250 --> 01:45:34,750
+'He is always such a big nuisance'
+
+1743
+01:45:34,875 --> 01:45:36,250
+'No matter what you do to him...'
+
+1744
+01:45:36,750 --> 01:45:38,500
+'Hey, lift him up'
+
+1745
+01:45:47,375 --> 01:45:48,375
+'I'm sorry'
+
+1746
+01:45:57,666 --> 01:45:58,750
+'I'm really sorry, doctor'
+
+1747
+01:46:00,250 --> 01:46:01,750
+'Just like what happened to Thara...'
+
+1748
+01:46:02,000 --> 01:46:03,541
+'...might have happened to that girl too—'
+
+1749
+01:46:03,625 --> 01:46:05,166
+'Did you remember everything?'
+
+1750
+01:46:10,500 --> 01:46:11,625
+'Have you loved anyone?'
+
+1751
+01:46:14,625 --> 01:46:15,625
+'My Thara'
+
+1752
+01:46:17,750 --> 01:46:20,125
+'The life she and I shared together...'
+
+1753
+01:46:22,000 --> 01:46:23,250
+'...it's right before my eyes.'
+
+1754
+01:46:34,916 --> 01:46:35,916
+'But...'
+
+1755
+01:46:38,541 --> 01:46:39,541
+'...four men...'
+
+1756
+01:46:41,375 --> 01:46:42,375
+'... ruined...'
+
+1757
+01:46:44,625 --> 01:46:45,625
+'...and tortured...'
+
+1758
+01:46:52,125 --> 01:46:53,125
+'...and killed her.'
+
+1759
+01:47:08,375 --> 01:47:09,375
+'I am sorry, Doctor.'
+
+1760
+01:47:12,166 --> 01:47:13,166
+'I'm here...'
+
+1761
+01:47:14,791 --> 01:47:15,791
+'I'm here...'
+
+1762
+01:47:16,166 --> 01:47:17,291
+'How long have I been here?'
+
+1763
+01:47:18,000 --> 01:47:19,000
+'Siddharth...'
+
+1764
+01:47:19,625 --> 01:47:21,500
+'You have been
+here for a long time.'
+
+1765
+01:47:22,000 --> 01:47:24,041
+'From twenty twenty-two
+to twenty twenty-six.'
+
+1766
+01:47:24,500 --> 01:47:26,166
+'I am the one providing
+treatment for you.'
+
+1767
+01:47:26,250 --> 01:47:30,166
+'Siddharth has Post traumatic
+stress disorder and...'
+
+1768
+01:47:30,375 --> 01:47:32,666
+'...Paranoid Personality Disorder...'
+
+1769
+01:47:32,750 --> 01:47:34,166
+'...that's what they say, Inspector'
+
+1770
+01:47:34,291 --> 01:47:35,625
+'In Siddharth's case...'
+
+1771
+01:47:35,750 --> 01:47:38,625
+'...because he couldn't save his wife...'
+
+1772
+01:47:38,625 --> 01:47:42,750
+'...a deep-seated instinct
+in his subconscious...'
+
+1773
+01:47:42,875 --> 01:47:45,166
+'...urges him to act, feeling that
+the same shouldn't happen to anyone else.'
+
+1774
+01:47:45,250 --> 01:47:49,375
+'Though Siddharth is a criminal by law...'
+
+1775
+01:47:49,750 --> 01:47:51,500
+'...medically speaking...'
+
+1776
+01:47:51,625 --> 01:47:55,125
+'he is a mental patient
+who needs deep observation...'
+
+1777
+01:47:56,250 --> 01:47:58,041
+'...is what we, '
+— like a psycho
+
+1778
+01:47:58,125 --> 01:47:59,625
+'You should say, can say'
+
+1779
+01:47:59,666 --> 01:48:01,250
+'Anyway, inspector...'
+
+1780
+01:48:01,625 --> 01:48:03,041
+'I am very sorry.'
+
+1781
+01:48:03,250 --> 01:48:04,916
+'I have an urgent case to attend.'
+
+1782
+01:48:05,000 --> 01:48:06,166
+'Hasni, take care of him.'
+
+1783
+01:48:06,416 --> 01:48:07,000
+'Doctor, '
+
+1784
+01:48:07,166 --> 01:48:08,375
+how is it that Siddharth...'
+
+1785
+01:48:08,791 --> 01:48:11,416
+'...thinks that you are dead and
+that you were murdered?'
+
+1786
+01:48:12,875 --> 01:48:14,791
+'That is his exact issue, Inspector.'
+
+1787
+01:48:15,875 --> 01:48:19,625
+'Because it's still unknown
+who killed his wife Thara...'
+
+1788
+01:48:19,875 --> 01:48:21,875
+'...it has been registered in his...'
+
+1789
+01:48:21,875 --> 01:48:24,875
+'...subconscious that no woman
+in this world is safe.'
+
+1790
+01:48:25,666 --> 01:48:27,625
+'For that single reason, that night...'
+
+1791
+01:48:27,625 --> 01:48:30,166
+'...a girl standing alone on the road,
+
+1792
+01:48:30,375 --> 01:48:33,416
+'...thinking just like what happened
+to his wife Thara'
+
+1793
+01:48:33,666 --> 01:48:35,916
+'...He went to help her
+and all of this happened.'
+
+1794
+01:48:36,791 --> 01:48:38,666
+'Because he has been here
+for a long time...'
+
+1795
+01:48:38,916 --> 01:48:41,875
+'...thinking that I am
+the girl who died...'
+
+1796
+01:48:42,000 --> 01:48:44,041
+'...in that last incident
+that disturbed his mind...'
+
+1797
+01:48:44,500 --> 01:48:46,500
+'...he is involving everyone here in it...'
+
+1798
+01:48:46,541 --> 01:48:48,875
+'...and getting confused
+between the past and the present.'
+
+1799
+01:48:52,250 --> 01:48:54,000
+'So based on what you are saying...'
+
+1800
+01:48:54,375 --> 01:48:57,416
+'...if we find the culprits who murdered
+Thara and get them punished...'
+
+1801
+01:48:57,541 --> 01:48:59,041
+'...you're saying he will get cured.'
+
+1802
+01:48:59,125 --> 01:49:00,125
+'Is that correct?'
+
+1803
+01:49:00,791 --> 01:49:02,625
+'Of course, ninety percent
+chances are there.'
+
+1804
+01:49:03,375 --> 01:49:04,375
+'Ah, come in.'
+
+1805
+01:49:06,666 --> 01:49:07,125
+'Thank you.'
+
+1806
+01:49:07,625 --> 01:49:08,625
+'Okay'
+
+1807
+01:49:09,375 --> 01:49:10,750
+'Sir, this is siddharth's file...'
+
+1808
+01:49:10,750 --> 01:49:11,750
+'...and pen drive.'
+
+1809
+01:49:12,625 --> 01:49:13,625
+'Okay'
+
+1810
+01:49:18,791 --> 01:49:22,375
+'Somehow, in this case that
+has been dragging on for two years...'
+
+1811
+01:49:22,375 --> 01:49:23,625
+'...it feels like we've
+gotten some clarity.'
+
+1812
+01:49:23,625 --> 01:49:24,041
+'Thank you.'
+
+1813
+01:49:24,041 --> 01:49:25,750
+'Thank you so much'
+-Thank you
+
+1814
+01:49:25,750 --> 01:49:26,750
+'Bye'
+
+1815
+01:49:33,666 --> 01:49:34,916
+♪ Alone, all alone ♪
+
+1816
+01:49:35,125 --> 01:49:38,000
+♪ I stood there by myself ♪
+
+1817
+01:49:38,125 --> 01:49:39,166
+♪ Loneliness, loneliness ♪
+
+1818
+01:49:39,500 --> 01:49:42,291
+♪ You were the one who gave it to me. ♪
+
+1819
+01:49:42,500 --> 01:49:43,750
+♪ I lived with this pain in my heart, ♪
+
+1820
+01:49:43,791 --> 01:49:46,541
+♪ Without ever speaking of it. ♪
+
+1821
+01:49:46,875 --> 01:49:48,041
+♪ Tears filled my eyes, ♪
+
+1822
+01:49:48,125 --> 01:49:51,125
+♪ And fell before they could stay. ♪
+
+1823
+01:49:51,875 --> 01:49:55,416
+♪ I try to imagine myself
+entwined with you... ♪
+
+1824
+01:49:56,250 --> 01:49:59,666
+♪ I try to live a lie as though
+it were the truth. ♪
+
+1825
+01:49:59,791 --> 01:50:01,875
+♪ Just to be with you, ♪
+
+1826
+01:50:01,875 --> 01:50:03,375
+♪ Just to hold your hand, ♪
+
+1827
+01:50:04,166 --> 01:50:06,750
+♪ I struggle here every single day. ♪
+
+1828
+01:50:08,416 --> 01:50:11,166
+♪ Don’t go, don’t go, don’t leave me, ♪
+
+1829
+01:50:11,250 --> 01:50:12,625
+♪ Don’t go... ♪
+
+1830
+01:50:12,625 --> 01:50:15,666
+♪ Please don’t go away from me, ♪
+
+1831
+01:50:15,750 --> 01:50:17,166
+♪ My very life ♪
+
+1832
+01:50:17,250 --> 01:50:19,916
+♪ Don’t go, don’t go, don’t leave me, ♪
+
+1833
+01:50:20,000 --> 01:50:21,416
+♪ Don’t go ♪
+
+1834
+01:50:21,541 --> 01:50:24,125
+♪ My heart can't bear it ♪
+
+1835
+01:50:24,166 --> 01:50:26,125
+♪ My very life ♪
+
+1836
+01:50:43,250 --> 01:50:45,125
+♪ For my wounds within to heal, ♪
+
+1837
+01:50:45,500 --> 01:50:47,125
+♪ For my life to change, ♪
+
+1838
+01:50:47,750 --> 01:50:51,250
+♪ You are no longer here, my love. ♪
+
+1839
+01:50:52,041 --> 01:50:53,875
+♪ To be with you, ♪
+
+1840
+01:50:54,125 --> 01:50:56,291
+♪ To hold your hand and live beside you, ♪
+
+1841
+01:50:56,291 --> 01:50:59,416
+♪ My heart still searches
+for you, my love. ♪
+
+1842
+01:51:00,625 --> 01:51:04,125
+♪ I stood here, reduced to nothing, ♪
+
+1843
+01:51:05,125 --> 01:51:08,791
+♪ I stood here, reduced to nothing,
+And you left like a story that ended. ♪
+
+1844
+01:51:09,625 --> 01:51:13,166
+♪ When I long to see the breeze again, ♪
+
+1845
+01:51:13,875 --> 01:51:16,625
+♪ Even my eyes will lose their battle... ♪
+
+1846
+01:51:19,375 --> 01:51:21,375
+'Doctor, doctor, Siddharth is missing'
+
+1847
+01:51:21,541 --> 01:51:24,375
+-What?
+♪ 'Don't go, don't go' ♪
+
+1848
+01:51:24,375 --> 01:51:26,875
+♪ Please don’t go away from me, ♪
+
+1849
+01:51:26,916 --> 01:51:28,625
+♪ My very life. ♪
+
+1850
+01:51:28,625 --> 01:51:32,625
+♪ Don’t go, don’t go, don’t go ♪
+
+1851
+01:51:32,750 --> 01:51:35,416
+♪ My heart can't bear it... ♪
+
+1852
+01:51:35,500 --> 01:51:37,125
+♪ My very life ♪
+
+1853
+01:51:37,250 --> 01:51:38,250
+♪ Don't go ♪
+
+1854
+01:51:38,791 --> 01:51:41,000
+♪ Don't go ♪
+
+1855
+01:51:41,541 --> 01:51:44,541
+♪ Away from me, ♪
+
+1856
+01:51:45,458 --> 01:51:49,750
+♪ don’t go ♪
+
+1857
+01:51:49,750 --> 01:51:51,666
+♪ Away from me, ♪
+
+1858
+01:51:51,666 --> 01:51:54,666
+♪ don’t go ♪
+
+1859
+01:51:58,750 --> 01:51:59,791
+'After telling me all this'
+
+1860
+01:52:00,500 --> 01:52:01,875
+'You won't leave me and go, right?'
+
+1861
+01:52:01,916 --> 01:52:03,000
+'I won't go.'
+
+1862
+01:52:04,916 --> 01:52:05,916
+'Will you marry me?'
+
+1863
+01:52:07,916 --> 01:52:37,916
+<font color="#ffff00">SUBTITLED BY</font>
+<font color="#ff0000">MOVELOX TEAM</font>
+

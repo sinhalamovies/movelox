@@ -1,0 +1,10224 @@
+﻿1
+00:01:21,228 --> 00:01:23,811
+<i>Zara, this is an emergency message.</i>
+
+2
+00:01:24,519 --> 00:01:25,519
+<i>And this is Walrus.</i>
+
+3
+00:01:25,811 --> 00:01:26,894
+<i>Agent Walrus!</i>
+
+4
+00:01:27,702 --> 00:01:29,577
+<i>The instant you hear this message,</i>
+
+5
+00:01:29,681 --> 00:01:30,681
+<i>wherever you are,</i>
+
+6
+00:01:30,813 --> 00:01:33,438
+<i>immediately proceed
+to your designated safe-drop location.</i>
+
+7
+00:01:47,353 --> 00:01:51,228
+<i>Zara, the grave danger we once averted
+is returning.</i>
+
+8
+00:01:51,728 --> 00:01:53,686
+<i>The 1981 Black Operation!</i>
+
+9
+00:01:55,061 --> 00:01:57,353
+<i>Back then, we saved 600 million lives.</i>
+
+10
+00:01:57,978 --> 00:01:58,978
+<i>But now,</i>
+
+11
+00:01:59,394 --> 00:02:01,561
+<i>the danger is upon 1400 million lives.</i>
+
+12
+00:02:02,936 --> 00:02:04,728
+<i>Black... Dagger</i>
+
+13
+00:02:04,894 --> 00:02:06,186
+<i>is coming, Zara!</i>
+
+14
+00:02:39,019 --> 00:02:40,811
+<i>Zara! Zara!</i>
+
+15
+00:02:41,269 --> 00:02:44,307
+<i>- Zara, are you there?
+- Walrus!</i>
+
+16
+00:02:46,728 --> 00:02:48,144
+<i>Hi, Walrus!</i>
+
+17
+00:02:49,436 --> 00:02:50,436
+<i>Walrus...</i>
+
+18
+00:02:52,103 --> 00:02:53,353
+<i>You're too late.</i>
+
+19
+00:02:55,394 --> 00:02:57,061
+<i>Do you want, Zara?</i>
+
+20
+00:03:03,978 --> 00:03:04,978
+<i>She is dead!</i>
+
+21
+00:03:05,436 --> 00:03:07,061
+<i>She's dead, Walrus!</i>
+
+22
+00:03:08,269 --> 00:03:09,394
+<i>She's no more.</i>
+
+23
+00:03:10,728 --> 00:03:12,436
+<i>And I'm coming for you.</i>
+
+24
+00:03:14,103 --> 00:03:16,728
+<i>I am coming!</i>
+
+25
+00:03:43,228 --> 00:03:44,519
+<i>Attention, guys!</i>
+
+26
+00:03:46,019 --> 00:03:48,561
+<i>This is Agent Walrus.</i>
+
+27
+00:03:49,769 --> 00:03:52,519
+He's one of the founding agents of R&AW.
+
+28
+00:03:53,644 --> 00:03:56,561
+Three weeks ago, he went AWOL.
+
+29
+00:03:56,853 --> 00:03:59,644
+Missing!
+We could not track him.
+
+30
+00:04:01,061 --> 00:04:07,144
+The latest intel indicates an international
+mercenary group is searching for him.
+
+31
+00:04:07,811 --> 00:04:10,019
+Walrus has been spotted in Mysore.
+
+32
+00:04:11,353 --> 00:04:14,644
+<i>We should capture him
+before the mercenaries get to him.</i>
+
+33
+00:04:15,311 --> 00:04:16,311
+<i>We must capture him alive.</i>
+
+34
+00:04:16,478 --> 00:04:17,269
+Copy, Chief!
+
+35
+00:04:17,519 --> 00:04:19,394
+Sir, Walrus has been spotted
+at four different locations.
+
+36
+00:04:19,603 --> 00:04:23,686
+<i>Mysore Palace grounds, Opera Theatre,
+Ranganathan Temple and VM Park.</i>
+
+37
+00:04:23,811 --> 00:04:25,311
+Chief, should we split and search?
+
+38
+00:04:25,769 --> 00:04:27,644
+No, Xavier, don't split.
+
+39
+00:04:28,603 --> 00:04:32,311
+Walrus has been spotted mostly
+at the Mysore Palace Grounds.
+
+40
+00:04:32,853 --> 00:04:35,310
+Let's focus on Mysore Palace Grounds.
+
+41
+00:04:35,311 --> 00:04:36,061
+Copy, Chief!
+
+42
+00:04:40,519 --> 00:04:44,478
+Remember, guys, we want Walrus alive.
+
+43
+00:04:45,061 --> 00:04:49,603
+<i>Anyone who gets to him before us
+will pose a threat to national security.</i>
+
+44
+00:04:49,769 --> 00:04:50,519
+<i>Clear!</i>
+
+45
+00:04:59,353 --> 00:05:02,061
+<i>Entering the perimeter, sir.
+There's more of a crowd here than expected.</i>
+
+46
+00:05:02,686 --> 00:05:04,310
+What's the glitch?
+What was that glitch?
+
+47
+00:05:04,311 --> 00:05:05,686
+I'm sorry, sir. I think...
+
+48
+00:05:05,859 --> 00:05:07,441
+...someone's intercepting our frequency.
+
+49
+00:05:07,442 --> 00:05:08,976
+- What?
+- Someone's tapping in on us.
+
+50
+00:05:09,228 --> 00:05:10,478
+Tapping our calls?
+And from where?
+
+51
+00:05:10,644 --> 00:05:12,478
+From the exact location
+where our team is present.
+
+52
+00:05:12,686 --> 00:05:14,061
+Let me first hop and scramble.
+
+53
+00:05:15,144 --> 00:05:18,019
+Who could intercept our frequency?
+
+54
+00:05:49,728 --> 00:05:52,436
+Viji, the team Chief sent
+has arrived outside the palace.
+
+55
+00:05:52,603 --> 00:05:54,644
+They might get inside and spot us.
+
+56
+00:05:57,186 --> 00:05:58,561
+What are you looking for over here?
+
+57
+00:05:59,811 --> 00:06:00,811
+A secret tunnel.
+
+58
+00:06:01,478 --> 00:06:02,686
+Secret tunnel?
+
+59
+00:06:02,811 --> 00:06:05,811
+You came to find Walrus.
+Why are you looking for a tunnel?
+
+60
+00:06:06,269 --> 00:06:07,144
+I have my reasons.
+
+61
+00:06:08,186 --> 00:06:10,311
+<i>There are three tunnels under this palace.</i>
+
+62
+00:06:11,144 --> 00:06:13,061
+<i>And it connects
+to the three spots in the city.</i>
+
+63
+00:06:13,644 --> 00:06:15,853
+<i>Opera theatre, Ranganatha Swamy temple,</i>
+
+64
+00:06:16,519 --> 00:06:17,478
+<i>and VM Park.</i>
+
+65
+00:06:18,061 --> 00:06:19,978
+<i>The three places where Walrus was spotted.</i>
+
+66
+00:06:20,311 --> 00:06:23,143
+Do you believe that Walrus is operating
+from inside the palace?
+
+67
+00:06:23,144 --> 00:06:24,728
+Yes. Because it's an old tunnel.
+
+68
+00:06:24,894 --> 00:06:26,061
+Not everyone knows about it.
+
+69
+00:06:26,228 --> 00:06:28,686
+Walrus is a veteran agent.
+He must be using that tunnel.
+
+70
+00:06:29,269 --> 00:06:31,686
+All the tunnels begin
+under this palace.
+
+71
+00:06:32,269 --> 00:06:33,894
+I think he must be hiding
+in one of these tunnels.
+
+72
+00:06:34,061 --> 00:06:35,394
+Did you hop the frequency?
+
+73
+00:06:35,519 --> 00:06:37,269
+Done, sir!
+They can't tap in on us anymore.
+
+74
+00:06:39,269 --> 00:06:40,353
+Viji, Viji, Viji.
+
+75
+00:06:40,769 --> 00:06:42,894
+We're exposed.
+They found out.
+
+76
+00:06:43,103 --> 00:06:43,768
+How did we get exposed?
+
+77
+00:06:43,769 --> 00:06:45,686
+They hopped the intercepting frequency.
+
+78
+00:06:45,811 --> 00:06:47,393
+Chief is aware that we were
+intercepting the call.
+
+79
+00:06:47,394 --> 00:06:48,978
+How would he know?
+
+80
+00:06:49,103 --> 00:06:52,478
+Oh, no, Viji, we're exposed, Viji.
+
+81
+00:06:52,769 --> 00:06:54,518
+In two weeks, I'm retiring.
+
+82
+00:06:54,519 --> 00:06:56,769
+If they remove me from R&AW now...
+
+83
+00:06:56,936 --> 00:06:58,186
+...I won't receive a pension.
+
+84
+00:06:58,436 --> 00:06:59,894
+It'll be humiliating, Viji.
+
+85
+00:07:00,061 --> 00:07:01,769
+It's not like we're getting
+royal treatment from them.
+
+86
+00:07:02,061 --> 00:07:05,769
+Unfortunately, due to minor mistakes,
+we're dumped into the DAS unit.
+
+87
+00:07:06,353 --> 00:07:08,394
+This mission is going to change our lives.
+
+88
+00:07:08,769 --> 00:07:11,978
+When I pitched my idea to capture Walrus,
+the Chief did not acknowledge it.
+
+89
+00:07:12,311 --> 00:07:15,769
+Even now, with their current plan,
+do you think they'll capture Walrus?
+
+90
+00:07:17,769 --> 00:07:19,436
+We must safely capture Walrus.
+
+91
+00:07:19,728 --> 00:07:23,353
+Then we'll discover who's above our Chief
+and transfer to the main unit.
+
+92
+00:07:23,894 --> 00:07:25,978
+Do you want to get transferred
+to the main unit or not?
+
+93
+00:07:26,103 --> 00:07:26,811
+Tell me, Shadow!
+
+94
+00:07:26,936 --> 00:07:28,769
+<i>Hey, Shadow, answer him!</i>
+
+95
+00:07:28,978 --> 00:07:31,103
+Don't wait for him, let me speak.
+
+96
+00:07:31,686 --> 00:07:33,103
+We must get transferred to the main unit.
+
+97
+00:07:33,269 --> 00:07:34,019
+Come on, Django!
+
+98
+00:07:34,144 --> 00:07:36,644
+Only then can we reclaim our respect.
+
+99
+00:07:36,769 --> 00:07:38,436
+That's the spirit!
+You, too, say it, Shadow.
+
+100
+00:07:38,686 --> 00:07:40,519
+Won't my pension be in trouble, right?
+
+101
+00:07:42,394 --> 00:07:43,936
+Do you want your autobiography or not?
+
+102
+00:07:45,436 --> 00:07:46,436
+You got a wish, right?
+
+103
+00:07:47,603 --> 00:07:50,686
+THE FATHER OF MYSTERIES
+
+104
+00:07:50,853 --> 00:07:52,436
+How do you want the last page to read?
+
+105
+00:07:52,894 --> 00:07:54,311
+It should be fantastic!
+
+106
+00:07:55,019 --> 00:07:57,561
+For that to happen,
+we must find Walrus and prove ourselves.
+
+107
+00:07:57,936 --> 00:07:58,561
+Let's go!
+
+108
+00:08:00,686 --> 00:08:02,644
+<i>Faiza, 10 days later...</i>
+
+109
+00:08:02,978 --> 00:08:04,186
+<i>- everything will be over.</i>
+- Someone is inside.
+
+110
+00:08:04,686 --> 00:08:05,685
+Lock up the back gate.
+
+111
+00:08:05,686 --> 00:08:08,436
+<i>I have no choice.
+You have to help me with it.</i>
+
+112
+00:08:08,728 --> 00:08:11,269
+<i>I have no choice.
+You're responsible for it.</i>
+
+113
+00:08:13,228 --> 00:08:14,478
+Faiza, are you sure?
+
+114
+00:08:16,478 --> 00:08:18,978
+That your mother did not tell you
+about a knife like this.
+
+115
+00:08:19,561 --> 00:08:20,394
+Team, Walrus spotted.
+
+116
+00:08:22,228 --> 00:08:23,144
+Leela Auditorium.
+
+117
+00:08:24,353 --> 00:08:26,728
+- <i>There's a girl with him.</i>
+- I don't have anything with me.
+
+118
+00:08:28,978 --> 00:08:31,436
+<i>They're exchanging something.</i>
+
+119
+00:08:36,654 --> 00:08:37,696
+Hey, let go of her!
+
+120
+00:08:51,478 --> 00:08:52,394
+Get inside.
+
+121
+00:09:01,394 --> 00:09:02,311
+Team, back gate!
+
+122
+00:09:02,478 --> 00:09:03,353
+<i>Okay!</i>
+
+123
+00:09:17,436 --> 00:09:19,019
+Viji, I spotted them!
+
+124
+00:09:19,478 --> 00:09:20,227
+Django, which way?
+
+125
+00:09:20,228 --> 00:09:21,853
+They're heading toward East Ground.
+
+126
+00:09:29,478 --> 00:09:31,644
+Hey, I'm at Palace East Ground.
+
+127
+00:09:32,519 --> 00:09:34,768
+I spotted you.
+Why are you dancing along with them?
+
+128
+00:09:34,769 --> 00:09:37,311
+Hey!
+Tell me which way Walrus is heading.
+
+129
+00:09:38,186 --> 00:09:39,685
+He's running near you.
+
+130
+00:09:39,686 --> 00:09:41,811
+Near, as in?
+Give me a direction.
+
+131
+00:10:03,978 --> 00:10:05,019
+Come on!
+
+132
+00:10:14,769 --> 00:10:17,019
+Django! Django!
+Bring Chief's team to me.
+
+133
+00:10:17,144 --> 00:10:19,685
+Hey, only if we accomplish this mission
+can we get into the main unit.
+
+134
+00:10:19,686 --> 00:10:20,978
+Mission is getting out of control.
+
+135
+00:10:21,186 --> 00:10:22,603
+I'm sharing my live location.
+Bring them to me soon.
+
+136
+00:10:29,644 --> 00:10:30,394
+- Chief!
+- Yeah.
+
+137
+00:10:30,519 --> 00:10:31,561
+Viji intercepted the mission.
+
+138
+00:10:31,769 --> 00:10:32,644
+Viji?
+
+139
+00:10:35,978 --> 00:10:37,436
+<i>He's after Walrus now.</i>
+
+140
+00:10:40,228 --> 00:10:42,228
+Go after Walrus.
+
+141
+00:10:44,644 --> 00:10:46,061
+Do not miss him!
+
+142
+00:11:13,436 --> 00:11:15,060
+<i>Django, Walrus is missing.
+He's missing in the market.</i>
+
+143
+00:11:15,061 --> 00:11:16,019
+<i>Look for him, quick!</i>
+
+144
+00:12:52,311 --> 00:12:54,644
+Sir, are you okay?
+
+145
+00:13:03,186 --> 00:13:04,061
+Sardar!
+
+146
+00:13:09,103 --> 00:13:12,478
+Sardar, I was waiting for you.
+
+147
+00:13:13,311 --> 00:13:14,769
+On the 10th day...
+
+148
+00:13:16,811 --> 00:13:17,811
+disaster!
+
+149
+00:13:19,478 --> 00:13:21,728
+A danger that we averted...
+
+150
+00:13:23,186 --> 00:13:24,310
+<i>No, no, no, no!</i>
+
+151
+00:13:24,311 --> 00:13:26,478
+<i>Please save my folks, Goddess.</i>
+
+152
+00:13:27,561 --> 00:13:29,061
+...is returning now.
+
+153
+00:13:31,353 --> 00:13:34,019
+You should save them all.
+
+154
+00:13:38,603 --> 00:13:40,311
+Save them all!
+
+155
+00:13:54,103 --> 00:13:54,686
+<i>Dad!</i>
+
+156
+00:13:55,728 --> 00:13:57,936
+<i>Until your last breath, this Government
+will accuse you of being a terrorist.</i>
+
+157
+00:13:58,269 --> 00:13:59,561
+<i>They will keep chasing you, Dad.</i>
+
+158
+00:13:59,936 --> 00:14:01,686
+<i>Don't you ever wish to be with your son?</i>
+
+159
+00:14:06,061 --> 00:14:08,852
+<i>However, recently,
+an Indian terrorist, Sardar,</i>
+
+160
+00:14:08,853 --> 00:14:10,478
+<i>was shot dead in Northern China.</i>
+
+161
+00:14:10,978 --> 00:14:12,269
+<i>This news is...</i>
+
+162
+00:14:30,728 --> 00:14:31,478
+Hey, Viji!
+
+163
+00:14:32,686 --> 00:14:34,644
+They said the meds won't wear off
+for two hours.
+
+164
+00:14:35,603 --> 00:14:37,061
+But regained consciousness quickly.
+
+165
+00:14:37,394 --> 00:14:38,061
+Careful.
+
+166
+00:14:40,353 --> 00:14:42,311
+Your sister and I were petrified.
+
+167
+00:14:42,478 --> 00:14:43,686
+Why are you taking such huge risks?
+
+168
+00:14:43,853 --> 00:14:46,811
+R&AW has been humiliating you
+by keeping you on a dummy team.
+
+169
+00:14:47,311 --> 00:14:49,686
+Why are you struggling
+to prove yourself to them?
+
+170
+00:14:51,478 --> 00:14:52,686
+I'm not doing it for R&AW.
+
+171
+00:14:54,186 --> 00:14:56,144
+I know what I'm capable of.
+
+172
+00:14:57,936 --> 00:14:59,394
+Hereafter, whatever I do...
+
+173
+00:15:00,103 --> 00:15:01,144
+it will be for my father.
+
+174
+00:15:07,894 --> 00:15:10,518
+Viji, I know that
+you couldn't accept his death--
+
+175
+00:15:10,519 --> 00:15:11,603
+He's not dead!
+
+176
+00:15:13,728 --> 00:15:15,186
+Today, a man died in my arms.
+
+177
+00:15:15,853 --> 00:15:17,311
+He mentioned
+that he was waiting for my father.
+
+178
+00:15:18,561 --> 00:15:19,894
+I'm certain my father is alive.
+
+179
+00:15:20,894 --> 00:15:22,186
+But he's stuck in a problem.
+
+180
+00:15:24,686 --> 00:15:26,394
+To find him, this case is my route.
+
+181
+00:15:27,728 --> 00:15:28,644
+I can see a way.
+
+182
+00:15:29,978 --> 00:15:31,186
+But I'm not sure
+if I will arrive at the destination.
+
+183
+00:15:32,103 --> 00:15:32,853
+You will!
+
+184
+00:15:34,019 --> 00:15:35,269
+You will definitely arrive
+at your destination.
+
+185
+00:15:35,478 --> 00:15:37,728
+- Do you know who you are?
+- Who?
+
+186
+00:15:38,186 --> 00:15:39,853
+I raised you, my boy.
+
+187
+00:15:39,978 --> 00:15:40,852
+That's why I'm scared.
+
+188
+00:15:40,853 --> 00:15:44,603
+When you were a child, I used to
+give you courage during nightmares.
+
+189
+00:15:45,269 --> 00:15:46,935
+You even slept without shorts.
+
+190
+00:15:46,936 --> 00:15:49,353
+But never slept without me beside you.
+
+191
+00:15:49,894 --> 00:15:51,810
+You're laughing--
+Hey, who is that?
+
+192
+00:15:51,811 --> 00:15:54,144
+Hey, Chief Manoj Bommai
+is coming over here.
+
+193
+00:15:57,774 --> 00:15:58,535
+Step aside!
+
+194
+00:15:58,536 --> 00:16:02,478
+Viji, if Bommai asks, tell him I have
+nothing to do with his case.
+
+195
+00:16:02,644 --> 00:16:04,518
+Please do this one favor for me.
+
+196
+00:16:04,519 --> 00:16:06,394
+No, no, no, no, no!
+
+197
+00:16:06,519 --> 00:16:08,144
+Do not try to justify yourself.
+
+198
+00:16:08,394 --> 00:16:09,768
+Don't try to reason it out.
+
+199
+00:16:09,769 --> 00:16:11,310
+The history of the country of the--
+
+200
+00:16:11,311 --> 00:16:12,519
+Yes, sir. Good evening, sir.
+
+201
+00:16:16,186 --> 00:16:17,769
+Who gave you the order?
+
+202
+00:16:23,811 --> 00:16:26,269
+Who gave you the order?
+
+203
+00:16:27,019 --> 00:16:29,019
+Who gave the bloody order to you?
+
+204
+00:16:30,148 --> 00:16:31,064
+No one, sir.
+
+205
+00:16:31,353 --> 00:16:31,894
+Oh!
+
+206
+00:16:33,103 --> 00:16:34,728
+You gave the order to yourself?
+
+207
+00:16:34,936 --> 00:16:36,103
+Like your father.
+
+208
+00:16:37,728 --> 00:16:40,019
+Are you going to die like your father, too?
+
+209
+00:16:41,519 --> 00:16:43,644
+- My father is not dead, sir.
+- Oh!
+
+210
+00:16:43,853 --> 00:16:44,894
+Shall I show you the report?
+
+211
+00:16:45,144 --> 00:16:46,769
+Chinese Intelligence Report.
+
+212
+00:16:47,353 --> 00:16:50,019
+Sardar was shot dead in Northern China.
+
+213
+00:16:50,478 --> 00:16:51,811
+A report may tell you many things.
+
+214
+00:16:53,478 --> 00:16:54,853
+It accuses my father of being a terrorist.
+
+215
+00:16:55,686 --> 00:16:56,769
+It'll claim he's dead.
+
+216
+00:16:57,769 --> 00:16:58,978
+It'll consider me useless.
+
+217
+00:17:00,394 --> 00:17:02,478
+The report doesn't always need to be true.
+
+218
+00:17:03,353 --> 00:17:04,644
+You think so.
+
+219
+00:17:05,019 --> 00:17:06,728
+Fine, you claim you're not useless.
+
+220
+00:17:07,186 --> 00:17:08,811
+What did you find out?
+
+221
+00:17:10,186 --> 00:17:13,311
+An international mercenary group
+attempted to kill Walrus.
+
+222
+00:17:13,686 --> 00:17:14,894
+There was a tattoo on his neck.
+
+223
+00:17:15,019 --> 00:17:18,978
+Yes, a tattoo, Black Dagger symbol,
+Black Dagger mercenaries...
+
+224
+00:17:19,144 --> 00:17:21,853
+...trained by Israeli Intelligence,
+and he's dead!
+
+225
+00:17:22,019 --> 00:17:24,186
+Both he and Walrus are dead now.
+
+226
+00:17:24,311 --> 00:17:26,019
+We have no leads with us.
+
+227
+00:17:26,311 --> 00:17:28,311
+Do you have any leads?
+
+228
+00:17:30,228 --> 00:17:33,019
+Black Dagger is going to
+create a colossal danger.
+
+229
+00:17:33,686 --> 00:17:34,603
+That too, in ten days.
+
+230
+00:17:34,728 --> 00:17:37,061
+Danger? What makes you say that?
+
+231
+00:17:37,436 --> 00:17:40,061
+Do you have any physical evidence?
+
+232
+00:17:41,019 --> 00:17:43,144
+Anything to prove yourself?
+
+233
+00:17:53,144 --> 00:17:55,019
+That explains your worth.
+
+234
+00:17:55,394 --> 00:17:58,518
+You believe you don't belong
+to this dummy unit.
+
+235
+00:17:58,519 --> 00:18:01,144
+But this is exactly your place.
+
+236
+00:18:01,519 --> 00:18:03,311
+You are useless!
+
+237
+00:18:05,561 --> 00:18:09,019
+In two days, you and your stupid
+DAS team will have an enquiry.
+
+238
+00:18:09,311 --> 00:18:12,311
+I'll make sure
+you don't survive the enquiry.
+
+239
+00:18:15,811 --> 00:18:17,811
+You're a well-experienced agent.
+
+240
+00:18:18,519 --> 00:18:20,436
+But you have no brains.
+
+241
+00:18:20,644 --> 00:18:21,394
+Correct, sir.
+
+242
+00:18:26,019 --> 00:18:28,560
+Xavier put him on top of the list
+for the enquiry.
+
+243
+00:18:28,561 --> 00:18:30,353
+- Sure.
+- Let's get them all!
+
+244
+00:18:31,861 --> 00:18:33,027
+Bloody loose mouth.
+
+245
+00:18:35,103 --> 00:18:38,186
+Viji, please somehow manage
+to save me during this inquiry.
+
+246
+00:18:38,353 --> 00:18:39,936
+Only two weeks left
+for my service to end.
+
+247
+00:18:40,103 --> 00:18:42,144
+If they dismiss me now,
+I'll lose my honour.
+
+248
+00:18:42,353 --> 00:18:45,603
+Hey, Selfish Shadow,
+trying to escape, is it?
+
+249
+00:18:45,769 --> 00:18:48,019
+- Don't we have honour too?
+- Oh, God, please shut up.
+
+250
+00:18:48,853 --> 00:18:50,019
+Sam, please remove this.
+
+251
+00:18:55,478 --> 00:18:56,394
+What's this, Viji?
+
+252
+00:18:56,769 --> 00:18:58,519
+They plastered you with the plate outside.
+
+253
+00:18:58,853 --> 00:19:00,019
+What kind of Doctor is he?
+
+254
+00:19:05,894 --> 00:19:08,728
+Before dying, Walrus gave it to me,
+thinking I was Sardar.
+
+255
+00:19:09,019 --> 00:19:12,186
+We should find out what it is
+and why Black Dagger wants it.
+
+256
+00:19:12,769 --> 00:19:16,728
+It is made of discarded gun-shell metal.
+
+257
+00:19:17,103 --> 00:19:18,644
+Some kind of secret equipment.
+
+258
+00:19:19,144 --> 00:19:21,853
+A Quartermaster during the 80s
+must've made this.
+
+259
+00:19:22,061 --> 00:19:23,603
+One of them must've made it.
+
+260
+00:19:23,728 --> 00:19:24,644
+What's a Quartermaster?
+
+261
+00:19:24,936 --> 00:19:28,103
+Remember a character who creates
+unique gadgets in James Bond films.
+
+262
+00:19:28,228 --> 00:19:29,352
+He's called a Quartermaster.
+
+263
+00:19:29,353 --> 00:19:31,311
+Listen, it doesn't matter.
+
+264
+00:19:31,519 --> 00:19:32,978
+Before Chief Bommai pulls the plug on us...
+
+265
+00:19:33,103 --> 00:19:35,644
+let's hand him this
+and escape from the enquiry.
+
+266
+00:19:36,894 --> 00:19:39,644
+Walrus hid this from R&AW.
+
+267
+00:19:39,853 --> 00:19:42,519
+If he's hiding it from R&AW,
+then there's a big reason for that.
+
+268
+00:19:42,769 --> 00:19:44,478
+To him, this knife was
+more important than his life.
+
+269
+00:19:44,936 --> 00:19:48,394
+Shadow, you must find
+which Quartermaster made this one.
+
+270
+00:19:49,811 --> 00:19:54,311
+Finding out the truth is crucial,
+as is identifying the civilian girl.
+
+271
+00:19:54,603 --> 00:19:55,936
+Sam, give me the phone I gave you.
+
+272
+00:19:56,644 --> 00:19:57,603
+This phone belongs to that girl.
+
+273
+00:19:57,811 --> 00:19:59,686
+We need full information on that girl.
+
+274
+00:20:07,853 --> 00:20:08,394
+Viji...
+
+275
+00:20:08,686 --> 00:20:12,269
+...it was just one Quartermaster
+who used gun-shell metal in the 80s.
+
+276
+00:20:12,978 --> 00:20:14,728
+<i>Shekar Dattatri.</i>
+
+277
+00:20:15,686 --> 00:20:19,186
+<i>He's not with R&AW anymore.
+He's a curator at the museum now.</i>
+
+278
+00:20:28,478 --> 00:20:29,728
+We'll move to the next section.
+
+279
+00:20:31,519 --> 00:20:33,353
+Master, we're from R&AW.
+
+280
+00:20:33,603 --> 00:20:35,103
+We require your guidance on something.
+
+281
+00:20:35,353 --> 00:20:36,644
+- R&AW?
+- Yes.
+
+282
+00:20:40,644 --> 00:20:42,436
+I don't have anything to do with R&AW.
+
+283
+00:20:43,936 --> 00:20:44,560
+Benjamin!
+
+284
+00:20:44,561 --> 00:20:45,978
+Master, one second.
+
+285
+00:20:59,436 --> 00:21:00,228
+Doku!
+
+286
+00:21:31,228 --> 00:21:32,519
+How did you get this?
+
+287
+00:21:33,103 --> 00:21:35,436
+You don't even know how to handle it.
+
+288
+00:21:35,728 --> 00:21:38,519
+This belongs to a special agent.
+
+289
+00:21:39,061 --> 00:21:40,186
+Special agent?
+
+290
+00:21:41,311 --> 00:21:42,311
+Walrus?
+
+291
+00:21:43,269 --> 00:21:44,311
+Where is he?
+
+292
+00:21:45,478 --> 00:21:46,519
+He's dead.
+
+293
+00:21:48,353 --> 00:21:49,436
+He died in my arms.
+
+294
+00:21:50,478 --> 00:21:52,769
+Before dying, he gave this to me.
+
+295
+00:21:53,186 --> 00:21:54,811
+Also, he warned me about a colossal danger.
+
+296
+00:21:57,894 --> 00:21:58,769
+What kind of danger?
+
+297
+00:22:01,478 --> 00:22:02,728
+Can we use this to prevent it?
+
+298
+00:22:13,019 --> 00:22:16,644
+<i>It was near a mountainous forest
+near the Karnataka-Tamil Nadu border.</i>
+
+299
+00:22:17,186 --> 00:22:19,811
+<i>I was taken there by R&AW.</i>
+
+300
+00:22:21,436 --> 00:22:23,061
+<i>An unforgettable day in my life.</i>
+
+301
+00:22:24,311 --> 00:22:27,061
+<i>It was a highly classified operation.</i>
+
+302
+00:22:28,353 --> 00:22:31,311
+<i>There, I was under the command
+of two officers.</i>
+
+303
+00:22:32,603 --> 00:22:33,728
+<i>One was Walrus.</i>
+
+304
+00:22:34,644 --> 00:22:36,686
+<i>Another was a lady officer.</i>
+
+305
+00:22:40,769 --> 00:22:45,353
+<i>They were handling a hazardous
+weapon situation at that moment.</i>
+
+306
+00:22:46,686 --> 00:22:49,269
+<i>Maybe nuclear explosives.</i>
+
+307
+00:22:50,269 --> 00:22:51,144
+<i>I didn't know.</i>
+
+308
+00:22:51,936 --> 00:22:53,728
+However, I couldn't see the weapon.
+
+309
+00:22:54,728 --> 00:22:55,936
+I was not allowed.
+
+310
+00:22:56,853 --> 00:22:58,811
+<i>My job on the mission was...</i>
+
+311
+00:22:59,228 --> 00:23:02,311
+<i>to create a lock system and key
+for that weapon.</i>
+
+312
+00:23:04,019 --> 00:23:06,644
+<i>First, I made the core lock
+for the weapon.</i>
+
+313
+00:23:07,769 --> 00:23:11,561
+<i>Next, to make the keys
+for the lock system...</i>
+
+314
+00:23:12,144 --> 00:23:15,728
+<i>they gave me three parts
+of the mechanism of that weapon.</i>
+
+315
+00:23:16,519 --> 00:23:20,019
+<i>So, I decided to make them
+into three knives.</i>
+
+316
+00:23:45,228 --> 00:23:49,436
+<i>Only when you insert
+the three knives simultaneously...</i>
+
+317
+00:23:50,019 --> 00:23:51,811
+<i>you can operate the weapon.</i>
+
+318
+00:23:53,061 --> 00:23:55,311
+Only after handing over the three knives
+
+319
+00:23:55,978 --> 00:23:58,853
+did I learn the operation's name
+and the weapon.
+
+320
+00:24:01,436 --> 00:24:02,269
+Doku!
+
+321
+00:24:06,561 --> 00:24:08,603
+In Japanese, it's called dangerous poison.
+
+322
+00:24:09,269 --> 00:24:13,311
+However, I never learned
+what that weapon could do.
+
+323
+00:24:13,978 --> 00:24:16,061
+But the face of that lady officer...
+
+324
+00:24:16,811 --> 00:24:21,311
+<i>Her lifeless eyes
+made me realize something.</i>
+
+325
+00:24:22,269 --> 00:24:24,519
+That weapon must've caused
+great destruction.
+
+326
+00:24:25,894 --> 00:24:26,519
+Or...
+
+327
+00:24:27,936 --> 00:24:29,853
+it is being prepared to cause one.
+
+328
+00:24:30,936 --> 00:24:32,644
+The colossal danger Walrus warned you about
+
+329
+00:24:33,436 --> 00:24:34,603
+...is Doku!
+
+330
+00:24:36,144 --> 00:24:37,936
+This knife belongs to Walrus.
+
+331
+00:24:39,478 --> 00:24:42,228
+<i>The second knife was given
+to the lady officer.</i>
+
+332
+00:24:42,894 --> 00:24:44,811
+Third was an unknown agent.
+
+333
+00:24:48,103 --> 00:24:49,561
+I don't know who it was.
+
+334
+00:24:49,686 --> 00:24:52,936
+Black Dagger was after Walrus
+to retrieve this knife.
+
+335
+00:24:53,228 --> 00:24:56,686
+So, they are looking for Doku.
+
+336
+00:24:57,186 --> 00:25:02,811
+<i>Next, they will go after the lady officer
+and the unknown agent.</i>
+
+337
+00:25:04,853 --> 00:25:06,644
+Only if you find the lady officer
+and the unknown agent...
+
+338
+00:25:07,144 --> 00:25:09,228
+can you prevent the impending danger.
+
+339
+00:25:10,061 --> 00:25:11,811
+The files that contain
+the information on these officers...
+
+340
+00:25:12,269 --> 00:25:15,103
+must be in one of the
+R&AW office's 80s record rooms.
+
+341
+00:25:16,061 --> 00:25:19,603
+To find the officers, find their files.
+
+342
+00:25:25,061 --> 00:25:26,061
+Thank you, Master.
+
+343
+00:25:29,686 --> 00:25:30,686
+Record room?
+
+344
+00:25:31,228 --> 00:25:34,769
+Being in your company
+has brought me to an enquiry.
+
+345
+00:25:34,894 --> 00:25:36,018
+The enquiry is in 20 minutes.
+
+346
+00:25:36,019 --> 00:25:38,811
+Still, if I listen to you,
+I will be sent straight to Tihar Jail.
+
+347
+00:25:39,269 --> 00:25:40,353
+Listen to the entire plan.
+
+348
+00:25:40,686 --> 00:25:43,353
+To retrieve the file
+we must enter the record room.
+
+349
+00:25:43,936 --> 00:25:46,936
+But opening the door will trigger an alarm
+throughout the building.
+
+350
+00:25:48,436 --> 00:25:49,478
+Your task is simple.
+
+351
+00:25:49,894 --> 00:25:51,019
+You're first up for the enquiry.
+
+352
+00:25:51,311 --> 00:25:54,519
+Inside the enquiry room at the end of
+the corner, there's an emergency door.
+
+353
+00:25:56,478 --> 00:25:57,894
+Do something and open it.
+
+354
+00:25:58,019 --> 00:26:00,228
+The alarm will sound throughout
+the entire building.
+
+355
+00:26:01,269 --> 00:26:04,560
+We'll use this opportunity to enter
+the record room and retrieve the file.
+
+356
+00:26:04,561 --> 00:26:06,852
+It'll trigger an alarm, but the
+record room door will still be locked.
+
+357
+00:26:06,853 --> 00:26:07,810
+How will you unlock it?
+
+358
+00:26:07,811 --> 00:26:08,893
+Shadow will handle it.
+
+359
+00:26:08,894 --> 00:26:11,144
+Shadow can even unlock doors
+that lack access.
+
+360
+00:26:11,269 --> 00:26:12,519
+He's quite a magician.
+
+361
+00:26:12,644 --> 00:26:14,478
+As if he's David Copperfield.
+
+362
+00:26:14,603 --> 00:26:17,102
+He couldn't even open the bathroom door.
+I helped him in the morning.
+
+363
+00:26:17,103 --> 00:26:19,102
+Hello! The door was rusted.
+
+364
+00:26:19,103 --> 00:26:20,269
+Shut up!
+
+365
+00:26:20,644 --> 00:26:22,311
+Let me suggest a simple idea.
+
+366
+00:26:22,644 --> 00:26:23,311
+Go ahead.
+
+367
+00:26:24,311 --> 00:26:28,061
+I have collected information on the girl
+who escaped in Mysore.
+
+368
+00:26:28,686 --> 00:26:29,186
+Here you go!
+
+369
+00:26:29,478 --> 00:26:30,853
+That girl's name is Faiza.
+
+370
+00:26:31,103 --> 00:26:31,894
+She's a dog doctor.
+
+371
+00:26:32,061 --> 00:26:34,103
+- It's called a Veterinary doctor.
+- So be it!
+
+372
+00:26:34,353 --> 00:26:35,436
+Veterinary doctor.
+
+373
+00:26:35,561 --> 00:26:38,478
+Last week, there was a fire accident
+at the girl's place.
+
+374
+00:26:38,811 --> 00:26:40,644
+Faiza escaped, but her mother died.
+
+375
+00:26:40,811 --> 00:26:43,228
+The police closed the case,
+stating it was a gas cylinder explosion.
+
+376
+00:26:43,478 --> 00:26:46,519
+However, if you zoom in on the picture.
+That's not how a cylinder explosion looks.
+
+377
+00:26:48,936 --> 00:26:50,103
+Silent flame.
+
+378
+00:26:50,853 --> 00:26:52,019
+Mossad technique.
+
+379
+00:26:52,686 --> 00:26:55,519
+<i>Recently, they bombed the military
+facility in Kabul using the same method.</i>
+
+380
+00:26:57,061 --> 00:27:00,478
+Didn't you say the man who was after you
+in Mysore seemed Mossad-trained?
+
+381
+00:27:00,853 --> 00:27:01,936
+Both are from the same team.
+
+382
+00:27:02,728 --> 00:27:03,810
+Black Dagger Mercenaries.
+
+383
+00:27:03,811 --> 00:27:05,394
+Yes! This is the hook!
+
+384
+00:27:05,728 --> 00:27:07,185
+If we inform them about it
+during the enquiry
+
+385
+00:27:07,186 --> 00:27:08,268
+we'll be off the hook.
+
+386
+00:27:08,269 --> 00:27:09,519
+Then what?
+
+387
+00:27:11,269 --> 00:27:14,811
+They consider us useless
+and fit for nothing.
+
+388
+00:27:15,811 --> 00:27:18,353
+Once we're branded,
+they don't change their opinion so easily.
+
+389
+00:27:18,811 --> 00:27:20,061
+We must change their opinion.
+
+390
+00:27:20,311 --> 00:27:21,394
+For that, we must solve this case.
+
+391
+00:27:21,644 --> 00:27:24,686
+Get inside and somehow manage
+to open the emergency door.
+
+392
+00:27:24,853 --> 00:27:26,144
+We all have faith in you.
+
+393
+00:27:26,603 --> 00:27:29,269
+Look, Django,
+we're solely depending on you.
+
+394
+00:27:29,603 --> 00:27:30,978
+Only you can make it happen.
+
+395
+00:27:33,644 --> 00:27:34,728
+Okay, I'll do it.
+
+396
+00:27:37,228 --> 00:27:39,394
+- Who are you?
+- Enquiry!
+
+397
+00:27:39,728 --> 00:27:40,436
+Yes.
+
+398
+00:27:47,519 --> 00:27:49,478
+It's been five minutes
+since Django went inside.
+
+399
+00:27:55,936 --> 00:27:57,769
+<i>He hasn't spoken a word, Viji.</i>
+
+400
+00:27:57,978 --> 00:27:59,603
+<i>How is he going to
+open the emergency door?</i>
+
+401
+00:27:59,936 --> 00:28:02,144
+<i>Trust me, he'll open the door.</i>
+
+402
+00:28:04,519 --> 00:28:05,269
+Django!
+
+403
+00:28:06,311 --> 00:28:09,103
+I will reduce the charges
+filed against you.
+
+404
+00:28:10,853 --> 00:28:12,518
+Give me a statement that
+
+405
+00:28:12,519 --> 00:28:15,019
+Viji is the reason
+for this mission's failure.
+
+406
+00:28:16,103 --> 00:28:16,811
+Sir!
+
+407
+00:28:19,728 --> 00:28:20,561
+I can...
+
+408
+00:28:21,769 --> 00:28:22,728
+Water, sir?
+
+409
+00:28:28,478 --> 00:28:29,228
+Sadist!
+
+410
+00:28:33,061 --> 00:28:34,103
+Hot water, sir.
+
+411
+00:28:51,811 --> 00:28:52,769
+Hey, Django!
+
+412
+00:28:52,894 --> 00:28:54,478
+Shadow is up next for the enquiry.
+
+413
+00:28:54,644 --> 00:28:57,686
+If you don't, then Shadow will give up
+Viji and move to the main unit.
+
+414
+00:28:57,894 --> 00:28:59,186
+Make a smart decision.
+
+415
+00:29:00,811 --> 00:29:01,519
+Sir!
+
+416
+00:29:01,978 --> 00:29:03,936
+- Yeah!
+- I'll give up, Viji, sir.
+
+417
+00:29:04,603 --> 00:29:06,936
+But first, send this sadist outside, sir.
+
+418
+00:29:07,144 --> 00:29:08,561
+Hey, Django! Hey! Hey!
+
+419
+00:29:09,103 --> 00:29:10,393
+It didn't trigger the alarm, though.
+
+420
+00:29:10,394 --> 00:29:12,560
+Hey, dummy, that's an emergency door.
+
+421
+00:29:12,561 --> 00:29:14,228
+Don't take off your hands,
+it'll trigger the alarm.
+
+422
+00:29:16,728 --> 00:29:17,561
+Thanks!
+
+423
+00:29:21,978 --> 00:29:23,019
+Hurry up, Shadow.
+
+424
+00:29:27,353 --> 00:29:29,019
+Hey, Shadow, what are you doing?
+
+425
+00:29:29,353 --> 00:29:32,269
+I can't find a keyhole.
+It's all a smooth surface.
+
+426
+00:29:32,436 --> 00:29:33,768
+Damn, you! It's a touchscreen.
+
+427
+00:29:33,769 --> 00:29:35,352
+The alarm will shut down soon.
+Hurry up, Shadow.
+
+428
+00:29:35,353 --> 00:29:36,728
+Don't rush me.
+
+429
+00:29:36,894 --> 00:29:38,728
+I'm using tools one by one.
+
+430
+00:29:39,144 --> 00:29:40,685
+You claimed he's a magician.
+But he's killing us here.
+
+431
+00:29:40,686 --> 00:29:42,936
+There's no time for your antics.
+Step aside.
+
+432
+00:29:44,885 --> 00:29:46,603
+Oh, no, my face is getting scanned.
+
+433
+00:29:47,311 --> 00:29:48,394
+Did you crack the access?
+
+434
+00:29:48,519 --> 00:29:50,144
+She didn't, but it opened on its own.
+
+435
+00:29:50,269 --> 00:29:51,518
+I'm caught!
+
+436
+00:29:51,519 --> 00:29:52,853
+Turn off the alarm.
+
+437
+00:29:55,353 --> 00:29:56,393
+It wasn't me, Sir.
+
+438
+00:29:56,394 --> 00:29:58,478
+- Viji, only I'll get caught.
+- We'll handle it during enquiry.
+
+439
+00:29:58,603 --> 00:30:00,728
+Pull out all the documents
+that are related to Mission Doku.
+
+440
+00:30:11,936 --> 00:30:13,018
+Did you find the name of the agents?
+
+441
+00:30:13,019 --> 00:30:14,936
+No!
+All the documents are encoded, Viji.
+
+442
+00:30:15,061 --> 00:30:16,019
+Unable to read.
+
+443
+00:30:16,186 --> 00:30:18,144
+Every agent has a unique symbol code.
+
+444
+00:30:18,478 --> 00:30:21,311
+Only the agents can read them;
+we can't decode them.
+
+445
+00:30:21,478 --> 00:30:23,894
+This is an agent,
+but I can't figure out their name.
+
+446
+00:30:24,186 --> 00:30:26,644
+This is another agent.
+I don't know who it is.
+
+447
+00:30:27,394 --> 00:30:29,644
+Now you brought a new set of documents.
+
+448
+00:30:38,686 --> 00:30:40,603
+I know who this symbol belongs to, Viji.
+
+449
+00:30:41,019 --> 00:30:42,103
+Agent Tiger.
+
+450
+00:30:42,603 --> 00:30:45,103
+I worked with him
+on three missions in 1986.
+
+451
+00:30:45,644 --> 00:30:46,603
+His name is...
+
+452
+00:30:47,103 --> 00:30:48,353
+Michael Poyyamozhi.
+
+453
+00:30:48,644 --> 00:30:50,019
+The current DRDO chief.
+
+454
+00:30:50,436 --> 00:30:52,228
+He's the unknown agent!
+
+455
+00:31:03,686 --> 00:31:06,269
+- Hello, Master.
+- Viji, I checked out the pictures you sent.
+
+456
+00:31:06,394 --> 00:31:07,186
+She's the one!
+
+457
+00:31:07,353 --> 00:31:09,269
+So, do you know the girl?
+The veterinary doctor?
+
+458
+00:31:09,478 --> 00:31:11,728
+No, no! Not the doctor,
+but her mother.
+
+459
+00:31:12,144 --> 00:31:14,936
+She's the lady officer who gave me orders
+during the Doku mission.
+
+460
+00:31:21,228 --> 00:31:23,018
+If you find her,
+we'll get all the information.
+
+461
+00:31:23,019 --> 00:31:24,603
+Master, she's dead!
+
+462
+00:31:24,978 --> 00:31:26,978
+<i>Two weeks ago,
+the Black Dagger team killed her.</i>
+
+463
+00:31:27,186 --> 00:31:28,894
+Now, the only officer who's alive
+from the Doku mission
+
+464
+00:31:29,061 --> 00:31:30,978
+is Michael Poyyamozhi, DRDO Chief.
+
+465
+00:31:36,019 --> 00:31:38,227
+- Where is he?
+- I reckon he's at the DRDO Expo.
+
+466
+00:31:38,228 --> 00:31:39,353
+I'm heading over there.
+
+467
+00:31:39,978 --> 00:31:42,103
+Today is a testimony
+
+468
+00:31:42,519 --> 00:31:47,103
+to the progress India has made towards
+achieving self-reliance in defense.
+
+469
+00:31:47,311 --> 00:31:48,853
+I hope he'll be safe.
+
+470
+00:31:49,728 --> 00:31:50,603
+I don't think so, Master.
+
+471
+00:31:52,436 --> 00:31:55,019
+If the Black Dagger team is looking
+for him, no place is safe.
+
+472
+00:32:21,478 --> 00:32:23,394
+<i>The gate A is locked and stuck.
+What's happening inside?</i>
+
+473
+00:32:24,644 --> 00:32:25,644
+Code grey! Code grey!
+
+474
+00:32:26,603 --> 00:32:27,727
+Sir, there is a security lapse.
+
+475
+00:32:27,728 --> 00:32:28,519
+We need to leave.
+
+476
+00:33:10,769 --> 00:33:12,769
+Silence! Silence!
+
+477
+00:33:13,269 --> 00:33:14,686
+Silence is appreciated!
+
+478
+00:33:17,019 --> 00:33:19,393
+Don't become the world's ridicule.
+
+479
+00:33:19,394 --> 00:33:20,768
+The suffering is yet to come.
+
+480
+00:33:20,769 --> 00:33:24,644
+It may be meant for you.
+Restrain the evil intent.
+
+481
+00:33:30,311 --> 00:33:32,061
+Didn't you people come to the weapons expo?
+
+482
+00:33:32,769 --> 00:33:34,269
+Why are you all afraid?
+
+483
+00:33:36,311 --> 00:33:37,144
+Silence!
+
+484
+00:33:42,103 --> 00:33:43,478
+I have no business with you people.
+
+485
+00:33:44,478 --> 00:33:45,603
+Agent Tiger!
+
+486
+00:33:46,144 --> 00:33:49,478
+I'm here for you
+and the secret you're safeguarding.
+
+487
+00:33:50,478 --> 00:33:53,769
+I know the weight of bearing secrets.
+
+488
+00:33:54,811 --> 00:33:57,603
+So, I'm here to take some weight off you.
+
+489
+00:33:58,478 --> 00:33:59,311
+Tiger!
+
+490
+00:34:13,728 --> 00:34:14,769
+Agent Tiger.
+
+491
+00:34:15,644 --> 00:34:17,061
+This show may be yours.
+
+492
+00:34:18,436 --> 00:34:20,394
+But I will be the showstealer today.
+
+493
+00:34:20,561 --> 00:34:22,686
+It's my duty to safeguard the secrets.
+
+494
+00:34:23,436 --> 00:34:25,936
+You can't extract any secret
+that you came looking for.
+
+495
+00:34:26,603 --> 00:34:28,311
+You can't shake me with death threats.
+
+496
+00:34:29,353 --> 00:34:32,519
+I know you won't budge
+for these mere threats.
+
+497
+00:34:33,061 --> 00:34:34,103
+After all, you're a Colonel.
+
+498
+00:34:34,436 --> 00:34:36,060
+You must've seen many warfields.
+
+499
+00:34:36,061 --> 00:34:37,893
+Also, you would've witnessed
+your fellow agents die.
+
+500
+00:34:37,894 --> 00:34:39,810
+You must've faced death many times.
+
+501
+00:34:39,811 --> 00:34:42,519
+You must be numb to death.
+
+502
+00:34:56,019 --> 00:34:58,186
+You may be numb to death.
+
+503
+00:35:00,853 --> 00:35:02,103
+What about your daughter?
+
+504
+00:35:04,978 --> 00:35:06,186
+Canon operator.
+
+505
+00:35:07,311 --> 00:35:08,311
+Your daughter.
+
+506
+00:35:09,936 --> 00:35:12,186
+And my gun will be operating her.
+
+507
+00:35:27,561 --> 00:35:32,686
+<i>Tamizhazhagi.
+She's a 17-year-old girl.</i>
+
+508
+00:35:33,436 --> 00:35:36,769
+<i>Can she live peacefully
+after killing innocent people?</i>
+
+509
+00:35:39,311 --> 00:35:41,186
+She'll be in trauma.
+
+510
+00:35:41,894 --> 00:35:43,519
+Her head will spin all night.
+
+511
+00:35:43,769 --> 00:35:52,978
+Innocent dead people will haunt her, lamenting.
+
+512
+00:35:53,561 --> 00:35:59,769
+She'll have no choice but to end her life
+with a gun and question you.
+
+513
+00:36:00,769 --> 00:36:03,561
+"There were little children, Dad."
+
+514
+00:36:05,144 --> 00:36:08,019
+"I killed innocent people."
+
+515
+00:36:11,936 --> 00:36:14,227
+"I'm a sinner. I killed them."
+
+516
+00:36:14,228 --> 00:36:15,853
+When she asks you this?
+
+517
+00:36:18,311 --> 00:36:20,061
+After that,
+she won't listen to anything you say.
+
+518
+00:36:20,436 --> 00:36:22,644
+I'm certain she'll shoot herself.
+
+519
+00:36:25,436 --> 00:36:28,769
+Even if I kill your daughter,
+you won't be in such pain.
+
+520
+00:36:29,436 --> 00:36:31,603
+But if I use your daughter to kill...
+
+521
+00:36:32,103 --> 00:36:34,686
+I see you're in great pain.
+
+522
+00:36:37,353 --> 00:36:39,186
+Now, are you shaken?
+
+523
+00:36:40,019 --> 00:36:42,269
+Is your foundation shaken?
+
+524
+00:36:52,436 --> 00:36:53,644
+What do you want?
+
+525
+00:36:54,436 --> 00:36:56,811
+Safe drop location.
+
+526
+00:36:57,353 --> 00:36:58,478
+Pin it on the map.
+
+527
+00:37:02,853 --> 00:37:04,311
+Colonel Poyyamozhi...
+
+528
+00:37:05,644 --> 00:37:09,769
+Shall we go to the location and verify
+if you gave us the right one?
+
+529
+00:37:10,478 --> 00:37:10,978
+Come.
+
+530
+00:37:11,394 --> 00:37:12,561
+Let's do Salsa!
+
+531
+00:37:40,978 --> 00:37:41,978
+Faiza, stop!
+
+532
+00:37:48,436 --> 00:37:49,103
+Faiza!
+
+533
+00:38:04,061 --> 00:38:05,519
+Faiza, I want to talk to you.
+
+534
+00:38:21,561 --> 00:38:23,394
+Faiza, please hear me out.
+I want to talk to you.
+
+535
+00:38:24,103 --> 00:38:26,228
+Faiza, please hear me out.
+I want to talk to you.
+
+536
+00:38:27,019 --> 00:38:28,686
+Please hear me out.
+I want to talk to you.
+
+537
+00:38:28,811 --> 00:38:30,352
+Faiza! Fai--
+
+538
+00:38:30,353 --> 00:38:31,060
+Help!
+
+539
+00:38:31,061 --> 00:38:31,811
+Hear me out--
+
+540
+00:38:33,103 --> 00:38:34,019
+Please save me!
+
+541
+00:38:46,436 --> 00:38:47,853
+I'm going to take my hands off.
+
+542
+00:38:48,519 --> 00:38:49,686
+I hope you won't beat me.
+
+543
+00:38:55,478 --> 00:38:59,311
+Sorry, I'm an officer like your mother.
+
+544
+00:39:01,269 --> 00:39:03,103
+- A R&AW officer faces problems--
+- What problem?
+
+545
+00:39:04,103 --> 00:39:05,728
+Because of her, I'm in trouble.
+
+546
+00:39:07,519 --> 00:39:08,603
+To hell with my mom.
+
+547
+00:39:09,353 --> 00:39:11,353
+When she was alive,
+she didn't let me live my life.
+
+548
+00:39:11,811 --> 00:39:13,394
+After she died,
+she let me run for my life.
+
+549
+00:39:14,686 --> 00:39:17,478
+Only after her death
+did I know she worked for R&AW.
+
+550
+00:39:20,728 --> 00:39:22,103
+I can understand your anger.
+
+551
+00:39:23,603 --> 00:39:25,186
+I was angry with my father, too.
+
+552
+00:39:27,061 --> 00:39:29,144
+But now I'm on my way to save him.
+
+553
+00:39:30,561 --> 00:39:32,519
+Black Dagger Mercenaries
+killed your mother.
+
+554
+00:39:32,728 --> 00:39:34,103
+To retrieve a knife like this.
+
+555
+00:39:35,019 --> 00:39:37,478
+Did your mother give you a knife
+similar to this one?
+
+556
+00:39:39,400 --> 00:39:41,019
+For the nth time
+
+557
+00:39:42,269 --> 00:39:43,936
+How many of you are going to
+ask me the same question?
+
+558
+00:39:45,811 --> 00:39:48,394
+My mother did not give me a knife.
+
+559
+00:39:48,936 --> 00:39:51,603
+But she called me two hours ago
+before she died.
+
+560
+00:39:53,478 --> 00:39:57,228
+<i>"Faiza, I left a package at home.
+Pick it up."</i>
+
+561
+00:39:57,644 --> 00:39:59,394
+<i>"And hand it over to Walrus or Tiger."</i>
+
+562
+00:40:00,103 --> 00:40:01,311
+<i>"Follow the instructions."</i>
+
+563
+00:40:02,603 --> 00:40:05,936
+This one! I was told to
+hand it over to Walrus or Tiger.
+
+564
+00:40:09,394 --> 00:40:11,269
+<i>Every agent is assigned
+a unique symbol code.</i>
+
+565
+00:40:13,853 --> 00:40:14,936
+This is all we need!
+
+566
+00:40:20,936 --> 00:40:23,186
+<i>Shadow, this is the symbol code
+of that lady officer.</i>
+
+567
+00:40:23,853 --> 00:40:25,478
+<i>Please decode this number
+and send it to me.</i>
+
+568
+00:40:32,728 --> 00:40:34,561
+Viji, the number you sent
+is a location coordinate.
+
+569
+00:40:34,728 --> 00:40:37,061
+<i>That's the Safe Drop Location
+of that lady officer.</i>
+
+570
+00:40:37,728 --> 00:40:38,936
+Safe drop what?
+
+571
+00:40:39,228 --> 00:40:43,894
+Agents keep a secret location
+to hide their crucial secrets.
+
+572
+00:40:44,353 --> 00:40:45,811
+That's a Safe Drop Location.
+
+573
+00:40:47,728 --> 00:40:51,228
+The people who took Agent Tiger
+were asking him about the same.
+
+574
+00:40:51,436 --> 00:40:52,728
+His Safe Drop Location.
+
+575
+00:40:54,728 --> 00:40:55,519
+I understood.
+
+576
+00:40:56,061 --> 00:40:58,019
+We have Walrus's knife.
+
+577
+00:40:58,728 --> 00:41:01,144
+<i>Tiger's knife is at his dead drop location.</i>
+
+578
+00:41:02,353 --> 00:41:04,394
+<i>The Black Dagger team
+is heading over there to retrieve it.</i>
+
+579
+00:41:05,103 --> 00:41:07,519
+Your mother's knife is hidden
+at her dead drop location.
+
+580
+00:41:07,978 --> 00:41:09,269
+We should secure them all immediately.
+
+581
+00:41:11,686 --> 00:41:12,853
+What is Operation Doku?
+
+582
+00:41:13,978 --> 00:41:16,061
+And the answer to the destruction
+that will happen in 10 days.
+
+583
+00:41:17,353 --> 00:41:19,144
+Lies at your mother's safe drop location.
+
+584
+00:41:29,103 --> 00:41:31,603
+- Where do the coordinates point to?
+- It's showing... to the left...
+
+585
+00:41:35,061 --> 00:41:36,144
+Is it next to the plane?
+
+586
+00:41:36,853 --> 00:41:37,769
+It's inside the plane.
+
+587
+00:41:56,144 --> 00:41:57,519
+Isn't Mom's knife inside?
+
+588
+00:41:58,894 --> 00:41:59,728
+No, it isn't there.
+
+589
+00:42:11,103 --> 00:42:14,228
+There's no knife out here, but a
+device has triggered an alarm.
+
+590
+00:42:19,894 --> 00:42:21,603
+Whatever Tiger withheld from us...
+
+591
+00:42:23,019 --> 00:42:24,353
+the technology gave it away.
+
+592
+00:42:24,769 --> 00:42:26,561
+It's the safe drop location
+of the lady agent.
+
+593
+00:42:26,811 --> 00:42:29,728
+Someone entered her safe drop location,
+and it triggered an alarm.
+
+594
+00:42:29,936 --> 00:42:32,811
+Kill that person and bring me the knife.
+
+595
+00:42:40,936 --> 00:42:42,603
+- What is this?
+- Projector.
+
+596
+00:42:43,103 --> 00:42:44,811
+There's an old projector.
+
+597
+00:42:45,186 --> 00:42:46,686
+How do we find the knife now?
+
+598
+00:42:48,269 --> 00:42:49,103
+We will find it!
+
+599
+00:42:51,019 --> 00:42:52,811
+If we load this one and play it...
+
+600
+00:42:53,519 --> 00:42:54,353
+...we will find it.
+
+601
+00:43:01,936 --> 00:43:03,644
+<i>29-06-1981</i>
+
+602
+00:43:03,894 --> 00:43:05,853
+<i>Mission Doku De-briefing.</i>
+
+603
+00:43:09,853 --> 00:43:11,394
+<i>Zara, let's begin.</i>
+
+604
+00:43:14,519 --> 00:43:15,936
+<i>Zara, it's mandatory.</i>
+
+605
+00:43:16,478 --> 00:43:18,228
+<i>Walrus, I will do the debriefing.</i>
+
+606
+00:43:19,103 --> 00:43:20,769
+<i>But let me do it my way. Yeah?</i>
+
+607
+00:43:24,394 --> 00:43:25,853
+<i>Mission Doku is accomplished.</i>
+
+608
+00:43:27,436 --> 00:43:30,853
+According to me,
+it's a catastrophic failure.
+
+609
+00:43:52,269 --> 00:43:54,561
+No, the Japanese backed off.
+
+610
+00:43:56,144 --> 00:43:57,603
+So, what's the decision?
+
+611
+00:43:58,061 --> 00:43:59,019
+Black Ops!
+
+612
+00:43:59,186 --> 00:44:01,061
+We need a plan and an agent.
+
+613
+00:44:06,353 --> 00:44:07,393
+You call this a plan, Tiger?
+
+614
+00:44:07,394 --> 00:44:08,728
+This plan is full of grey areas.
+
+615
+00:44:08,936 --> 00:44:10,727
+Walrus, we don't even have 75 hours left.
+
+616
+00:44:10,728 --> 00:44:13,228
+- So?
+- So, this is the best plan we have.
+
+617
+00:44:13,353 --> 00:44:16,103
+The package we want
+is at Kokusai Harbor, Japan.
+
+618
+00:44:16,353 --> 00:44:18,060
+We must figure out the route,
+infiltrate it,
+
+619
+00:44:18,061 --> 00:44:20,019
+recover the package, and bring it to India.
+
+620
+00:44:20,519 --> 00:44:23,394
+We can overcome all the obstacles
+with the help of the agent Chetta provides.
+
+621
+00:44:23,936 --> 00:44:24,935
+Let him find the agent.
+
+622
+00:44:24,936 --> 00:44:26,560
+So, Chetta hasn't found an agent yet.
+
+623
+00:44:26,561 --> 00:44:27,978
+Does he even realize the seriousness?
+
+624
+00:44:28,936 --> 00:44:31,311
+The package will be loaded
+onto the ship in 55 hours.
+
+625
+00:44:32,103 --> 00:44:34,019
+We miss the ship.
+We miss the package.
+
+626
+00:44:34,519 --> 00:44:36,894
+If we miss the package,
+what's the casualty we're looking at?
+
+627
+00:44:40,394 --> 00:44:42,394
+Chetta, I'm asking for just one agent.
+
+628
+00:44:42,561 --> 00:44:43,811
+Can't you find one agent?
+
+629
+00:44:43,978 --> 00:44:47,935
+You're asking me for an agent who
+knows how to read and speak Japanese,
+
+630
+00:44:47,936 --> 00:44:51,186
+has Aikido combat skills,
+and knows how to infiltrate.
+
+631
+00:44:51,353 --> 00:44:52,310
+It's a rare breed.
+
+632
+00:44:52,311 --> 00:44:54,936
+The PM's office will call.
+Will you give them the same reply?
+
+633
+00:44:55,103 --> 00:44:56,977
+The government has allocated lakhs
+for the training program
+
+634
+00:44:56,978 --> 00:44:58,602
+you have been running for eight years.
+
+635
+00:44:58,603 --> 00:45:00,353
+But when we're in need,
+you're giving excuses.
+
+636
+00:45:07,728 --> 00:45:08,728
+There's one agent.
+
+637
+00:45:10,353 --> 00:45:11,060
+Which agent?
+
+638
+00:45:11,061 --> 00:45:13,228
+No, no, he won't be on that list.
+
+639
+00:45:13,478 --> 00:45:14,228
+He's a trainee.
+
+640
+00:45:14,603 --> 00:45:15,353
+Trainee?
+
+641
+00:45:15,853 --> 00:45:17,561
+This mission requires
+field experience, Chetta.
+
+642
+00:45:17,686 --> 00:45:18,436
+Super!
+
+643
+00:45:19,019 --> 00:45:20,769
+Have you lost your mind?
+
+644
+00:45:20,894 --> 00:45:22,644
+Have you seen him, Walrus?
+No, right?
+
+645
+00:45:23,019 --> 00:45:23,811
+But I've seen him!
+
+646
+00:45:23,936 --> 00:45:25,894
+He possesses all the skills
+you want in an agent.
+
+647
+00:45:29,894 --> 00:45:30,811
+He's ready.
+
+648
+00:45:31,269 --> 00:45:32,186
+Trust me!
+
+649
+00:45:32,686 --> 00:45:33,519
+I know.
+
+650
+00:45:38,186 --> 00:45:39,478
+We have an agent, Madam.
+
+651
+00:45:51,103 --> 00:45:52,561
+Pick up the pace!
+
+652
+00:45:52,853 --> 00:45:53,853
+Pick up the pace.
+
+653
+00:45:54,019 --> 00:45:55,268
+Let all the woes end.
+
+654
+00:45:55,269 --> 00:45:57,436
+Lord Muruga will guard you all the way.
+
+655
+00:45:57,686 --> 00:45:59,935
+By the time your aunt finishes the ritual,
+the next season will be up.
+
+656
+00:45:59,936 --> 00:46:02,060
+You finish the ritual
+for that Busker, and bring him here.
+
+657
+00:46:02,061 --> 00:46:04,103
+Uncle, Bose has picked up the Lord's spear.
+
+658
+00:46:12,269 --> 00:46:14,519
+Now, Bose is the guardian angel
+guiding the other devotees.
+
+659
+00:46:14,644 --> 00:46:16,393
+Don't you dare call him a Busker.
+
+660
+00:46:16,394 --> 00:46:17,394
+You're right.
+
+661
+00:46:17,894 --> 00:46:21,436
+Okay, bathe the deity in turmeric water,
+perform the ritual, and bring him.
+
+662
+00:46:21,603 --> 00:46:23,478
+- Ask for forgiveness.
+- Forgive me, Lord.
+
+663
+00:46:30,644 --> 00:46:31,644
+Bring him soon.
+
+664
+00:46:34,811 --> 00:46:36,311
+Hey, I'm a deity now.
+
+665
+00:46:36,436 --> 00:46:38,686
+You're a deity to the people,
+not to me.
+
+666
+00:46:39,019 --> 00:46:41,728
+Hey! I won't be impressed by your antics.
+
+667
+00:46:55,894 --> 00:46:57,769
+Mom! Mom!
+
+668
+00:46:57,978 --> 00:46:58,727
+What is it?
+
+669
+00:46:58,728 --> 00:47:00,352
+A new booking from Madras is in
+to conduct a play.
+
+670
+00:47:00,353 --> 00:47:01,102
+I have to leave right away.
+
+671
+00:47:01,103 --> 00:47:01,977
+I'll pass on the spear to someone else.
+
+672
+00:47:01,978 --> 00:47:03,310
+How can you do this at the last minute?
+
+673
+00:47:03,311 --> 00:47:04,811
+This is an auspicious event
+happening after many years.
+
+674
+00:47:04,978 --> 00:47:06,103
+Please don't mess it up.
+
+675
+00:47:06,269 --> 00:47:07,685
+If your father hears you,
+he'll whack you.
+
+676
+00:47:07,686 --> 00:47:08,853
+Auntie, please wait.
+
+677
+00:47:09,061 --> 00:47:10,769
+Bose, you can conduct a play anytime.
+
+678
+00:47:10,936 --> 00:47:12,561
+The entire fleet of devotees
+is waiting for you.
+
+679
+00:47:12,728 --> 00:47:13,852
+The spear can't change hands now.
+
+680
+00:47:13,853 --> 00:47:16,060
+You don't know
+the gravity of the situation.
+
+681
+00:47:16,061 --> 00:47:17,269
+What's the problem with deity?
+
+682
+00:47:21,519 --> 00:47:23,353
+I have to leave right away
+because I got a new gig.
+
+683
+00:47:25,478 --> 00:47:30,394
+You see, after a long time,
+our family is blessed with the spear.
+
+684
+00:47:31,061 --> 00:47:33,228
+The fleet of devotees
+should not stop at any cost.
+
+685
+00:47:33,936 --> 00:47:38,311
+You must go to the top of the hill,
+get the Lord's permission, and then leave.
+
+686
+00:47:38,644 --> 00:47:41,019
+Didn't you teach me
+that one's job is their God?
+
+687
+00:47:41,728 --> 00:47:43,394
+I got a new gig, and I have to honor it.
+
+688
+00:47:44,186 --> 00:47:44,853
+Hey!
+
+689
+00:47:46,561 --> 00:47:47,269
+Bring me that.
+
+690
+00:47:47,769 --> 00:47:48,560
+Hand it over!
+
+691
+00:47:48,561 --> 00:47:50,061
+Bring me the water!
+
+692
+00:47:56,353 --> 00:47:58,728
+Pick up the camphor plate.
+
+693
+00:48:02,061 --> 00:48:03,394
+Pass the spear to me, deity.
+
+694
+00:48:09,603 --> 00:48:11,769
+Bloody Busker, get out of here.
+
+695
+00:48:11,936 --> 00:48:14,936
+You're leaving despite my warnings.
+I won't forgive you.
+
+696
+00:48:15,061 --> 00:48:16,269
+You won't succeed in your work.
+
+697
+00:48:16,644 --> 00:48:17,936
+You're leaving me.
+
+698
+00:48:18,311 --> 00:48:19,436
+You're abandoning the Deity.
+
+699
+00:48:19,561 --> 00:48:21,394
+You're disrespecting
+the people of this village.
+
+700
+00:48:21,561 --> 00:48:22,894
+You won't succeed in your work.
+
+701
+00:48:23,311 --> 00:48:24,561
+You will never succeed.
+
+702
+00:48:25,144 --> 00:48:29,436
+You'll be ruined.
+You'll be ruined.
+
+703
+00:48:29,728 --> 00:48:30,394
+Muruga!
+
+704
+00:48:36,061 --> 00:48:36,936
+What happened?
+
+705
+00:48:38,769 --> 00:48:39,769
+The altitude, Madam.
+
+706
+00:48:40,353 --> 00:48:43,144
+I've never crossed the height
+of a palm tree.
+
+707
+00:48:46,811 --> 00:48:48,311
+Are you clear on the briefing?
+
+708
+00:48:48,478 --> 00:48:49,144
+Yes, Madam.
+
+709
+00:48:49,644 --> 00:48:50,644
+We're heading to Delhi now.
+
+710
+00:48:50,894 --> 00:48:52,478
+Then, from Delhi, we'll arrive
+in Japan in 8 hours.
+
+711
+00:48:52,811 --> 00:48:54,103
+There, we have to track down a man.
+
+712
+00:48:54,394 --> 00:48:56,436
+And retrieve a package from the ship.
+
+713
+00:48:56,853 --> 00:48:58,478
+Then we return to India with the package.
+
+714
+00:48:59,353 --> 00:49:00,811
+But it's not mentioned
+what's inside the package.
+
+715
+00:49:00,978 --> 00:49:03,103
+That's the need-to-know details, Bose.
+
+716
+00:49:03,769 --> 00:49:05,269
+You will know when it's required.
+
+717
+00:49:05,561 --> 00:49:08,144
+We're entering Japan as Indian civilians.
+
+718
+00:49:08,436 --> 00:49:09,936
+And will be acting as husband and wife.
+
+719
+00:49:10,061 --> 00:49:11,811
+I'm aware of our details, Madam.
+
+720
+00:49:11,978 --> 00:49:12,810
+I memorized everything.
+
+721
+00:49:12,811 --> 00:49:14,894
+They'll grill you with questions
+at the airport in Japan.
+
+722
+00:49:15,228 --> 00:49:17,310
+We should know about
+each other very well.
+
+723
+00:49:17,311 --> 00:49:18,561
+Like the back of our hands.
+
+724
+00:49:19,603 --> 00:49:22,603
+- Back of...
+- Super! He does not know English.
+
+725
+00:49:22,769 --> 00:49:23,935
+Like the back of my hand means...
+
+726
+00:49:23,936 --> 00:49:26,019
+you should be able to say it
+even if woken mid-sleep.
+
+727
+00:49:26,353 --> 00:49:27,228
+- I'll grasp it soon.
+- Forget about English.
+
+728
+00:49:27,394 --> 00:49:28,686
+Do you know Japanese well, at least?
+
+729
+00:49:29,061 --> 00:49:31,019
+- I know, Madam.
+- How much do you know?
+
+730
+00:49:31,436 --> 00:49:33,811
+Ah... like... back of my hand.
+
+731
+00:49:38,728 --> 00:49:39,853
+<i>Message from Agent Tiger.</i>
+
+732
+00:49:40,228 --> 00:49:41,477
+<i>Vector breach at base.</i>
+
+733
+00:49:41,478 --> 00:49:43,353
+<i>I repeat, vector breach.</i>
+
+734
+00:49:46,269 --> 00:49:47,936
+Captain, do not head to Delhi.
+
+735
+00:49:48,061 --> 00:49:50,644
+Head back to base.
+I repeat, head back to base.
+
+736
+00:49:51,103 --> 00:49:52,353
+Confirm, do you understand?
+
+737
+00:49:52,519 --> 00:49:54,144
+Roger, ma'am.
+I'll change the course.
+
+738
+00:49:55,061 --> 00:49:56,553
+<i>Chetta, aren't we going to Delhi?</i>
+
+739
+00:49:56,644 --> 00:49:58,519
+No! We're heading to another place.
+
+740
+00:51:19,728 --> 00:51:21,186
+How did so many of them get out?
+
+741
+00:51:21,436 --> 00:51:22,853
+These people don't listen to our requests.
+
+742
+00:51:23,103 --> 00:51:24,436
+They keep crossing the fence.
+
+743
+00:51:24,769 --> 00:51:26,144
+We convince them and ask them to get back.
+
+744
+00:52:19,603 --> 00:52:21,810
+It's 298 kelvin and rising like hell.
+
+745
+00:52:21,811 --> 00:52:24,436
+To buy time, we should redirect
+the thermal exchange, Tiger.
+
+746
+00:52:25,311 --> 00:52:26,478
+Sardar, bring me the pliers.
+
+747
+00:52:29,144 --> 00:52:29,936
+Sardar,
+
+748
+00:52:30,311 --> 00:52:31,144
+bring me the pliers.
+
+749
+00:53:14,103 --> 00:53:15,269
+What's happening out here, sir?
+
+750
+00:53:16,561 --> 00:53:18,061
+I can sense
+that it's a life-threatening danger.
+
+751
+00:53:18,686 --> 00:53:19,811
+But I don't understand.
+
+752
+00:53:21,019 --> 00:53:22,436
+Sir, what's in that tent?
+
+753
+00:53:23,686 --> 00:53:24,561
+Is it a nuclear weapon?
+
+754
+00:53:24,853 --> 00:53:26,436
+It's worse than a nuclear weapon, Bose.
+
+755
+00:53:26,978 --> 00:53:29,394
+It's a bio-weapon created by the Japanese.
+
+756
+00:53:29,728 --> 00:53:31,228
+Bloody, bio-weapon.
+
+757
+00:53:35,394 --> 00:53:36,478
+What is a bio-weapon?
+
+758
+00:53:37,103 --> 00:53:39,019
+Is it similar to spreading an epidemic
+through bacteria?
+
+759
+00:53:40,436 --> 00:53:43,853
+During World War II, Japan created it.
+
+760
+00:53:44,311 --> 00:53:47,103
+As their country’s economy was declining
+
+761
+00:53:47,561 --> 00:53:50,561
+the Japanese decided to sell this to
+a terrorist nation on the black market.
+
+762
+00:53:50,894 --> 00:53:54,144
+<i>The safe place they chose
+to make the exchange is India.</i>
+
+763
+00:53:54,436 --> 00:53:58,103
+<i>A military operation was carried out
+to prevent this from happening.</i>
+
+764
+00:53:58,436 --> 00:54:00,478
+The Japanese were completely
+wiped out during the operation.
+
+765
+00:54:00,853 --> 00:54:04,561
+<i>But the weapon fell from the mountain
+and started leaking.</i>
+
+766
+00:54:05,186 --> 00:54:08,019
+<i>Because of Zara's expertise,
+we could contain the weapon.</i>
+
+767
+00:54:09,686 --> 00:54:15,228
+<i>But in no time, it was airborne
+across the nearby villages in the forest.</i>
+
+768
+00:54:15,894 --> 00:54:19,436
+3000 villagers were infected.
+
+769
+00:54:19,894 --> 00:54:21,853
+No medicine was working.
+
+770
+00:54:22,686 --> 00:54:24,978
+<i>We quarantined the entire village.</i>
+
+771
+00:54:26,019 --> 00:54:27,853
+<i>Everyone is dying.</i>
+
+772
+00:54:38,394 --> 00:54:40,519
+Just a leak caused this situation.
+
+773
+00:54:40,811 --> 00:54:44,353
+The weapon is unstable and might explode.
+
+774
+00:54:47,769 --> 00:54:52,436
+<i>Zara is stabilizing the weapon
+to prevent it from exploding.</i>
+
+775
+00:54:53,019 --> 00:54:59,186
+<i>If it explodes, the entire nation will
+be destroyed, not just one village.</i>
+
+776
+00:55:00,269 --> 00:55:05,686
+Imagine how much destruction
+a pandemic without a cure would cause.
+
+777
+00:55:06,811 --> 00:55:08,603
+Sir, how do we stop it from exploding?
+
+778
+00:55:09,978 --> 00:55:11,478
+There's only one way to prevent it.
+
+779
+00:55:11,686 --> 00:55:13,228
+To defunct the weapon.
+
+780
+00:55:13,436 --> 00:55:16,728
+We must pump an antidote
+into the weapon.
+
+781
+00:55:17,061 --> 00:55:20,603
+Only one medicine
+works against this weapon.
+
+782
+00:55:21,228 --> 00:55:22,061
+Colistin!
+
+783
+00:55:23,978 --> 00:55:26,186
+<i>Only the Japanese possess this medicine.</i>
+
+784
+00:55:27,728 --> 00:55:31,311
+<i>To destroy the weapon,
+we need the antidote.</i>
+
+785
+00:55:32,228 --> 00:55:36,936
+<i>We need the same antidote
+to save the people from dying.</i>
+
+786
+00:55:37,936 --> 00:55:41,769
+Japan is going to sell the antidote
+to the same terrorist nation.
+
+787
+00:55:42,019 --> 00:55:47,186
+Our Japan Black Operation is to steal and
+safely bring the 3-tonne Colistin to India.
+
+788
+00:55:49,519 --> 00:55:50,769
+It's stabilized.
+
+789
+00:55:53,019 --> 00:55:55,978
+If it's placed inside, it'll be stable.
+
+790
+00:55:56,853 --> 00:55:59,019
+Earlier, we had 70 hours.
+
+791
+00:55:59,478 --> 00:56:01,853
+Now it's down 49 hours.
+
+792
+00:56:06,061 --> 00:56:07,311
+Chetta, please speak to Delhi.
+
+793
+00:56:07,478 --> 00:56:09,019
+We only have 49 hours left.
+
+794
+00:56:09,311 --> 00:56:10,894
+We need naval and air force support.
+
+795
+00:56:11,103 --> 00:56:13,060
+Also, we need unconditional support
+once we arrive in Japan.
+
+796
+00:56:13,061 --> 00:56:13,769
+- Okay?
+- Yes!
+
+797
+00:56:34,978 --> 00:56:36,603
+Sir, someone is inside.
+
+798
+00:56:37,144 --> 00:56:38,019
+Please step aside.
+
+799
+00:56:44,769 --> 00:56:45,853
+Sir, the infected!
+
+800
+00:56:48,519 --> 00:56:49,643
+How did they get inside?
+
+801
+00:56:49,644 --> 00:56:51,185
+That, too, there's an infant.
+Bring them out.
+
+802
+00:56:51,186 --> 00:56:53,727
+Madam, they're my everything.
+
+803
+00:56:53,728 --> 00:56:55,477
+Notice my children's hands and legs.
+
+804
+00:56:55,478 --> 00:56:57,436
+They're not infected.
+
+805
+00:56:57,561 --> 00:57:01,394
+Please take them away from this forest.
+
+806
+00:57:02,686 --> 00:57:04,603
+For God's sake, spare them.
+
+807
+00:57:04,769 --> 00:57:07,311
+They'll survive on their own.
+
+808
+00:57:08,478 --> 00:57:09,978
+We finished their blood test.
+
+809
+00:57:10,228 --> 00:57:11,560
+They're already infected.
+
+810
+00:57:11,561 --> 00:57:13,936
+Madam, please don't say that.
+
+811
+00:57:14,899 --> 00:57:16,898
+For God's sake, please take them away.
+
+812
+00:57:16,899 --> 00:57:18,588
+They'll somehow survive elsewhere.
+
+813
+00:57:18,744 --> 00:57:20,661
+Please step away from her.
+
+814
+00:57:21,144 --> 00:57:22,269
+We'll bring the antidote soon.
+
+815
+00:57:22,478 --> 00:57:23,102
+Please step away.
+
+816
+00:57:23,103 --> 00:57:25,103
+When will you bring the medicine?
+
+817
+00:57:26,269 --> 00:57:28,644
+You've been saying this for two days.
+
+818
+00:57:29,614 --> 00:57:31,947
+One by one, people are dying.
+
+819
+00:57:32,179 --> 00:57:35,402
+This morning, my husband died too.
+
+820
+00:57:35,826 --> 00:57:39,076
+Madam, at least let my children live.
+
+821
+00:57:40,267 --> 00:57:42,517
+Sardar, remove those kids
+from the vehicle.
+
+822
+00:57:52,061 --> 00:57:53,728
+Don't be afraid. I won't harm you.
+
+823
+00:57:54,311 --> 00:57:55,311
+What's your name?
+
+824
+00:57:55,978 --> 00:57:56,978
+Yoganandan.
+
+825
+00:57:57,811 --> 00:57:59,061
+Are you going to leave your mother behind?
+
+826
+00:58:01,311 --> 00:58:03,394
+How will you take care of the child
+without your mother?
+
+827
+00:58:03,853 --> 00:58:05,103
+Mother needs to be cured, right?
+
+828
+00:58:06,894 --> 00:58:08,019
+We're here to make that happen.
+
+829
+00:58:08,936 --> 00:58:09,894
+Come on, step out.
+
+830
+00:58:10,061 --> 00:58:11,853
+Hey! Don't come back.
+
+831
+00:58:11,978 --> 00:58:14,061
+Ma'am, please make them understand.
+
+832
+00:58:15,769 --> 00:58:17,518
+Don't come back. Get back inside.
+
+833
+00:58:17,519 --> 00:58:19,560
+If you come near me,
+you'll be infected.
+
+834
+00:58:19,561 --> 00:58:20,768
+Please listen to me.
+
+835
+00:58:20,769 --> 00:58:22,061
+Go! Go!
+
+836
+00:58:22,228 --> 00:58:23,477
+Take your brother away from here.
+
+837
+00:58:23,478 --> 00:58:25,394
+Please don't come here.
+Get out of here.
+
+838
+00:58:25,769 --> 00:58:27,686
+My mother prevents me
+from going near her.
+
+839
+00:58:29,269 --> 00:58:30,811
+Will I die if I go near her?
+
+840
+00:58:33,811 --> 00:58:35,936
+No! You won't die, my child.
+
+841
+00:58:38,311 --> 00:58:39,561
+Your mother won't die.
+
+842
+00:58:42,269 --> 00:58:43,894
+Neither will the people of this village.
+
+843
+00:58:47,103 --> 00:58:50,353
+- The medicine will be here soon.
+- Are you sure?
+
+844
+00:58:53,103 --> 00:58:54,436
+Do you see that mountain?
+
+845
+00:58:56,269 --> 00:58:57,394
+Go atop the hill...
+
+846
+00:58:58,853 --> 00:58:59,936
+and look to the east.
+
+847
+00:59:01,519 --> 00:59:02,769
+In two days, a vehicle will arrive.
+
+848
+00:59:04,603 --> 00:59:05,936
+If that vehicle arrives...
+
+849
+00:59:07,603 --> 00:59:08,978
+That means I'm back with the medicine.
+
+850
+00:59:10,686 --> 00:59:11,478
+Okay?
+
+851
+00:59:13,436 --> 00:59:13,978
+Go.
+
+852
+00:59:15,269 --> 00:59:16,728
+Hey, don't come near me!
+
+853
+00:59:16,936 --> 00:59:18,894
+I'm telling you, get out of here.
+
+854
+00:59:19,019 --> 00:59:20,728
+- Go from here.
+- Mom, they're bringing the medicine.
+
+855
+00:59:21,269 --> 00:59:22,768
+Mom, please hear me out.
+
+856
+00:59:22,769 --> 00:59:24,228
+The medicine will be here soon.
+
+857
+00:59:24,561 --> 00:59:27,186
+This, sir, will bring the medicine.
+
+858
+00:59:29,436 --> 00:59:30,936
+Go away, son!
+
+859
+00:59:34,519 --> 00:59:36,686
+I told you to remove them from the vehicle.
+
+860
+00:59:37,519 --> 00:59:38,811
+Instead, you're giving them hope.
+
+861
+00:59:39,061 --> 00:59:41,228
+Even we're not aware
+of what's going to happen.
+
+862
+00:59:43,603 --> 00:59:45,144
+Fear is also contagious, sir.
+
+863
+00:59:46,269 --> 00:59:49,269
+If we keep feeding fear,
+we'll get infected too.
+
+864
+00:59:50,436 --> 00:59:51,769
+Right now, we need hope.
+
+865
+00:59:52,394 --> 00:59:54,853
+Not just for them but for me too.
+
+866
+00:59:56,519 --> 00:59:58,394
+Somehow, we should bring
+the antidote from Japan.
+
+867
+00:59:59,978 --> 01:00:01,436
+We should successfully
+accomplish the mission.
+
+868
+01:00:03,561 --> 01:00:04,686
+<i>Information to base.</i>
+
+869
+01:00:05,228 --> 01:00:08,228
+<i>Operation Doku starts at 01:08.</i>
+
+870
+01:00:08,436 --> 01:00:11,978
+<i>To find which ship
+Colistin is being transported.</i>
+
+871
+01:00:43,561 --> 01:00:45,228
+You can't get to my Boss!
+
+872
+01:00:47,269 --> 01:00:49,352
+You'll be dead by then!
+But we'll find you!
+
+873
+01:00:49,353 --> 01:00:52,144
+And shred you into pieces!
+
+874
+01:00:52,561 --> 01:00:54,144
+Colistin will be gone!
+
+875
+01:00:54,769 --> 01:00:55,811
+No way!
+
+876
+01:01:03,269 --> 01:01:05,603
+<i>I'm Shigeru from Yono,
+here to pick up a package.</i>
+
+877
+01:01:05,811 --> 01:01:07,643
+<i>I'm on a train from Sendai
+in the green car.</i>
+
+878
+01:01:07,644 --> 01:01:08,894
+<i>Make sure the package
+is in check with the Police.</i>
+
+879
+01:01:09,769 --> 01:01:12,353
+The person transporting
+the Colistin package is Shigeru.
+
+880
+01:01:13,519 --> 01:01:16,061
+He's heading to a factory
+to pick up the Colistin package.
+
+881
+01:01:16,936 --> 01:01:18,519
+When and how is he transporting it?
+
+882
+01:01:19,353 --> 01:01:21,853
+Yono station.
+He's boarding the 08:35 a.m. train.
+
+883
+01:01:22,269 --> 01:01:23,728
+If we follow him,
+we'll know the details, Madam.
+
+884
+01:01:25,728 --> 01:01:29,686
+YONO STATION
+
+885
+01:01:52,894 --> 01:01:53,894
+Step back!
+
+886
+01:01:57,019 --> 01:01:57,728
+Sorry!
+
+887
+01:01:57,978 --> 01:01:59,227
+Sorry! Sorry!
+
+888
+01:01:59,228 --> 01:02:00,185
+I apologize!
+
+889
+01:02:00,186 --> 01:02:02,144
+- Sorry!
+- I apologize!
+
+890
+01:02:02,269 --> 01:02:03,478
+Sorry! Sorry!
+
+891
+01:02:12,103 --> 01:02:13,769
+Sorry! Pardon me!
+
+892
+01:02:18,061 --> 01:02:18,853
+Darling!
+
+893
+01:02:22,186 --> 01:02:23,311
+What are you doing?
+
+894
+01:02:23,894 --> 01:02:27,269
+The old man reading a book is Shigeru.
+
+895
+01:02:29,686 --> 01:02:33,019
+He's here with the force and heavily armed.
+
+896
+01:02:33,769 --> 01:02:37,769
+But why are they heavily armed
+before picking up the package?
+
+897
+01:02:39,936 --> 01:02:41,519
+I suspect something is not right.
+
+898
+01:02:46,228 --> 01:02:47,186
+What happened?
+
+899
+01:02:49,936 --> 01:02:51,519
+They've already picked up the package.
+
+900
+01:02:52,144 --> 01:02:53,103
+The package is on the train.
+
+901
+01:02:53,228 --> 01:02:53,811
+Here?
+
+902
+01:02:54,769 --> 01:02:55,519
+Are you sure?
+
+903
+01:02:57,728 --> 01:02:59,728
+- Madam, get off the train.
+- Why?
+
+904
+01:03:00,103 --> 01:03:01,436
+Please listen and get off the train.
+
+905
+01:03:02,394 --> 01:03:05,186
+Bose, why are we off the train?
+The package is getting away.
+
+906
+01:03:05,519 --> 01:03:07,978
+If we are on the train, we can only
+chase the package, not take it away.
+
+907
+01:03:08,394 --> 01:03:10,352
+We should arrive before
+this train arrives at its destination.
+
+908
+01:03:10,353 --> 01:03:12,603
+- What if we lose it?
+- We won't lose it, Madam.
+
+909
+01:03:16,978 --> 01:03:17,769
+<i>Are you sure?</i>
+
+910
+01:03:18,186 --> 01:03:19,185
+<i>Did you see the Colistin?</i>
+
+911
+01:03:19,186 --> 01:03:20,603
+Sir, two iron chests.
+
+912
+01:03:20,811 --> 01:03:21,936
+It must be 1.5 tonnes each.
+
+913
+01:03:22,103 --> 01:03:23,477
+Also, it had
+the pharma company's label on it.
+
+914
+01:03:23,478 --> 01:03:24,603
+It's confirmed, Colistin.
+
+915
+01:03:24,811 --> 01:03:27,310
+<i>Fine! Why didn't you follow the package?</i>
+
+916
+01:03:27,311 --> 01:03:28,227
+Sir, the intel was wrong.
+
+917
+01:03:28,228 --> 01:03:30,061
+They're not heading to a seaport
+but the airport.
+
+918
+01:03:30,228 --> 01:03:31,186
+<i>How sure are you?</i>
+
+919
+01:03:31,519 --> 01:03:33,686
+Sir, the containers I spotted
+are not marine containers.
+
+920
+01:03:33,978 --> 01:03:36,644
+It's a flatbed container
+that is transported in cargo planes.
+
+921
+01:03:37,269 --> 01:03:39,352
+Moreover, the train route is F72.
+
+922
+01:03:39,353 --> 01:03:40,602
+There's no harbour in that direction.
+
+923
+01:03:40,603 --> 01:03:41,644
+<i>Only an airport is in that direction.</i>
+
+924
+01:03:41,811 --> 01:03:43,936
+<i>We must reach the airport
+before the package does.</i>
+
+925
+01:03:44,061 --> 01:03:46,728
+Sir, please extract information on all
+the cargo planes leaving Haneda Airport.
+
+926
+01:03:46,978 --> 01:03:49,269
+Get two tickets for us on any flight.
+
+927
+01:03:56,394 --> 01:03:59,103
+At the airport, if you're planning to pull
+any antics, inform me beforehand.
+
+928
+01:03:59,853 --> 01:04:00,894
+I can't improvise like you.
+
+929
+01:04:02,436 --> 01:04:03,353
+I need to be prepared.
+
+930
+01:04:03,811 --> 01:04:04,769
+Sorry, Madam.
+
+931
+01:04:11,186 --> 01:04:12,478
+Sardar, you were right.
+
+932
+01:04:12,603 --> 01:04:14,894
+Flight AN225 departs at 13:30.
+
+933
+01:04:15,103 --> 01:04:16,478
+They're taking it to South Africa.
+
+934
+01:04:16,728 --> 01:04:18,603
+However, Colistin is yet to
+arrive at the airport.
+
+935
+01:04:18,769 --> 01:04:20,936
+We must stop them before loading it.
+
+936
+01:04:21,061 --> 01:04:22,728
+Let them load it, sir.
+
+937
+01:04:23,978 --> 01:04:25,103
+Sir, please tell me the flight plan.
+
+938
+01:04:25,603 --> 01:04:27,811
+Taiwan, China Sea,
+
+939
+01:04:28,019 --> 01:04:30,310
+- Indian Ocean, Yemen,
+- Wait, Indian Ocean?
+
+940
+01:04:30,311 --> 01:04:31,019
+Yes!
+
+941
+01:04:31,353 --> 01:04:32,353
+That's what we need.
+
+942
+01:04:36,978 --> 01:04:39,228
+Sir, Madam, and I will clear the
+airport security and enter the airport.
+
+943
+01:04:39,519 --> 01:04:41,686
+We'll find out which tarmac
+and board the flight.
+
+944
+01:04:41,853 --> 01:04:44,769
+Once the flight is above the Indian Ocean,
+ask them to send a VLF signal.
+
+945
+01:04:45,103 --> 01:04:46,519
+- Once we get the VLF signal--
+- Please wait.
+
+946
+01:04:46,894 --> 01:04:48,519
+How are we going to get on that plane?
+
+947
+01:04:48,811 --> 01:04:49,603
+I don't get it.
+
+948
+01:04:50,353 --> 01:04:51,477
+Please explain in detail.
+
+949
+01:04:51,478 --> 01:04:53,478
+How's the VLF signal
+going to help steal the Colistin?
+
+950
+01:04:53,644 --> 01:04:55,103
+We're not going to steal
+but land the plane.
+
+951
+01:04:55,269 --> 01:04:57,643
+We're going to freaking
+land the plane in India.
+
+952
+01:04:57,644 --> 01:04:58,603
+Hijack!
+
+953
+01:05:05,019 --> 01:05:05,894
+This is the cargo flight.
+
+954
+01:05:06,186 --> 01:05:07,269
+AN225
+
+955
+01:05:09,728 --> 01:05:11,185
+Madam, they're here.
+We don't have time.
+
+956
+01:05:11,186 --> 01:05:12,978
+- I need a stethoscope.
+- Steth?
+
+957
+01:05:13,311 --> 01:05:15,144
+Steal one from the clinic
+and meet me near the gate.
+
+958
+01:05:18,144 --> 01:05:18,936
+Sorry!
+
+959
+01:05:46,061 --> 01:05:46,894
+Is it yours?
+
+960
+01:05:50,436 --> 01:05:51,353
+Oh, no!
+
+961
+01:05:51,478 --> 01:05:53,394
+My scarf!
+
+962
+01:05:53,597 --> 01:05:54,472
+Sorry!
+
+963
+01:05:55,644 --> 01:05:56,936
+I'm sorry! Sorry!
+
+964
+01:05:57,978 --> 01:06:01,103
+He damaged my scarf.
+
+965
+01:06:01,519 --> 01:06:02,769
+I'm sorry. I didn't know.
+
+966
+01:06:04,436 --> 01:06:05,519
+It's okay!
+
+967
+01:06:08,269 --> 01:06:13,560
+My girl, if someone says please or sorry
+
+968
+01:06:13,561 --> 01:06:14,853
+say, it's okay.
+
+969
+01:06:15,728 --> 01:06:17,311
+Now, tell him that.
+
+970
+01:06:17,936 --> 01:06:19,019
+Okay?
+
+971
+01:06:21,103 --> 01:06:22,603
+It's okay!
+
+972
+01:06:29,144 --> 01:06:30,769
+That soldier must've spotted you
+on the train.
+
+973
+01:06:31,144 --> 01:06:32,061
+Did he recognize you?
+
+974
+01:06:32,603 --> 01:06:34,728
+They never looked at me.
+They were only looking at you.
+
+975
+01:06:40,603 --> 01:06:42,978
+Madam, get ready.
+We gotta run!
+
+976
+01:06:44,519 --> 01:06:45,686
+Hey, what is this?
+
+977
+01:06:45,894 --> 01:06:46,644
+Sodium.
+
+978
+01:06:48,019 --> 01:06:49,019
+What happens if you put it in water?
+
+979
+01:06:49,186 --> 01:06:49,853
+It'll explode.
+
+980
+01:06:59,644 --> 01:07:01,061
+Another day.
+Another flight.
+
+981
+01:07:01,353 --> 01:07:03,144
+Buckle up, guys!
+
+982
+01:07:03,603 --> 01:07:05,644
+Right! Secured and tight!
+
+983
+01:07:14,561 --> 01:07:16,228
+What?!
+The landing gear is stuck.
+
+984
+01:07:33,519 --> 01:07:35,269
+<i>Now tell me why you need
+a stethoscope?</i>
+
+985
+01:07:35,603 --> 01:07:37,894
+It'll take 6 hours for us to reach
+the Indian Ocean.
+
+986
+01:07:38,186 --> 01:07:40,103
+We should also know
+the plane has entered Indian airspace.
+
+987
+01:07:40,311 --> 01:07:42,728
+That's why I asked Walrus to launch VL--
+
+988
+01:07:43,061 --> 01:07:44,936
+VLF, Madam. Very Low Frequency.
+
+989
+01:07:45,061 --> 01:07:46,269
+I've asked them to transmit
+over the Pilot's radio.
+
+990
+01:07:46,394 --> 01:07:47,144
+VLF signal!
+
+991
+01:07:47,269 --> 01:07:49,311
+AN225
+
+992
+01:07:50,228 --> 01:07:50,727
+Copy that.
+
+993
+01:07:50,728 --> 01:07:51,935
+Human ears won't pick up that signal.
+
+994
+01:07:51,936 --> 01:07:52,768
+But we can hear it using this.
+
+995
+01:07:52,769 --> 01:07:54,519
+Once we get the signal,
+we begin the mission.
+
+996
+01:07:54,686 --> 01:07:57,186
+<i>Upstairs, there will be 8-10 soldiers
+surrounding the Colistin container.</i>
+
+997
+01:07:57,353 --> 01:07:58,478
+I will handle them.
+
+998
+01:07:58,769 --> 01:08:00,269
+- You...
+- I'll control the cockpit.
+
+999
+01:08:03,103 --> 01:08:05,686
+If we land the plane next to the village...
+
+1000
+01:08:06,061 --> 01:08:08,019
+we can give the Colistin to the people.
+
+1001
+01:08:19,019 --> 01:08:20,686
+<i>Agent Tiger, this is tower command.</i>
+
+1002
+01:08:20,936 --> 01:08:22,644
+<i>Flight Tango crosses the Indian Ocean.</i>
+
+1003
+01:08:23,353 --> 01:08:26,269
+- Send the VLF signal.
+- 225
+
+1004
+01:08:35,436 --> 01:08:38,644
+Commander! Incoming VLF signal
+from the Indian Airbase.
+
+1005
+01:08:38,811 --> 01:08:40,436
+Could be a breach in security.
+
+1006
+01:08:41,728 --> 01:08:44,728
+Pilot! You encountered an issue
+with the landing gear, right?
+
+1007
+01:08:44,894 --> 01:08:45,644
+Yes!
+
+1008
+01:08:52,436 --> 01:08:54,353
+Soldiers, assemble!
+
+1009
+01:08:55,978 --> 01:08:57,353
+Come on, lock and load.
+
+1010
+01:08:58,686 --> 01:09:02,144
+If shooting landing gear wasn't an issue,
+you'd be dead by now.
+
+1011
+01:09:05,103 --> 01:09:06,103
+Do you comprehend?
+
+1012
+01:09:18,894 --> 01:09:21,603
+<i>♪ O valiant spear of Lord Muruga ♪</i>
+
+1013
+01:09:21,728 --> 01:09:24,353
+<i>♪ All hail to Lord Muruga's spear ♪</i>
+
+1014
+01:09:24,519 --> 01:09:26,143
+<i>♪ O valiant spear ♪</i>
+
+1015
+01:09:26,144 --> 01:09:28,143
+<i>The rear hatch is open.
+The lever is jammed. Be careful!</i>
+
+1016
+01:09:28,144 --> 01:09:30,393
+<i>♪ O valiant spear of Lord Muruga ♪</i>
+
+1017
+01:09:30,394 --> 01:09:32,852
+<i>♪ The spear that dances in the hand ♪</i>
+
+1018
+01:09:32,853 --> 01:09:35,561
+<i>♪ The radiant Spear
+That pierces every direction ♪</i>
+
+1019
+01:09:35,686 --> 01:09:38,436
+<i>♪ The victorious Spear
+That strikes down the enemy ♪</i>
+
+1020
+01:09:38,561 --> 01:09:41,269
+<i>♪ The Spear
+That splits the mountain apart! ♪</i>
+
+1021
+01:09:41,394 --> 01:09:43,519
+<i>♪ The one who rises in glory ♪</i>
+
+1022
+01:09:43,686 --> 01:09:46,353
+<i>♪ The one who sets
+the very sparks of fire ablaze ♪</i>
+
+1023
+01:09:46,519 --> 01:09:49,061
+<i>♪ His is the blood-red ocean, ♪</i>
+
+1024
+01:09:49,186 --> 01:09:51,853
+<i>♪ And the roaring sea
+Itself bears witness ♪</i>
+
+1025
+01:09:52,019 --> 01:09:54,686
+<i>♪ The war drums thunder,
+The battle cries resound ♪</i>
+
+1026
+01:09:54,811 --> 01:09:57,769
+<i>♪ Like lightning flashing across the
+heavens, His sacred feet advance ♪</i>
+
+1027
+01:09:58,894 --> 01:10:01,227
+<i>♪ The spear of the Mother’s son,
+The blood of the divine warrior ♪</i>
+
+1028
+01:10:01,228 --> 01:10:04,060
+<i>♪ At his very approach,
+Death itself trembles in its stride ♪</i>
+
+1029
+01:10:04,061 --> 01:10:05,435
+<i>♪ Rising in a frenzy of rage ♪</i>
+
+1030
+01:10:05,436 --> 01:10:07,143
+<i>♪ He makes even the mountains
+Bow and roll ♪</i>
+
+1031
+01:10:07,144 --> 01:10:08,268
+<i>♪ With a weapon in one hand ♪</i>
+
+1032
+01:10:08,269 --> 01:10:09,893
+<i>♪ He tears through
+All that stands before him ♪</i>
+
+1033
+01:10:09,894 --> 01:10:12,353
+<i>♪ The spear that dances in the hand ♪</i>
+
+1034
+01:10:12,478 --> 01:10:15,103
+<i>♪ The radiant Spear
+That pierces every direction ♪</i>
+
+1035
+01:10:15,269 --> 01:10:18,018
+<i>♪ The victorious Spear
+That strikes down the enemy ♪</i>
+
+1036
+01:10:18,019 --> 01:10:20,686
+<i>♪ The Spear
+That splits the mountain apart! ♪</i>
+
+1037
+01:10:45,853 --> 01:10:46,853
+Madam!
+
+1038
+01:10:47,936 --> 01:10:48,978
+Cockpit!
+
+1039
+01:10:50,686 --> 01:10:53,435
+<i>♪ A Tamil warrior rises among us
+His sword leading the way ♪</i>
+
+1040
+01:10:53,436 --> 01:10:56,144
+<i>♪ Even the darkness of night falls
+Beneath his command ♪</i>
+
+1041
+01:10:56,269 --> 01:10:59,103
+<i>♪ The radiant Spear shines forth
+Behold its blazing brilliance! ♪</i>
+
+1042
+01:10:59,228 --> 01:11:01,935
+<i>♪ He will come for me,
+That is what my heart declares ♪</i>
+
+1043
+01:11:01,936 --> 01:11:05,144
+<i>♪ And when he comes,
+The darkness itself will bow before him ♪</i>
+
+1044
+01:11:08,353 --> 01:11:10,353
+If you land where I tell you.
+I'm going to let you live.
+
+1045
+01:11:13,103 --> 01:11:16,060
+Autopilot done.
+We will land at your location.
+
+1046
+01:11:16,061 --> 01:11:17,311
+In twenty-five minutes.
+
+1047
+01:11:28,728 --> 01:11:29,769
+Agent Tiger!
+
+1048
+01:12:02,228 --> 01:12:03,436
+No! No! No! No!
+
+1049
+01:12:16,728 --> 01:12:18,603
+- No!
+- Don't do it! Don't!
+
+1050
+01:12:18,728 --> 01:12:20,311
+Long live Japan!
+
+1051
+01:12:38,811 --> 01:12:39,603
+Madam!
+
+1052
+01:12:57,144 --> 01:12:57,978
+Sardar!
+
+1053
+01:12:58,728 --> 01:13:01,103
+There's a safety parachute
+in the Colistin crate.
+
+1054
+01:13:01,686 --> 01:13:03,936
+If you pull that,
+the crates will land safely.
+
+1055
+01:13:54,269 --> 01:13:57,561
+<i>Please take them away.
+At least let my children survive.</i>
+
+1056
+01:13:58,936 --> 01:14:01,769
+<i>The medicine will be here soon.
+No one will die in the village.</i>
+
+1057
+01:15:15,936 --> 01:15:17,728
+Ma'am, I hope you're not hurt.
+
+1058
+01:15:21,853 --> 01:15:23,394
+We're 45 kms away from the base.
+
+1059
+01:15:23,603 --> 01:15:24,644
+We'll arrive in two hours.
+
+1060
+01:15:24,769 --> 01:15:26,353
+Sir, were we able to locate
+the other Colistin crate?
+
+1061
+01:15:27,019 --> 01:15:28,228
+The search party is looking for it.
+
+1062
+01:15:28,478 --> 01:15:29,977
+First, let's take this crate
+to the village.
+
+1063
+01:15:29,978 --> 01:15:30,936
+Start the vehicle.
+
+1064
+01:15:44,728 --> 01:15:46,144
+Open the gate. The medicine
+truck has to go to the village.
+
+1065
+01:15:46,478 --> 01:15:48,728
+- Sardar!
+- Sir, we're running out of time.
+
+1066
+01:15:49,311 --> 01:15:51,686
+It's Madam Prime Minister's call.
+Get off!
+
+1067
+01:15:51,894 --> 01:15:53,769
+- Can't you answer the call later?
+- No!
+
+1068
+01:15:58,061 --> 01:15:59,936
+Chetta, did we locate
+the other Colistin crate?
+
+1069
+01:16:00,394 --> 01:16:01,686
+They found the box.
+
+1070
+01:16:02,978 --> 01:16:07,644
+In the 1.5-tonne Colistin,
+not even one canister made it.
+
+1071
+01:16:09,519 --> 01:16:10,811
+We lost everything.
+
+1072
+01:16:12,936 --> 01:16:15,394
+In two minutes, we'll receive
+a call from the Prime Minister.
+
+1073
+01:16:16,019 --> 01:16:19,186
+We need to decide what we will use
+the one crate of medicine for.
+
+1074
+01:16:20,478 --> 01:16:22,811
+Our priority
+is to destroy the weapon.
+
+1075
+01:16:25,311 --> 01:16:26,853
+We can give the antidote to the people.
+
+1076
+01:16:28,519 --> 01:16:29,061
+Madam...
+
+1077
+01:16:30,311 --> 01:16:32,561
+Madam, how can we not help the people?
+
+1078
+01:16:33,269 --> 01:16:34,728
+The people are pinning their hope on us.
+
+1079
+01:16:37,561 --> 01:16:38,853
+Wake up, Bose!
+
+1080
+01:16:41,478 --> 01:16:42,686
+Wake the hell up!
+
+1081
+01:16:44,186 --> 01:16:46,978
+Do you think doing good deeds
+will earn you goodwill?
+
+1082
+01:16:47,394 --> 01:16:48,978
+Likewise, doing evil deeds will
+bring bad things into your life.
+
+1083
+01:16:51,228 --> 01:16:53,894
+You spared an enemy
+because he pleaded with you.
+
+1084
+01:16:54,811 --> 01:16:55,811
+You did a good thing.
+
+1085
+01:16:56,519 --> 01:16:57,478
+But what did he do?
+
+1086
+01:16:59,019 --> 01:17:02,019
+You went to save one,
+and a village is about to die.
+
+1087
+01:17:02,603 --> 01:17:04,227
+Now in the process of saving the village...
+
+1088
+01:17:04,228 --> 01:17:05,644
+Are you going to kill an entire nation?
+
+1089
+01:17:11,144 --> 01:17:13,728
+Madam, there are children.
+
+1090
+01:17:14,936 --> 01:17:17,686
+A person who listens to his heart
+can't become an agent.
+
+1091
+01:17:18,311 --> 01:17:19,436
+Get the hell out of here!
+
+1092
+01:17:19,853 --> 01:17:20,603
+Get out!
+
+1093
+01:17:25,144 --> 01:17:26,894
+Chetta, ask him to get out.
+
+1094
+01:17:36,894 --> 01:17:37,769
+Madam Prime Minister.
+
+1095
+01:17:37,936 --> 01:17:40,269
+We have retrieved only
+1.5 tonnes of Colistin.
+
+1096
+01:17:40,561 --> 01:17:41,935
+We can't provide the antidote
+to the people.
+
+1097
+01:17:41,936 --> 01:17:44,061
+We have to use it first
+to deactivate the weapon.
+
+1098
+01:17:48,186 --> 01:17:49,978
+Yes, Madam. Affirmative!
+
+1099
+01:17:50,436 --> 01:17:51,894
+We will get it done by tonight.
+
+1100
+01:17:55,978 --> 01:17:57,561
+Ask someone to bring the truck right away.
+
+1101
+01:17:58,061 --> 01:17:59,519
+We're heading to deactivate the weapon.
+
+1102
+01:18:08,561 --> 01:18:09,436
+Sardar,
+
+1103
+01:18:11,978 --> 01:18:13,894
+take the truck to the weapon's tent.
+
+1104
+01:18:15,519 --> 01:18:16,769
+I can't do it, Chetta.
+
+1105
+01:18:17,394 --> 01:18:18,394
+Sardar...
+
+1106
+01:18:20,103 --> 01:18:23,228
+Even if we blame you
+for losing half the Colistin...
+
+1107
+01:18:23,978 --> 01:18:26,311
+Then you're the reason
+for bringing the other half of Colistin.
+
+1108
+01:18:26,644 --> 01:18:29,853
+No one knows how much Colistin
+the weapon will consume.
+
+1109
+01:18:30,269 --> 01:18:32,477
+But after we defunct the weapon...
+
+1110
+01:18:32,478 --> 01:18:34,353
+every remaining drop of Colistin...
+
+1111
+01:18:35,561 --> 01:18:37,019
+will save a life.
+
+1112
+01:18:38,769 --> 01:18:40,936
+Save as many people as possible.
+
+1113
+01:18:41,936 --> 01:18:42,936
+Godspeed!
+
+1114
+01:18:57,853 --> 01:18:58,978
+What is the pressure reading?
+
+1115
+01:19:00,228 --> 01:19:01,769
+Core temperature is constantly rising.
+
+1116
+01:19:02,019 --> 01:19:03,103
+It won't hold out any longer.
+
+1117
+01:19:28,103 --> 01:19:29,436
+Sir, the Colistin is pumping
+
+1118
+01:19:40,894 --> 01:19:42,353
+The pathogen is non-contagious.
+
+1119
+01:19:44,061 --> 01:19:46,769
+600 Kelvin.
+The core temperature is decreasing, Zara.
+
+1120
+01:19:53,936 --> 01:19:55,019
+500 Kelvin.
+
+1121
+01:19:59,894 --> 01:20:00,894
+200 Kelvin.
+
+1122
+01:20:07,811 --> 01:20:09,269
+The weapon has been deactivated.
+
+1123
+01:20:13,978 --> 01:20:16,603
+Team, be prepared
+to transfer Colistin into shots.
+
+1124
+01:20:16,853 --> 01:20:18,561
+<i>The remaining medicine is being
+delivered in a truck.</i>
+
+1125
+01:20:18,686 --> 01:20:20,311
+<i>Take the medicine to the altitude zone.</i>
+
+1126
+01:20:20,561 --> 01:20:22,186
+<i>Prepare for the transfer.</i>
+
+1127
+01:21:08,853 --> 01:21:09,603
+Bose!
+
+1128
+01:21:10,728 --> 01:21:11,686
+Is the vaccine ready, Madam?
+
+1129
+01:21:12,769 --> 01:21:13,728
+It's ready.
+
+1130
+01:21:14,269 --> 01:21:15,436
+Please speak to the village folks.
+
+1131
+01:21:16,811 --> 01:21:18,978
+After speaking to them,
+check with whom we can give the vaccine.
+
+1132
+01:21:20,019 --> 01:21:21,311
+How many are getting the antidotes?
+
+1133
+01:21:24,061 --> 01:21:25,061
+54
+
+1134
+01:21:29,061 --> 01:21:30,061
+Just 54?
+
+1135
+01:21:33,228 --> 01:21:34,311
+Is that all?
+
+1136
+01:21:37,061 --> 01:21:38,478
+Can't we do anything about it?
+
+1137
+01:21:43,308 --> 01:21:44,311
+It's all because of me.
+
+1138
+01:21:46,144 --> 01:21:47,853
+One wrong decision.
+
+1139
+01:21:48,644 --> 01:21:49,686
+Destroyed all lives.
+
+1140
+01:21:50,269 --> 01:21:52,186
+What's done is done, Bose.
+
+1141
+01:21:52,978 --> 01:21:54,894
+Desperate times call
+for desperate measures.
+
+1142
+01:21:55,644 --> 01:21:56,811
+We have to live with it.
+
+1143
+01:21:56,936 --> 01:21:58,394
+How can I live with it?
+
+1144
+01:21:59,269 --> 01:22:00,561
+This is a curse, Madam.
+
+1145
+01:22:01,603 --> 01:22:03,103
+It'll haunt me forever.
+
+1146
+01:22:04,061 --> 01:22:05,728
+It won't spare me until I die.
+
+1147
+01:22:06,853 --> 01:22:10,353
+3000 people.
+The entire village is in flames.
+
+1148
+01:22:10,978 --> 01:22:12,144
+How can I live with it?
+
+1149
+01:22:12,394 --> 01:22:15,728
+Bose, we saved 300 million people.
+
+1150
+01:22:16,311 --> 01:22:18,603
+And we can save 54 more people now.
+
+1151
+01:22:19,394 --> 01:22:21,019
+Think about what's going to happen.
+
+1152
+01:22:21,353 --> 01:22:23,311
+Zara, Walrus is here.
+
+1153
+01:22:32,311 --> 01:22:33,061
+Sir.
+
+1154
+01:22:37,728 --> 01:22:39,811
+You did mention that the weapon
+has been deactivated.
+
+1155
+01:22:40,936 --> 01:22:42,394
+So, I reckon it's all over.
+
+1156
+01:22:43,728 --> 01:22:44,978
+I hope nothing will happen in the future.
+
+1157
+01:22:45,311 --> 01:22:46,019
+It's over.
+
+1158
+01:22:46,853 --> 01:22:47,936
+The weapon is destroyed.
+
+1159
+01:22:54,061 --> 01:22:55,686
+<i>We lied to Bose.</i>
+
+1160
+01:22:56,478 --> 01:23:00,686
+<i>We only deactivated the bio-weapon.</i>
+
+1161
+01:23:02,144 --> 01:23:03,103
+<i>Didn't destroy it!</i>
+
+1162
+01:23:04,061 --> 01:23:08,228
+<i>The Government is not ready to lose
+such a powerful weapon.</i>
+
+1163
+01:23:10,311 --> 01:23:14,144
+Tiger is going to safeguard
+the bio-weapon Doku.
+
+1164
+01:23:15,061 --> 01:23:18,644
+Only he knows about its whereabouts.
+
+1165
+01:23:19,353 --> 01:23:21,769
+<i>The three knives
+that Doku needs for its operation...</i>
+
+1166
+01:23:22,269 --> 01:23:25,894
+<i>we three will individually safely hide it
+at different locations.</i>
+
+1167
+01:23:26,978 --> 01:23:30,769
+<i>Without these three parts put together,
+Doku can't be activated.</i>
+
+1168
+01:23:31,394 --> 01:23:32,686
+It can't be destroyed either.
+
+1169
+01:23:35,394 --> 01:23:38,978
+<i>Any terrorist nation could come
+looking for Doku.</i>
+
+1170
+01:23:39,478 --> 01:23:40,561
+<i>Mercenaries may come.</i>
+
+1171
+01:23:40,936 --> 01:23:42,894
+<i>They could cripple
+the nation’s security instantly.</i>
+
+1172
+01:23:43,436 --> 01:23:45,644
+<i>Hereafter, responsibility lies with you.</i>
+
+1173
+01:23:47,103 --> 01:23:48,769
+<i>The knife we're supposed to safeguard...</i>
+
+1174
+01:23:49,228 --> 01:23:51,603
+<i>is hidden in the safe drop location
+as you're watching this video.</i>
+
+1175
+01:23:52,061 --> 01:23:54,519
+<i>If you're watching this,
+I'm already dead.</i>
+
+1176
+01:23:56,728 --> 01:23:57,894
+<i>To know where I have hidden my knife...</i>
+
+1177
+01:23:58,978 --> 01:24:01,019
+<i>...break the tape.
+I'm signing off.</i>
+
+1178
+01:24:22,894 --> 01:24:23,894
+133
+
+1179
+01:24:27,603 --> 01:24:29,144
+That's a manhole outside.
+
+1180
+01:24:54,894 --> 01:24:55,936
+Sir, we've arrived.
+
+1181
+01:24:56,144 --> 01:24:57,478
+<i>This is Zara's location.</i>
+
+1182
+01:24:57,728 --> 01:24:59,519
+<i>The Mysore girl's car is also parked here.</i>
+
+1183
+01:25:04,019 --> 01:25:05,103
+<i>Covering all exits.</i>
+
+1184
+01:25:05,269 --> 01:25:06,478
+<i>She can't escape from here.</i>
+
+1185
+01:25:11,269 --> 01:25:13,228
+<i>The remaining two knives must be with her.</i>
+
+1186
+01:25:13,436 --> 01:25:15,144
+<i>We will get her alive.</i>
+
+1187
+01:25:15,603 --> 01:25:17,186
+<i>She's not important.</i>
+
+1188
+01:25:18,644 --> 01:25:21,144
+<i>But the knives she's holding are important.</i>
+
+1189
+01:25:22,978 --> 01:25:25,353
+<i>If we get our hands on the knives...</i>
+
+1190
+01:25:26,853 --> 01:25:28,144
+just hunt her down.
+
+1191
+01:25:28,269 --> 01:25:28,853
+<i>Copy, sir.</i>
+
+1192
+01:25:34,186 --> 01:25:36,061
+- What is it?
+- Black Dagger! Get back inside.
+
+1193
+01:26:37,519 --> 01:26:39,769
+Sir, we recovered both the knives.
+
+1194
+01:26:40,644 --> 01:26:42,103
+What a day!
+
+1195
+01:26:43,061 --> 01:26:44,936
+What a day!
+
+1196
+01:26:45,478 --> 01:26:46,978
+We went looking for one knife...
+
+1197
+01:26:47,353 --> 01:26:49,394
+...but your device fetched us
+all three knives.
+
+1198
+01:26:50,478 --> 01:26:53,186
+Did you invent technology
+just to get caught?
+
+1199
+01:26:55,936 --> 01:26:57,727
+It's designed so that anyone
+entering Zara's safe drop location
+
+1200
+01:26:57,728 --> 01:26:59,853
+triggers a signal to Walrus and me.
+
+1201
+01:27:00,311 --> 01:27:03,436
+Now it makes sense
+why I got the wireless message.
+
+1202
+01:27:03,603 --> 01:27:05,269
+What wireless message?
+
+1203
+01:27:05,519 --> 01:27:07,478
+<i>Like how this location went live...</i>
+
+1204
+01:27:07,853 --> 01:27:10,269
+<i>Similarly, Walrus would've gotten a ping
+for this location.</i>
+
+1205
+01:27:13,061 --> 01:27:14,811
+Walrus is dead, Tiger.
+
+1206
+01:27:15,103 --> 01:27:17,311
+Walrus is dead.
+
+1207
+01:27:17,769 --> 01:27:19,353
+Walrus is dead.
+
+1208
+01:27:23,436 --> 01:27:24,936
+Zara is dead indeed!
+
+1209
+01:27:30,144 --> 01:27:31,019
+Finish them off!
+
+1210
+01:27:33,603 --> 01:27:35,186
+But there's one more person left.
+
+1211
+01:27:35,478 --> 01:27:36,603
+He's alive.
+
+1212
+01:27:40,603 --> 01:27:41,436
+Who is it?
+
+1213
+01:27:55,644 --> 01:27:56,519
+Bose!
+
+1214
+01:28:17,103 --> 01:28:19,019
+You may recognize him
+if I tell you his code name.
+
+1215
+01:28:37,269 --> 01:28:38,311
+SARDAR!
+
+1216
+01:28:47,603 --> 01:28:49,019
+Isn't Sardar dead?
+
+1217
+01:28:49,144 --> 01:28:51,144
+A blazing meteor never dies, damn it!
+
+1218
+01:29:03,894 --> 01:29:05,353
+Guys, regroup!
+
+1219
+01:29:08,686 --> 01:29:11,228
+He believed we destroyed Doku.
+
+1220
+01:29:11,644 --> 01:29:14,103
+But now he is returning
+because Doku is still safe.
+
+1221
+01:29:16,644 --> 01:29:17,978
+He has come to destroy it!
+
+1222
+01:29:21,186 --> 01:29:23,644
+You can't dare to even touch Doku past him.
+
+1223
+01:29:31,103 --> 01:29:31,853
+Viji!
+
+1224
+01:29:34,186 --> 01:29:35,228
+Get inside the vehicle.
+
+1225
+01:29:43,436 --> 01:29:45,269
+Get the bloody keys!
+
+1226
+01:29:46,061 --> 01:29:50,019
+You guys are so freaking dead!
+
+1227
+01:30:33,603 --> 01:30:35,603
+Was it him you were supposed to save?
+
+1228
+01:30:54,394 --> 01:30:56,478
+Do you have the location of Doku?
+
+1229
+01:30:56,853 --> 01:30:57,728
+No, Dad.
+
+1230
+01:30:58,436 --> 01:31:01,353
+No matter where Doku is, we'll seek...
+
+1231
+01:31:02,228 --> 01:31:03,561
+...and destroy.
+
+1232
+01:31:05,186 --> 01:31:08,894
+<i>Also, we'll destroy
+those who try to stop us.</i>
+
+1233
+01:31:21,019 --> 01:31:23,061
+<i>No, you won't die.</i>
+
+1234
+01:31:24,644 --> 01:31:25,811
+<i>The medicine will be here.</i>
+
+1235
+01:31:27,644 --> 01:31:28,853
+Sardar!
+
+1236
+01:31:29,103 --> 01:31:30,228
+Sardar!
+
+1237
+01:31:30,561 --> 01:31:31,978
+Sardar!
+
+1238
+01:32:22,978 --> 01:32:25,644
+1985
+THANJAVUR
+
+1239
+01:32:26,311 --> 01:32:33,102
+<i>In the sky and the earth
+and the day and at night</i>
+
+1240
+01:32:33,103 --> 01:32:36,394
+<i>also, inside and outside the palace.</i>
+
+1241
+01:32:36,519 --> 01:32:40,977
+<i>I was granted a boon to live eternally
+among the human race.</i>
+
+1242
+01:32:40,978 --> 01:32:44,603
+<i>Now, say, how is Narayanan
+going to manifest himself?</i>
+
+1243
+01:32:44,811 --> 01:32:47,353
+Narayanan is omnipresent father.
+
+1244
+01:32:47,561 --> 01:32:50,102
+His divine presence exists in everything.
+
+1245
+01:32:50,103 --> 01:32:51,644
+Ask him to manifest himself.
+
+1246
+01:33:03,353 --> 01:33:06,603
+HAIL NARAYANA!
+
+1247
+01:34:10,603 --> 01:34:14,478
+Bose, if you suppress the pain,
+it'll turn into a wound.
+
+1248
+01:34:15,186 --> 01:34:16,353
+It will never heal.
+
+1249
+01:34:19,853 --> 01:34:20,561
+Fine...
+
+1250
+01:34:21,978 --> 01:34:25,186
+If you're not able to share it with me,
+at least share it with God.
+
+1251
+01:34:27,644 --> 01:34:28,436
+Bose!
+
+1252
+01:35:30,603 --> 01:35:33,478
+<i>Sardar, is that you?</i>
+
+1253
+01:35:36,561 --> 01:35:37,811
+This is Walrus, Sardar.
+
+1254
+01:35:39,144 --> 01:35:40,603
+<i>Sardar, please confirm.</i>
+
+1255
+01:35:42,103 --> 01:35:43,686
+Agent Sardar here, sir.
+
+1256
+01:35:44,686 --> 01:35:45,561
+Sardar...
+
+1257
+01:35:46,269 --> 01:35:47,769
+Finally, you responded.
+
+1258
+01:35:48,311 --> 01:35:50,061
+Sir, isn't this Zara ma'am's SOS?
+
+1259
+01:35:50,978 --> 01:35:52,228
+Is she not there?
+
+1260
+01:35:53,436 --> 01:35:55,061
+Zara got hunted, Sardar.
+
+1261
+01:35:56,144 --> 01:35:57,603
+<i>They killed her anonymously.</i>
+
+1262
+01:36:01,686 --> 01:36:02,561
+<i>Sardar!</i>
+
+1263
+01:36:04,728 --> 01:36:05,603
+<i>Sardar?</i>
+
+1264
+01:36:08,936 --> 01:36:10,269
+Was it Black Dagger, Sir?
+
+1265
+01:36:11,019 --> 01:36:11,811
+Yes!
+
+1266
+01:36:13,353 --> 01:36:15,144
+You must come down right away.
+
+1267
+01:36:16,103 --> 01:36:17,561
+And stop Black Dagger.
+
+1268
+01:36:17,894 --> 01:36:19,436
+What is their purpose, sir?
+
+1269
+01:36:20,019 --> 01:36:20,769
+Doku!
+
+1270
+01:36:23,353 --> 01:36:24,936
+To bring out Doku.
+
+1271
+01:36:26,103 --> 01:36:27,853
+Isn't Doku destroyed?
+
+1272
+01:36:31,144 --> 01:36:32,478
+Didn't you people destroy it?
+
+1273
+01:36:33,519 --> 01:36:34,478
+No, Sardar.
+
+1274
+01:36:34,936 --> 01:36:37,519
+<i>I decided to safeguard Doku.</i>
+
+1275
+01:36:38,186 --> 01:36:40,686
+And it was my decision
+to keep it a secret from you.
+
+1276
+01:36:49,769 --> 01:36:52,478
+Oh, God, no!
+
+1277
+01:36:56,811 --> 01:36:58,144
+I hope nothing will happen in the future.
+
+1278
+01:36:58,519 --> 01:36:59,811
+This is a curse, Madam.
+
+1279
+01:37:07,103 --> 01:37:08,019
+<i>Sardar?</i>
+
+1280
+01:37:08,894 --> 01:37:09,728
+<i>Sardar?</i>
+
+1281
+01:37:12,644 --> 01:37:13,436
+Sardar?
+
+1282
+01:37:19,186 --> 01:37:21,269
+Sir, where is Doku now?
+
+1283
+01:37:21,686 --> 01:37:24,478
+<i>R&AW has secured it in a secret warehouse.</i>
+
+1284
+01:37:24,728 --> 01:37:26,353
+I don't know where it is.
+
+1285
+01:37:27,144 --> 01:37:28,561
+Neither Black Dagger knows.
+
+1286
+01:37:28,686 --> 01:37:30,978
+What information do you have
+on Black Dagger?
+
+1287
+01:37:31,478 --> 01:37:34,269
+<i>- Who is he?</i>
+- International Mercenary.
+
+1288
+01:37:34,936 --> 01:37:36,394
+Their head is Indian.
+
+1289
+01:37:37,853 --> 01:37:41,769
+<i>11 years ago,
+he committed murder and fled India.</i>
+
+1290
+01:37:42,186 --> 01:37:44,769
+<i>He traveled from India to Dubai
+and joined a mercenary group.</i>
+
+1291
+01:37:45,144 --> 01:37:49,353
+<i>Now he has founded a fleet of
+mercenaries and returned to India.</i>
+
+1292
+01:38:00,561 --> 01:38:02,228
+<i>He's a freaking monster!</i>
+
+1293
+01:38:03,228 --> 01:38:05,103
+<i>His name is Yogi!</i>
+
+1294
+01:38:07,561 --> 01:38:09,728
+<i>What are you going to do with Doku?</i>
+
+1295
+01:38:09,936 --> 01:38:13,686
+<i>Or who is he going to do it for?
+I have no idea, Sardar.</i>
+
+1296
+01:38:13,936 --> 01:38:16,228
+<i>If Yogi gets his hands on Doku...</i>
+
+1297
+01:38:16,519 --> 01:38:18,686
+<i>the destruction we witnessed
+in the village</i>
+
+1298
+01:38:19,061 --> 01:38:20,769
+<i>will repeat, only this time
+it'll be the entire nation.</i>
+
+1299
+01:38:21,061 --> 01:38:22,478
+It must not happen.
+
+1300
+01:38:22,811 --> 01:38:24,519
+We must protect Doku.
+
+1301
+01:38:26,936 --> 01:38:29,311
+I can't protect Doku, sir.
+
+1302
+01:38:29,853 --> 01:38:31,228
+Doku must be destroyed.
+
+1303
+01:38:32,061 --> 01:38:34,478
+And those seeking it
+must be eliminated as well.
+
+1304
+01:38:36,144 --> 01:38:39,394
+I won't allow another loss of life
+because of Doku.
+
+1305
+01:38:42,394 --> 01:38:43,394
+I'm coming!
+
+1306
+01:38:43,603 --> 01:38:48,561
+<i>♪ The bravest will tremble...
+Their hands will sing your glory... ♪</i>
+
+1307
+01:38:48,894 --> 01:38:50,228
+Take this safely to the Opera Theatre.
+
+1308
+01:38:50,561 --> 01:38:52,311
+My vehicle will be parked there.
+Please wait by it.
+
+1309
+01:38:52,436 --> 01:38:53,435
+Sardar will come looking for you.
+
+1310
+01:38:53,436 --> 01:38:55,394
+- It's enough if he comes--
+- Sardar?
+
+1311
+01:38:56,478 --> 01:38:57,602
+Who is Sardar?
+
+1312
+01:38:57,603 --> 01:39:02,436
+<i>♪ The bravest will tremble...
+Their hands will sing your glory... ♪</i>
+
+1313
+01:39:02,894 --> 01:39:05,394
+<i>♪ O steadfast heart... ♪</i>
+
+1314
+01:39:07,936 --> 01:39:13,186
+<i>♪ He shall arrive...
+His eyes ablaze with rage... ♪</i>
+
+1315
+01:39:13,311 --> 01:39:18,519
+<i>♪ The King shall come...
+A flame to turn the tide... ♪</i>
+
+1316
+01:39:18,644 --> 01:39:23,728
+<i>♪ He’ll unleash his fire...
+And make the universe quake... ♪</i>
+
+1317
+01:39:23,936 --> 01:39:29,644
+<i>♪ To transcend all name and glory... ♪</i>
+
+1318
+01:39:46,728 --> 01:39:51,769
+<i>♪ Who has arrived...
+Leaving the enemy shaken... ♪</i>
+
+1319
+01:39:52,103 --> 01:39:57,228
+<i>♪ Behold the king
+Let the armies clear his path ♪</i>
+
+1320
+01:39:57,436 --> 01:40:02,727
+<i>♪ Who has arrived...
+Leaving the enemy shaken... ♪</i>
+
+1321
+01:40:02,728 --> 01:40:08,186
+<i>♪ Behold the king
+Let the armies clear his path ♪</i>
+
+1322
+01:40:08,644 --> 01:40:09,144
+<i>Dad!</i>
+
+1323
+01:40:09,769 --> 01:40:11,144
+<i>Dad, I'm speaking to you.</i>
+
+1324
+01:40:11,436 --> 01:40:14,061
+<i>We don't know what condition it's in
+or where it's been secured.</i>
+
+1325
+01:40:14,228 --> 01:40:16,269
+We don't know how many there are
+and how many will turn up.
+
+1326
+01:40:16,894 --> 01:40:19,853
+Dad, by now R&AW must know you're back.
+
+1327
+01:40:19,978 --> 01:40:21,811
+We exploded an old flight.
+
+1328
+01:40:23,103 --> 01:40:24,478
+Sardar is alive.
+
+1329
+01:40:24,978 --> 01:40:26,228
+He's with Black Dagger.
+
+1330
+01:40:26,394 --> 01:40:29,144
+We must determine
+what Sardar and Black Dagger are after.
+
+1331
+01:40:29,519 --> 01:40:32,186
+We need to find them and capture Sardar!
+
+1332
+01:40:33,029 --> 01:40:34,736
+We'll handle R&AW later.
+
+1333
+01:40:34,737 --> 01:40:38,894
+First, we must find Doku's location
+and destroy it.
+
+1334
+01:40:39,019 --> 01:40:39,518
+Then?
+
+1335
+01:40:39,519 --> 01:40:42,978
+For that, we need the knives
+Black Dagger is holding.
+
+1336
+01:40:43,186 --> 01:40:45,978
+In short, we must capture Yogi.
+
+1337
+01:40:47,353 --> 01:40:49,311
+Dad, you're not aware of Black Dagger.
+
+1338
+01:40:49,561 --> 01:40:50,978
+Mossad trained them.
+
+1339
+01:41:04,561 --> 01:41:07,603
+Let's go!
+Tiger already gave up Doku's location.
+
+1340
+01:41:07,769 --> 01:41:09,811
+Later, we'll get the two knives
+from Sardar.
+
+1341
+01:41:10,186 --> 01:41:12,686
+First, let's retrieve Doku.
+Let's do it confidently.
+
+1342
+01:41:13,644 --> 01:41:15,894
+When you're crossing a well,
+it should be done at once.
+
+1343
+01:41:16,686 --> 01:41:22,269
+There's no difference between
+failing confidently at 99% or at 10%.
+
+1344
+01:41:23,811 --> 01:41:26,061
+Take it, you're Black Dagger.
+
+1345
+01:41:26,561 --> 01:41:29,103
+And you want the two knives I'm holding.
+
+1346
+01:41:29,478 --> 01:41:30,644
+What would you do?
+
+1347
+01:41:32,353 --> 01:41:35,144
+I won't go near Doku
+until I have a perfect plan.
+
+1348
+01:41:35,436 --> 01:41:37,519
+I'm about to execute a perfect plan.
+
+1349
+01:41:37,811 --> 01:41:40,853
+No matter how genius his plan is,
+he will have to cross us.
+
+1350
+01:41:41,728 --> 01:41:43,228
+I think he has got a fair point.
+
+1351
+01:41:44,061 --> 01:41:44,811
+How's it a fair point?
+
+1352
+01:41:44,978 --> 01:41:46,186
+Do you know what he has planned to do?
+
+1353
+01:41:46,478 --> 01:41:48,727
+If we switch on that device,
+Black Dagger will know our location.
+
+1354
+01:41:48,728 --> 01:41:49,894
+They'll arrive here in no time.
+
+1355
+01:41:50,603 --> 01:41:52,186
+Are you saying
+they're going to come after us?
+
+1356
+01:41:52,353 --> 01:41:53,228
+Yes, my dear.
+
+1357
+01:41:53,436 --> 01:41:55,269
+Fine, tell me, what's your perfect plan?
+
+1358
+01:41:55,394 --> 01:41:57,311
+Hey, set it down and speak.
+
+1359
+01:41:57,728 --> 01:41:59,103
+If you press any button...
+
+1360
+01:41:59,269 --> 01:42:00,686
+...our location will be exposed to Sardar.
+
+1361
+01:42:01,394 --> 01:42:03,768
+That's the plan.
+Let's surprise him.
+
+1362
+01:42:03,769 --> 01:42:04,394
+Hey!
+
+1363
+01:42:11,103 --> 01:42:13,353
+Black Dagger is asking us
+to come to his location.
+
+1364
+01:42:14,353 --> 01:42:15,603
+Why is he calling us?
+
+1365
+01:42:15,936 --> 01:42:17,394
+This is not a call.
+
+1366
+01:42:18,978 --> 01:42:20,061
+It's a challenge.
+
+1367
+01:43:05,644 --> 01:43:08,811
+There are animals inside.
+Farm animals.
+
+1368
+01:43:09,936 --> 01:43:11,728
+They won't make noise if someone is inside.
+
+1369
+01:43:17,686 --> 01:43:18,478
+It's loaded.
+
+1370
+01:43:18,811 --> 01:43:20,519
+Be careful. Let's go inside.
+
+1371
+01:44:26,769 --> 01:44:29,228
+- Bro, butt dialed?
+- Shut up!
+
+1372
+01:44:29,394 --> 01:44:31,436
+<i>Kiran, this is an emergency situation.</i>
+
+1373
+01:44:31,561 --> 01:44:33,019
+<i>Speak to everyone
+in our circle of friends.</i>
+
+1374
+01:44:33,144 --> 01:44:36,518
+Whoever is in the lab, ask them
+to take out random blood samples...
+
+1375
+01:44:36,519 --> 01:44:38,185
+and immediately carry out a Vitek test.
+
+1376
+01:44:38,186 --> 01:44:40,269
+I want CR2 variant results right away.
+
+1377
+01:44:40,811 --> 01:44:41,853
+I want a lot of blood samples.
+
+1378
+01:44:41,978 --> 01:44:43,394
+I need the results immediately!
+
+1379
+01:45:04,228 --> 01:45:06,102
+- All the samples are green.
+- It's all green.
+
+1380
+01:45:06,103 --> 01:45:07,269
+- Green!
+- Green!
+
+1381
+01:45:09,353 --> 01:45:10,060
+What happened?
+
+1382
+01:45:10,061 --> 01:45:13,518
+Faiza, what's this? The CR2 variant
+comes up green with any blood sample.
+
+1383
+01:45:13,519 --> 01:45:15,019
+<i>How's this even possible?</i>
+
+1384
+01:45:15,686 --> 01:45:16,478
+Are you sure?
+
+1385
+01:45:17,144 --> 01:45:18,393
+All the samples, you say?
+
+1386
+01:45:18,394 --> 01:45:20,853
+32 out of 32 samples.
+
+1387
+01:45:21,269 --> 01:45:23,019
+<i>What the hell is happening?</i>
+
+1388
+01:45:29,811 --> 01:45:32,519
+I know his intentions regarding Doku.
+
+1389
+01:45:34,728 --> 01:45:37,186
+- What are you going to do?
+- I can't explain it.
+
+1390
+01:45:37,561 --> 01:45:40,186
+We must take these samples right away
+to the Indian Medical Council.
+
+1391
+01:45:40,769 --> 01:45:43,853
+Faiza, they cannot do anything about it.
+
+1392
+01:45:44,103 --> 01:45:47,394
+Without panicking, explain
+what Black Dagger is going to do.
+
+1393
+01:45:56,769 --> 01:46:01,561
+He has created a new bacteria
+to activate Doku.
+
+1394
+01:46:02,228 --> 01:46:03,269
+From poultry.
+
+1395
+01:46:04,978 --> 01:46:08,311
+If Doku is a gun,
+the bacteria he created is the bullet.
+
+1396
+01:46:09,186 --> 01:46:10,436
+A deadly bacteria!
+
+1397
+01:46:16,853 --> 01:46:19,311
+Yogi is going to load these bacteria
+onto Doku.
+
+1398
+01:46:19,978 --> 01:46:21,228
+<i>He's going to trigger an explosion!</i>
+
+1399
+01:46:21,561 --> 01:46:23,144
+<i>He's going to cause a mass infection.</i>
+
+1400
+01:46:23,353 --> 01:46:27,061
+If he succeeds in mass infection,
+it's going to be death in slow motion.
+
+1401
+01:46:27,519 --> 01:46:29,978
+<i>People will suffer for months
+and die a brutal death.</i>
+
+1402
+01:46:30,519 --> 01:46:31,769
+<i>This is his plan.</i>
+
+1403
+01:46:34,519 --> 01:46:36,144
+We have the antidote now.
+
+1404
+01:46:36,853 --> 01:46:39,603
+The Colistin we retrieved
+must be available in India.
+
+1405
+01:46:40,186 --> 01:46:41,686
+We can use it as a cure.
+
+1406
+01:46:42,936 --> 01:46:45,519
+Colistin is no longer a cure, Uncle.
+
+1407
+01:46:49,728 --> 01:46:52,353
+Back then, you retrieved Colistin,
+
+1408
+01:46:52,644 --> 01:46:54,269
+It was an antibiotic medicine
+to cure the disease.
+
+1409
+01:46:54,978 --> 01:46:58,686
+At present, the same Colistin
+has turned into a product.
+
+1410
+01:47:01,728 --> 01:47:04,519
+<i>If the poultry and cattle die of disease,
+they will incur a loss.</i>
+
+1411
+01:47:04,811 --> 01:47:10,811
+So, they're using Colistin in abundance
+in the cattle and poultry feed.
+
+1412
+01:47:11,269 --> 01:47:15,811
+For this reason,
+no medicine works on farm animals.
+
+1413
+01:47:16,353 --> 01:47:17,311
+I don't understand, Faiza.
+
+1414
+01:47:17,978 --> 01:47:21,019
+Isn't Colistin a medicine?
+If given in abundance, it's good for them.
+
+1415
+01:47:21,394 --> 01:47:23,228
+I don't know
+how to make you understand, Viji.
+
+1416
+01:47:25,186 --> 01:47:28,478
+When you have a headache,
+body aches, or you aren't able to sleep
+
+1417
+01:47:29,019 --> 01:47:30,728
+You take a fever tablet for everything.
+
+1418
+01:47:31,019 --> 01:47:34,728
+<i>During our grandfather's era,
+120 mg was used, and it worked.</i>
+
+1419
+01:47:34,936 --> 01:47:38,353
+And during our father's era,
+Six Action 500 was required.
+
+1420
+01:47:39,686 --> 01:47:42,769
+Now even Bolo-650 is not enough.
+
+1421
+01:47:43,519 --> 01:47:45,061
+Because our body became immune to it.
+
+1422
+01:47:45,853 --> 01:47:47,478
+It's become immune to fever tablet.
+
+1423
+01:47:47,728 --> 01:47:50,478
+The more you take them,
+the less effective they'll be.
+
+1424
+01:47:50,644 --> 01:47:52,061
+Colistin works similarly.
+
+1425
+01:47:52,394 --> 01:47:57,228
+<i>They mixed colistin into their feed
+in abundance, exceeding its limit.</i>
+
+1426
+01:47:57,728 --> 01:48:01,644
+<i>One such bacteria that's working against
+Colistin and killing the poultry is...</i>
+
+1427
+01:48:01,936 --> 01:48:03,311
+<i>this Superbug!</i>
+
+1428
+01:48:03,603 --> 01:48:09,019
+<i>To infect the people,
+with the Superbug Yogi invented...</i>
+
+1429
+01:48:09,228 --> 01:48:10,936
+<i>Cross-species-mutation.</i>
+
+1430
+01:48:11,394 --> 01:48:14,561
+Okay, Faiza, poultry and cattle
+are immune to it, and it's killing them.
+
+1431
+01:48:14,811 --> 01:48:16,353
+But Colistin should work on humans.
+
+1432
+01:48:18,061 --> 01:48:19,686
+Who eats the chicken?
+
+1433
+01:48:22,644 --> 01:48:24,061
+Who drinks milk, Viji?
+
+1434
+01:48:24,311 --> 01:48:25,061
+It's us!
+
+1435
+01:48:25,561 --> 01:48:27,936
+<i>The same Colistin is also present
+in our bloodstream.</i>
+
+1436
+01:48:28,436 --> 01:48:30,603
+It's mixed beyond its limit.
+
+1437
+01:48:32,228 --> 01:48:34,061
+Your body or mine...
+
+1438
+01:48:34,686 --> 01:48:37,435
+Hereafter, Colistin won't
+work against the superbug.
+
+1439
+01:48:37,436 --> 01:48:38,728
+Fine, Colistin won't work.
+
+1440
+01:48:39,311 --> 01:48:41,478
+What about an alternative?
+Won't it work?
+
+1441
+01:48:41,686 --> 01:48:43,853
+Colistin is not an ordinary medicine.
+
+1442
+01:48:44,353 --> 01:48:47,644
+Colistin is the king of antibiotics.
+
+1443
+01:48:47,894 --> 01:48:51,269
+They give Colistin
+when all other medicines fail.
+
+1444
+01:48:51,394 --> 01:48:54,144
+There's no other medicine with us
+that surpasses Colistin.
+
+1445
+01:48:55,644 --> 01:48:56,769
+Us, as in?
+
+1446
+01:48:57,644 --> 01:48:58,561
+Do you mean India?
+
+1447
+01:48:58,936 --> 01:49:00,228
+It's not available worldwide.
+
+1448
+01:49:02,144 --> 01:49:06,353
+<i>Every drop we save after deactivating
+will save one life.</i>
+
+1449
+01:49:06,644 --> 01:49:08,769
+Colistin that saved lives back then
+
+1450
+01:49:08,936 --> 01:49:10,894
+won't save anyone at present, Uncle.
+
+1451
+01:49:11,436 --> 01:49:14,478
+If he gets his hands on Doku...
+
+1452
+01:49:14,894 --> 01:49:19,644
+everyone will get infected,
+lose immunity, and die a brutal death.
+
+1453
+01:49:20,228 --> 01:49:22,186
+Antibiotic Apocalypse...
+
+1454
+01:49:23,686 --> 01:49:24,394
+...is evident!
+
+1455
+01:49:24,561 --> 01:49:26,102
+<i>Faiza! Faiza!</i>
+
+1456
+01:49:26,103 --> 01:49:27,977
+<i>Oh-oh! Wow! Wow! Wow!</i>
+
+1457
+01:49:27,978 --> 01:49:29,311
+What an explanation!
+
+1458
+01:49:29,519 --> 01:49:30,561
+Perfect, Faiza!
+
+1459
+01:49:30,853 --> 01:49:33,061
+Fantastic, outstanding,
+marvelous, thank you.
+
+1460
+01:49:33,353 --> 01:49:34,894
+You reduced my work by half.
+
+1461
+01:49:35,186 --> 01:49:37,894
+<i>Both the father and the son
+are spooked.</i>
+
+1462
+01:49:38,186 --> 01:49:40,686
+One is a brute,
+and another is overenthusiastic.
+
+1463
+01:49:40,978 --> 01:49:45,103
+It's not an ordinary task to spook them.
+
+1464
+01:49:45,436 --> 01:49:47,269
+If your mother were alive...
+
+1465
+01:49:47,478 --> 01:49:49,978
+she would've been
+very proud of your talent.
+
+1466
+01:49:50,103 --> 01:49:50,978
+So sad.
+
+1467
+01:49:51,561 --> 01:49:55,644
+<i>Sardar, open the briefcase placed
+on the table in front of you.</i>
+
+1468
+01:50:03,394 --> 01:50:04,019
+Take it.
+
+1469
+01:50:04,228 --> 01:50:06,311
+Like you,
+I'm not a narrow-minded person.
+
+1470
+01:50:06,728 --> 01:50:08,228
+I'm a broad-minded person.
+
+1471
+01:50:08,436 --> 01:50:10,019
+<i>You already have two knives.</i>
+
+1472
+01:50:10,228 --> 01:50:11,186
+<i>Here you go, third knife.</i>
+
+1473
+01:50:11,311 --> 01:50:13,103
+<i>Also, there's a blueprint
+of Doku's location.</i>
+
+1474
+01:50:13,311 --> 01:50:16,478
+There's no use
+if we don't both have all the keys.
+
+1475
+01:50:16,811 --> 01:50:18,018
+<i>So, I gave you the key.</i>
+
+1476
+01:50:18,019 --> 01:50:20,019
+Now you have all three keys and the map.
+
+1477
+01:50:20,144 --> 01:50:23,393
+<i>Find the Doku and destroy it yourself,
+Sardar.</i>
+
+1478
+01:50:23,394 --> 01:50:25,186
+Are you double-crossing?
+
+1479
+01:50:25,311 --> 01:50:28,061
+After we find the Doku,
+you'll steal it from us.
+
+1480
+01:50:28,228 --> 01:50:29,394
+Is this the Mossad technique?
+
+1481
+01:50:29,853 --> 01:50:31,353
+Hey, Simp! Shut up!
+
+1482
+01:50:32,019 --> 01:50:34,269
+This is not a double-cross but a challenge.
+
+1483
+01:50:35,186 --> 01:50:37,978
+Sardar, I know where Doku is.
+
+1484
+01:50:39,394 --> 01:50:40,978
+<i>Prabalgad Fort.</i>
+
+1485
+01:50:50,186 --> 01:50:53,186
+R&AW's weapons depot
+has 48 levels in total.
+
+1486
+01:50:55,144 --> 01:50:57,269
+<i>There are 28 secret entrances.</i>
+
+1487
+01:50:58,269 --> 01:51:05,018
+<i>Only you know which entrance
+and which level to find Doku on.</i>
+
+1488
+01:51:05,019 --> 01:51:06,519
+That's your job, and you will do it.
+
+1489
+01:51:09,728 --> 01:51:11,103
+I will wait for you
+at the top of the mountain.
+
+1490
+01:51:11,353 --> 01:51:12,644
+Let's face one-on-one.
+
+1491
+01:51:13,019 --> 01:51:15,436
+<i>I challenge you to retrieve Doku past me.</i>
+
+1492
+01:51:15,603 --> 01:51:17,519
+<i>If you fail,
+I won't do anything to you.</i>
+
+1493
+01:51:18,144 --> 01:51:21,061
+You will die of guilt.
+
+1494
+01:51:24,353 --> 01:51:26,436
+Aren't I a brute?
+
+1495
+01:51:26,936 --> 01:51:28,978
+I'm bound to retrieve it.
+
+1496
+01:51:29,228 --> 01:51:31,019
+I'll finish the job and be on my way.
+
+1497
+01:51:32,144 --> 01:51:33,644
+First, Doku.
+
+1498
+01:51:33,894 --> 01:51:35,061
+<i>Then you.</i>
+
+1499
+01:51:35,853 --> 01:51:37,228
+It's a promise, my son!
+
+1500
+01:51:39,186 --> 01:51:40,894
+You've misunderstood me, Sardar.
+
+1501
+01:51:41,936 --> 01:51:44,019
+Actually, I'm your fan.
+
+1502
+01:51:44,936 --> 01:51:46,603
+I'm enjoying this moment.
+
+1503
+01:51:46,894 --> 01:51:49,186
+Say it!
+Please repeat the dialogue.
+
+1504
+01:51:50,978 --> 01:51:52,103
+First, Doku.
+
+1505
+01:51:52,394 --> 01:51:53,019
+Then you.
+
+1506
+01:51:53,311 --> 01:51:54,519
+It's a promise, my son!
+
+1507
+01:51:57,561 --> 01:52:01,144
+I'm very eager to meet you in person.
+
+1508
+01:52:01,728 --> 01:52:04,978
+<i>Trust me, Sardar,
+it'll be an epic moment.</i>
+
+1509
+01:52:05,353 --> 01:52:07,811
+Come! I'll show you.
+
+1510
+01:52:08,811 --> 01:52:11,228
+What mayhem a fanboy could cause.
+
+1511
+01:52:15,103 --> 01:52:16,561
+"It's a promise, my son!"
+
+1512
+01:52:27,811 --> 01:52:31,686
+<i>The Weapons Depot 181 is situated
+in an old Marathi Fort.</i>
+
+1513
+01:52:32,436 --> 01:52:36,144
+<i>It's R&AW that excavated the mountain
+and turned it into a weapons depot.</i>
+
+1514
+01:52:36,811 --> 01:52:39,978
+<i>The design of the fort
+serves as its ultimate defense.</i>
+
+1515
+01:52:40,478 --> 01:52:43,561
+<i>Doku is located 32 floors
+below ground level.</i>
+
+1516
+01:52:44,603 --> 01:52:47,436
+<i>Only we have the map
+to access that floor.</i>
+
+1517
+01:52:47,853 --> 01:52:50,686
+<i>When you open Doku,
+you will find its core in the center.</i>
+
+1518
+01:52:51,811 --> 01:52:54,061
+<i>It's like an engine for Doku.</i>
+
+1519
+01:52:54,894 --> 01:52:57,228
+It's enough if we bring it, Master.
+
+1520
+01:52:57,894 --> 01:53:00,228
+Then we can destroy Doku
+right before our eyes.
+
+1521
+01:53:00,728 --> 01:53:04,436
+<i>After you retrieve the Doku's core,
+you must crash at 170 km/hr and destroy it.</i>
+
+1522
+01:53:07,478 --> 01:53:09,894
+Sardar, think again.
+
+1523
+01:53:10,394 --> 01:53:12,644
+Bringing it over is not the end of it.
+
+1524
+01:53:12,936 --> 01:53:16,019
+Then R&AW and the Black Dagger
+will be after you.
+
+1525
+01:53:16,186 --> 01:53:17,936
+We must protect it until we crash it.
+
+1526
+01:53:18,144 --> 01:53:20,728
+I'll take care of it, master.
+It's my responsibility.
+
+1527
+01:53:21,644 --> 01:53:22,561
+Faiza.
+
+1528
+01:53:23,019 --> 01:53:24,811
+Did you read the process
+to remove the core?
+
+1529
+01:53:26,769 --> 01:53:27,894
+Uncle, one more thing.
+
+1530
+01:53:28,394 --> 01:53:30,560
+The chickens at the lab were imported.
+
+1531
+01:53:30,561 --> 01:53:33,728
+<i>If we find out the labs
+using the customs supply chain...</i>
+
+1532
+01:53:33,936 --> 01:53:36,228
+...we can destroy
+the Super Bug bacteria he created.
+
+1533
+01:53:36,686 --> 01:53:38,019
+That's important too, uncle.
+
+1534
+01:53:38,311 --> 01:53:39,310
+We'll find it, Viji.
+
+1535
+01:53:39,311 --> 01:53:41,769
+Using animal input data,
+we can track it.
+
+1536
+01:53:41,894 --> 01:53:42,894
+<i>And take over the access.</i>
+
+1537
+01:53:44,853 --> 01:53:47,394
+Viji, I have something important
+to tell you.
+
+1538
+01:53:47,894 --> 01:53:51,269
+Please don't be shocked
+after hearing what I'm about to say.
+
+1539
+01:53:52,186 --> 01:53:53,478
+Or get emotional.
+
+1540
+01:53:54,228 --> 01:53:55,978
+<i>Be strong and hear me out.</i>
+
+1541
+01:53:56,228 --> 01:53:57,894
+<i>- Will you?</i>
+- Fine, tell me.
+
+1542
+01:53:58,519 --> 01:53:59,769
+Your father, Sardar...
+
+1543
+01:54:00,644 --> 01:54:01,769
+...is still alive.
+
+1544
+01:54:04,269 --> 01:54:05,228
+It's confirmed!
+
+1545
+01:54:05,603 --> 01:54:07,228
+<i>Bommai is looking for him.</i>
+
+1546
+01:54:07,394 --> 01:54:10,353
+We'll look for the lab.
+You look for your father.
+
+1547
+01:54:10,686 --> 01:54:12,769
+Hey, I'm with my father now.
+
+1548
+01:54:13,769 --> 01:54:15,978
+It's Sardar who ordered you both
+to find the lab.
+
+1549
+01:54:17,061 --> 01:54:19,186
+- Two minutes!
+- Emergency!
+
+1550
+01:54:23,894 --> 01:54:25,519
+Once we enter, we'll only
+have one hour to finish the work.
+
+1551
+01:54:25,853 --> 01:54:27,936
+We'll enter the Chamber
+and take the Doku's core.
+
+1552
+01:54:28,144 --> 01:54:29,436
+<i>And we'll exit via Mandarin Valley.</i>
+
+1553
+01:54:31,394 --> 01:54:32,643
+<i>This fort is like a maze.</i>
+
+1554
+01:54:32,644 --> 01:54:34,936
+<i>If you lose your way, you're done.</i>
+
+1555
+01:54:35,228 --> 01:54:37,478
+<i>Stay focused. And don't steer away
+from the line of sight.</i>
+
+1556
+01:54:51,603 --> 01:54:54,603
+Team! Maximum 50 minutes.
+
+1557
+01:54:55,019 --> 01:54:56,186
+Sardar will arrive.
+
+1558
+01:54:56,561 --> 01:54:59,478
+There's only one secret entrance
+underground to enter this fort.
+
+1559
+01:54:59,728 --> 01:55:01,811
+He must've decoded a way in.
+
+1560
+01:55:02,103 --> 01:55:04,811
+He will try to use that entrance
+without our knowledge.
+
+1561
+01:55:05,603 --> 01:55:09,061
+Even if you see him,
+ignore him and let him enter.
+
+1562
+01:55:09,644 --> 01:55:11,811
+No attack. Just follow.
+
+1563
+01:55:12,686 --> 01:55:14,353
+Let the dog seek the bone.
+
+1564
+01:55:14,811 --> 01:55:16,436
+We'll follow the dog.
+
+1565
+01:55:17,311 --> 01:55:19,644
+It will take us to Doku.
+
+1566
+01:55:19,853 --> 01:55:21,478
+We must get Doku.
+
+1567
+01:55:21,811 --> 01:55:24,311
+Disperse!
+And funnel the perimeter.
+
+1568
+01:55:44,269 --> 01:55:45,768
+- Citadel gate, check?
+- Check, sir.
+
+1569
+01:55:45,769 --> 01:55:47,643
+- Carnala team, check?
+- Check, sir.
+
+1570
+01:55:47,644 --> 01:55:49,103
+Outermount team, check?
+
+1571
+01:56:01,811 --> 01:56:05,269
+Crimson team!
+Redirect toward Outermount.
+
+1572
+01:56:05,478 --> 01:56:07,311
+Falcon team! Hold your ground!
+
+1573
+01:56:07,894 --> 01:56:09,353
+Sardar has entered the fort.
+
+1574
+01:56:10,311 --> 01:56:11,228
+Spot him!
+
+1575
+01:56:19,478 --> 01:56:22,353
+Don't lose him from your line of sight.
+Don't lose him!
+
+1576
+01:56:40,436 --> 01:56:44,186
+<i>♪ A fierce, unyielding hunt... ♪</i>
+
+1577
+01:56:44,478 --> 01:56:47,811
+<i>♪ And so it begins...
+It begins... ♪</i>
+
+1578
+01:56:48,186 --> 01:56:51,811
+<i>♪ Oh, the words it speaks... ♪</i>
+
+1579
+01:56:52,394 --> 01:56:54,810
+<i>♪ It trembles with fear...
+It trembles... ♪</i>
+
+1580
+01:56:54,811 --> 01:56:56,560
+Chief, security breach!
+
+1581
+01:56:56,561 --> 01:56:57,769
+Code is 181.
+
+1582
+01:56:59,228 --> 01:57:00,936
+<i>♪ He goes forth...
+And thunder rumbles... ♪</i>
+
+1583
+01:57:01,061 --> 01:57:02,935
+<i>♪ He sets one foot down...
+And the earth erupts... ♪</i>
+
+1584
+01:57:02,936 --> 01:57:04,811
+<i>♪ Swift as lightning...
+He strikes... ♪</i>
+
+1585
+01:57:04,936 --> 01:57:06,810
+<i>♪ All barriers shall fall... ♪</i>
+
+1586
+01:57:06,811 --> 01:57:08,893
+<i>♪ He goes forth...
+And thunder rumbles... ♪</i>
+
+1587
+01:57:08,894 --> 01:57:10,893
+<i>♪ He sets one foot down...
+And the earth erupts... ♪</i>
+
+1588
+01:57:10,894 --> 01:57:12,685
+<i>♪ Swift as lightning...
+He strikes... ♪</i>
+
+1589
+01:57:12,686 --> 01:57:14,103
+<i>♪ All barriers shall fall... ♪</i>
+
+1590
+01:57:19,394 --> 01:57:21,435
+We don't have time
+to fix the lift generator.
+
+1591
+01:57:21,436 --> 01:57:22,518
+We'll use the stairs.
+
+1592
+01:57:22,519 --> 01:57:24,478
+Are we going to climb 32 levels, Uncle?
+
+1593
+01:57:31,436 --> 01:57:32,643
+Alpha, come in!
+Alpha, come in!
+
+1594
+01:57:32,644 --> 01:57:35,561
+Sardar entered the underground
+through Hatch-18.
+
+1595
+01:57:37,936 --> 01:57:38,853
+I'm coming!
+
+1596
+01:57:39,394 --> 01:57:41,394
+If there's a breach in 181, it's Sardar.
+
+1597
+01:57:41,519 --> 01:57:43,394
+Send the forces to the fort immediately.
+
+1598
+01:57:43,769 --> 01:57:45,769
+I want Sardar alive.
+
+1599
+01:57:49,936 --> 01:57:51,478
+<i>♪ The apocalypse awakens... ♪</i>
+
+1600
+01:57:51,686 --> 01:57:53,436
+<i>♪ The armies converge... ♪</i>
+
+1601
+01:57:53,603 --> 01:57:56,936
+<i>♪ A fierce leopard enters the fray... ♪</i>
+
+1602
+01:57:57,478 --> 01:57:59,269
+<i>♪ The apocalypse awakens... ♪</i>
+
+1603
+01:57:59,478 --> 01:58:01,186
+<i>♪ The armies converge... ♪</i>
+
+1604
+01:58:01,394 --> 01:58:03,977
+<i>♪ A fierce leopard enters the fray... ♪</i>
+
+1605
+01:58:03,978 --> 01:58:05,019
+It's a closed way.
+
+1606
+01:58:05,186 --> 01:58:07,103
+Are there no stairs to go downstairs?
+
+1607
+01:58:18,811 --> 01:58:21,393
+You both head to Doku's floor.
+I'll guide you.
+
+1608
+01:58:21,394 --> 01:58:22,478
+I can't leave you behind.
+
+1609
+01:58:22,644 --> 01:58:25,644
+- I'll handle them. You go--
+- Dad, we came together.
+
+1610
+01:58:26,019 --> 01:58:27,061
+And we'll leave together.
+
+1611
+01:58:30,561 --> 01:58:31,311
+Okay!
+
+1612
+01:58:32,228 --> 01:58:34,394
+Stand at 10 o'clock at the door.
+We're going to ambush them.
+
+1613
+01:58:37,019 --> 01:58:38,728
+- Me?
+- You, too, go with him.
+
+1614
+01:58:38,853 --> 01:58:39,728
+3 feet out.
+
+1615
+01:58:48,978 --> 01:58:52,103
+Faiza, Doku's location: Floor - 32.
+
+1616
+01:58:52,228 --> 01:58:53,228
+I hope you remember.
+
+1617
+01:59:02,019 --> 01:59:03,186
+No guns!
+
+1618
+01:59:09,228 --> 01:59:10,144
+Dad!
+
+1619
+01:59:11,478 --> 01:59:12,644
+Alpha, come in!
+Alpha, come in!
+
+1620
+01:59:12,811 --> 01:59:13,643
+Loud and clear.
+
+1621
+01:59:13,644 --> 01:59:15,103
+Old guy on floor 14.
+
+1622
+01:59:15,228 --> 01:59:17,519
+The old guy sent the other two downstairs.
+
+1623
+01:59:19,853 --> 01:59:20,978
+Through a trap door.
+
+1624
+01:59:22,603 --> 01:59:23,936
+Operated by a chain lever.
+
+1625
+01:59:24,853 --> 01:59:28,186
+The trap door is the only way
+to reach Doku.
+
+1626
+01:59:28,311 --> 01:59:28,978
+Right, sir!
+
+1627
+01:59:29,103 --> 01:59:30,436
+We'll go through the trap door.
+
+1628
+01:59:30,603 --> 01:59:32,228
+But the old man is guarding the door.
+
+1629
+01:59:32,394 --> 01:59:33,519
+Permission to kill, sir?
+
+1630
+01:59:34,353 --> 01:59:36,644
+Keep him alive until you get Doku.
+
+1631
+01:59:39,186 --> 01:59:42,561
+Break his bones but keep him barely alive
+so we can carry him later.
+
+1632
+01:59:42,853 --> 01:59:43,561
+Copy!
+
+1633
+01:59:49,144 --> 01:59:51,144
+No guns! Only blades!
+
+1634
+01:59:53,103 --> 01:59:54,644
+Find the old man. Go!
+
+1635
+02:00:07,019 --> 02:00:08,311
+Go and pull the chain.
+
+1636
+02:00:19,561 --> 02:00:20,478
+Pull the chain!
+
+1637
+02:00:28,561 --> 02:00:31,769
+<i>♪ Sharp as an arrow,
+He strikes... ♪</i>
+
+1638
+02:00:32,394 --> 02:00:36,186
+<i>♪ Come, face me head-on... ♪</i>
+
+1639
+02:00:36,394 --> 02:00:39,853
+<i>♪ Better not provoke me... ♪</i>
+
+1640
+02:00:40,561 --> 02:00:44,103
+<i>♪ Come, face the punishment you deserve... ♪</i>
+
+1641
+02:00:49,394 --> 02:00:51,018
+Completely lock down the exit
+
+1642
+02:00:51,019 --> 02:00:52,728
+No one should be able to escape from here.
+
+1643
+02:00:54,853 --> 02:00:56,644
+<i>♪ The apocalypse awakens... ♪</i>
+
+1644
+02:00:56,894 --> 02:00:58,603
+<i>♪ The armies converge... ♪</i>
+
+1645
+02:00:58,853 --> 02:01:02,144
+<i>♪ One man strikes,
+And all are shaken... ♪</i>
+
+1646
+02:01:02,686 --> 02:01:04,519
+<i>♪ The apocalypse awakens... ♪</i>
+
+1647
+02:01:04,769 --> 02:01:06,561
+<i>♪ The armies converge... ♪</i>
+
+1648
+02:01:06,686 --> 02:01:10,269
+<i>♪ One man strikes,
+And all are shaken... ♪</i>
+
+1649
+02:01:17,144 --> 02:01:20,228
+<i>♪ Sharp as an arrow,
+He strikes... ♪</i>
+
+1650
+02:01:20,853 --> 02:01:24,269
+<i>♪ Come, face me head-on... ♪</i>
+
+1651
+02:01:24,728 --> 02:01:28,228
+<i>♪ Better not provoke me... ♪</i>
+
+1652
+02:01:28,603 --> 02:01:32,436
+<i>♪ Come, face the punishment you deserve... ♪</i>
+
+1653
+02:01:48,644 --> 02:01:50,394
+<i>Falcon, I'm reaching floor 14.</i>
+
+1654
+02:01:50,644 --> 02:01:52,769
+<i>I repeat!
+I'm reaching floor 14.</i>
+
+1655
+02:02:03,144 --> 02:02:03,853
+Sir!
+
+1656
+02:02:07,603 --> 02:02:08,353
+Let me go--
+
+1657
+02:02:46,019 --> 02:02:47,144
+There are so many vaults here.
+
+1658
+02:02:47,894 --> 02:02:50,061
+How do we find out which vault Doku is in?
+
+1659
+02:02:50,394 --> 02:02:51,352
+I've got an idea.
+
+1660
+02:02:51,353 --> 02:02:53,768
+Doku door is insulated
+with electromagnetic impulses.
+
+1661
+02:02:53,769 --> 02:02:55,560
+I'm already tense,
+please explain in simpler terms.
+
+1662
+02:02:55,561 --> 02:02:57,644
+I need a wire, battery, or light...
+
+1663
+02:02:57,894 --> 02:02:58,769
+Or anything that--
+
+1664
+02:03:01,811 --> 02:03:05,228
+If there's Doku inside,
+it will crackle like lightning.
+
+1665
+02:03:55,186 --> 02:03:56,311
+Doku is behind this door.
+
+1666
+02:04:01,436 --> 02:04:02,768
+The pathway is completely blocked.
+
+1667
+02:04:02,769 --> 02:04:03,769
+Everything is shut.
+
+1668
+02:04:04,061 --> 02:04:05,728
+Had you gone in,
+you would've got trapped.
+
+1669
+02:04:05,894 --> 02:04:07,644
+Damn!
+Now, how do we get to Doku?
+
+1670
+02:04:11,978 --> 02:04:13,894
+Faiza, it has the agent's symbol code.
+
+1671
+02:04:39,019 --> 02:04:42,478
+Check where it's leaking from.
+
+1672
+02:04:51,144 --> 02:04:53,311
+If we trace back the smoke...
+
+1673
+02:04:54,019 --> 02:04:55,519
+That is the way to Doku.
+
+1674
+02:05:30,144 --> 02:05:31,644
+Sir, red smoke!
+
+1675
+02:05:45,061 --> 02:05:46,603
+This will lead us to Doku.
+
+1676
+02:06:08,603 --> 02:06:10,686
+<i>Victor calling Alpha.
+Victor calling Alpha.</i>
+
+1677
+02:06:11,519 --> 02:06:12,478
+I got eyes on target.
+
+1678
+02:06:13,019 --> 02:06:15,310
+- Is the Doku core out?
+- Almost out.
+
+1679
+02:06:15,311 --> 02:06:16,853
+Viji and Faiza are in the process.
+
+1680
+02:06:17,228 --> 02:06:19,603
+Safely secure it without shaking or damage.
+
+1681
+02:06:20,269 --> 02:06:20,977
+I'm coming.
+
+1682
+02:06:20,978 --> 02:06:21,478
+Go!
+
+1683
+02:06:50,436 --> 02:06:51,103
+Aala!
+
+1684
+02:06:51,769 --> 02:06:53,019
+Protect the exit.
+
+1685
+02:06:53,186 --> 02:06:56,061
+No matter what happens.
+Even if I don't return...
+
+1686
+02:06:57,228 --> 02:06:59,061
+We should not lose Doku.
+
+1687
+02:07:34,436 --> 02:07:35,561
+Take the core and get out.
+
+1688
+02:08:39,894 --> 02:08:41,519
+Who enabled you?
+
+1689
+02:08:41,978 --> 02:08:44,186
+And I want to know
+who sent you over here?
+
+1690
+02:08:45,811 --> 02:08:48,644
+- What would you do?
+- I'll kill him too.
+
+1691
+02:08:50,728 --> 02:08:52,144
+My enabler, you mean?
+
+1692
+02:08:58,103 --> 02:09:00,019
+No! No, Sardar!
+
+1693
+02:09:01,811 --> 02:09:03,061
+You cannot do it.
+
+1694
+02:09:03,519 --> 02:09:05,019
+You may kill me.
+
+1695
+02:09:07,019 --> 02:09:09,561
+But you can't do squat about my enabler.
+
+1696
+02:09:09,936 --> 02:09:13,228
+It's best if you don't try to
+learn about him.
+
+1697
+02:09:14,228 --> 02:09:16,603
+Who told you about Doku?
+
+1698
+02:09:18,144 --> 02:09:20,811
+Sardar, no one has to
+educate me about Doku.
+
+1699
+02:09:21,728 --> 02:09:23,311
+What it's capable of...
+
+1700
+02:09:24,561 --> 02:09:28,561
+More than you and its Japanese creator...
+
+1701
+02:09:29,061 --> 02:09:30,602
+I know Doku well.
+
+1702
+02:09:30,603 --> 02:09:32,394
+If it penetrates the human body...
+
+1703
+02:09:56,019 --> 02:09:57,728
+This is how my father died.
+
+1704
+02:09:58,519 --> 02:10:00,228
+This is how my mother died.
+
+1705
+02:10:01,103 --> 02:10:02,978
+This is how my grandpa died.
+
+1706
+02:10:04,561 --> 02:10:06,603
+This is how the village died.
+
+1707
+02:10:09,603 --> 02:10:11,519
+Do you know how I survived?
+
+1708
+02:10:34,228 --> 02:10:35,644
+What are you looking at?
+
+1709
+02:10:39,061 --> 02:10:41,061
+Back then,
+you were staring like today.
+
+1710
+02:10:41,603 --> 02:10:45,061
+Remember, an infected woman begged you.
+
+1711
+02:10:45,269 --> 02:10:47,519
+To save his sons.
+
+1712
+02:10:47,978 --> 02:10:51,435
+A young boy
+was looking at you with hope,
+
+1713
+02:10:51,436 --> 02:10:53,394
+clueless about what was happening.
+
+1714
+02:10:55,561 --> 02:10:57,061
+That boy...
+
+1715
+02:11:03,769 --> 02:11:05,603
+If you are only saving the children...
+
+1716
+02:11:06,311 --> 02:11:07,436
+Let me bring it to them.
+
+1717
+02:11:16,978 --> 02:11:19,435
+Madam, where did you take those kids?
+And where are they?
+
+1718
+02:11:19,436 --> 02:11:20,269
+I want to see them, Madam!
+
+1719
+02:11:23,103 --> 02:11:24,436
+We must somehow help them, Madam.
+
+1720
+02:11:24,853 --> 02:11:26,144
+I'm not able to forget the boy.
+
+1721
+02:11:40,353 --> 02:11:42,519
+Oh, no, Sardar!
+
+1722
+02:11:44,353 --> 02:11:45,769
+That's why I warned you earlier.
+
+1723
+02:11:45,894 --> 02:11:47,644
+Look, your hands are shivering now.
+
+1724
+02:11:47,853 --> 02:11:49,143
+Hold it strong. Hold it stronger.
+
+1725
+02:11:49,144 --> 02:11:50,603
+Hold it stronger, Sardar!
+
+1726
+02:11:50,853 --> 02:11:52,894
+Now do you understand, Sardar?
+
+1727
+02:11:53,436 --> 02:11:58,561
+The person who created me,
+raised me, and brought me here...
+
+1728
+02:11:58,853 --> 02:12:00,228
+...is no one but you!
+
+1729
+02:12:02,019 --> 02:12:05,186
+Now, can you justify yourself, Sardar?
+
+1730
+02:12:05,728 --> 02:12:08,019
+Now, can you justify yourself, Sardar?
+
+1731
+02:12:12,644 --> 02:12:13,728
+I hate you, Sardar.
+
+1732
+02:12:14,311 --> 02:12:16,728
+You lack quality,
+and you're not a man of your word.
+
+1733
+02:12:17,436 --> 02:12:18,728
+What did you promise me back then?
+
+1734
+02:12:19,019 --> 02:12:22,186
+You asked me to go to the top of the hill
+and look to the east for a vehicle.
+
+1735
+02:12:22,811 --> 02:12:24,228
+But you abandoned us!
+
+1736
+02:12:24,353 --> 02:12:27,102
+Today, you challenged me
+to face you one-on-one.
+
+1737
+02:12:27,103 --> 02:12:30,519
+But you entered from the back exit
+to steal Doku.
+
+1738
+02:12:39,311 --> 02:12:39,936
+Viji!
+
+1739
+02:12:41,644 --> 02:12:42,644
+Faiza, Core!
+
+1740
+02:12:44,061 --> 02:12:45,853
+I'm not here for revenge.
+
+1741
+02:12:47,853 --> 02:12:51,353
+I am a Yogi sent to redeem this world.
+
+1742
+02:12:51,686 --> 02:12:55,603
+I'm going to use this Doku to destroy
+and redeem this world.
+
+1743
+02:12:56,103 --> 02:13:00,061
+You must be confused
+about what I am going to do.
+
+1744
+02:13:00,644 --> 02:13:01,769
+I will make you understand.
+
+1745
+02:13:01,894 --> 02:13:04,894
+You'll definitely have front-row seats
+to the destruction.
+
+1746
+02:13:05,103 --> 02:13:07,228
+Until then, just hang on!
+
+1747
+02:13:32,267 --> 02:13:33,093
+Hey!
+
+1748
+02:13:59,936 --> 02:14:00,853
+Hey!
+
+1749
+02:14:03,311 --> 02:14:04,311
+Hey!
+
+1750
+02:14:18,019 --> 02:14:19,310
+<i>Chief, entering the fort!</i>
+
+1751
+02:14:19,311 --> 02:14:21,311
+<i>Many Black Dagger mercenaries
+are lying dead.</i>
+
+1752
+02:14:21,644 --> 02:14:22,811
+<i>Getting down to the warehouse, sir.</i>
+
+1753
+02:14:22,978 --> 02:14:24,436
+Guys, spread out!
+Stay connected.
+
+1754
+02:14:39,478 --> 02:14:41,227
+<i>Chief, we found Sardar.</i>
+
+1755
+02:14:41,228 --> 02:14:44,394
+<i>But he's down.
+He needs immediate medical assistance.</i>
+
+1756
+02:14:44,686 --> 02:14:47,144
+<i>Secure Sardar and bring him in.</i>
+
+1757
+02:15:12,311 --> 02:15:13,978
+<i>I can't forget what happened before.</i>
+
+1758
+02:15:16,144 --> 02:15:17,269
+<i>What's your name?</i>
+
+1759
+02:15:17,978 --> 02:15:18,978
+<i>Yoganandan!</i>
+
+1760
+02:15:26,561 --> 02:15:27,728
+<i>I can't forget it.</i>
+
+1761
+02:15:28,228 --> 02:15:29,519
+<i>We lost everything.</i>
+
+1762
+02:15:32,394 --> 02:15:33,769
+<i>This is a curse, Madam.</i>
+
+1763
+02:15:34,019 --> 02:15:35,144
+<i>I can't forget it.</i>
+
+1764
+02:15:35,394 --> 02:15:36,769
+<i>It will haunt me forever.</i>
+
+1765
+02:15:37,519 --> 02:15:38,644
+<i>I can't forget it.</i>
+
+1766
+02:15:40,061 --> 02:15:42,144
+<i>I can't forget what happened before.</i>
+
+1767
+02:15:45,061 --> 02:15:46,186
+<i>I can't forget it.</i>
+
+1768
+02:15:53,394 --> 02:15:56,644
+<i>I won't let another life be lost
+because of Doku, Sir.</i>
+
+1769
+02:16:01,894 --> 02:16:05,561
+<i>The person who created me,
+and brought me here...</i>
+
+1770
+02:16:05,686 --> 02:16:07,061
+<i>...is no one but you!</i>
+
+1771
+02:16:23,103 --> 02:16:26,936
+<i>Now, can you justify yourself, Sardar?</i>
+
+1772
+02:16:28,728 --> 02:16:31,269
+<i>Now, can you justify yourself?</i>
+
+1773
+02:16:32,936 --> 02:16:34,186
+<i>You can do it, Bose.</i>
+
+1774
+02:16:35,478 --> 02:16:36,478
+<i>You can!</i>
+
+1775
+02:16:37,186 --> 02:16:38,644
+When someone has good intentions...
+
+1776
+02:16:40,103 --> 02:16:42,811
+...is neither a sinner nor cursed.
+
+1777
+02:16:54,311 --> 02:16:56,478
+We need to talk... now!
+
+1778
+02:16:57,978 --> 02:17:00,519
+Saradar has nothing to do
+with Black Dagger, Bommai.
+
+1779
+02:17:00,769 --> 02:17:03,811
+In fact, only Sardar can stop Black Dagger.
+
+1780
+02:17:04,519 --> 02:17:06,768
+So, speak with your authorities right now.
+
+1781
+02:17:06,769 --> 02:17:07,936
+I respect you, Master.
+
+1782
+02:17:08,269 --> 02:17:09,643
+But you don't have any authority...
+
+1783
+02:17:09,644 --> 02:17:12,477
+to teach me
+how to capture Black Dagger or find Doku.
+
+1784
+02:17:12,478 --> 02:17:13,685
+And Sardar is a terrorist--
+
+1785
+02:17:13,686 --> 02:17:15,686
+More than contemplating
+if Sardar is a terrorist or not...
+
+1786
+02:17:15,811 --> 02:17:17,811
+Doku is in Black Dagger's possession.
+
+1787
+02:17:26,061 --> 02:17:27,561
+<i>If they activate it</i>
+
+1788
+02:17:28,561 --> 02:17:31,269
+the entire nation will be placed
+under a critical emergency.
+
+1789
+02:17:31,561 --> 02:17:33,103
+Speak with your authorities.
+
+1790
+02:17:33,353 --> 02:17:35,019
+- Master, listen--
+- Please, Bommai.
+
+1791
+02:17:38,103 --> 02:17:39,061
+Just for you.
+
+1792
+02:17:39,186 --> 02:17:40,644
+Get Mr. Thakur Singh on the phone.
+
+1793
+02:17:41,186 --> 02:17:42,228
+If this is--
+
+1794
+02:17:44,035 --> 02:17:44,743
+Damn it!
+
+1795
+02:17:44,744 --> 02:17:45,685
+- Activate Code Black.
+- Hey!
+
+1796
+02:17:45,686 --> 02:17:46,518
+What the hell are you doing?
+
+1797
+02:17:46,519 --> 02:17:47,727
+Activate Code Black.
+
+1798
+02:17:47,728 --> 02:17:48,978
+Announce Code Black.
+
+1799
+02:17:49,144 --> 02:17:51,018
+- I said, leave his hand immediately.
+- Bommai!
+
+1800
+02:17:51,019 --> 02:17:52,061
+- Hey!
+- Bommai!
+
+1801
+02:17:52,603 --> 02:17:54,811
+Sardar, why Code Black?
+
+1802
+02:17:54,978 --> 02:17:57,519
+Yogi has everything to activate Doku.
+
+1803
+02:17:57,728 --> 02:17:59,103
+Except for the crash speed.
+
+1804
+02:18:00,019 --> 02:18:01,478
+What speed? What crash?
+
+1805
+02:18:01,686 --> 02:18:03,228
+- What is he talking about?
+- Bommai!
+
+1806
+02:18:03,853 --> 02:18:06,228
+Doku can't be activated via any remote.
+
+1807
+02:18:06,519 --> 02:18:08,103
+It's a mechanical trigger.
+
+1808
+02:18:08,353 --> 02:18:10,936
+It will only get activated
+if it crashes into something at high speed.
+
+1809
+02:18:11,144 --> 02:18:12,061
+Crash!
+
+1810
+02:18:13,061 --> 02:18:15,561
+Forty years ago,
+it was activated similarly.
+
+1811
+02:18:18,644 --> 02:18:20,353
+It crashed at a stipulated speed.
+
+1812
+02:18:20,561 --> 02:18:22,853
+Yogi still isn't aware of the crash speed.
+
+1813
+02:18:23,103 --> 02:18:27,269
+Imagine how far Yogi would go
+to learn about the crash speed.
+
+1814
+02:18:32,936 --> 02:18:35,311
+Send NSG to all the probable crash sites.
+
+1815
+02:18:35,478 --> 02:18:38,478
+Alert all the state borders,
+railway stations, and airports.
+
+1816
+02:18:38,644 --> 02:18:41,269
+Send information on Doku
+to the local police and paramilitary.
+
+1817
+02:18:41,561 --> 02:18:44,518
+We need information
+on his plans with Doku to stop it.
+
+1818
+02:18:44,519 --> 02:18:46,060
+Hey, don't give me orders!
+
+1819
+02:18:46,061 --> 02:18:46,893
+Understand? You are--
+
+1820
+02:18:46,894 --> 02:18:47,978
+- Sir!
+- What?
+
+1821
+02:18:48,394 --> 02:18:49,935
+You got an emergency access call.
+
+1822
+02:18:49,936 --> 02:18:52,103
+- Thakur Singh, right? I'll call back.
+- No, sir.
+
+1823
+02:18:53,478 --> 02:18:55,478
+It's the DRDO Chief, Tiger.
+
+1824
+02:19:08,728 --> 02:19:09,478
+Bommai...
+
+1825
+02:19:10,561 --> 02:19:13,727
+- This is a negotiation call.
+- Two minutes, Sir.
+
+1826
+02:19:13,728 --> 02:19:14,936
+We'll get the best negotiator.
+
+1827
+02:19:15,186 --> 02:19:16,186
+No, Bommai...
+
+1828
+02:19:16,811 --> 02:19:18,478
+It has to be Sardar.
+
+1829
+02:19:19,478 --> 02:19:21,144
+Yogi wants Sardar.
+
+1830
+02:19:21,478 --> 02:19:23,353
+- Sir, but Sardar is a terrorist.
+- Bommai...
+
+1831
+02:19:24,519 --> 02:19:27,019
+None of you can handle Yogi.
+
+1832
+02:19:27,728 --> 02:19:31,603
+<i>Only Sardar can carry out this negotiation.</i>
+
+1833
+02:19:34,394 --> 02:19:35,769
+We're running out of time.
+
+1834
+02:19:36,186 --> 02:19:38,019
+Get, Sardar, now!
+
+1835
+02:19:58,311 --> 02:20:00,603
+How long would it take to trace the call?
+
+1836
+02:20:00,769 --> 02:20:02,853
+You might have to hold him on the call
+for a minimum of 15 minutes.
+
+1837
+02:20:03,019 --> 02:20:04,686
+- I'll hold him.
+- Yes, sir.
+
+1838
+02:20:04,978 --> 02:20:05,936
+Keep searching.
+
+1839
+02:20:08,686 --> 02:20:09,978
+Hi, Sardar!
+
+1840
+02:20:11,811 --> 02:20:13,061
+Yoganandan!
+
+1841
+02:20:14,519 --> 02:20:16,436
+You're making a huge mistake.
+
+1842
+02:20:18,603 --> 02:20:19,603
+How could I?
+
+1843
+02:20:19,853 --> 02:20:21,853
+I know you're after the crash speed value.
+
+1844
+02:20:22,394 --> 02:20:23,394
+I won't give it up.
+
+1845
+02:20:24,811 --> 02:20:27,103
+I already know the crash speed value,
+Sardar.
+
+1846
+02:20:27,311 --> 02:20:28,186
+He gave it up.
+
+1847
+02:20:28,686 --> 02:20:31,311
+He couldn't take more than 200 volts.
+
+1848
+02:20:31,644 --> 02:20:32,769
+He spilled the truth!
+
+1849
+02:20:33,061 --> 02:20:34,186
+Sweet boy!
+
+1850
+02:20:34,394 --> 02:20:35,894
+Do you think we can trust him?
+
+1851
+02:20:36,103 --> 02:20:39,102
+Doku is destroyed.
+It won't be used again.
+
+1852
+02:20:39,103 --> 02:20:42,728
+Nothing would happen.
+Didn't he lie to you?
+
+1853
+02:20:43,644 --> 02:20:45,978
+How could I believe he spoke the truth?
+
+1854
+02:20:46,186 --> 02:20:46,686
+So...
+
+1855
+02:20:47,478 --> 02:20:50,311
+I'm going to use you
+to test the crash speed value.
+
+1856
+02:20:50,686 --> 02:20:53,436
+I will make you give it up.
+
+1857
+02:20:55,811 --> 02:21:00,186
+The idiots around you would’ve told you
+to delay ten minutes to track my location.
+
+1858
+02:21:01,311 --> 02:21:02,435
+It won't work out.
+
+1859
+02:21:02,436 --> 02:21:06,477
+Within 10 minutes
+I'll make you give me the crash speed.
+
+1860
+02:21:06,478 --> 02:21:10,561
+Hey, your anger is towards us.
+
+1861
+02:21:11,561 --> 02:21:13,644
+Why are you being a coward
+and projecting onto the people?
+
+1862
+02:21:13,978 --> 02:21:15,144
+Indeed, I have to!
+
+1863
+02:21:15,269 --> 02:21:16,936
+I'm going to kill them all.
+
+1864
+02:21:17,061 --> 02:21:19,353
+You know why? To save them.
+
+1865
+02:21:19,686 --> 02:21:23,894
+The purpose of this call is to make you
+and others understand why I'm doing it.
+
+1866
+02:21:24,353 --> 02:21:25,519
+Let me present you with a riddle.
+
+1867
+02:21:25,894 --> 02:21:28,185
+If you crack the riddle,
+you'll understand everything.
+
+1868
+02:21:28,186 --> 02:21:30,394
+What the hell?
+Do you think it's a game show?
+
+1869
+02:21:31,186 --> 02:21:33,603
+Bommai, of course, it's my show!
+
+1870
+02:21:33,894 --> 02:21:35,310
+As participants of this show,
+
+1871
+02:21:35,311 --> 02:21:40,478
+the universe sent me
+two world-renowned R&AW officer.
+
+1872
+02:21:41,644 --> 02:21:45,936
+Perhaps Vijay, Pawan Kalyan,
+Ajith, or Rajinikanth
+
+1873
+02:21:46,144 --> 02:21:48,811
+Shahrukh Khan, Amitabh Bachchan,
+Ambani, Virat Kohli
+
+1874
+02:21:49,061 --> 02:21:51,978
+He's more popular than the names mentioned.
+
+1875
+02:21:52,269 --> 02:21:55,727
+A pop culture icon created by the people.
+
+1876
+02:21:55,728 --> 02:21:57,228
+And the officer, the great
+
+1877
+02:21:57,394 --> 02:21:59,269
+Django!
+
+1878
+02:22:01,103 --> 02:22:01,686
+Hey!
+
+1879
+02:22:02,269 --> 02:22:03,019
+Hi!
+
+1880
+02:22:04,144 --> 02:22:04,936
+Hello, Sir.
+
+1881
+02:22:05,311 --> 02:22:06,561
+Cute boy!
+
+1882
+02:22:07,686 --> 02:22:08,894
+When did they kidnap them?
+
+1883
+02:22:09,103 --> 02:22:10,353
+We weren't kidnapped, Sir.
+
+1884
+02:22:10,561 --> 02:22:12,103
+We walked straight into his trap.
+
+1885
+02:22:12,436 --> 02:22:16,060
+One agent brainwashed me
+into finding chickens and labs.
+
+1886
+02:22:16,061 --> 02:22:17,519
+Cool, relax.
+
+1887
+02:22:18,144 --> 02:22:19,894
+- Shall we begin?
+- Sure, Bro!
+
+1888
+02:22:20,019 --> 02:22:21,019
+But keep it simple.
+
+1889
+02:22:21,269 --> 02:22:23,436
+And don't test our intelligence.
+
+1890
+02:22:23,894 --> 02:22:27,144
+It'll be great
+if you stick to simple riddles.
+
+1891
+02:22:27,811 --> 02:22:28,894
+It's a simple riddle, though.
+
+1892
+02:22:29,436 --> 02:22:31,019
+Because the riddle is based on both of you.
+
+1893
+02:22:31,894 --> 02:22:35,478
+Two men like you are sailing on a boat.
+
+1894
+02:22:35,686 --> 02:22:38,186
+Suddenly, the boat is damaged
+and water starts seeping in.
+
+1895
+02:22:38,478 --> 02:22:39,811
+The boat is about to drown.
+
+1896
+02:22:40,019 --> 02:22:40,936
+Like Titanic?
+
+1897
+02:22:41,103 --> 02:22:42,478
+- Yeah!
+- Oh, God!
+
+1898
+02:22:42,603 --> 02:22:43,978
+Indeed, God appeared.
+
+1899
+02:22:44,311 --> 02:22:45,893
+God asked them to be rest assured...
+
+1900
+02:22:45,894 --> 02:22:48,728
+and handed them a fully inflated tube.
+
+1901
+02:22:48,936 --> 02:22:51,811
+And instructed them to use it when the
+boat sank to help them reach the shore.
+
+1902
+02:22:52,026 --> 02:22:53,525
+Everything seems alright now.
+
+1903
+02:22:53,526 --> 02:22:54,478
+Alright!
+
+1904
+02:22:54,644 --> 02:22:58,311
+Before the boat sank,
+one of them thought of an idea.
+
+1905
+02:22:58,603 --> 02:23:01,019
+While sinking, you say?
+Who is he, Bro?
+
+1906
+02:23:01,144 --> 02:23:02,144
+Businessman.
+
+1907
+02:23:02,644 --> 02:23:05,019
+He is used to making a business
+of anything he encounters.
+
+1908
+02:23:05,311 --> 02:23:09,103
+He thought of selling some of the air that
+God had given them to the other person.
+
+1909
+02:23:09,228 --> 02:23:10,894
+He sounds like a peculiar moron!
+
+1910
+02:23:11,061 --> 02:23:13,103
+If he removes air from his tube,
+he too will die, won't he?
+
+1911
+02:23:14,103 --> 02:23:15,644
+You're diligently following this story.
+
+1912
+02:23:16,186 --> 02:23:17,728
+Of course, morons tend to plan such things.
+
+1913
+02:23:18,436 --> 02:23:21,311
+- But there was a second moron...
+- Is it me, sir?
+
+1914
+02:23:21,561 --> 02:23:23,686
+Yeah! Common man.
+One of us.
+
+1915
+02:23:23,978 --> 02:23:24,811
+Thanks, sir.
+
+1916
+02:23:25,436 --> 02:23:31,936
+The common people are so accustomed
+to buying anything a businessman sells.
+
+1917
+02:23:34,478 --> 02:23:36,269
+He thought extra air would be beneficial...
+
+1918
+02:23:36,394 --> 02:23:37,811
+So he bought it and inflated the tube.
+
+1919
+02:23:41,186 --> 02:23:41,811
+Tube burst.
+
+1920
+02:23:42,061 --> 02:23:45,019
+They sound like idiotic morons.
+They should be whacked with shoes.
+
+1921
+02:23:45,144 --> 02:23:46,893
+I see you're pissed off.
+
+1922
+02:23:46,894 --> 02:23:49,103
+Imagine how it would've pissed off God.
+
+1923
+02:23:49,228 --> 02:23:51,519
+- I'm sure he was damn pissed.
+- He did!
+
+1924
+02:23:52,019 --> 02:23:55,228
+Pissed off, God
+stood in front of them, bearing a gun.
+
+1925
+02:23:56,853 --> 02:23:59,853
+Now comes the question.
+Who did God kill?
+
+1926
+02:24:00,311 --> 02:24:02,143
+Was it the businessman who sold air?
+
+1927
+02:24:02,144 --> 02:24:05,311
+Or the common man who bought the air?
+
+1928
+02:24:06,436 --> 02:24:08,936
+It's the common man who bought air.
+
+1929
+02:24:09,061 --> 02:24:11,643
+No, sir.
+It's the businessman who sold the air.
+
+1930
+02:24:11,644 --> 02:24:12,977
+No, no, no, it's the common man.
+
+1931
+02:24:12,978 --> 02:24:14,768
+- Hey, it's the businessman.
+- Common man!
+
+1932
+02:24:14,769 --> 02:24:16,311
+- I'll whack you!
+- Shut up!
+
+1933
+02:24:16,978 --> 02:24:18,436
+Think clearly and answer me.
+
+1934
+02:24:18,644 --> 02:24:22,435
+Boss, I reckon you have a
+hidden message behind this riddle.
+
+1935
+02:24:22,436 --> 02:24:24,311
+We're laymen who watch mindless reviews.
+
+1936
+02:24:24,644 --> 02:24:26,311
+It would be helpful
+if you explained it in simple terms.
+
+1937
+02:24:26,436 --> 02:24:27,061
+Simple terms?
+
+1938
+02:24:27,561 --> 02:24:29,061
+Like how you explain it to children.
+
+1939
+02:24:29,769 --> 02:24:31,603
+Do you know what "infested death" is?
+
+1940
+02:24:32,686 --> 02:24:33,518
+What is infested death?
+
+1941
+02:24:33,519 --> 02:24:35,311
+My friend, listen closely.
+
+1942
+02:24:35,561 --> 02:24:37,353
+Infested death!
+
+1943
+02:24:38,186 --> 02:24:39,060
+I don't know, sir.
+
+1944
+02:24:39,061 --> 02:24:40,311
+300 years ago,
+
+1945
+02:24:40,436 --> 02:24:42,143
+even if you are mildly hurt,
+
+1946
+02:24:42,144 --> 02:24:46,061
+The wound does not heal and
+keeps festering, causing death.
+
+1947
+02:24:46,769 --> 02:24:48,269
+Death by infection.
+
+1948
+02:24:48,936 --> 02:24:52,561
+It's the bacteria
+that will eat you up slowly and kill you.
+
+1949
+02:24:52,936 --> 02:24:55,018
+People were in a panic.
+God appeared.
+
+1950
+02:24:55,019 --> 02:24:57,393
+Like how he gave a tube on the boat...
+
+1951
+02:24:57,394 --> 02:25:00,603
+He presented humans
+with a miracle called antibiotics.
+
+1952
+02:25:01,561 --> 02:25:04,352
+Without realizing
+the value of antibiotics...
+
+1953
+02:25:04,353 --> 02:25:05,893
+Antibiotics for a sneeze.
+
+1954
+02:25:05,894 --> 02:25:07,560
+Antibiotics for a headache.
+
+1955
+02:25:07,561 --> 02:25:08,893
+Antibiotics for itching.
+
+1956
+02:25:08,894 --> 02:25:13,978
+Like fools, you people are going to
+die taking antibiotics in abundance.
+
+1957
+02:25:14,311 --> 02:25:16,977
+Sir, we don't know what "anti-battery" is.
+
+1958
+02:25:16,978 --> 02:25:17,686
+Hey!
+
+1959
+02:25:18,436 --> 02:25:21,561
+It's not anti-battery.
+It's called an antibiotic.
+
+1960
+02:25:21,894 --> 02:25:23,311
+That’s exactly what we’re unaware of.
+
+1961
+02:25:23,478 --> 02:25:26,393
+You're talking about a lot of things.
+
+1962
+02:25:26,394 --> 02:25:27,603
+I don't understand anything.
+
+1963
+02:25:28,269 --> 02:25:29,769
+Imagine you have a sore throat.
+
+1964
+02:25:30,644 --> 02:25:32,728
+- I don't have it.
+- I said imagine it.
+
+1965
+02:25:32,894 --> 02:25:33,686
+What would you do?
+
+1966
+02:25:34,519 --> 02:25:38,019
+I'll add black pepper to rum
+and have a couple of drinks.
+
+1967
+02:25:38,769 --> 02:25:39,769
+I ought to!
+
+1968
+02:25:40,228 --> 02:25:41,311
+What if it still doesn't work?
+
+1969
+02:25:41,519 --> 02:25:44,185
+- I'd take an Azithral, sir.
+- Who suggested it?
+
+1970
+02:25:44,186 --> 02:25:45,686
+My neighbor, Aunty Nimi.
+
+1971
+02:25:45,894 --> 02:25:48,853
+- Is Aunty Nimi a doctor?
+- No, she's a dancer.
+
+1972
+02:25:49,561 --> 02:25:51,561
+Then who the hell is she
+to suggest that tablet?
+
+1973
+02:25:52,061 --> 02:25:57,893
+Instead of going to the doctor, you go
+to the pharmacy and buy over-the-counter...
+
+1974
+02:25:57,894 --> 02:25:59,769
+The medicines will stop working.
+
+1975
+02:26:00,228 --> 02:26:01,561
+The Doctors are appalled.
+
+1976
+02:26:01,686 --> 02:26:05,728
+Approximately two million people
+die annually from incorrect medicines.
+
+1977
+02:26:05,894 --> 02:26:08,686
+If this continues in 30 years,
+the human race will be wiped out.
+
+1978
+02:26:08,853 --> 02:26:11,144
+- Do you know?
+- How would I know, sir?
+
+1979
+02:26:11,269 --> 02:26:12,519
+When will you learn about it?
+
+1980
+02:26:12,811 --> 02:26:14,769
+- I will learn now.
+- The hell will you learn now?
+
+1981
+02:26:15,769 --> 02:26:20,518
+People have started adding fever tablets
+to their groceries.
+
+1982
+02:26:20,519 --> 02:26:23,936
+Boss, please don't
+generalize the situation.
+
+1983
+02:26:25,436 --> 02:26:28,894
+No matter how sick I am,
+I only prefer Ayurvedic treatment.
+
+1984
+02:26:29,103 --> 02:26:30,478
+I never prefer allopathy.
+
+1985
+02:26:30,603 --> 02:26:32,019
+I'm strong and healthy.
+
+1986
+02:26:32,769 --> 02:26:35,686
+Boss, please squash that nuisance.
+
+1987
+02:26:38,228 --> 02:26:39,769
+What is your favorite dish?
+
+1988
+02:26:40,144 --> 02:26:41,769
+Boneless Butter Chicken.
+
+1989
+02:26:42,311 --> 02:26:45,311
+Hey, I think he'll buy you your
+favorite dish before he kills you.
+
+1990
+02:26:45,436 --> 02:26:47,519
+He's going to die
+because of his favorite dish.
+
+1991
+02:26:48,561 --> 02:26:50,519
+Do you even know
+what type of chicken you're eating?
+
+1992
+02:26:50,894 --> 02:26:52,478
+The chick was grown by injection.
+
+1993
+02:26:53,061 --> 02:26:53,977
+Chick, you say?
+
+1994
+02:26:53,978 --> 02:26:55,227
+Chick, you man!
+
+1995
+02:26:55,228 --> 02:26:59,603
+It's the variant that grew over a few days
+with antibiotic treatment.
+
+1996
+02:26:59,728 --> 02:27:04,519
+The chicken, mutton, milk, egg,
+curd, and ghee you consume...
+
+1997
+02:27:04,644 --> 02:27:07,311
+In fact, there's an antibiotic
+in a cow's urine, too.
+
+1998
+02:27:07,644 --> 02:27:14,394
+Without your knowledge, you're
+feeding antibiotics to your entire family.
+
+1999
+02:27:14,644 --> 02:27:17,936
+Your body is soaked in antibiotics.
+
+2000
+02:27:18,394 --> 02:27:21,102
+Bro, isn't the presence of
+antibiotics in our body a good thing?
+
+2001
+02:27:21,103 --> 02:27:22,352
+Why will we die?
+
+2002
+02:27:22,353 --> 02:27:23,353
+Fool!
+
+2003
+02:27:23,978 --> 02:27:26,478
+Like how a tube can hold
+only a stipulated amount of air...
+
+2004
+02:27:26,686 --> 02:27:28,227
+What will happen
+if it's inflated beyond it?
+
+2005
+02:27:28,228 --> 02:27:30,228
+- The tube will burst.
+- Exactly!
+
+2006
+02:27:30,769 --> 02:27:33,894
+In 30 years,
+the human race will be wiped out.
+
+2007
+02:27:34,019 --> 02:27:37,602
+If you keep taking medicines on a whim,
+it will stop working altogether.
+
+2008
+02:27:37,603 --> 02:27:39,977
+Can't perform surgeries or apply stitches.
+
+2009
+02:27:39,978 --> 02:27:41,810
+The body will shiver,
+and the heart will palpitate.
+
+2010
+02:27:41,811 --> 02:27:44,603
+Short of breath, you will choke to death.
+
+2011
+02:27:44,978 --> 02:27:45,978
+Sepsis!
+
+2012
+02:27:46,853 --> 02:27:48,769
+Do you know what inflammatory pain is?
+
+2013
+02:27:49,728 --> 02:27:52,269
+Antibiotic Apocalypse!
+
+2014
+02:27:53,228 --> 02:27:56,936
+That apocalypse
+is the sign of the sinking boat.
+
+2015
+02:27:57,519 --> 02:27:58,353
+Brilliant!
+
+2016
+02:27:58,603 --> 02:27:59,894
+What's the answer to your riddle?
+
+2017
+02:28:00,311 --> 02:28:02,644
+Did God kill the businessman
+or the common man?
+
+2018
+02:28:02,894 --> 02:28:05,853
+God did not discriminate and killed both.
+
+2019
+02:28:06,019 --> 02:28:08,478
+Sir, so are you God?
+
+2020
+02:28:08,728 --> 02:28:11,436
+I'm the God destined to cause the chaos
+
+2021
+02:28:11,811 --> 02:28:14,394
+expected to happen thirty years from now.
+
+2022
+02:28:15,686 --> 02:28:18,853
+God, am I not supposed to
+eat butter chicken anymore?
+
+2023
+02:28:19,019 --> 02:28:22,228
+You can eat! But make sure to check that
+the chicken is not the injected variant.
+
+2024
+02:28:22,353 --> 02:28:24,019
+- I will check, God.
+- Damn you!
+
+2025
+02:28:24,644 --> 02:28:27,311
+Aren't you the person who orders
+from Soggy and eats leisurely?
+
+2026
+02:28:27,728 --> 02:28:28,853
+No way you'd go to a farm to check.
+
+2027
+02:28:29,061 --> 02:28:31,853
+God!
+
+2028
+02:28:32,436 --> 02:28:34,853
+Anyway, we're going to die in 30-40 years.
+
+2029
+02:28:35,061 --> 02:28:36,978
+Why don't we live happily and die?
+
+2030
+02:28:37,644 --> 02:28:38,436
+Do you get it?
+
+2031
+02:28:40,478 --> 02:28:41,478
+Did you hear that, Sardar?
+
+2032
+02:28:41,978 --> 02:28:44,269
+Despite listening to everything
+he's ready to die.
+
+2033
+02:28:44,769 --> 02:28:45,978
+But not ready to change.
+
+2034
+02:28:46,561 --> 02:28:49,186
+I can't believe my people died
+to save these morons.
+
+2035
+02:28:49,644 --> 02:28:51,103
+Neither will they change.
+
+2036
+02:28:51,228 --> 02:28:53,311
+Nor will they
+let future generations change too.
+
+2037
+02:28:53,478 --> 02:28:55,811
+There's only one solution
+to change them, Sardar.
+
+2038
+02:28:56,103 --> 02:28:58,894
+Doku crash! Mass infection!
+
+2039
+02:28:59,311 --> 02:29:02,561
+We should eliminate them in large numbers
+right in plain sight.
+
+2040
+02:29:03,019 --> 02:29:06,728
+Only if we kill them in masses
+will the rest change their way of life.
+
+2041
+02:29:07,936 --> 02:29:11,144
+The next generation to come, bearing
+the pain I'm about to inflict...
+
+2042
+02:29:11,603 --> 02:29:13,269
+will live responsibly.
+
+2043
+02:29:13,728 --> 02:29:14,728
+A beautiful world.
+
+2044
+02:29:14,894 --> 02:29:19,228
+The current generation
+is at the mercy of your mother's death.
+
+2045
+02:29:20,478 --> 02:29:22,144
+And you're out to destroy it.
+
+2046
+02:29:24,603 --> 02:29:26,228
+Is this how you pay homage to your mother?
+
+2047
+02:29:27,353 --> 02:29:29,311
+Those conflicts were born
+from the greed of businessmen.
+
+2048
+02:29:29,478 --> 02:29:31,311
+Killing people is not the solution.
+
+2049
+02:29:31,519 --> 02:29:33,603
+The solution is to make them understand.
+
+2050
+02:29:33,769 --> 02:29:35,103
+It's not like they will listen.
+
+2051
+02:29:35,394 --> 02:29:38,186
+Didn't you tell them
+not to use plastic to store water.
+
+2052
+02:29:38,436 --> 02:29:39,603
+No one paid heed to your request.
+
+2053
+02:29:39,811 --> 02:29:43,728
+Look at me. I'm drinking water
+out of a glass bottle.
+
+2054
+02:29:44,061 --> 02:29:44,810
+Everyone!
+
+2055
+02:29:44,811 --> 02:29:48,311
+Everyone is still drinking water
+out of a plastic bottle.
+
+2056
+02:29:48,811 --> 02:29:50,185
+You tell me now
+what do we do with them?
+
+2057
+02:29:50,186 --> 02:29:52,936
+Tell me what I can do other than kill them.
+
+2058
+02:29:53,519 --> 02:29:56,728
+Suddenly, a father may have fallen sick.
+
+2059
+02:29:57,436 --> 02:29:58,686
+Or even a mother.
+
+2060
+02:29:59,603 --> 02:30:04,603
+If they take a tablet to wake up well
+to earn bread for their family...
+
+2061
+02:30:05,394 --> 02:30:06,519
+...that's their vulnerability.
+
+2062
+02:30:07,853 --> 02:30:09,393
+That doesn't mean you should kill them.
+
+2063
+02:30:09,394 --> 02:30:10,144
+Hey, no!
+
+2064
+02:30:10,686 --> 02:30:12,228
+That's not vulnerability, Sardar.
+
+2065
+02:30:13,394 --> 02:30:14,561
+But foolishness.
+
+2066
+02:30:14,978 --> 02:30:17,352
+The fear of death changes nothing, Sardar.
+
+2067
+02:30:17,353 --> 02:30:18,811
+Only death will bring change.
+
+2068
+02:30:19,103 --> 02:30:21,936
+This is a tribute to my village
+from the young boy.
+
+2069
+02:30:22,478 --> 02:30:24,936
+You're not that young kid
+I met in the village.
+
+2070
+02:30:25,811 --> 02:30:27,061
+You've become a monster.
+
+2071
+02:30:27,311 --> 02:30:28,686
+Are you calling me a monster?
+
+2072
+02:30:40,936 --> 02:30:42,061
+I am the rebellion.
+
+2073
+02:30:42,769 --> 02:30:43,853
+I am justice.
+
+2074
+02:30:44,103 --> 02:30:46,436
+Okay, let's get back to work.
+
+2075
+02:30:46,728 --> 02:30:49,811
+Shall we check if Tiger gave me
+the correct crash speed value?
+
+2076
+02:30:49,978 --> 02:30:51,436
+You don't have to handle it alone.
+
+2077
+02:30:51,728 --> 02:30:53,353
+I'll get you an old teammate to help you.
+
+2078
+02:30:53,686 --> 02:30:56,269
+Hey, bring out the old teammate.
+
+2079
+02:31:13,936 --> 02:31:17,144
+Enough! Enough with the emotions.
+
+2080
+02:31:18,519 --> 02:31:21,728
+The scenario I'm about to present
+is not new to you people.
+
+2081
+02:31:22,269 --> 02:31:23,353
+A train...
+
+2082
+02:31:26,644 --> 02:31:27,853
+3000 passengers.
+
+2083
+02:31:35,561 --> 02:31:37,686
+A dummy Doku trigger installed at the nose.
+
+2084
+02:31:47,394 --> 02:31:49,353
+<i>The train is traveling at the speed
+Tiger mentioned.</i>
+
+2085
+02:31:50,478 --> 02:31:51,769
+<i>I diverted the train.</i>
+
+2086
+02:31:52,144 --> 02:31:54,686
+<i>I'm going to crash it
+at the service station.</i>
+
+2087
+02:31:56,644 --> 02:31:58,519
+If the dummy trigger activates...
+
+2088
+02:31:58,728 --> 02:32:00,311
+It confirms the speed Tiger mentioned.
+
+2089
+02:32:00,603 --> 02:32:04,019
+Then I'll use the original Doku
+to execute my original plan.
+
+2090
+02:32:04,436 --> 02:32:06,935
+Should I sacrifice 3000 people
+to confirm the speed?
+
+2091
+02:32:06,936 --> 02:32:08,393
+Or would you tell me?
+
+2092
+02:32:08,394 --> 02:32:10,519
+Both partners in crime can decide.
+
+2093
+02:32:11,894 --> 02:32:13,603
+3000 people or crash speed value?
+
+2094
+02:32:13,894 --> 02:32:15,603
+3000 people or crash speed value?
+
+2095
+02:32:15,728 --> 02:32:17,269
+3000 people or crash speed value?
+
+2096
+02:32:17,394 --> 02:32:19,935
+3000 people or crash speed value?
+
+2097
+02:32:19,936 --> 02:32:24,561
+Only two choices are available.
+
+2098
+02:32:24,686 --> 02:32:27,019
+Pick one!
+
+2099
+02:32:27,311 --> 02:32:30,228
+- Only two choices are available.
+- Son...
+
+2100
+02:32:31,103 --> 02:32:33,144
+There's a third option available.
+
+2101
+02:32:34,978 --> 02:32:36,686
+To stop the train.
+
+2102
+02:33:03,894 --> 02:33:04,893
+Madam, please stop the train.
+
+2103
+02:33:04,894 --> 02:33:06,102
+The lever is jammed!
+
+2104
+02:33:06,103 --> 02:33:07,893
+We can't stop the train now.
+
+2105
+02:33:07,894 --> 02:33:10,018
+<i>Sir, there's an emergency brake button
+in the 4th compartment.</i>
+
+2106
+02:33:10,019 --> 02:33:11,602
+If we push that button
+we can stop the train.
+
+2107
+02:33:11,603 --> 02:33:13,144
+How did he get here?
+
+2108
+02:33:14,853 --> 02:33:16,769
+We found one of the Black Dagger's labs.
+
+2109
+02:33:17,103 --> 02:33:20,103
+They're planning something big to execute
+on the Vande Bharath train this noon.
+
+2110
+02:33:20,436 --> 02:33:21,811
+You must find out what's going to happen.
+
+2111
+02:33:21,936 --> 02:33:23,728
+20608
+
+2112
+02:33:32,804 --> 02:33:34,511
+Everyone listen!
+The train is going to crash.
+
+2113
+02:33:34,512 --> 02:33:35,935
+Move to the last compartment.
+
+2114
+02:33:35,936 --> 02:33:37,829
+Hurry up! Hurry up!
+
+2115
+02:33:38,561 --> 02:33:40,477
+Hey, no matter what,
+the train must not stop.
+
+2116
+02:33:40,478 --> 02:33:41,811
+Keep moving.
+
+2117
+02:34:56,228 --> 02:34:58,061
+<i>Hey, who's out there?</i>
+
+2118
+02:34:58,436 --> 02:35:00,061
+<i>Why is no one answering?</i>
+
+2119
+02:35:00,728 --> 02:35:02,478
+<i>What's happening?
+Is anyone out there?</i>
+
+2120
+02:35:02,894 --> 02:35:04,061
+<i>- Speak up--</i>
+- Hey, mental!
+
+2121
+02:35:04,561 --> 02:35:05,728
+<i>All your men are gone!</i>
+
+2122
+02:35:06,519 --> 02:35:07,644
+I've stopped the train.
+
+2123
+02:35:08,686 --> 02:35:10,311
+Peg yourself to be a Hero?
+
+2124
+02:35:10,436 --> 02:35:12,311
+I've fought many heroes to be here.
+
+2125
+02:35:12,603 --> 02:35:14,811
+Take a look at the iPad on my man.
+
+2126
+02:35:23,186 --> 02:35:25,103
+40 trains are under my control.
+
+2127
+02:35:25,353 --> 02:35:26,769
+I will crash them all.
+
+2128
+02:35:26,936 --> 02:35:28,728
+You can't do squat alone.
+
+2129
+02:35:30,103 --> 02:35:33,727
+Sardar, I don't have time for mathematics.
+
+2130
+02:35:33,728 --> 02:35:35,102
+I'm giving you five seconds.
+
+2131
+02:35:35,103 --> 02:35:36,518
+If you don't give up
+the crash speed value...
+
+2132
+02:35:36,519 --> 02:35:38,978
+...she will be dead, so will the 40 trains.
+
+2133
+02:35:39,103 --> 02:35:39,603
+Hey!
+
+2134
+02:35:39,811 --> 02:35:40,936
+Countdown starts!
+
+2135
+02:35:42,436 --> 02:35:43,269
+Five
+
+2136
+02:35:43,811 --> 02:35:44,728
+Four
+
+2137
+02:35:45,353 --> 02:35:46,436
+Three
+
+2138
+02:35:46,894 --> 02:35:47,686
+Two
+
+2139
+02:35:48,061 --> 02:35:49,686
+- One!
+- 170 km/hr.
+
+2140
+02:36:02,478 --> 02:36:03,561
+God willing!
+
+2141
+02:36:05,853 --> 02:36:07,519
+He would've found out anyway.
+
+2142
+02:36:09,228 --> 02:36:12,353
+Still, you can save them all, Sardar.
+
+2143
+02:36:14,394 --> 02:36:15,144
+I--
+
+2144
+02:36:15,519 --> 02:36:16,186
+Hey!
+
+2145
+02:36:34,811 --> 02:36:36,811
+I'm a man of my word, Sardar.
+
+2146
+02:36:37,769 --> 02:36:40,978
+I told you I would shoot her
+if you don't give it up in five seconds.
+
+2147
+02:36:41,353 --> 02:36:43,103
+You didn't give it up, and I shot her.
+
+2148
+02:36:44,103 --> 02:36:46,353
+So, the crash speed value is confirmed.
+
+2149
+02:36:46,561 --> 02:36:49,228
+170 km/hr.
+
+2150
+02:36:49,561 --> 02:36:52,353
+Karma liberation
+is about to begin for all of you.
+
+2151
+02:36:52,769 --> 02:36:55,603
+Sardar, I’m about to do
+exactly what you did back then.
+
+2152
+02:36:55,936 --> 02:36:59,394
+You sacrificed a village
+to save the nation.
+
+2153
+02:36:59,603 --> 02:37:03,353
+I'm going to sacrifice the present
+to save the future.
+
+2154
+02:37:24,686 --> 02:37:28,269
+Faiza, what verses from the Qur’an
+was your mother reciting?
+
+2155
+02:37:28,478 --> 02:37:31,228
+Whenever I say I'm postponing my work...
+
+2156
+02:37:32,019 --> 02:37:34,394
+My mother will recite this verse.
+
+2157
+02:37:35,811 --> 02:37:38,394
+"Tomorrow is in Allah's hands."
+
+2158
+02:37:40,978 --> 02:37:42,311
+10th day.
+
+2159
+02:37:43,644 --> 02:37:44,519
+In 10 days.
+
+2160
+02:37:46,061 --> 02:37:47,519
+Faiza, we must go
+to the R&AW office right away.
+
+2161
+02:37:58,603 --> 02:37:59,728
+Don't spare any State.
+
+2162
+02:38:00,019 --> 02:38:01,769
+Send NSG Forces to all the stations.
+
+2163
+02:38:01,978 --> 02:38:04,936
+We don't know when or which station
+it's about to happen.
+
+2164
+02:38:05,228 --> 02:38:06,353
+It's going to happen tomorrow!
+
+2165
+02:38:07,478 --> 02:38:09,519
+Walrus did not mean that the
+disaster would happen after 10 days.
+
+2166
+02:38:10,103 --> 02:38:11,269
+The disaster will happen on the 10th day.
+
+2167
+02:38:12,019 --> 02:38:12,811
+Explain it to them, Faiza.
+
+2168
+02:38:15,186 --> 02:38:17,561
+My mother left a clue
+that it's happening tomorrow.
+
+2169
+02:38:18,603 --> 02:38:22,228
+<i>Walrus also mentioned that it will
+all end on the 10th day of Dussehra.</i>
+
+2170
+02:38:23,686 --> 02:38:25,686
+Tomorrow is the 10th day of Dussehra.
+
+2171
+02:38:27,061 --> 02:38:29,144
+- Tomorrow?
+- Yes, sir. We don't have time!
+
+2172
+02:38:32,353 --> 02:38:36,644
+Then we have to <i>First Alert</i> all the cities
+in India celebrating Dussehra.
+
+2173
+02:38:36,811 --> 02:38:37,811
+Not all the cities.
+
+2174
+02:38:39,561 --> 02:38:40,561
+Mysore Dussehra.
+
+2175
+02:38:41,269 --> 02:38:42,353
+What makes you sure?
+
+2176
+02:38:43,519 --> 02:38:45,143
+During Mysore Dussehra,
+
+2177
+02:38:45,144 --> 02:38:49,810
+we self-flagellate to seek
+liberation from Karma and absolve our sins.
+
+2178
+02:38:49,811 --> 02:38:51,936
+Liberation from Karma is about to begin.
+
+2179
+02:38:53,019 --> 02:38:54,811
+There's no time to educate everyone.
+
+2180
+02:38:55,228 --> 02:38:57,394
+So, we must send forces to all
+the stations in and around Mysore.
+
+2181
+02:38:57,603 --> 02:38:58,811
+This is not happening on the train.
+
+2182
+02:38:59,019 --> 02:39:01,353
+He has 40 trains under his control.
+
+2183
+02:39:01,644 --> 02:39:04,353
+None of the local trains are allowed
+to travel at a speed of 170 km/hr.
+
+2184
+02:39:04,894 --> 02:39:06,103
+It can only happen on the outskirts.
+
+2185
+02:39:06,853 --> 02:39:09,061
+There is no point in him
+crashing the trains on the outskirts.
+
+2186
+02:39:09,228 --> 02:39:12,103
+He's going to cause a crash
+within the city limits.
+
+2187
+02:39:12,769 --> 02:39:15,978
+How can I send the entire force
+based on a hunch?
+
+2188
+02:39:16,478 --> 02:39:17,936
+There could be a thousand possibilities.
+
+2189
+02:39:19,311 --> 02:39:22,811
+Fine, you may send all your forces
+to the railway stations.
+
+2190
+02:39:23,561 --> 02:39:26,436
+Just trust me with four of your officers.
+
+2191
+02:39:27,311 --> 02:39:28,978
+Are you asking me to let you go?
+
+2192
+02:39:31,561 --> 02:39:32,853
+I'm asking you to trust me.
+
+2193
+02:39:51,519 --> 02:39:53,353
+"Dharma protects those who protect it."
+
+2194
+02:39:55,519 --> 02:39:59,811
+After we took our secret oath in R&AW
+the first thing that's whispered to us.
+
+2195
+02:40:00,853 --> 02:40:05,728
+No matter how grave the danger,
+people's safety is our priority,
+
+2196
+02:40:05,894 --> 02:40:07,644
+does our training begin.
+
+2197
+02:40:09,311 --> 02:40:12,353
+Today, a criminal is challenging our oath.
+
+2198
+02:40:15,269 --> 02:40:17,019
+He is determined to destroy people.
+
+2199
+02:40:26,644 --> 02:40:27,894
+He plans to...
+
+2200
+02:40:28,686 --> 02:40:31,561
+to turn the Doku's core
+into activation mode
+
+2201
+02:40:33,186 --> 02:40:34,353
+and crash it!
+
+2202
+02:40:35,394 --> 02:40:36,519
+Our counter plan is...
+
+2203
+02:40:36,769 --> 02:40:39,353
+to turn the same core
+to deactivation mode...
+
+2204
+02:40:39,644 --> 02:40:40,477
+and crash it!
+
+2205
+02:40:40,478 --> 02:40:43,228
+If we succeed,
+the Doku's core will explode.
+
+2206
+02:40:44,478 --> 02:40:45,978
+You can see a blue flame.
+
+2207
+02:40:46,728 --> 02:40:48,728
+That's the sign of Doku's destruction.
+
+2208
+02:40:49,061 --> 02:40:51,478
+What if it crashes in activation mode?
+
+2209
+02:40:54,894 --> 02:40:57,103
+You will see white smoke.
+
+2210
+02:40:57,936 --> 02:41:00,061
+If we see a blue flame, we win.
+
+2211
+02:41:00,728 --> 02:41:03,978
+If we see white smoke,
+it's doomsday for humanity.
+
+2212
+02:41:08,978 --> 02:41:11,436
+It doesn't matter
+if we don't make it out alive...
+
+2213
+02:41:11,769 --> 02:41:13,853
+However,
+no one in public should lose their life.
+
+2214
+02:41:16,561 --> 02:41:18,478
+We must destroy him
+with no trace left behind.
+
+2215
+02:41:27,478 --> 02:41:28,686
+Once a spy!
+
+2216
+02:41:29,478 --> 02:41:30,686
+Always a spy!
+
+2217
+02:41:58,394 --> 02:42:00,478
+Sir, this is my eighth Dussehra.
+
+2218
+02:42:00,686 --> 02:42:01,603
+Can't you see for yourself?
+
+2219
+02:42:01,811 --> 02:42:06,103
+During Dussehra, no vehicle
+can travel at 170 km/hr.
+
+2220
+02:42:07,853 --> 02:42:10,853
+<i>As you mentioned, helicopters are
+not allowed to fly inside the city today.</i>
+
+2221
+02:42:11,603 --> 02:42:13,603
+What about the high-speed...
+
+2222
+02:42:14,769 --> 02:42:15,603
+rides in the exhibition?
+
+2223
+02:42:15,811 --> 02:42:18,686
+They are designed for children,
+and they do not operate at high speeds.
+
+2224
+02:42:19,394 --> 02:42:20,978
+Please check thoroughly once.
+
+2225
+02:42:21,644 --> 02:42:24,936
+<i>Think about all the places filled
+with huge, congested crowds.</i>
+
+2226
+02:42:26,561 --> 02:42:28,519
+There's no chance anything
+would happen past tight security.
+
+2227
+02:42:28,644 --> 02:42:29,894
+Sir, don't assume the usual.
+
+2228
+02:42:30,061 --> 02:42:32,102
+Think hard to see if anything could happen
+beyond security measures.
+
+2229
+02:42:32,103 --> 02:42:34,353
+Sir, could it be any vehicle?
+
+2230
+02:42:34,478 --> 02:42:35,061
+Of course!
+
+2231
+02:42:35,311 --> 02:42:37,228
+There's a stadium nearby.
+Bunny Mandapam.
+
+2232
+02:42:37,519 --> 02:42:39,394
+They hold the Torchlight Parade out there.
+
+2233
+02:42:42,144 --> 02:42:44,393
+During the parade, Police officers
+perform bike and car stunts.
+
+2234
+02:42:44,394 --> 02:42:46,894
+Not just 170, but they even do 250 km/hr
+
+2235
+02:42:51,353 --> 02:42:52,102
+He's right, sir.
+
+2236
+02:42:52,103 --> 02:42:54,019
+The entire Dussehra crowd
+gathers over there.
+
+2237
+02:42:58,853 --> 02:43:00,061
+When does the parade begin?
+
+2238
+02:43:01,311 --> 02:43:02,644
+It'll begin in 30 minutes.
+
+2239
+02:43:02,853 --> 02:43:03,478
+Viji!
+
+2240
+02:43:10,936 --> 02:43:12,935
+Sir, please stop the motor show.
+We must check all the vehicles.
+
+2241
+02:43:12,936 --> 02:43:13,769
+For safety reasons, sir.
+
+2242
+02:43:14,144 --> 02:43:14,852
+Please spare me five minutes.
+
+2243
+02:43:14,853 --> 02:43:15,936
+Who are you, sir?
+
+2244
+02:43:16,144 --> 02:43:17,768
+We cannot allow anyone
+in the prepping area.
+
+2245
+02:43:17,769 --> 02:43:19,644
+Sir, may we please inspect the sports car?
+
+2246
+02:43:19,853 --> 02:43:20,436
+Please, sir.
+
+2247
+02:43:20,603 --> 02:43:22,893
+The City Police
+ride the sports cars and bikes.
+
+2248
+02:43:22,894 --> 02:43:24,185
+They're well aware of safety.
+
+2249
+02:43:24,186 --> 02:43:26,061
+- Sir, it's a top-secret emergency.
+- No, shit!
+
+2250
+02:43:34,103 --> 02:43:35,811
+Hey, what's happening?
+
+2251
+02:43:36,144 --> 02:43:38,185
+I don't know what it hit and fell.
+
+2252
+02:43:38,186 --> 02:43:40,103
+- I didn't notice.
+- What did it hit?
+
+2253
+02:43:40,228 --> 02:43:42,853
+- There's something out there.
+- How is it possible?
+
+2254
+02:43:47,978 --> 02:43:48,894
+Cable?
+
+2255
+02:43:50,103 --> 02:43:52,186
+It was stopped long ago.
+
+2256
+02:43:54,186 --> 02:43:55,728
+When did they install the cables again?
+
+2257
+02:43:56,644 --> 02:43:59,394
+Who? What cables?
+Please explain.
+
+2258
+02:43:59,644 --> 02:44:02,228
+Sky Tram - Tourist Cable Car Service.
+
+2259
+02:44:02,436 --> 02:44:04,769
+It was stopped midway because it
+was a project of the former government.
+
+2260
+02:44:04,936 --> 02:44:07,144
+I don't understand
+who installed this cable again.
+
+2261
+02:44:07,353 --> 02:44:08,478
+Where's the cable car station?
+
+2262
+02:44:08,603 --> 02:44:10,811
+It's near the hills
+next to the Naganahalli railway station.
+
+2263
+02:44:13,728 --> 02:44:15,478
+<i>It is 10 poles away from the stadium.</i>
+
+2264
+02:44:26,186 --> 02:44:28,311
+<i>Airah, it's a foolproof plan.</i>
+
+2265
+02:44:28,436 --> 02:44:31,103
+<i>Once the Torchlight Parade
+begins at the stadium...</i>
+
+2266
+02:44:31,228 --> 02:44:33,019
+<i>...they will start singing
+the welcome song.</i>
+
+2267
+02:44:33,311 --> 02:44:35,561
+It's enough
+if you then switch on the cable car.
+
+2268
+02:44:35,936 --> 02:44:37,853
+The cable car is fully automated, Airah.
+
+2269
+02:44:38,311 --> 02:44:41,769
+Two compartments will be coupled
+and travel to the stadium.
+
+2270
+02:44:43,186 --> 02:44:46,269
+The cable car
+will come over the stadium and halt.
+
+2271
+02:44:46,644 --> 02:44:49,519
+<i>Pole 1, 2, 3, 4</i>
+
+2272
+02:44:49,728 --> 02:44:51,644
+<i>5, 6, 7, 8, 9, 10</i>
+
+2273
+02:44:51,769 --> 02:44:53,269
+<i>once it reaches Pole 10.</i>
+
+2274
+02:44:53,519 --> 02:44:55,936
+<i>The explosives attached
+to the tower of the first compartment...</i>
+
+2275
+02:44:56,186 --> 02:44:58,769
+<i>...will automatically explode one by one.</i>
+
+2276
+02:45:02,769 --> 02:45:04,686
+The cable is 500 feet above.
+
+2277
+02:45:05,186 --> 02:45:07,394
+If a 2-tonne structure
+falls to the ground...
+
+2278
+02:45:08,311 --> 02:45:10,019
+It's possible to achieve the crash speed.
+
+2279
+02:45:12,978 --> 02:45:15,186
+Crash! Doku will be activated.
+
+2280
+02:45:15,644 --> 02:45:16,853
+Mass infection!
+
+2281
+02:45:17,019 --> 02:45:18,019
+In one second...
+
+2282
+02:45:18,478 --> 02:45:20,394
+...he will infect the entire stadium.
+
+2283
+02:45:20,519 --> 02:45:23,394
+Just like how
+my people in the village died...
+
+2284
+02:45:23,644 --> 02:45:26,686
+...similarly, everyone is going to die.
+
+2285
+02:45:37,894 --> 02:45:39,186
+Let's evacuate the people.
+
+2286
+02:45:39,978 --> 02:45:42,728
+This cable runs through the city.
+
+2287
+02:45:43,561 --> 02:45:46,186
+If we evacuate the people,
+it'll cause panic.
+
+2288
+02:45:46,519 --> 02:45:47,478
+And it'll alert him.
+
+2289
+02:45:48,061 --> 02:45:49,561
+Then he will crash it anywhere in the city.
+
+2290
+02:45:49,769 --> 02:45:51,686
+The only way is to stop him from doing it.
+
+2291
+02:45:51,811 --> 02:45:53,853
+Guna, stay in case of evacuation.
+
+2292
+02:46:01,353 --> 02:46:03,019
+Viji, don't take the highway.
+
+2293
+02:46:03,394 --> 02:46:04,603
+Go via Chamundi Forest.
+
+2294
+02:46:13,728 --> 02:46:14,394
+Dad!
+
+2295
+02:46:17,478 --> 02:46:20,103
+Why do you have to come uphill
+and face Yogi?
+
+2296
+02:46:21,269 --> 02:46:22,186
+Think about it.
+
+2297
+02:46:23,311 --> 02:46:25,519
+You're blaming yourself for a mistake
+that happened years ago
+
+2298
+02:46:26,144 --> 02:46:27,561
+and punishing yourself.
+
+2299
+02:46:33,103 --> 02:46:36,769
+Until you relieve yourself of guilt
+we will keep losing.
+
+2300
+02:46:38,561 --> 02:46:39,478
+Son...
+
+2301
+02:46:40,769 --> 02:46:45,478
+As a father, I've only been with you
+for the past two days in all these years.
+
+2302
+02:46:45,894 --> 02:46:49,311
+In these two days
+I understood something.
+
+2303
+02:46:50,519 --> 02:46:51,853
+Right or wrong,
+
+2304
+02:46:52,269 --> 02:46:54,353
+you put the past behind you
+
+2305
+02:46:54,978 --> 02:46:57,436
+and keep moving forward.
+
+2306
+02:46:58,853 --> 02:47:00,478
+You behave like a true agent.
+
+2307
+02:47:02,311 --> 02:47:04,394
+If I meet Yogi again...
+
+2308
+02:47:04,728 --> 02:47:07,436
+I will be a true spy like you.
+
+2309
+02:47:08,019 --> 02:47:10,353
+He's just a target to me.
+
+2310
+02:47:11,603 --> 02:47:12,769
+You will witness it, Viji.
+
+2311
+02:48:10,436 --> 02:48:12,352
+Is this what you call a foolproof plan,
+you fool?
+
+2312
+02:48:12,353 --> 02:48:13,644
+How did we lose power?
+
+2313
+02:48:32,478 --> 02:48:33,478
+<i>Chief, it's Sardar!</i>
+
+2314
+02:48:33,644 --> 02:48:35,353
+<i>I repeat, it's Sardar!</i>
+
+2315
+02:48:37,269 --> 02:48:38,644
+Switch on backup power.
+
+2316
+02:49:00,603 --> 02:49:02,061
+The backup battery is charging.
+
+2317
+02:49:03,311 --> 02:49:04,894
+Maximum one minute.
+It'll switch on.
+
+2318
+02:50:43,936 --> 02:50:45,853
+Viji, we can't stop the cable car.
+
+2319
+02:50:45,978 --> 02:50:48,144
+We must deactivate it
+before it reaches the 10th pole.
+
+2320
+02:51:11,478 --> 02:51:12,603
+Pole 2.
+
+2321
+02:51:56,894 --> 02:51:57,853
+Pole 4.
+
+2322
+02:52:13,644 --> 02:52:14,644
+Pole 5.
+
+2323
+02:52:57,728 --> 02:52:58,478
+Sardar!
+
+2324
+02:52:59,311 --> 02:53:01,311
+You've locked in my brother, Sardar.
+
+2325
+02:53:01,561 --> 02:53:03,311
+He was the baby
+I was carrying back then.
+
+2326
+02:53:03,478 --> 02:53:04,478
+It's him!
+
+2327
+02:53:08,061 --> 02:53:09,603
+Aren't vulnerable now?
+
+2328
+02:53:12,853 --> 02:53:15,144
+From now on, I won't be vulnerable!
+
+2329
+02:53:18,061 --> 02:53:18,686
+Hey!
+
+2330
+02:53:20,269 --> 02:53:21,311
+Aala!
+
+2331
+02:53:21,936 --> 02:53:23,269
+Viji, Pole 8.
+
+2332
+02:53:55,478 --> 02:53:56,853
+Did you deactivate it, Viji?
+
+2333
+02:54:03,978 --> 02:54:05,061
+I don't know, Dad.
+
+2334
+02:54:33,103 --> 02:54:35,561
+<i>It doesn't matter
+if we don't make it out alive...</i>
+
+2335
+02:54:35,894 --> 02:54:38,019
+<i>However, no one in public
+should lose their life.</i>
+
+2336
+02:54:40,894 --> 02:54:41,978
+Viji, no!
+
+2337
+02:54:45,228 --> 02:54:46,936
+You behave like a true agent.
+
+2338
+02:55:03,186 --> 02:55:05,353
+<i>If we see a blue flame, we win.</i>
+
+2339
+02:55:06,061 --> 02:55:09,269
+<i>If we see white smoke,
+it's doomsday for humanity.</i>
+
+2340
+02:55:23,228 --> 02:55:25,769
+You ruined it, Sardar.
+Sardar, you ruined it.
+
+2341
+02:55:25,936 --> 02:55:30,353
+I could have blessed you all with a life
+even God couldn't provide.
+
+2342
+02:55:30,686 --> 02:55:32,519
+I would've blessed them all like a God.
+
+2343
+02:55:32,769 --> 02:55:34,978
+You've ruined it, Sardar.
+You've ruined it!
+
+2344
+02:56:34,686 --> 02:56:35,478
+<i>Son...</i>
+
+2345
+02:56:35,978 --> 02:56:40,561
+<i>As a father, I've only been with you
+for the past two days in all these years.</i>
+
+2346
+02:56:46,103 --> 02:56:49,519
+<i>Agent Vijayprakash.
+He was a true agent...</i>
+
+2347
+02:56:50,311 --> 02:56:51,353
+<i>...till his last...</i>
+
+2348
+02:56:54,478 --> 02:56:56,228
+<i>The nation owes you a lot, Sardar.</i>
+
+2349
+02:56:56,811 --> 02:56:58,603
+<i>We clear you of all your civil liabilities.</i>
+
+2350
+02:56:58,853 --> 02:57:00,478
+<i>Hereafter,
+you won't be considered a terrorist.</i>
+
+2351
+02:57:00,728 --> 02:57:04,603
+<i>Are you ready to return to R&AW
+and take the oath of secrecy?</i>
+
+2352
+02:57:06,978 --> 02:57:10,561
+I, too, will put the past behind me.
+
+2353
+02:57:11,394 --> 02:57:13,769
+And keep moving forward.
+
+2354
+02:57:14,478 --> 02:57:15,853
+<i>You will witness it Viji.</i>
+
+2355
+02:57:18,686 --> 02:57:19,436
+Yes, sir!
+
+2356
+02:57:20,686 --> 02:57:21,686
+Once a spy
+
+2357
+02:57:29,186 --> 02:57:30,519
+Always a spy!
+
+2358
+02:57:39,424 --> 02:57:44,824
+SARDAR 2
+
+2359
+02:57:46,824 --> 02:58:16,824
+<font color="#ffff00">SUBTITLED BY</font>
+<font color="#ff0000">MOVELOX TEAM</font>
+
