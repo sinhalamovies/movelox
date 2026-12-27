@@ -1,0 +1,9941 @@
+﻿1
+00:01:24,345 --> 00:01:25,433
+Gentlemen.
+
+2
+00:02:12,219 --> 00:02:13,349
+Howdy, boys.
+
+3
+00:02:13,350 --> 00:02:14,569
+- Hey.
+- Howdy.
+
+4
+00:02:16,614 --> 00:02:17,919
+Welcome to Ulysses.
+
+5
+00:02:17,920 --> 00:02:19,225
+What can I get
+for you tonight?
+
+6
+00:02:19,226 --> 00:02:20,617
+Hey, how you doing, Courtney?
+
+7
+00:02:20,618 --> 00:02:23,098
+Can I get five
+steak sandwich generals?
+
+8
+00:02:23,099 --> 00:02:25,100
+Five generals!
+
+9
+00:02:25,101 --> 00:02:27,929
+All right. Fries, tater tots,
+or onion rings with that?
+
+10
+00:02:27,930 --> 00:02:29,887
+You know
+I want tater tots.
+
+11
+00:02:29,888 --> 00:02:32,281
+Heck, I dream of tater tots,
+day and night.
+
+12
+00:02:32,282 --> 00:02:33,935
+- And what to drink?
+- I'm gonna have a Dr Pepper.
+
+13
+00:02:33,936 --> 00:02:35,328
+What you guys want to drink?
+
+14
+00:02:35,329 --> 00:02:36,459
+- Dr Pepper.
+-Dr Pepper's good.
+
+15
+00:02:36,460 --> 00:02:38,026
+Cherry Coke here.
+
+16
+00:02:38,027 --> 00:02:40,028
+Yeah, give me
+four Dr Peppers,
+
+17
+00:02:40,029 --> 00:02:41,812
+and one cherry Coke
+for my counselor.
+
+18
+00:02:41,813 --> 00:02:43,684
+- Sure thing. Will that be all?
+- That's gonna be it.
+
+19
+00:02:43,685 --> 00:02:44,902
+How are you doing tonight?
+Doing all right?
+
+20
+00:02:44,903 --> 00:02:46,295
+I'm doing just great.
+
+21
+00:02:46,296 --> 00:02:47,905
+We'll have it out
+as fast as we can.
+
+22
+00:02:47,906 --> 00:02:49,472
+We cook everything fresh.
+
+23
+00:02:49,473 --> 00:02:51,431
+Fresh. That's just great.
+
+24
+00:02:51,432 --> 00:02:53,128
+That's why we love it.
+
+25
+00:02:58,178 --> 00:02:59,266
+Order up!
+
+26
+00:03:18,633 --> 00:03:20,503
+♪ Well I've been lockin'
+myself up in my house ♪
+
+27
+00:03:20,504 --> 00:03:22,331
+♪ For some time now
+
+28
+00:03:22,332 --> 00:03:24,290
+♪ Readin' and writin'
+and readin' and thinkin' ♪
+
+29
+00:03:24,291 --> 00:03:26,074
+♪ And searching for reasons
+and missing the seasons ♪
+
+30
+00:03:26,075 --> 00:03:27,858
+♪ The Autumn, the Spring,
+the Summer, the snow ♪
+
+31
+00:03:27,859 --> 00:03:29,512
+♪ The record will stop
+and the record will go ♪
+
+32
+00:03:29,513 --> 00:03:31,166
+♪ Latches are latched
+and the windows down ♪
+
+33
+00:03:31,167 --> 00:03:32,820
+♪ The dog coming in
+and the dog going out ♪
+
+34
+00:03:32,821 --> 00:03:34,561
+♪ Up with caffeine
+and down with a shot ♪
+
+35
+00:03:34,562 --> 00:03:36,432
+♪ Constantly worried
+about what I've got ♪
+
+36
+00:03:36,433 --> 00:03:38,086
+♪ Distracting my work
+but I can't make a stop ♪
+
+37
+00:03:38,087 --> 00:03:39,870
+♪ My confidence on
+and my confidence off ♪
+
+38
+00:03:39,871 --> 00:03:41,568
+♪ And I sink to the bottom
+and rise to the top ♪
+
+39
+00:03:41,569 --> 00:03:43,396
+♪ And I think to myself
+that I do this a lot ♪
+
+40
+00:03:43,397 --> 00:03:44,614
+♪ World outside just goes,
+it goes, it goes ♪
+
+41
+00:03:44,615 --> 00:03:46,747
+♪ It goes, it goes, it goes
+
+42
+00:03:46,748 --> 00:03:49,576
+♪ And witness it all through
+the blinds of my window ♪
+
+43
+00:03:49,577 --> 00:03:55,146
+♪ Three, four
+I'm a little nervous ♪
+
+44
+00:03:55,147 --> 00:03:56,800
+♪ 'Bout what you'll think
+
+45
+00:03:56,801 --> 00:04:03,067
+♪ When you see me
+in my swimming trunks ♪
+
+46
+00:04:03,068 --> 00:04:06,897
+♪ And last night in New York
+
+47
+00:04:06,898 --> 00:04:09,639
+♪ I got raging drunk
+
+48
+00:04:09,640 --> 00:04:13,469
+♪ Remember one time
+
+49
+00:04:13,470 --> 00:04:16,255
+♪ I got raging drunk
+
+50
+00:04:16,256 --> 00:04:20,171
+♪ Now, I can recall
+
+51
+00:04:20,172 --> 00:04:24,959
+♪ A time when we made
+the city ♪
+
+52
+00:04:24,960 --> 00:04:28,397
+♪ Streets our playground
+
+53
+00:04:28,398 --> 00:04:31,661
+♪ Swimming in a fountain
+
+54
+00:04:31,662 --> 00:04:36,623
+♪ Filled with cigarettes
+and bottles ♪
+
+55
+00:04:36,624 --> 00:04:41,454
+♪ Sped through Italian city
+
+56
+00:04:41,455 --> 00:04:43,804
+♪ Streets of cobblestone
+
+57
+00:04:43,805 --> 00:04:50,550
+♪ I've grown too aware
+of my mortality ♪
+
+58
+00:04:50,551 --> 00:04:53,553
+♪ To let go
+
+59
+00:04:53,554 --> 00:04:57,121
+♪ And forget about dying
+
+60
+00:04:57,122 --> 00:05:00,516
+♪ Long enough to
+
+61
+00:05:00,517 --> 00:05:04,128
+♪ Drop the hammer down
+
+62
+00:05:04,129 --> 00:05:07,784
+♪ And let the indolence
+
+63
+00:05:07,785 --> 00:05:11,659
+♪ Go wild and flying through
+
+64
+00:05:23,714 --> 00:05:26,716
+♪ Because we had to
+
+65
+00:05:29,938 --> 00:05:31,634
+-Hey, fellas.
+- Whoa! Howdy.
+
+66
+00:05:31,635 --> 00:05:34,724
+Hey, I hate to interrupt,
+but, um...
+
+67
+00:05:34,725 --> 00:05:37,205
+These guys have had
+a situation come up,
+
+68
+00:05:37,206 --> 00:05:39,294
+and y'all reckon we can
+talk to Amziah for a minute?
+
+69
+00:05:39,295 --> 00:05:41,905
+Are you asking
+their permission?
+
+70
+00:05:41,906 --> 00:05:43,298
+Of course you can talk to me.
+
+71
+00:05:43,299 --> 00:05:45,387
+What, is it serious?
+
+72
+00:05:45,388 --> 00:05:48,129
+As in, "I shouldn't be making
+a joke" kind of serious?
+
+73
+00:05:51,046 --> 00:05:54,440
+Found these barrels
+in a stolen truck.
+
+74
+00:05:54,441 --> 00:05:56,180
+We're thinking maybe honey,
+so we're trying to find
+
+75
+00:05:56,181 --> 00:05:57,486
+someone to confirm
+that for us.
+
+76
+00:05:57,487 --> 00:05:58,835
+Push that.
+Yeah, push that button.
+
+77
+00:05:58,836 --> 00:06:00,141
+Where is this?
+
+78
+00:06:00,142 --> 00:06:01,577
+That's where
+the 81 spurs north.
+
+79
+00:06:01,578 --> 00:06:04,058
+- And who stole it?
+- No idea.
+
+80
+00:06:04,059 --> 00:06:06,714
+Truck's pulled over
+and the driver ran off.
+
+81
+00:06:07,932 --> 00:06:10,456
+What's the weight
+of the barrel?
+
+82
+00:06:10,457 --> 00:06:11,545
+It's about 600 pounds.
+
+83
+00:06:13,068 --> 00:06:14,721
+I bet that's honey, then.
+
+84
+00:06:14,722 --> 00:06:16,592
+And you know
+just by the weight?
+
+85
+00:06:16,593 --> 00:06:19,465
+I don't know.
+Nothing else gets that heavy.
+
+86
+00:06:19,466 --> 00:06:21,728
+- What, do you guys
+work together?
+- No, I'm his friend.
+
+87
+00:06:21,729 --> 00:06:23,251
+And I'm his counselor,
+if he needs me.
+
+88
+00:06:23,252 --> 00:06:25,645
+He makes sure I don't
+say something stupid.
+
+89
+00:06:25,646 --> 00:06:27,386
+It's a 24/7 job.
+
+90
+00:06:27,387 --> 00:06:29,605
+Rippy's got a law practice
+here in town.
+
+91
+00:06:29,606 --> 00:06:31,477
+- And you make the honey?
+-No, sir.
+
+92
+00:06:31,478 --> 00:06:32,739
+The bees make honey.
+
+93
+00:06:32,740 --> 00:06:35,176
+But I keep bees
+and I extract, yes.
+
+94
+00:06:35,177 --> 00:06:36,917
+What does that mean, extract?
+
+95
+00:06:36,918 --> 00:06:39,223
+That means I bring it
+in from the fields
+
+96
+00:06:39,224 --> 00:06:40,790
+and take it to
+my processing plant
+
+97
+00:06:40,791 --> 00:06:42,618
+and barrel it, bottle it,
+and sell it to people
+
+98
+00:06:42,619 --> 00:06:44,794
+in little bears.
+
+99
+00:06:44,795 --> 00:06:47,188
+So how might you think
+that much would be worth?
+
+100
+00:06:47,189 --> 00:06:48,798
+For a barrel like that?
+
+101
+00:06:48,799 --> 00:06:51,671
+Um... a guy like me,
+
+102
+00:06:51,672 --> 00:06:54,238
+15, $1,600 a barrel.
+
+103
+00:06:54,239 --> 00:06:56,676
+But the street value
+is many times that.
+
+104
+00:06:56,677 --> 00:06:58,504
+Like, what we talkin'?
+
+105
+00:06:58,505 --> 00:07:00,767
+Well, everyone gets their own
+prices and figures
+
+106
+00:07:00,768 --> 00:07:02,203
+out of their own game.
+
+107
+00:07:02,204 --> 00:07:04,858
+But I know if it was me
+selling 600 pounds,
+
+108
+00:07:04,859 --> 00:07:07,121
+mine in 1 pound jars,
+
+109
+00:07:07,122 --> 00:07:09,776
+I could make $12,000 a barrel.
+
+110
+00:07:09,777 --> 00:07:12,082
+We got 20 barrels
+on that truck.
+
+111
+00:07:12,083 --> 00:07:13,432
+Mm-hmm.
+
+112
+00:07:13,433 --> 00:07:14,607
+So if there's two,
+that's about...
+
+113
+00:07:14,608 --> 00:07:15,957
+About a quarter
+million dollars.
+
+114
+00:07:19,351 --> 00:07:21,875
+Well, we're trying
+to identify who the owner is.
+
+115
+00:07:21,876 --> 00:07:23,703
+There's been a lot of
+honey theft and we want
+
+116
+00:07:23,704 --> 00:07:25,705
+to identify the owner
+independently.
+
+117
+00:07:25,706 --> 00:07:27,489
+Well, you go letting
+honey guys know
+
+118
+00:07:27,490 --> 00:07:29,665
+there's 20 barrels of honey
+sitting on a truck
+
+119
+00:07:29,666 --> 00:07:31,188
+on the side of the road,
+
+120
+00:07:31,189 --> 00:07:32,625
+you're suddenly gonna have
+a lot of guys that
+
+121
+00:07:32,626 --> 00:07:34,975
+suddenly have a lot
+of honey stolen.
+
+122
+00:07:34,976 --> 00:07:36,542
+I would be careful
+
+123
+00:07:36,543 --> 00:07:37,760
+poking around
+in this business, fellas.
+
+124
+00:07:37,761 --> 00:07:39,675
+It is not full of kind people.
+
+125
+00:07:39,676 --> 00:07:41,111
+Would you have
+a way to tell us
+
+126
+00:07:41,112 --> 00:07:42,678
+where it's from
+and whose it is?
+
+127
+00:07:42,679 --> 00:07:44,463
+Well, I can try.
+
+128
+00:07:44,464 --> 00:07:45,768
+Can you get
+a barrel to me here
+
+129
+00:07:45,769 --> 00:07:47,509
+so I can take it to my plant?
+
+130
+00:07:47,510 --> 00:07:48,597
+Melt it out?
+
+131
+00:07:48,598 --> 00:07:50,643
+Yes, sir. Got it.
+
+132
+00:07:50,644 --> 00:07:52,253
+On it.
+
+133
+00:07:52,254 --> 00:07:53,994
+The only way to see
+who the owner is
+
+134
+00:07:53,995 --> 00:07:56,213
+is to melt out that honey
+
+135
+00:07:56,214 --> 00:07:57,780
+and see if he left
+a marking up in there
+
+136
+00:07:57,781 --> 00:07:59,434
+for a situation like this.
+
+137
+00:07:59,435 --> 00:08:00,609
+Guys do that?
+
+138
+00:08:00,610 --> 00:08:01,784
+They do if they think
+
+139
+00:08:01,785 --> 00:08:03,307
+their honey's gonna get stolen.
+
+140
+00:08:03,308 --> 00:08:04,744
+So you think
+that could be evidence
+
+141
+00:08:04,745 --> 00:08:06,529
+of where it's from
+in the bottom?
+
+142
+00:08:08,270 --> 00:08:09,749
+Well, I think
+it's your last option
+
+143
+00:08:09,750 --> 00:08:10,925
+any way you look at it.
+
+144
+00:08:14,972 --> 00:08:16,799
+All right, we're gonna
+need some chains
+
+145
+00:08:16,800 --> 00:08:18,105
+and a ratchet strap.
+
+146
+00:08:18,106 --> 00:08:20,063
+- Yeah, I got.
+- A big handle kind?
+
+147
+00:08:20,064 --> 00:08:21,543
+Yeah. Shut up.
+
+148
+00:08:21,544 --> 00:08:23,023
+All right, fellas,
+I'm gonna need
+
+149
+00:08:23,024 --> 00:08:25,025
+as much help as I can
+get up in here tonight,
+
+150
+00:08:25,026 --> 00:08:28,115
+'cause anybody in
+my crew's already stoned
+or drunk by now anyway.
+
+151
+00:08:28,116 --> 00:08:29,813
+- Whatever you need, sir.
+- All right, you ready?
+
+152
+00:08:34,514 --> 00:08:36,123
+-God damn.
+-Whoo!
+
+153
+00:08:36,124 --> 00:08:38,081
+There it is, the first
+curse words of the night.
+
+154
+00:08:38,082 --> 00:08:39,996
+And many more to come.
+
+155
+00:08:39,997 --> 00:08:43,043
+God bless us all, everyone.
+
+156
+00:08:43,044 --> 00:08:45,524
+That's a bullshit room
+right there, that is.
+
+157
+00:08:45,525 --> 00:08:47,308
+That's not enough to
+melt it down in one night?
+
+158
+00:08:47,309 --> 00:08:50,877
+No, not even close.
+
+159
+00:08:50,878 --> 00:08:53,836
+But if you do like
+what you've seen so far,
+
+160
+00:08:53,837 --> 00:08:55,534
+I just got a bright idea
+that's going to turn
+
+161
+00:08:55,535 --> 00:08:58,537
+this operation
+up another notch.
+
+162
+00:08:58,538 --> 00:09:00,800
+Gonna call a previous
+employee of mine.
+
+163
+00:09:00,801 --> 00:09:03,019
+Man'll have everything
+a man can need and more
+
+164
+00:09:03,020 --> 00:09:04,499
+in the heat department.
+
+165
+00:09:04,500 --> 00:09:06,502
+This dude is
+prescription-strength, fellas.
+
+166
+00:09:08,330 --> 00:09:09,678
+Name's Remick.
+
+167
+00:09:17,165 --> 00:09:19,296
+Come on,
+come on, come on.
+
+168
+00:09:19,297 --> 00:09:20,560
+Hold!
+
+169
+00:09:26,043 --> 00:09:27,522
+Ah!
+
+170
+00:09:27,523 --> 00:09:29,045
+I just drove backwards
+all the way here,
+
+171
+00:09:29,046 --> 00:09:30,917
+and I never even
+put it in drive.
+
+172
+00:09:30,918 --> 00:09:32,962
+-How's your dad been?
+-Oh, he's good.
+
+173
+00:09:32,963 --> 00:09:34,660
+You hear he got hearing aids?
+
+174
+00:09:34,661 --> 00:09:36,400
+So, he'll be able to hear
+the smoke alarm this time.
+
+175
+00:09:36,401 --> 00:09:38,489
+I didn't, but that sounds
+like an overdue deal for him.
+
+176
+00:09:38,490 --> 00:09:40,970
+- This is Colemar.
+- Good to meet you.
+
+177
+00:09:40,971 --> 00:09:42,406
+Know how long
+this is gonna take?
+
+178
+00:09:42,407 --> 00:09:44,147
+No idea, but you're welcome
+to hang around
+
+179
+00:09:44,148 --> 00:09:45,975
+as long as you want.
+
+180
+00:09:45,976 --> 00:09:47,891
+I didn't call you,
+I called Remick.
+
+181
+00:09:48,762 --> 00:09:50,371
+Still dating Sonya?
+
+182
+00:09:50,372 --> 00:09:52,112
+Yep. Why,
+have you seen her lately?
+
+183
+00:09:52,113 --> 00:09:54,201
+Oh, why you ask like that?
+
+184
+00:09:54,202 --> 00:09:56,638
+She got a tragedy of a haircut
+
+185
+00:09:56,639 --> 00:09:58,597
+because the lady cutting it
+got all emotional
+
+186
+00:09:58,598 --> 00:09:59,989
+talking about
+her dead boyfriend
+
+187
+00:09:59,990 --> 00:10:01,295
+and forgot whose hair
+she was cutting,
+
+188
+00:10:01,296 --> 00:10:03,123
+so she goes and cuts off
+Sonya's bangs
+
+189
+00:10:03,124 --> 00:10:04,864
+and she fucked her up
+even more trying to fix it.
+
+190
+00:10:04,865 --> 00:10:06,474
+She looks like
+a depression-era lady now.
+
+191
+00:10:06,475 --> 00:10:08,128
+Man, you can't say that,
+Colemar.
+
+192
+00:10:08,129 --> 00:10:09,651
+You just said that about her,
+like, 20 minutes ago.
+
+193
+00:10:09,652 --> 00:10:11,784
+Yeah, I'm her boyfriend,
+Colemar,
+
+194
+00:10:11,785 --> 00:10:13,263
+means I got
+special privileges.
+
+195
+00:10:13,264 --> 00:10:14,787
+People keep calling me
+to ask what happened
+
+196
+00:10:14,788 --> 00:10:16,440
+because they're
+too afraid to ask her.
+
+197
+00:10:16,441 --> 00:10:18,051
+Sounds like you two
+need to talk.
+
+198
+00:10:18,052 --> 00:10:20,357
+Yeah. We do, man,
+I'm not gonna lie.
+
+199
+00:10:20,358 --> 00:10:21,924
+Oh, hey,
+is your banjo up here?
+
+200
+00:10:21,925 --> 00:10:23,230
+Banjo's at home,
+
+201
+00:10:23,231 --> 00:10:24,797
+but mandolin's
+in the truck. Why?
+
+202
+00:10:24,798 --> 00:10:27,582
+Well, Colemar here can play
+like a son of a bitch.
+
+203
+00:10:27,583 --> 00:10:29,149
+Like that inbred kid
+right out of Deliverance.
+
+204
+00:10:29,150 --> 00:10:30,367
+- No shit?
+- Yeah.
+
+205
+00:10:30,368 --> 00:10:31,630
+Except people pay me to play.
+
+206
+00:10:31,631 --> 00:10:32,979
+So I'm not just
+going to sit up here
+
+207
+00:10:32,980 --> 00:10:34,372
+and give everyone a free show.
+
+208
+00:10:35,286 --> 00:10:37,548
+Not trying, son.
+No one asked you to.
+
+209
+00:10:37,549 --> 00:10:39,159
+What kind of banjo you got?
+
+210
+00:10:39,160 --> 00:10:41,422
+Fender 54.
+Do you ever hear that?
+
+211
+00:10:41,423 --> 00:10:42,641
+Yeah,
+those are like banjos
+
+212
+00:10:42,642 --> 00:10:44,251
+for if you're not
+a professional.
+
+213
+00:10:44,252 --> 00:10:46,340
+What's yours?
+
+214
+00:10:46,341 --> 00:10:48,342
+I play a Deering,
+I haven't played a Fender 54
+
+215
+00:10:48,343 --> 00:10:50,561
+since I was probably,
+like, 12.
+
+216
+00:10:50,562 --> 00:10:52,563
+I know someone with
+a prewar Gibson Granada.
+
+217
+00:10:52,564 --> 00:10:54,304
+Lets me play it
+from time to time.
+
+218
+00:10:54,305 --> 00:10:55,915
+Hey, you know somebody
+with a Granada?
+
+219
+00:10:55,916 --> 00:10:57,743
+-Pre-war.
+- Who?
+
+220
+00:10:57,744 --> 00:10:59,309
+I don't tell people
+because then they tell people
+
+221
+00:10:59,310 --> 00:11:00,571
+and then the banjo
+ends up stolen.
+
+222
+00:11:00,572 --> 00:11:02,008
+No one's gonna steal
+a fucking banjo.
+
+223
+00:11:02,009 --> 00:11:03,662
+People steal banjos, Remick,
+all the time.
+
+224
+00:11:03,663 --> 00:11:05,272
+You don't have to yell, son,
+
+225
+00:11:05,273 --> 00:11:07,230
+I'm just saying I didn't know
+anybody had a Granada.
+
+226
+00:11:07,231 --> 00:11:09,015
+Well, now you do.
+
+227
+00:11:09,016 --> 00:11:11,453
+He's a combative little scoop
+of a man, ain't he?
+
+228
+00:11:13,455 --> 00:11:15,935
+You must make a lot of money
+playing that Deering.
+
+229
+00:11:15,936 --> 00:11:18,111
+I do great.
+
+230
+00:11:18,112 --> 00:11:20,592
+In all seriousness,
+mind if I ask you a question?
+
+231
+00:11:21,289 --> 00:11:22,377
+What?
+
+232
+00:11:23,683 --> 00:11:25,509
+What are you doing
+haulin' propane tanks
+
+233
+00:11:25,510 --> 00:11:27,511
+and not playing
+on a Friday night?
+
+234
+00:11:27,512 --> 00:11:29,079
+He just read your book, bitch.
+
+235
+00:11:30,341 --> 00:11:32,255
+See that door?
+
+236
+00:11:32,256 --> 00:11:33,996
+Everything goes in there.
+
+237
+00:11:33,997 --> 00:11:35,389
+If you get lost along the way
+
+238
+00:11:35,390 --> 00:11:36,825
+you can yell at Remick
+for directions.
+
+239
+00:11:36,826 --> 00:11:39,480
+It's about that hard,
+which ain't very.
+
+240
+00:11:39,481 --> 00:11:40,699
+Sandra's got
+your ratchet straps,
+
+241
+00:11:40,700 --> 00:11:42,091
+where do you want 'em?
+
+242
+00:11:42,092 --> 00:11:43,832
+Oh, hey, girl.
+You didn't need to do that.
+
+243
+00:11:43,833 --> 00:11:46,052
+We were right nearby when
+he called. What's going on?
+
+244
+00:11:46,053 --> 00:11:48,402
+Trying to figure out whose
+Godforsaken honey this is.
+
+245
+00:11:48,403 --> 00:11:50,230
+- Is that Remick?
+- Yep.
+
+246
+00:11:50,231 --> 00:11:51,493
+And his ventriloquist doll.
+
+247
+00:11:52,537 --> 00:11:53,973
+You think
+this is going to work?
+
+248
+00:11:53,974 --> 00:11:55,322
+I have no clue.
+
+249
+00:11:55,323 --> 00:11:57,106
+I've never done it
+like this before.
+
+250
+00:11:57,107 --> 00:11:59,718
+You gotta admit,
+it looks badass.
+
+251
+00:11:59,719 --> 00:12:01,111
+Where do you want this tub?
+
+252
+00:12:02,373 --> 00:12:04,505
+I don't know, Remick,
+you tell me.
+
+253
+00:12:04,506 --> 00:12:06,290
+That was a dumb question,
+I know.
+
+254
+00:12:07,465 --> 00:12:09,162
+Are we getting
+paid for this?
+
+255
+00:12:09,163 --> 00:12:12,687
+Oh. Now, that is not
+a dumb question,
+
+256
+00:12:12,688 --> 00:12:14,907
+I don't think,
+wouldn't you say?
+
+257
+00:12:14,908 --> 00:12:17,213
+I would want to know
+the same thing.
+
+258
+00:12:17,214 --> 00:12:18,432
+Hey, what was your name again?
+
+259
+00:12:18,433 --> 00:12:20,261
+- Colemar.
+- Colemar.
+
+260
+00:12:20,957 --> 00:12:22,566
+Hi, Colemar.
+
+261
+00:12:22,567 --> 00:12:24,003
+Raise your hand in the air
+
+262
+00:12:24,004 --> 00:12:25,919
+if you asked Colemar
+to be here tonight.
+
+263
+00:12:28,095 --> 00:12:30,531
+I guess that's who's
+paying you, son.
+
+264
+00:12:30,532 --> 00:12:32,533
+Every day's a gift,
+am I right, little scoop?
+
+265
+00:12:34,623 --> 00:12:36,319
+Good Lord, it's hot in here
+
+266
+00:12:36,320 --> 00:12:37,669
+and it makes me glad.
+
+267
+00:12:38,366 --> 00:12:39,541
+Ah!
+
+268
+00:12:40,803 --> 00:12:42,412
+Do not come in here
+
+269
+00:12:42,413 --> 00:12:44,501
+if you think you're gonna die.
+
+270
+00:12:44,502 --> 00:12:46,590
+Because I will say
+I warned you,
+
+271
+00:12:46,591 --> 00:12:50,203
+and then I will sue you
+and your family estate
+
+272
+00:12:50,204 --> 00:12:51,595
+after your own funeral.
+
+273
+00:12:51,596 --> 00:12:53,206
+Ain't that right, counselor?
+
+274
+00:12:53,207 --> 00:12:55,382
+- Don't work like that.
+- Well, it ought to.
+
+275
+00:12:55,383 --> 00:12:57,079
+This is where
+they decap frames.
+
+276
+00:12:57,080 --> 00:12:58,994
+This used to be one of my jobs
+when I worked here.
+
+277
+00:12:58,995 --> 00:13:00,996
+What does that mean,
+decapping frames?
+
+278
+00:13:00,997 --> 00:13:02,606
+It's like you get rid
+of the wax
+
+279
+00:13:02,607 --> 00:13:03,869
+so you can access the honey.
+
+280
+00:13:05,001 --> 00:13:06,568
+Wait, there's wax in honey?
+
+281
+00:13:07,961 --> 00:13:09,353
+Did you for real
+just ask that?
+
+282
+00:13:17,666 --> 00:13:21,408
+And no promises, but with all
+this extra heat and gravity,
+
+283
+00:13:21,409 --> 00:13:23,237
+we might just get this little
+honey bitch out by morning.
+
+284
+00:13:25,282 --> 00:13:27,370
+We'll be able to see if
+there's marking up in there.
+
+285
+00:13:27,371 --> 00:13:28,981
+So this is the extractor
+for the honey.
+
+286
+00:13:28,982 --> 00:13:30,373
+So you put
+the frames in there,
+
+287
+00:13:30,374 --> 00:13:31,505
+and then it spins around
+super-fast
+
+288
+00:13:31,506 --> 00:13:32,812
+and the honey comes out.
+
+289
+00:13:34,074 --> 00:13:36,162
+I don't understand.
+
+290
+00:13:36,163 --> 00:13:39,469
+Look, man,
+you turn it on there.
+
+291
+00:13:41,255 --> 00:13:42,604
+Pop that guy down.
+
+292
+00:13:44,301 --> 00:13:45,649
+And the honey comes out.
+
+293
+00:13:45,650 --> 00:13:46,651
+You don't explain things
+very well.
+
+294
+00:13:55,356 --> 00:13:57,139
+Oh, shit!
+
+295
+00:13:57,140 --> 00:13:58,272
+Whoa!
+
+296
+00:13:58,968 --> 00:13:59,926
+Ah!
+
+297
+00:14:01,666 --> 00:14:03,232
+Amziah!
+
+298
+00:14:03,233 --> 00:14:04,843
+Shit!
+
+299
+00:14:04,844 --> 00:14:06,148
+Amziah!
+
+300
+00:14:06,149 --> 00:14:08,063
+What are y'all
+yelling about now?
+
+301
+00:14:08,064 --> 00:14:10,457
+Oh, my.
+
+302
+00:14:10,458 --> 00:14:12,198
+Ah! It's bad.
+
+303
+00:14:12,199 --> 00:14:13,460
+It's bad.
+
+304
+00:14:13,461 --> 00:14:14,548
+Ah!
+
+305
+00:14:14,549 --> 00:14:15,550
+Where's his hat?
+
+306
+00:14:16,725 --> 00:14:17,812
+Where's his hair?
+
+307
+00:14:17,813 --> 00:14:19,292
+Keep pressure on it.
+
+308
+00:14:19,293 --> 00:14:21,250
+Why is my extractor on?
+
+309
+00:14:21,251 --> 00:14:22,512
+He wanted to know
+how it worked.
+
+310
+00:14:24,733 --> 00:14:26,909
+- Is his hair in my extractor?
+- I don't know.
+
+311
+00:14:27,605 --> 00:14:28,692
+Is all my hair gone?
+
+312
+00:14:28,693 --> 00:14:31,130
+Is his hair in my extractor?
+
+313
+00:14:31,131 --> 00:14:33,219
+Yeah, I think
+his ponytail fell in.
+
+314
+00:14:33,220 --> 00:14:35,525
+Shit, you got his bloody hair
+in my honey!
+
+315
+00:14:35,526 --> 00:14:37,310
+Where's a mirror?
+I want to see a mirror!
+
+316
+00:14:37,311 --> 00:14:38,920
+No you don't. Just sit tight.
+
+317
+00:14:38,921 --> 00:14:41,009
+Maybe it's in the pipe.
+Can I pull it out and look?
+
+318
+00:14:41,010 --> 00:14:42,315
+You don't touch
+another damn thing,
+
+319
+00:14:42,316 --> 00:14:43,620
+you son of a bitch!
+
+320
+00:14:43,621 --> 00:14:46,101
+Fuck! Look at there.
+Made me cuss.
+
+321
+00:14:46,102 --> 00:14:47,363
+Born again Christian.
+
+322
+00:14:47,364 --> 00:14:49,061
+I hadn't done that
+in two years.
+
+323
+00:14:49,062 --> 00:14:50,279
+- Thanks a lot, Remick.
+-Somebody get Colemar
+
+324
+00:14:50,280 --> 00:14:51,978
+- to a hospital.
+- I'll take him.
+
+325
+00:14:53,066 --> 00:14:54,414
+Let's get him up.
+Gotta move fast.
+
+326
+00:14:54,415 --> 00:14:55,503
+Come on, buddy.
+
+327
+00:15:00,073 --> 00:15:01,813
+Why is no one looking at me?
+
+328
+00:15:03,772 --> 00:15:06,469
+Is it bad? Be honest with me.
+
+329
+00:15:06,470 --> 00:15:07,906
+We're gonna take
+care of you, buddy.
+
+330
+00:15:07,907 --> 00:15:08,907
+Right now we're just
+going to walk, okay?
+
+331
+00:15:08,908 --> 00:15:10,560
+That was my favorite hat.
+
+332
+00:15:10,561 --> 00:15:11,735
+We'll get you
+a new hat, buddy.
+
+333
+00:15:11,736 --> 00:15:13,172
+We're gonna need
+
+334
+00:15:13,173 --> 00:15:15,000
+whatever part of him
+is in the extractor.
+
+335
+00:15:15,001 --> 00:15:16,610
+What do you need from us?
+We can help.
+
+336
+00:15:16,611 --> 00:15:18,003
+We just don't want
+to be in your hair.
+
+337
+00:15:18,004 --> 00:15:19,569
+It's kind of hard
+not to right now.
+
+338
+00:15:19,570 --> 00:15:21,310
+I can't believe
+I just said that.
+
+339
+00:15:21,311 --> 00:15:24,183
+Looks like his dangle got
+shot down my honey hatch.
+
+340
+00:15:24,184 --> 00:15:25,793
+-Then get it out.
+- I can't.
+
+341
+00:15:25,794 --> 00:15:29,231
+Amziah, we're gonna need
+the skin from in there
+
+342
+00:15:29,232 --> 00:15:31,974
+so that they can put it
+back on in the hospital.
+
+343
+00:15:33,367 --> 00:15:34,889
+What, do you think
+that's what they're gonna do,
+
+344
+00:15:34,890 --> 00:15:36,804
+like, sew it back on?
+
+345
+00:15:36,805 --> 00:15:38,371
+Yes, Amziah.
+
+346
+00:15:38,372 --> 00:15:40,373
+Why else were you going
+to go fishing it out?
+
+347
+00:15:40,374 --> 00:15:42,114
+Save my honey. I mean,
+what kind of question is that?
+
+348
+00:15:42,115 --> 00:15:43,593
+Well, now I think
+we gotta get it out
+
+349
+00:15:43,594 --> 00:15:45,595
+so we can save
+that poor boy's skull.
+
+350
+00:15:45,596 --> 00:15:47,554
+Sweet Jesus.
+
+351
+00:15:47,555 --> 00:15:48,859
+I didn't even think of that.
+
+352
+00:15:48,860 --> 00:15:50,557
+We can get that thing
+grafted back
+
+353
+00:15:50,558 --> 00:15:52,646
+- onto Colemar's skull.
+- You're right, you're right.
+
+354
+00:15:52,647 --> 00:15:53,952
+We ain't got a choice.
+You're right.
+
+355
+00:15:53,953 --> 00:15:55,823
+Guys.
+
+356
+00:15:55,824 --> 00:15:57,825
+There's a 24 hour gas station
+across the street,
+
+357
+00:15:57,826 --> 00:15:59,566
+y'all can go sit tight,
+we gotta go wake up
+
+358
+00:15:59,567 --> 00:16:02,221
+the guy that can fetch out
+the rest of that kid's scalp.
+
+359
+00:16:02,222 --> 00:16:03,700
+Shit.
+
+360
+00:16:03,701 --> 00:16:05,528
+Well, that still don't
+explain it, Chim.
+
+361
+00:16:05,529 --> 00:16:07,443
+Well, I was trying to get
+both home at the same time.
+
+362
+00:16:07,444 --> 00:16:09,358
+Well, it doesn't mean
+it's my fault.
+
+363
+00:16:09,359 --> 00:16:11,099
+What the fuck are you
+doing in the hot room?
+
+364
+00:16:11,100 --> 00:16:12,666
+I can't even begin
+to explain that to you.
+
+365
+00:16:12,667 --> 00:16:14,624
+And I'm not here
+to defend myself to you.
+
+366
+00:16:14,625 --> 00:16:16,061
+Say, which one?
+
+367
+00:16:16,062 --> 00:16:17,324
+Right one.
+
+368
+00:16:19,369 --> 00:16:21,153
+- Gonna need a light.
+- What?
+
+369
+00:16:21,154 --> 00:16:22,545
+- Flashlight.
+- Flashlight.
+
+370
+00:16:22,546 --> 00:16:24,721
+Rip, shut that hot room door
+
+371
+00:16:24,722 --> 00:16:26,072
+- and lock it, will ya?
+- Got it.
+
+372
+00:16:27,943 --> 00:16:29,422
+What are you
+doing in that room?
+
+373
+00:16:29,423 --> 00:16:30,684
+Trying to melt out
+some honey
+
+374
+00:16:30,685 --> 00:16:31,815
+out of the barrel
+by the morning.
+
+375
+00:16:31,816 --> 00:16:34,340
+- Right.
+- It's right down.
+
+376
+00:16:34,341 --> 00:16:35,558
+Right down the hatch.
+
+377
+00:16:35,559 --> 00:16:37,212
+Now, shine on the top.
+
+378
+00:16:37,213 --> 00:16:39,954
+On the top. Shit.
+
+379
+00:16:39,955 --> 00:16:41,782
+Yeah, yeah.
+There you go. Come on now.
+
+380
+00:16:41,783 --> 00:16:42,914
+Come on.
+
+381
+00:16:44,829 --> 00:16:45,874
+Shit.
+
+382
+00:16:47,223 --> 00:16:48,572
+Well, you see something?
+Why ain't youse talking?
+
+383
+00:16:51,314 --> 00:16:52,923
+Did he have a ponytail?
+
+384
+00:16:52,924 --> 00:16:54,403
+Well, yeah, he had a ponytail.
+
+385
+00:16:54,404 --> 00:16:56,015
+Who else ponytail would it be?
+
+386
+00:17:00,932 --> 00:17:02,194
+Oh, shit!
+
+387
+00:17:02,195 --> 00:17:03,456
+God!
+
+388
+00:17:03,457 --> 00:17:05,110
+Gosh damn it! Son of a bitch!
+
+389
+00:17:05,111 --> 00:17:06,546
+Let's get that...
+We need a cooler.
+
+390
+00:17:06,547 --> 00:17:08,374
+-The ball cap!
+- Yeah, yeah, yeah.
+
+391
+00:17:08,375 --> 00:17:10,071
+- There's a ball cap in there.
+-There's a ball cap?
+
+392
+00:17:10,072 --> 00:17:12,334
+He was wearing a baseball cap.
+Yes!
+
+393
+00:17:12,335 --> 00:17:14,510
+Where's your cooler?
+
+394
+00:17:14,511 --> 00:17:15,642
+-Where's the cooler?
+- Huh?
+
+395
+00:17:15,643 --> 00:17:17,165
+Where's the cooler?
+
+396
+00:17:17,166 --> 00:17:19,994
+Um... Oh, shit.
+I ain't got a cooler.
+
+397
+00:17:19,995 --> 00:17:21,517
+Why'd you tell me
+to get a cooler?
+
+398
+00:17:21,518 --> 00:17:22,779
+I don't know,
+it's the first thing
+
+399
+00:17:22,780 --> 00:17:24,259
+that came to my mind,
+all right,
+
+400
+00:17:24,260 --> 00:17:25,652
+just 'cause we need one
+don't mean I got one.
+
+401
+00:17:25,653 --> 00:17:28,176
+What about a gallon,
+a jar or something?
+
+402
+00:17:28,177 --> 00:17:30,396
+No, no, those cost me
+eight bucks a pop. Hell, no.
+
+403
+00:17:30,397 --> 00:17:32,398
+- Are you being serious?
+- Yes, I'm being serious.
+
+404
+00:17:32,399 --> 00:17:34,835
+Go get, uh, one of them
+big bear jars.
+
+405
+00:17:34,836 --> 00:17:36,663
+It cost me a buck 20.
+
+406
+00:17:36,664 --> 00:17:38,404
+Ha! And hurry up!
+
+407
+00:17:38,405 --> 00:17:40,275
+Bullshit!
+
+408
+00:17:40,276 --> 00:17:42,364
+Ah! Damn it! Here we go.
+
+409
+00:17:42,365 --> 00:17:44,584
+- Here, here.
+- Ah! Ah!
+
+410
+00:17:44,585 --> 00:17:46,455
+Ah!
+
+411
+00:17:46,456 --> 00:17:47,978
+This is bullshit.
+
+412
+00:17:47,979 --> 00:17:49,719
+Stop complaining.
+
+413
+00:17:49,720 --> 00:17:51,460
+You're not the one
+holding Colemar's head meat.
+
+414
+00:17:51,461 --> 00:17:53,201
+- What you gonna do with that?
+-What?
+
+415
+00:17:53,202 --> 00:17:55,029
+I don't know,
+put it with the barrel.
+
+416
+00:17:55,030 --> 00:17:56,248
+Where are we going
+with that thing?
+
+417
+00:17:56,249 --> 00:17:57,771
+I'm calling them now.
+
+418
+00:17:57,772 --> 00:17:59,120
+You better be able to put this
+back together,
+
+419
+00:17:59,121 --> 00:18:01,340
+- Chim Chim Cher-ee.
+- Hey, it's Rippy.
+
+420
+00:18:01,341 --> 00:18:03,212
+We got this kid's hair.
+Where are you guys at?
+
+421
+00:18:04,692 --> 00:18:06,214
+Madison Park.
+
+422
+00:18:06,215 --> 00:18:08,216
+All right, we're on our way.
+
+423
+00:18:08,217 --> 00:18:09,609
+That is not what I'd be going
+
+424
+00:18:09,610 --> 00:18:11,480
+if I was getting
+my pony knot sewn back on.
+
+425
+00:18:11,481 --> 00:18:13,700
+No one here is
+disagreeing with you, Amziah.
+
+426
+00:18:13,701 --> 00:18:15,571
+Oh, shit fire,
+my chest is starting to hurt,
+
+427
+00:18:15,572 --> 00:18:16,920
+and that is a long ass drive.
+
+428
+00:18:16,921 --> 00:18:18,097
+So what?
+
+429
+00:18:19,707 --> 00:18:23,405
+Isn't time kind of important
+in these situations?
+
+430
+00:18:23,406 --> 00:18:25,015
+I'm sure it is.
+
+431
+00:18:25,016 --> 00:18:26,887
+But that doesn't
+change the fact
+
+432
+00:18:26,888 --> 00:18:29,498
+that we got to drive it to
+whatever godforsaken hospital
+
+433
+00:18:29,499 --> 00:18:31,022
+he chose to go to.
+
+434
+00:18:36,289 --> 00:18:38,117
+You think they'll give us
+a police escort?
+
+435
+00:19:03,664 --> 00:19:05,230
+Ah, ah, ah, ah.
+
+436
+00:19:05,231 --> 00:19:07,450
+Door, door, door!
+
+437
+00:19:08,538 --> 00:19:10,365
+Somebody!
+
+438
+00:19:10,366 --> 00:19:11,758
+Hey, hey, hey, hey, hey.
+
+439
+00:19:11,759 --> 00:19:13,368
+That goes to Kid Climpton
+and Colemar.
+
+440
+00:19:13,369 --> 00:19:14,370
+Fuck.
+
+441
+00:19:15,328 --> 00:19:16,850
+Ohh, shit!
+
+442
+00:19:16,851 --> 00:19:19,331
+Excuse me, ma'am,
+I got... I got a condition
+
+443
+00:19:19,332 --> 00:19:21,811
+and I forgot to take
+my prescription pills.
+
+444
+00:19:21,812 --> 00:19:23,465
+And then the banjo kid
+lost his head,
+
+445
+00:19:23,466 --> 00:19:26,207
+and the evening's been
+highly traumatic,
+
+446
+00:19:26,208 --> 00:19:27,600
+and I think
+I need some attention
+
+447
+00:19:27,601 --> 00:19:29,602
+because it could be urgent
+right about now.
+
+448
+00:19:29,603 --> 00:19:31,778
+Okay, can you fill out
+these two clipboards
+
+449
+00:19:31,779 --> 00:19:33,607
+and get me
+your insurance card?
+
+450
+00:19:37,567 --> 00:19:39,568
+Okay, this thing's asking me
+to tell you
+
+451
+00:19:39,569 --> 00:19:42,354
+if my chest is hurting
+and if this is an emergency,
+
+452
+00:19:42,355 --> 00:19:44,226
+which I did
+just tell you that.
+
+453
+00:19:46,446 --> 00:19:48,796
+You still want me to
+fill out all this shit?
+
+454
+00:20:02,940 --> 00:20:04,593
+You doing all right, man?
+
+455
+00:20:04,594 --> 00:20:06,813
+- Who is it?
+- It's Amziah.
+
+456
+00:20:06,814 --> 00:20:08,336
+From the honey plant.
+
+457
+00:20:08,337 --> 00:20:09,598
+And Remick.
+
+458
+00:20:09,599 --> 00:20:11,339
+Oh, hey, man.
+
+459
+00:20:11,340 --> 00:20:12,819
+Sorry about your equipment.
+
+460
+00:20:12,820 --> 00:20:14,734
+I didn't mean to
+mess anything up.
+
+461
+00:20:14,735 --> 00:20:16,039
+No, it's all right, son.
+
+462
+00:20:16,040 --> 00:20:17,216
+Nothing's damaged...
+
+463
+00:20:18,129 --> 00:20:20,043
+except your head, of course.
+
+464
+00:20:20,044 --> 00:20:21,481
+But not for too long,
+I don't think.
+
+465
+00:20:24,092 --> 00:20:26,616
+- Hey, can I ask you a question?
+- Okay.
+
+466
+00:20:28,705 --> 00:20:31,054
+What's it feel like?
+
+467
+00:20:31,055 --> 00:20:33,187
+I'm on some
+good shit right now,
+
+468
+00:20:33,188 --> 00:20:36,886
+so I'm not feeling
+anything too bad.
+
+469
+00:20:36,887 --> 00:20:39,238
+Plus, Remick slipped me some
+Apache fentanyl.
+
+470
+00:20:41,065 --> 00:20:42,675
+'Cause the hospital meds,
+they weren't cut...
+
+471
+00:20:42,676 --> 00:20:44,851
+Hey, Colemar,
+stop talking, bro.
+
+472
+00:20:44,852 --> 00:20:46,069
+Did someone hear me?
+
+473
+00:20:46,070 --> 00:20:47,507
+Shit. Are we not alone?
+
+474
+00:20:48,508 --> 00:20:49,638
+Shit. I-I'm sorry, Remick.
+
+475
+00:20:49,639 --> 00:20:51,075
+Son of a bitch.
+
+476
+00:20:52,033 --> 00:20:53,077
+What's going on?
+
+477
+00:20:55,123 --> 00:20:56,471
+Did Remick leave?
+
+478
+00:20:56,472 --> 00:20:58,081
+Yeah. I think
+you might have put him
+
+479
+00:20:58,082 --> 00:21:00,041
+in a bit of a position there.
+
+480
+00:21:01,172 --> 00:21:02,435
+Hey, I, uh...
+
+481
+00:21:05,612 --> 00:21:07,613
+I got your lucky hat back.
+
+482
+00:21:07,614 --> 00:21:09,528
+- Oh. For real?
+- Yeah.
+
+483
+00:21:09,529 --> 00:21:10,530
+Fished it out of there.
+
+484
+00:21:11,574 --> 00:21:13,183
+And do yourself a favor
+
+485
+00:21:13,184 --> 00:21:14,750
+when you... when you
+leave here, don't forget it.
+
+486
+00:21:14,751 --> 00:21:16,709
+'Cause you are going to
+need to wear it for a while.
+
+487
+00:21:16,710 --> 00:21:17,841
+Okay.
+
+488
+00:21:20,191 --> 00:21:22,237
+All right, son,
+well, listen, uh...
+
+489
+00:21:24,935 --> 00:21:26,371
+Maybe somewhere down the road
+
+490
+00:21:26,372 --> 00:21:28,721
+I can get to hear you play
+that Granada.
+
+491
+00:21:28,722 --> 00:21:29,810
+How's that sound?
+
+492
+00:21:31,855 --> 00:21:32,987
+Sounds good.
+
+493
+00:21:34,293 --> 00:21:35,468
+Okay.
+
+494
+00:21:42,953 --> 00:21:44,519
+I might grab a bit of food
+
+495
+00:21:44,520 --> 00:21:46,216
+for the kid
+and bring it back for him.
+
+496
+00:21:46,217 --> 00:21:48,436
+If I do that, you want me
+to get you anything?
+
+497
+00:21:48,437 --> 00:21:50,133
+No, I'm... I'm all right.
+
+498
+00:21:50,134 --> 00:21:51,266
+But thank you.
+
+499
+00:22:18,598 --> 00:22:20,555
+-It's just you?
+- Yeah.
+
+500
+00:22:20,556 --> 00:22:24,298
+Can I get you started
+with coffee, iced tea...
+
+501
+00:22:24,299 --> 00:22:25,996
+Just... Just...
+Just coffee, please.
+
+502
+00:22:36,006 --> 00:22:37,486
+Oh, my God.
+
+503
+00:22:40,184 --> 00:22:41,447
+Hey, kiddo.
+
+504
+00:22:43,753 --> 00:22:45,407
+I didn't know
+you're back around here.
+
+505
+00:22:46,669 --> 00:22:48,061
+Yeah.
+
+506
+00:22:48,062 --> 00:22:49,498
+How you been?
+
+507
+00:22:50,760 --> 00:22:52,066
+Okay.
+
+508
+00:22:54,068 --> 00:22:55,591
+How long you been back?
+
+509
+00:22:56,723 --> 00:22:58,855
+Not long. A few months.
+
+510
+00:23:00,074 --> 00:23:01,728
+It's so good to see you.
+
+511
+00:23:03,730 --> 00:23:06,385
+- Hey, you want to sit down?
+- I can't right now.
+
+512
+00:23:10,476 --> 00:23:11,912
+I didn't know you ever
+came out this far.
+
+513
+00:23:12,869 --> 00:23:14,522
+Well, this is...
+
+514
+00:23:14,523 --> 00:23:16,872
+It's not normally
+part of my rotation,
+
+515
+00:23:16,873 --> 00:23:19,484
+and I can't really
+begin to explain
+
+516
+00:23:19,485 --> 00:23:21,268
+what brought me
+out here today.
+
+517
+00:23:21,269 --> 00:23:22,922
+Are you doing all right?
+
+518
+00:23:22,923 --> 00:23:24,576
+I'm in one piece.
+
+519
+00:23:24,577 --> 00:23:26,055
+Which is more than I can say
+
+520
+00:23:26,056 --> 00:23:27,928
+for some of the folks
+I've been around today.
+
+521
+00:23:30,713 --> 00:23:32,540
+How about you?
+
+522
+00:23:32,541 --> 00:23:34,150
+Did you get into
+good foster homes
+
+523
+00:23:34,151 --> 00:23:35,370
+after you left us?
+
+524
+00:23:36,893 --> 00:23:38,068
+Kind of.
+
+525
+00:23:40,897 --> 00:23:42,855
+This is a nice place to work?
+
+526
+00:23:42,856 --> 00:23:44,335
+The folks are good to you?
+
+527
+00:23:45,554 --> 00:23:46,946
+It's a job.
+
+528
+00:23:46,947 --> 00:23:48,035
+Yeah.
+
+529
+00:23:52,561 --> 00:23:54,997
+Well, listen, I'm...
+
+530
+00:23:54,998 --> 00:23:58,087
+I'm going to be playing a gig
+at the Sand Plum,
+
+531
+00:23:58,088 --> 00:24:00,220
+in a few weeks,
+it's just right up the road.
+
+532
+00:24:00,221 --> 00:24:01,744
+You can't miss it. Now...
+
+533
+00:24:02,528 --> 00:24:03,745
+if you're off work,
+
+534
+00:24:03,746 --> 00:24:05,356
+maybe you can come on by
+
+535
+00:24:06,314 --> 00:24:07,707
+and you and I can discuss
+
+536
+00:24:08,664 --> 00:24:10,230
+maybe something better.
+
+537
+00:24:10,231 --> 00:24:11,275
+How's that sound?
+
+538
+00:24:12,886 --> 00:24:13,887
+Okay.
+
+539
+00:24:15,454 --> 00:24:17,194
+Were you gonna
+tell me you're back?
+
+540
+00:24:17,847 --> 00:24:18,848
+Of course.
+
+541
+00:24:19,675 --> 00:24:20,720
+All right.
+
+542
+00:24:21,721 --> 00:24:22,938
+Good.
+
+543
+00:24:38,955 --> 00:24:43,916
+♪ I could not stay for life
+
+544
+00:24:43,917 --> 00:24:47,746
+♪ I believe in love
+
+545
+00:24:47,747 --> 00:24:52,795
+♪ For the lights
+always in season ♪
+
+546
+00:24:54,231 --> 00:24:55,624
+Son of a bitch.
+
+547
+00:25:50,723 --> 00:25:52,506
+You made it!
+
+548
+00:25:52,507 --> 00:25:54,334
+I don't even know what to
+think about a thing like this.
+
+549
+00:25:54,335 --> 00:25:55,814
+What'd you think?
+
+550
+00:25:55,815 --> 00:25:57,685
+I loved it.
+You guys are great.
+
+551
+00:25:57,686 --> 00:25:59,513
+Come here. Come here.
+
+552
+00:25:59,514 --> 00:26:01,428
+I got something I want to
+talk to you about.
+
+553
+00:26:01,429 --> 00:26:03,735
+Have a seat. All right.
+
+554
+00:26:03,736 --> 00:26:05,998
+Now, I've been thinking.
+
+555
+00:26:05,999 --> 00:26:07,608
+All right, I got a big haul
+coming up,
+
+556
+00:26:07,609 --> 00:26:10,089
+and I could use some help.
+
+557
+00:26:10,090 --> 00:26:11,177
+From the beeyards?
+
+558
+00:26:11,178 --> 00:26:13,396
+In the beeyards.
+
+559
+00:26:13,397 --> 00:26:15,703
+Is that something
+you actually need help with?
+
+560
+00:26:15,704 --> 00:26:18,272
+Well, it is actually something
+I need help with. Yes.
+
+561
+00:26:20,535 --> 00:26:22,405
+Do you think
+I'd be able to do it?
+
+562
+00:26:22,406 --> 00:26:24,712
+I know you'd be able to do it.
+
+563
+00:26:24,713 --> 00:26:27,236
+Would you be able to tell me
+if I wasn't cutting it?
+
+564
+00:26:27,237 --> 00:26:28,586
+No, I wouldn't have to.
+
+565
+00:26:28,587 --> 00:26:29,892
+I'd just replace you.
+
+566
+00:26:34,462 --> 00:26:35,681
+Do you want to try?
+
+567
+00:26:36,986 --> 00:26:40,467
+I don't know. Maybe.
+
+568
+00:26:40,468 --> 00:26:43,644
+Okay. You don't have to
+make up your mind just yet.
+
+569
+00:26:43,645 --> 00:26:45,385
+Let's go get some food
+in our bellies
+
+570
+00:26:45,386 --> 00:26:46,865
+before you do, huh?
+
+571
+00:26:46,866 --> 00:26:48,562
+- Follow me.
+- Okay.
+
+572
+00:26:48,563 --> 00:26:50,520
+When's the last time
+you've been to a potluck?
+
+573
+00:26:50,521 --> 00:26:52,174
+I don't know if I ever have.
+
+574
+00:26:52,175 --> 00:26:53,436
+Oh, dear, sweet Jesus.
+
+575
+00:26:53,437 --> 00:26:54,612
+Let me just
+tell you something.
+
+576
+00:26:54,613 --> 00:26:55,830
+For as long as I can remember,
+
+577
+00:26:55,831 --> 00:26:57,658
+I've always wanted
+to walk someone
+
+578
+00:26:57,659 --> 00:26:59,094
+through a potluck.
+
+579
+00:26:59,095 --> 00:27:00,879
+Food displayed out on a table
+
+580
+00:27:00,880 --> 00:27:03,969
+is a higher point in my life
+than I traditionally admit.
+
+581
+00:27:03,970 --> 00:27:06,798
+Because there's truth
+and there's lies
+
+582
+00:27:06,799 --> 00:27:09,278
+in every potluck you see,
+there's a story in every dish.
+
+583
+00:27:09,279 --> 00:27:12,194
+And I'm here to tell you
+which dishes are the truth
+
+584
+00:27:12,195 --> 00:27:13,761
+and which are the lies.
+
+585
+00:27:13,762 --> 00:27:16,329
+Starting with Miss Aberdeen's
+black-eyed peas.
+
+586
+00:27:16,330 --> 00:27:19,245
+Now, every door Miss Aberdeen
+would walk through,
+
+587
+00:27:19,246 --> 00:27:20,855
+into or out of,
+
+588
+00:27:20,856 --> 00:27:22,465
+she'd make this
+sort of throat clearing,
+
+589
+00:27:22,466 --> 00:27:24,119
+chest clearing cough
+kind of sound,
+
+590
+00:27:24,120 --> 00:27:25,555
+kind of...
+
+591
+00:27:25,556 --> 00:27:27,079
+So I asked her one day,
+I said, "Miss Aberdeen,
+
+592
+00:27:27,080 --> 00:27:28,341
+"why do you make that sound
+
+593
+00:27:28,342 --> 00:27:29,821
+"when you walk
+through the door?"
+
+594
+00:27:29,822 --> 00:27:31,344
+She said,
+"Oh, I'm just casting out
+
+595
+00:27:31,345 --> 00:27:32,781
+"the demons on
+the entrances and exits."
+
+596
+00:27:33,695 --> 00:27:35,261
+Ain't that the truth?
+
+597
+00:27:35,262 --> 00:27:38,264
+Next up, we got the Kregger's
+mashed potatoes.
+
+598
+00:27:38,265 --> 00:27:40,483
+Now you see the Kreggers,
+they got this kid.
+
+599
+00:27:40,484 --> 00:27:42,050
+Anyway, I'll see him
+around town from time to time.
+
+600
+00:27:42,051 --> 00:27:43,617
+I'm telling you,
+he freaks me out.
+
+601
+00:27:43,618 --> 00:27:44,966
+I'll turn the corner,
+
+602
+00:27:44,967 --> 00:27:46,881
+and there
+that little S.O.B. is.
+
+603
+00:27:46,882 --> 00:27:50,755
+This child with a full-grown
+man's face and upper body.
+
+604
+00:27:50,756 --> 00:27:53,583
+It's like one of those
+Lollipop Guild munchkins.
+
+605
+00:27:53,584 --> 00:27:55,020
+Like those
+overworked farm kids?
+
+606
+00:27:55,021 --> 00:27:57,196
+Exactly. And, uh,
+
+607
+00:27:57,197 --> 00:28:00,852
+it's... it's tough on me
+because when I see him,
+
+608
+00:28:00,853 --> 00:28:03,202
+I truly do not know
+whether to talk to him
+
+609
+00:28:03,203 --> 00:28:04,986
+like the child
+that he technically is
+
+610
+00:28:04,987 --> 00:28:06,684
+or some 50-year-old alcoholic.
+
+611
+00:28:06,685 --> 00:28:08,468
+So are you basing
+your decision on that?
+
+612
+00:28:08,469 --> 00:28:09,817
+You're damn right I am.
+
+613
+00:28:09,818 --> 00:28:10,993
+So, those mashed potatoes
+are a lie
+
+614
+00:28:11,777 --> 00:28:13,255
+because of that kid.
+
+615
+00:28:13,256 --> 00:28:14,692
+Stay away from them.
+
+616
+00:28:14,693 --> 00:28:15,954
+Here's some good news,
+
+617
+00:28:15,955 --> 00:28:19,131
+Miss Juanita's
+green bean casserole.
+
+618
+00:28:19,132 --> 00:28:21,350
+Now, Miss Juanita's mom
+lost her eyesight
+
+619
+00:28:21,351 --> 00:28:23,701
+so couldn't tell the difference
+between an open door
+
+620
+00:28:23,702 --> 00:28:25,833
+and a glass door,
+so she kept walking into 'em.
+
+621
+00:28:25,834 --> 00:28:28,618
+So Juanita moved down here
+to take care of her.
+
+622
+00:28:28,619 --> 00:28:29,968
+So, is there any meat?
+
+623
+00:28:29,969 --> 00:28:32,013
+Uh, absolutely.
+There's some meat.
+
+624
+00:28:32,014 --> 00:28:35,843
+Skip all this meat and go
+straight for the brisket.
+
+625
+00:28:35,844 --> 00:28:39,629
+This brisket is made
+from a recipe from a cult.
+
+626
+00:28:39,630 --> 00:28:41,370
+Little church out
+in the middle of nowhere
+
+627
+00:28:41,371 --> 00:28:42,850
+that churns their own
+butter and shit.
+
+628
+00:28:42,851 --> 00:28:44,634
+No, it's not.
+You're making things up now?
+
+629
+00:28:44,635 --> 00:28:46,854
+I am not making nothing up.
+I'm serious.
+
+630
+00:28:46,855 --> 00:28:48,377
+This lady, Jill Cope,
+
+631
+00:28:48,378 --> 00:28:50,336
+she joined this church
+out in the country
+
+632
+00:28:50,337 --> 00:28:52,686
+with a bunch of women wearing
+the denim and the unibrows.
+
+633
+00:28:52,687 --> 00:28:54,732
+I mean, those eyebrows just
+make you want to go back to
+
+634
+00:28:54,733 --> 00:28:55,950
+that church
+with a pair of clippers
+
+635
+00:28:55,951 --> 00:28:57,952
+and set those poor girls free.
+
+636
+00:28:57,953 --> 00:28:59,562
+-From their eyebrows?
+-Amongst other things.
+
+637
+00:28:59,563 --> 00:29:01,608
+'Cause soon after
+my friend found out that
+
+638
+00:29:01,609 --> 00:29:04,698
+the head guy was married
+to, like, 19 of them.
+
+639
+00:29:04,699 --> 00:29:06,613
+That's when
+she stole this recipe
+
+640
+00:29:06,614 --> 00:29:08,223
+and defected the sect.
+
+641
+00:29:08,224 --> 00:29:09,443
+-Hmm.
+-That's the truth.
+
+642
+00:29:10,792 --> 00:29:13,315
+And finally
+we arrive at the gravy.
+
+643
+00:29:13,316 --> 00:29:14,795
+And gravy is basically
+
+644
+00:29:14,796 --> 00:29:16,666
+its own element
+on the periodic table.
+
+645
+00:29:16,667 --> 00:29:18,668
+Why? Because we ladled it over
+
+646
+00:29:18,669 --> 00:29:21,541
+everything we got
+on our plate.
+
+647
+00:29:21,542 --> 00:29:23,325
+And everybody here
+agrees on gravy
+
+648
+00:29:23,326 --> 00:29:26,024
+'cause we don't think
+a meal is worth eating
+
+649
+00:29:26,025 --> 00:29:28,548
+until our heart stops pumping
+while we're eating it,
+
+650
+00:29:28,549 --> 00:29:31,029
+myself included. Mm!
+
+651
+00:29:31,030 --> 00:29:33,118
+Say, you mind if I introduce
+some of my friends?
+
+652
+00:29:33,119 --> 00:29:34,684
+- For sure.
+- Oh, good.
+
+653
+00:29:34,685 --> 00:29:36,165
+I was probably
+gonna do it anyway.
+
+654
+00:29:37,558 --> 00:29:40,300
+PLAYS]
+
+655
+00:30:03,889 --> 00:30:06,978
+I don't know if you remember,
+but each stack of
+these white boxes
+
+656
+00:30:06,979 --> 00:30:09,545
+is a hive,
+a healthy hive, strong hive
+
+657
+00:30:09,546 --> 00:30:13,462
+that'll build up to
+70,000 bees in the summer.
+
+658
+00:30:13,463 --> 00:30:15,334
+When I first got started,
+I was running between
+
+659
+00:30:15,335 --> 00:30:17,815
+5 and 700 hives.
+
+660
+00:30:17,816 --> 00:30:21,166
+In my heyday,
+I ran up to 1,500 hives.
+
+661
+00:30:21,167 --> 00:30:23,037
+Chimmy. Meet Kateri.
+
+662
+00:30:23,038 --> 00:30:24,560
+Kateri, this is Chimmy.
+
+663
+00:30:24,561 --> 00:30:25,910
+Chimmy doesn't believe in God,
+
+664
+00:30:25,911 --> 00:30:27,737
+but he's got no problem
+eating fine food
+
+665
+00:30:27,738 --> 00:30:29,652
+that these Christians
+brought up here tonight.
+
+666
+00:30:31,438 --> 00:30:34,309
+Absolutely, perfectly clear.
+
+667
+00:30:34,310 --> 00:30:37,095
+I don't understand a word
+of his swamp turkey lingo,
+
+668
+00:30:37,096 --> 00:30:38,487
+so don't feel bad.
+
+669
+00:30:38,488 --> 00:30:40,185
+And he and I got
+a set vocabulary,
+
+670
+00:30:40,186 --> 00:30:42,188
+but if he goes off script,
+I don't even try.
+
+671
+00:30:43,058 --> 00:30:45,494
+For a 1 pound jar of honey,
+
+672
+00:30:45,495 --> 00:30:48,715
+bees will travel
+over 55,000 miles
+
+673
+00:30:48,716 --> 00:30:52,806
+and visit between
+3 and 7 million blossoms.
+
+674
+00:30:52,807 --> 00:30:54,852
+And even after
+we take it away from them,
+
+675
+00:30:54,853 --> 00:30:56,114
+they just do it again.
+
+676
+00:30:56,115 --> 00:30:57,159
+Turn around and rebuild
+
+677
+00:30:58,204 --> 00:31:00,379
+every time, no matter what.
+
+678
+00:31:00,380 --> 00:31:02,555
+It's a hell of a thing
+to rebuild.
+
+679
+00:31:02,556 --> 00:31:04,165
+Makes you realize
+how much we ought
+
+680
+00:31:04,166 --> 00:31:06,689
+to savor the taste
+of that honey.
+
+681
+00:31:06,690 --> 00:31:08,691
+How you doing, ma'am?
+This is Kateri.
+
+682
+00:31:08,692 --> 00:31:10,868
+- Kateri, Miss Juanita.
+- Well, hi, sweetie.
+
+683
+00:31:10,869 --> 00:31:12,391
+How do you know this man?
+
+684
+00:31:12,392 --> 00:31:14,480
+We stayed with him
+when we were kids.
+
+685
+00:31:14,481 --> 00:31:16,177
+Oh, you were one
+of his foster kids?
+
+686
+00:31:16,178 --> 00:31:18,179
+Yes, ma'am.
+Back with me and Glenda.
+
+687
+00:31:18,180 --> 00:31:20,094
+Her and her brother
+stayed a couple of years.
+
+688
+00:31:20,095 --> 00:31:21,487
+Oh, is that right?
+
+689
+00:31:21,488 --> 00:31:23,315
+I didn't know Amziah
+back then.
+
+690
+00:31:23,316 --> 00:31:25,796
+I moved here to help my mother
+when she lost her eyesight.
+
+691
+00:31:27,537 --> 00:31:28,538
+This place...
+
+692
+00:31:29,888 --> 00:31:31,627
+This is their community.
+
+693
+00:31:31,628 --> 00:31:33,803
+Bees coming and going.
+
+694
+00:31:33,804 --> 00:31:35,675
+Coming in from the fields,
+
+695
+00:31:35,676 --> 00:31:37,851
+bringing meals
+from near and far.
+
+696
+00:31:37,852 --> 00:31:39,723
+Talking to each other.
+Sharing stories.
+
+697
+00:31:40,811 --> 00:31:41,812
+Sharing food.
+
+698
+00:31:43,945 --> 00:31:45,860
+Everybody looking out
+for each other.
+
+699
+00:31:47,557 --> 00:31:48,863
+That's a healthy hive.
+
+700
+00:31:52,258 --> 00:31:54,259
+So are they all
+the same kind of bees?
+
+701
+00:31:54,260 --> 00:31:56,826
+Well, every hive is
+made of three kinds of bees.
+
+702
+00:31:56,827 --> 00:31:58,437
+You want me
+to break it down for you?
+
+703
+00:31:58,438 --> 00:31:59,917
+- Of course.
+- Okay.
+
+704
+00:31:59,918 --> 00:32:03,746
+Let's start with the drones.
+
+705
+00:32:03,747 --> 00:32:05,444
+Now, the drones
+are the biggest, all right?
+
+706
+00:32:05,445 --> 00:32:06,880
+There's not too many of them,
+
+707
+00:32:06,881 --> 00:32:08,360
+but without them,
+
+708
+00:32:08,361 --> 00:32:10,666
+there wouldn't be
+a hive at all.
+
+709
+00:32:10,667 --> 00:32:12,277
+And then you got
+the worker bees.
+
+710
+00:32:12,278 --> 00:32:14,757
+Now, these worker bees do
+everything from cleaning
+
+711
+00:32:14,758 --> 00:32:16,585
+to nursing
+to building the hive
+
+712
+00:32:16,586 --> 00:32:18,892
+to taking care of the dead.
+
+713
+00:32:18,893 --> 00:32:21,634
+They're also the foragers,
+meaning they...
+
+714
+00:32:21,635 --> 00:32:23,070
+they fly off
+and bring what they find
+
+715
+00:32:23,071 --> 00:32:25,159
+out in the world
+back to the hive.
+
+716
+00:32:25,160 --> 00:32:27,683
+Most of what you see here
+are worker bees guarding,
+
+717
+00:32:27,684 --> 00:32:29,642
+protecting the hive
+from intruders.
+
+718
+00:32:29,643 --> 00:32:31,600
+Which will come.
+
+719
+00:32:31,601 --> 00:32:32,950
+Yeah, they know they have
+
+720
+00:32:32,951 --> 00:32:35,039
+some lovely battles
+ahead of them.
+
+721
+00:32:35,040 --> 00:32:37,606
+But I reckon they're honored
+to fight those battles
+
+722
+00:32:37,607 --> 00:32:40,001
+'cause they... they do it
+for their community.
+
+723
+00:32:41,002 --> 00:32:42,221
+Protect what they built.
+
+724
+00:32:43,483 --> 00:32:46,920
+Worker bees decide
+who will be their queen.
+
+725
+00:32:46,921 --> 00:32:49,489
+They also decide when
+it's time for a new one.
+
+726
+00:32:51,926 --> 00:32:53,319
+Hmm. Look at that.
+
+727
+00:32:55,451 --> 00:32:57,410
+I think they think
+you're one of them.
+
+728
+00:32:59,760 --> 00:33:01,544
+Let me show you something.
+
+729
+00:33:09,117 --> 00:33:10,379
+Gotcha.
+
+730
+00:33:29,224 --> 00:33:30,356
+It's the queen.
+
+731
+00:33:32,836 --> 00:33:34,446
+Queens are strong.
+
+732
+00:33:34,447 --> 00:33:35,578
+Strongest.
+
+733
+00:33:36,927 --> 00:33:39,191
+Every queen's a survivor.
+
+734
+00:33:40,061 --> 00:33:41,715
+Always, from birth.
+
+735
+00:33:43,673 --> 00:33:45,240
+Without her...
+
+736
+00:33:46,372 --> 00:33:47,721
+The hive won't survive.
+
+737
+00:33:48,461 --> 00:33:50,070
+Can't survive.
+
+738
+00:33:50,071 --> 00:33:51,811
+That's why wherever she goes,
+
+739
+00:33:51,812 --> 00:33:53,857
+the whole community
+swarms to her.
+
+740
+00:33:55,424 --> 00:33:56,556
+To protect her.
+
+741
+00:35:06,930 --> 00:35:09,542
+How long did it all
+take you to figure out?
+
+742
+00:35:11,021 --> 00:35:12,848
+What, to get the bees
+and colonies built up
+
+743
+00:35:12,849 --> 00:35:13,936
+like I have?
+
+744
+00:35:13,937 --> 00:35:15,460
+Mm-hmm.
+
+745
+00:35:15,461 --> 00:35:17,202
+Lord, half my life, at least.
+
+746
+00:35:18,072 --> 00:35:19,291
+Takes patience.
+
+747
+00:35:20,944 --> 00:35:22,946
+Patience is better
+than being smart.
+
+748
+00:35:24,122 --> 00:35:26,079
+Trust me. I met
+plenty of smart guys.
+
+749
+00:35:26,080 --> 00:35:27,516
+Couldn't wait around long
+enough for something to grow.
+
+750
+00:35:30,737 --> 00:35:34,348
+Yeah, I'd a whole lot
+rather be patient than smart.
+
+751
+00:35:34,349 --> 00:35:36,177
+Come on in.
+Do you remember this place?
+
+752
+00:35:36,873 --> 00:35:38,048
+Yeah.
+
+753
+00:35:38,962 --> 00:35:41,486
+Hey, Tater Tot. Hey, buddy.
+
+754
+00:35:41,487 --> 00:35:44,053
+How you doing?
+Did you miss me
+while I was away?
+
+755
+00:35:44,054 --> 00:35:45,664
+Oh, I missed you, too.
+
+756
+00:35:45,665 --> 00:35:47,883
+Hey, Kateri.
+Come meet Tater Tot.
+
+757
+00:35:47,884 --> 00:35:50,582
+Named her Tater Tot.
+'cause I love tater tots.
+
+758
+00:35:50,583 --> 00:35:51,758
+Tater Tot.
+
+759
+00:35:53,455 --> 00:35:54,847
+Tater Tot, this is Kateri.
+
+760
+00:35:54,848 --> 00:35:56,892
+She's gonna make you
+so fat and happy.
+
+761
+00:35:56,893 --> 00:35:58,720
+She's gonna love you
+and feed you too much.
+
+762
+00:35:58,721 --> 00:36:01,506
+Hey, what kind of music
+you listen to?
+
+763
+00:36:01,507 --> 00:36:02,855
+Probably not the same kind
+as you.
+
+764
+00:36:02,856 --> 00:36:04,422
+I bet I like
+the same kind as you.
+
+765
+00:36:04,423 --> 00:36:06,293
+Mine just got
+more banjo in it.
+
+766
+00:36:06,294 --> 00:36:08,208
+Hey, you know what this is?
+
+767
+00:36:08,209 --> 00:36:09,905
+A ukulele.
+
+768
+00:36:09,906 --> 00:36:13,300
+No, it's not a ukulele.
+It's a mandolin.
+
+769
+00:36:13,301 --> 00:36:16,173
+A religiously iconic,
+almond-shaped instrument
+
+770
+00:36:16,174 --> 00:36:20,046
+that projects music that
+transcends time and space.
+
+771
+00:36:20,047 --> 00:36:22,222
+Bruna. Murilo.
+
+772
+00:36:22,223 --> 00:36:23,790
+- Come meet Kateri.
+- Ta!
+
+773
+00:36:25,095 --> 00:36:27,532
+I got a couple of Brazilians
+living out back.
+
+774
+00:36:27,533 --> 00:36:29,577
+So if you hear samba playing,
+it's probably them.
+
+775
+00:36:29,578 --> 00:36:31,492
+So you gonna tell me what
+kind of music you listen to?
+
+776
+00:36:31,493 --> 00:36:32,928
+Why did you say
+you have a couple of
+
+777
+00:36:32,929 --> 00:36:34,147
+Brazilians living out back?
+
+778
+00:36:34,148 --> 00:36:35,540
+What was I supposed
+to call 'em?
+
+779
+00:36:35,541 --> 00:36:38,064
+Just two people.
+
+780
+00:36:38,065 --> 00:36:39,413
+Well, I got
+a couple of reasons
+
+781
+00:36:39,414 --> 00:36:41,285
+why I pointed out
+their ethnicity.
+
+782
+00:36:41,286 --> 00:36:42,808
+I mean, "A,"
+
+783
+00:36:42,809 --> 00:36:44,288
+one of them doesn't speak
+a lick of English.
+
+784
+00:36:44,289 --> 00:36:45,290
+"B"...
+
+785
+00:36:46,943 --> 00:36:48,161
+Hell, I don't know. I forgot.
+
+786
+00:36:48,162 --> 00:36:49,684
+Just save that
+for when I remember
+
+787
+00:36:49,685 --> 00:36:51,164
+reason number two.
+
+788
+00:36:51,165 --> 00:36:52,557
+Hi, how's it going?
+
+789
+00:36:52,558 --> 00:36:53,733
+There they are
+right there.
+
+790
+00:36:55,648 --> 00:36:57,301
+Welcome.
+
+791
+00:36:57,302 --> 00:36:59,694
+I'm Bruna and this is Murilo.
+
+792
+00:36:59,695 --> 00:37:01,914
+- What's your name?
+- Kateri.
+
+793
+00:37:01,915 --> 00:37:04,438
+Kateri.
+That's the perfect name.
+
+794
+00:37:04,439 --> 00:37:06,658
+- Have you been told this?
+- No.
+
+795
+00:37:06,659 --> 00:37:08,617
+- That's a perfect name.
+- That is a perfect name.
+
+796
+00:37:09,444 --> 00:37:10,923
+Did you love the bees?
+
+797
+00:37:10,924 --> 00:37:13,186
+Oh, they were...
+Yes, they were beautiful.
+
+798
+00:37:13,187 --> 00:37:14,796
+And do you know his song?
+
+799
+00:37:14,797 --> 00:37:16,885
+He plays his song always.
+He's obsessed.
+
+800
+00:37:16,886 --> 00:37:18,931
+- You know it?
+- I don't think so.
+
+801
+00:37:18,932 --> 00:37:20,585
+- Play so she can learn it.
+- I am playing it.
+
+802
+00:37:20,586 --> 00:37:22,587
+- Play so she can learn it.
+- No, it's okay.
+
+803
+00:37:22,588 --> 00:37:24,545
+- I'll just listen.
+- I do play it a lot.
+
+804
+00:37:24,546 --> 00:37:25,677
+There you go, try it.
+
+805
+00:37:25,678 --> 00:37:27,113
+No. That's okay.
+
+806
+00:37:27,114 --> 00:37:28,288
+It's not that hard.
+
+807
+00:37:28,289 --> 00:37:30,029
+No, I'm not a singer.
+
+808
+00:37:30,030 --> 00:37:31,335
+You are a singer.
+
+809
+00:37:31,336 --> 00:37:34,163
+Everybody's a singer,
+all right?
+
+810
+00:37:34,164 --> 00:37:36,644
+Just got to drop some of
+that armor you got on you.
+
+811
+00:37:36,645 --> 00:37:38,691
+This is a safe place,
+I promise you.
+
+812
+00:37:39,605 --> 00:37:41,302
+All right. This is just music.
+
+813
+00:37:42,390 --> 00:37:43,783
+Three simple chords.
+
+814
+00:37:44,871 --> 00:37:48,743
+♪ Oh, oh
+
+815
+00:37:48,744 --> 00:37:51,530
+♪ Ah
+
+816
+00:37:53,532 --> 00:37:56,709
+♪ Ah
+
+817
+00:37:58,014 --> 00:38:00,189
+♪ Ah
+
+818
+00:38:00,190 --> 00:38:02,714
+♪ Oh
+
+819
+00:38:02,715 --> 00:38:05,021
+♪ Ah
+
+820
+00:38:07,023 --> 00:38:08,329
+Try it with me.
+
+821
+00:38:10,723 --> 00:38:12,637
+- All right?
+- Okay.
+
+822
+00:38:12,638 --> 00:38:14,073
+- Ready?
+- Mm-hmm.
+
+823
+00:38:14,074 --> 00:38:17,163
+- ♪ Ah
+- ♪ Ah
+
+824
+00:38:17,164 --> 00:38:19,427
+- ♪ Oh
+- ♪ Oh
+
+825
+00:38:20,646 --> 00:38:24,911
+- ♪ Ah
+- ♪ Ah
+
+826
+00:38:26,434 --> 00:38:29,872
+- ♪ Ah
+- ♪ Ah
+
+827
+00:38:31,265 --> 00:38:34,049
+- ♪ Ah
+- ♪ Ah
+
+828
+00:38:34,050 --> 00:38:38,925
+- ♪ Oh
+- ♪ Oh
+
+829
+00:38:41,231 --> 00:38:42,711
+Beautiful.
+
+830
+00:38:43,495 --> 00:38:45,191
+You're good.
+
+831
+00:38:45,192 --> 00:38:47,455
+- That was awful.
+-Oh, it wasn't awful.
+
+832
+00:38:48,413 --> 00:38:49,936
+It's just us.
+
+833
+00:38:51,111 --> 00:38:52,633
+I'll let you know
+when to come in
+
+834
+00:38:52,634 --> 00:38:54,766
+when we do the full,
+live version.
+
+835
+00:38:54,767 --> 00:38:56,855
+I gotta get Pirate now.
+
+836
+00:38:56,856 --> 00:38:58,900
+I'm literally sweating.
+Can you please stop?
+
+837
+00:38:58,901 --> 00:39:00,424
+No, I can't.
+Calling Pirate over.
+
+838
+00:39:00,425 --> 00:39:01,729
+- Pirate!
+- What?
+
+839
+00:39:01,730 --> 00:39:02,817
+Get over here
+with all your gear.
+
+840
+00:39:02,818 --> 00:39:03,949
+- What gear?
+- All your gear.
+
+841
+00:39:03,950 --> 00:39:05,559
+Bring Stephen with you.
+
+842
+00:39:05,560 --> 00:39:07,779
+We're gonna do that song
+that goes...
+
+843
+00:39:07,780 --> 00:39:10,738
+- All right? Come on.
+- All right.
+
+844
+00:39:10,739 --> 00:39:12,784
+That's Pirate.
+He's in our group.
+
+845
+00:39:12,785 --> 00:39:14,525
+You actually met him one night
+when we were playing
+
+846
+00:39:14,526 --> 00:39:16,962
+all that shit at that place
+with all them people.
+
+847
+00:39:16,963 --> 00:39:18,616
+Why are you
+inviting him over here?
+
+848
+00:39:18,617 --> 00:39:20,618
+- We need his fiddle.
+- I'll just listen.
+
+849
+00:39:20,619 --> 00:39:22,010
+No, you can't just listen.
+
+850
+00:39:22,011 --> 00:39:23,316
+I just taught you the part.
+
+851
+00:39:23,317 --> 00:39:24,752
+That's not an option.
+
+852
+00:39:24,753 --> 00:39:26,275
+I'm gonna have a panic attack.
+
+853
+00:39:26,276 --> 00:39:28,495
+Then we'll take you
+to the hospital.
+
+854
+00:39:28,496 --> 00:39:29,888
+Do you always
+do this to people
+
+855
+00:39:29,889 --> 00:39:32,369
+- when they visit your house?
+- Do what?
+
+856
+00:39:32,370 --> 00:39:33,893
+Force them into
+uncomfortable situations.
+
+857
+00:39:34,981 --> 00:39:36,677
+Well, I guess, yes,
+
+858
+00:39:36,678 --> 00:39:39,114
+if you think singing's
+uncomfortable, which it's not.
+
+859
+00:39:39,115 --> 00:39:40,725
+It is for a lot of people.
+
+860
+00:39:40,726 --> 00:39:42,422
+This is not a concert.
+
+861
+00:39:42,423 --> 00:39:44,076
+Dear Jesus.
+
+862
+00:39:44,077 --> 00:39:45,686
+-Want more than this?
+- Oh, there they are.
+
+863
+00:39:45,687 --> 00:39:48,167
+Hey, thanks for
+inviting us over.
+
+864
+00:39:48,168 --> 00:39:50,038
+Yeah!
+
+865
+00:39:50,039 --> 00:39:51,389
+Everybody say hi to Kateri.
+
+866
+00:39:52,259 --> 00:39:53,999
+Kateri, what do you play?
+
+867
+00:39:54,000 --> 00:39:56,001
+Nothing. This is my
+deepest nightmare.
+
+868
+00:39:56,002 --> 00:39:57,481
+So you'll sing.
+
+869
+00:39:57,482 --> 00:39:59,439
+Hey, uh,
+do that intro, will you?
+
+870
+00:39:59,440 --> 00:40:00,701
+- Since you got your fiddle.
+- In "D"?
+
+871
+00:40:00,702 --> 00:40:02,137
+In "D."
+
+872
+00:40:02,138 --> 00:40:03,791
+Hey, and you
+
+873
+00:40:03,792 --> 00:40:05,314
+don't even act like
+you don't remember your part.
+
+874
+00:40:05,315 --> 00:40:07,273
+-I don't.
+- I'll remind you
+
+875
+00:40:07,274 --> 00:40:09,580
+- when to come in. You ready?
+-Yeah, yeah, yeah!
+
+876
+00:40:09,581 --> 00:40:10,842
+- All right.
+-Six, eight?
+
+877
+00:40:10,843 --> 00:40:12,540
+Yeah.
+
+878
+00:40:13,933 --> 00:40:16,282
+One, two,
+one, two, three, four.
+
+879
+00:40:22,289 --> 00:40:23,595
+Yeah!
+
+880
+00:40:30,645 --> 00:40:31,732
+Whoo.
+
+881
+00:40:31,733 --> 00:40:38,043
+♪ Ooh, ooh, ooh
+
+882
+00:40:38,044 --> 00:40:39,958
+♪ Ah, ah, ah, ah
+
+883
+00:40:39,959 --> 00:40:45,659
+♪ Ooh, ooh, ooh, ooh, ooh
+
+884
+00:40:45,660 --> 00:40:49,533
+♪ Ah, ah, ah, ah, ah
+
+885
+00:40:49,534 --> 00:40:51,796
+Hey! One, two, three, four.
+
+886
+00:41:05,637 --> 00:41:06,942
+Here we go.
+
+887
+00:41:10,163 --> 00:41:14,514
+♪ Yes, when the ink
+meets quill ♪
+
+888
+00:41:14,515 --> 00:41:17,735
+♪ With love my letters
+are filled ♪
+
+889
+00:41:17,736 --> 00:41:21,652
+♪ Let us seal this love
+as the back ♪
+
+890
+00:41:21,653 --> 00:41:25,133
+♪ Of the envelope's
+sealed with wax ♪
+
+891
+00:41:25,134 --> 00:41:28,920
+♪ We will run away
+
+892
+00:41:28,921 --> 00:41:33,054
+♪ From those
+who'd lead us astray ♪
+
+893
+00:41:33,055 --> 00:41:36,710
+♪ Searching hard,
+we will fully rely ♪
+
+894
+00:41:36,711 --> 00:41:40,062
+♪ On the grace
+of the one crucified ♪
+
+895
+00:41:40,759 --> 00:41:43,196
+♪ Oh, oh
+
+896
+00:41:44,676 --> 00:41:47,330
+♪ Oh, oh
+
+897
+00:41:48,418 --> 00:41:51,421
+♪ Oh, oh
+
+898
+00:41:52,248 --> 00:41:56,382
+♪ Oh, oh
+
+899
+00:41:56,383 --> 00:41:58,079
+♪ Oh
+
+900
+00:41:58,080 --> 00:42:05,217
+We're not done yet.
+
+901
+00:42:05,218 --> 00:42:06,305
+We're...
+
+902
+00:42:13,574 --> 00:42:14,880
+There you go.
+
+903
+00:42:18,536 --> 00:42:22,408
+♪ Yes, we will run away
+
+904
+00:42:22,409 --> 00:42:25,759
+♪ From those
+who'd lead us astray ♪
+
+905
+00:42:25,760 --> 00:42:29,763
+♪ Searching hard,
+we will fully rely ♪
+
+906
+00:42:29,764 --> 00:42:33,767
+♪ On the words
+of the one crucified ♪
+
+907
+00:42:33,768 --> 00:42:43,343
+♪ Oh, oh
+
+908
+00:42:44,997 --> 00:42:50,915
+♪ Oh, oh
+
+909
+00:42:50,916 --> 00:42:52,612
+There we go!
+
+910
+00:42:52,613 --> 00:43:05,104
+♪ Oh, oh, oh
+
+911
+00:43:08,934 --> 00:43:10,369
+Listen to you.
+You're great.
+
+912
+00:43:10,370 --> 00:43:11,718
+That was awesome.
+
+913
+00:43:11,719 --> 00:43:13,285
+I'm never doing that again.
+
+914
+00:43:29,781 --> 00:43:30,912
+Hello?
+
+915
+00:43:32,218 --> 00:43:33,698
+Oh, God.
+
+916
+00:43:34,394 --> 00:43:37,789
+Uh-huh. H-How bad?
+
+917
+00:43:39,834 --> 00:43:41,227
+Hop in. We got a swarm.
+
+918
+00:43:42,750 --> 00:43:44,751
+Come on.
+
+919
+00:43:44,752 --> 00:43:46,405
+Am I really gonna need
+this suit?
+
+920
+00:43:46,406 --> 00:43:49,190
+No doubt. These ain't my bees.
+
+921
+00:43:49,191 --> 00:43:51,323
+- You ever seen a swarm?
+- No.
+
+922
+00:43:51,324 --> 00:43:52,933
+Get ready,
+my little chickadee.
+
+923
+00:43:52,934 --> 00:43:55,414
+Bees only swarm when
+they are ready for a fight.
+
+924
+00:44:01,290 --> 00:44:03,814
+Oh, shit!
+Sorry about that, Chim.
+
+925
+00:44:03,815 --> 00:44:05,380
+Trying to make
+a dramatic entrance.
+
+926
+00:44:05,381 --> 00:44:07,208
+Forgot you was out back.
+
+927
+00:44:07,209 --> 00:44:09,558
+- Let's go!
+-Are you Mr. King?
+
+928
+00:44:09,559 --> 00:44:11,125
+Uh, Professor,
+but I usually don't have
+
+929
+00:44:11,126 --> 00:44:13,127
+people call me that in public.
+And your name is?
+
+930
+00:44:13,128 --> 00:44:14,738
+I'm Mrs. McCurdy.
+I'm the head teacher.
+
+931
+00:44:14,739 --> 00:44:16,740
+Can you take us
+to where the swarm is?
+
+932
+00:44:16,741 --> 00:44:18,176
+Yes. It's in a closet between
+the two bathrooms
+
+933
+00:44:18,177 --> 00:44:19,917
+on this main hallway
+through these doors.
+
+934
+00:44:19,918 --> 00:44:22,223
+Do you have any idea why
+the bees are acting like this?
+
+935
+00:44:22,224 --> 00:44:23,703
+Why they're so damn pissed?
+
+936
+00:44:23,704 --> 00:44:25,487
+Because Mr. Wilburn,
+our maintenance man...
+
+937
+00:44:25,488 --> 00:44:27,402
+he tried to spray them with
+pesticide when he found them,
+
+938
+00:44:27,403 --> 00:44:29,317
+- just stirred the whole thing.
+- Well, that'll do it.
+
+939
+00:44:29,318 --> 00:44:31,276
+Oh, we need to get you a radio
+so you can communicate
+with us.
+
+940
+00:44:31,277 --> 00:44:32,930
+- Radio?
+- I'm sorry, a walkie-talkie.
+
+941
+00:44:32,931 --> 00:44:35,541
+Oh. I get a walkie-talkie.
+Answer me something...
+
+942
+00:44:35,542 --> 00:44:37,412
+why are these kids over here
+in the bleachers?
+
+943
+00:44:37,413 --> 00:44:39,110
+Well, those are
+the allergic kids
+
+944
+00:44:39,111 --> 00:44:40,502
+and the stung kids over there.
+
+945
+00:44:40,503 --> 00:44:43,027
+- Stung kids?
+- Yes, at least 15.
+
+946
+00:44:43,028 --> 00:44:45,333
+We've got them on Benadryl,
+so they're all falling asleep
+because of the meclizine.
+
+947
+00:44:45,334 --> 00:44:46,770
+All right,
+how about the smoke?
+
+948
+00:44:46,771 --> 00:44:48,902
+- I-Is that for the bees?
+- Yes. We were told that
+
+949
+00:44:48,903 --> 00:44:50,687
+bees behave better
+when there's smoke.
+
+950
+00:44:50,688 --> 00:44:52,993
+Well, they do, but it helps
+if you smoke the hive
+
+951
+00:44:52,994 --> 00:44:54,778
+instead of the air
+we're all breathing.
+
+952
+00:44:54,779 --> 00:44:56,518
+- Here's your radio.
+- Hang it anywhere.
+
+953
+00:44:56,519 --> 00:44:57,781
+Okay.
+Do you know how to use it?
+
+954
+00:44:57,782 --> 00:44:59,260
+- Push to talk.
+- Yes.
+
+955
+00:44:59,261 --> 00:45:01,741
+Ah, ah, ah! Oh! Oh!
+
+956
+00:45:01,742 --> 00:45:04,309
+- Shit. Chimmy, get on that.
+-Hold on, hold on.
+
+957
+00:45:04,310 --> 00:45:06,311
+God! It's on my ear!
+
+958
+00:45:06,312 --> 00:45:08,052
+- Goddamn it!
+- Oh!
+
+959
+00:45:08,053 --> 00:45:10,924
+Cursing. Teacher's cursing.
+Back the kids up, ma'am.
+
+960
+00:45:10,925 --> 00:45:12,317
+Come here, come here.
+Gotta pull the stinger.
+
+961
+00:45:12,318 --> 00:45:14,275
+Can I pull the stinger?
+You got it. You got it.
+
+962
+00:45:14,276 --> 00:45:15,321
+All right.
+
+963
+00:45:18,063 --> 00:45:19,890
+This whole scenario
+is way more
+
+964
+00:45:19,891 --> 00:45:21,761
+melodramatic than
+it needs to be.
+
+965
+00:45:21,762 --> 00:45:24,285
+Bees and children
+and teachers and hot weather
+
+966
+00:45:24,286 --> 00:45:26,201
+should never be
+in the same place.
+
+967
+00:45:29,727 --> 00:45:31,903
+Ooh, and there's
+all my little friends.
+
+968
+00:45:32,904 --> 00:45:34,861
+How we doing, ladies?
+
+969
+00:45:34,862 --> 00:45:37,864
+Settling on down. Oh, yeah.
+
+970
+00:45:39,998 --> 00:45:42,477
+Hey, Chimmy, I can't see your
+face, man, so why don't you
+
+971
+00:45:42,478 --> 00:45:44,958
+stick to phrases and sentences
+we both know?
+
+972
+00:45:44,959 --> 00:45:46,177
+Okay.
+
+973
+00:45:46,178 --> 00:45:48,048
+Stay calm,
+treat them good,
+
+974
+00:45:48,049 --> 00:45:49,355
+and they'll go along with us.
+
+975
+00:46:09,723 --> 00:46:11,463
+Mr. Cosgrove is stung.
+
+976
+00:46:11,464 --> 00:46:14,727
+Repeat. Mr. Cosgrove is stung.
+
+977
+00:46:14,728 --> 00:46:16,381
+Where was he stung?
+We need to know,
+
+978
+00:46:16,382 --> 00:46:17,904
+because if he can't drive,
+we need to contact
+
+979
+00:46:17,905 --> 00:46:19,688
+a substitute bus driver.
+
+980
+00:46:19,689 --> 00:46:21,429
+They're saying
+he was stung in the throat,
+
+981
+00:46:21,430 --> 00:46:23,692
+and he's telling us
+he thinks he's allergic.
+
+982
+00:46:23,693 --> 00:46:24,998
+All right,
+he's stung in the throat
+
+983
+00:46:24,999 --> 00:46:26,608
+and he's allergic.
+
+984
+00:46:26,609 --> 00:46:28,786
+Chimmy, find out if he was
+stung in the jugular.
+
+985
+00:46:30,439 --> 00:46:32,136
+Hello, this is Chimmy.
+
+986
+00:46:35,053 --> 00:46:37,141
+Was he stung
+in the jugular?
+
+987
+00:46:37,142 --> 00:46:38,099
+And is he allergic?
+
+988
+00:46:39,013 --> 00:46:40,797
+I'll repeat.
+
+989
+00:46:40,798 --> 00:46:42,755
+Was he stung in the jugular
+and is he allergic?
+
+990
+00:46:46,629 --> 00:46:48,195
+I'm so sorry,
+
+991
+00:46:48,196 --> 00:46:49,980
+but I can't understand
+what you're saying.
+
+992
+00:46:49,981 --> 00:46:52,025
+Yeah, I agree with the gal
+on the other end of the radio.
+
+993
+00:46:52,026 --> 00:46:54,462
+That was a bad idea.
+Kateri, take over, will you?
+
+994
+00:46:54,463 --> 00:46:55,942
+Tried to be clear.
+
+995
+00:46:55,943 --> 00:46:58,249
+Professor King's assistant
+is asking
+
+996
+00:46:58,250 --> 00:46:59,816
+if the sting was
+on the jugular.
+
+997
+00:46:59,817 --> 00:47:01,469
+Yes, the sting
+is in his jugular.
+
+998
+00:47:01,470 --> 00:47:03,341
+Dadgummit.
+
+999
+00:47:03,342 --> 00:47:04,646
+Listen, if he's allergic
+
+1000
+00:47:04,647 --> 00:47:06,344
+and he was stung
+in the jugular,
+
+1001
+00:47:06,345 --> 00:47:07,606
+you better get him an EpiPen
+
+1002
+00:47:07,607 --> 00:47:09,216
+or an ambulance quick,
+you hear?
+
+1003
+00:47:09,217 --> 00:47:10,957
+We don't have
+any more EpiPens,
+
+1004
+00:47:10,958 --> 00:47:12,350
+but we're calling the clinic
+for an ambulance.
+
+1005
+00:47:12,351 --> 00:47:14,091
+God, I hope
+it ain't the same clinic
+
+1006
+00:47:14,092 --> 00:47:15,658
+Colemar got his surgery.
+
+1007
+00:47:21,839 --> 00:47:22,926
+Right there.
+
+1008
+00:47:22,927 --> 00:47:24,450
+Watch his head,
+watch his head.
+
+1009
+00:47:36,941 --> 00:47:39,333
+I think these soldiers
+are a little more dug in
+
+1010
+00:47:39,334 --> 00:47:40,552
+than we thought they were.
+
+1011
+00:47:40,553 --> 00:47:42,249
+We're gonna have
+to do a cut out.
+
+1012
+00:47:42,250 --> 00:47:43,816
+Well, that's what I said
+when we walked in.
+
+1013
+00:47:43,817 --> 00:47:45,383
+Chimmy, don't even
+start with me.
+
+1014
+00:47:45,384 --> 00:47:47,167
+You already misrepresented
+our brand once today
+
+1015
+00:47:47,168 --> 00:47:48,734
+with that walkie-talkie stunt.
+
+1016
+00:47:48,735 --> 00:47:50,605
+-What'd I say to...
+- Hang on.
+
+1017
+00:47:55,089 --> 00:47:56,524
+When will we know about
+
+1018
+00:47:56,525 --> 00:47:58,048
+the ambulance
+for Mr. Cosgrove?
+
+1019
+00:47:58,049 --> 00:47:59,745
+They said
+the ambulance is busy,
+
+1020
+00:47:59,746 --> 00:48:01,399
+so they reached out
+to Medicine Park Regional
+
+1021
+00:48:01,400 --> 00:48:03,488
+and they're sending
+a MediFlight helicopter.
+
+1022
+00:48:03,489 --> 00:48:06,317
+Did they just say
+they're calling a helicopter?
+
+1023
+00:48:06,318 --> 00:48:07,971
+Dispatch, I'm coming in hot.
+
+1024
+00:48:07,972 --> 00:48:09,320
+Get those kids out of the way.
+
+1025
+00:48:43,355 --> 00:48:47,053
+Tell the third graders
+to get out of the dumpster.
+
+1026
+00:48:47,054 --> 00:48:49,055
+Snacks are on the way.
+I repeat...
+
+1027
+00:48:49,056 --> 00:48:50,709
+The bees are coming
+out of the building,
+
+1028
+00:48:50,710 --> 00:48:52,754
+and the kids are closing
+the bus windows.
+
+1029
+00:48:52,755 --> 00:48:55,496
+We need to move the bus
+so they can get some air.
+
+1030
+00:48:55,497 --> 00:48:57,890
+The kids need to stay on
+the bus after they boarded.
+
+1031
+00:48:57,891 --> 00:48:59,805
+Okay.
+Can anyone drive a bus?
+
+1032
+00:48:59,806 --> 00:49:01,328
+Nobody on campus.
+
+1033
+00:49:01,329 --> 00:49:03,069
+Only Mr. Cosgrove
+has a bus license.
+
+1034
+00:49:03,070 --> 00:49:04,810
+What if we did a loop
+to keep the bees
+
+1035
+00:49:04,811 --> 00:49:06,507
+out of the bus and open
+the windows for airflow?
+
+1036
+00:49:06,508 --> 00:49:08,205
+- Would that work?
+- Yes, as long as whoever did
+
+1037
+00:49:08,206 --> 00:49:10,250
+the driving has
+a bus driver's license.
+
+1038
+00:49:10,251 --> 00:49:12,731
+Does anyone have
+a bus driver's license?
+
+1039
+00:49:12,732 --> 00:49:15,168
+My man Chimmy lives in an RV.
+
+1040
+00:49:15,169 --> 00:49:16,344
+He can drive your bus for you.
+
+1041
+00:49:18,956 --> 00:49:20,044
+Hey!
+
+1042
+00:49:26,224 --> 00:49:27,572
+You have
+a bus driver's license?
+
+1043
+00:49:27,573 --> 00:49:30,183
+- Yeah.
+- Is it recent?
+
+1044
+00:49:30,184 --> 00:49:32,447
+I live in an RV.
+
+1045
+00:49:34,275 --> 00:49:36,494
+- You live in an RV?
+- Yeah.
+
+1046
+00:49:36,495 --> 00:49:37,975
+Okay, okay. Come with me.
+
+1047
+00:49:53,164 --> 00:49:55,687
+Just drive it in a circle
+around the school.
+
+1048
+00:49:55,688 --> 00:49:57,906
+There's a loop
+around the campus.
+
+1049
+00:49:57,907 --> 00:50:00,909
+The kids must stay seated,
+
+1050
+00:50:00,910 --> 00:50:03,216
+and don't go out
+on city roads.
+
+1051
+00:50:03,217 --> 00:50:05,653
+- Okay?
+- Okay.
+
+1052
+00:50:05,654 --> 00:50:07,351
+Ma'am, you need to pull
+those kids back
+
+1053
+00:50:07,352 --> 00:50:08,875
+so they don't get
+a stick in the eye.
+
+1054
+00:50:20,408 --> 00:50:23,368
+All right, kids. Hold on.
+
+1055
+00:50:34,074 --> 00:50:36,207
+Did you tell the guy
+in the bus about the potholes?
+
+1056
+00:50:36,859 --> 00:50:38,686
+Shit.
+
+1057
+00:50:38,687 --> 00:50:41,385
+There are potholes in the loop
+next to the storm drain.
+
+1058
+00:50:41,386 --> 00:50:42,995
+Can someone flag down
+the bus driver to tell him
+
+1059
+00:50:42,996 --> 00:50:45,346
+to go slow over the potholes?
+
+1060
+00:51:06,541 --> 00:51:08,630
+It's a dark day
+for this elementary school.
+
+1061
+00:51:12,373 --> 00:51:13,548
+Amen.
+
+1062
+00:51:19,250 --> 00:51:20,511
+What are we doing?
+
+1063
+00:51:20,512 --> 00:51:21,687
+Sopapilla Night.
+
+1064
+00:51:22,775 --> 00:51:24,689
+Oh, shit. I forgot, didn't I?
+
+1065
+00:51:24,690 --> 00:51:26,343
+This is something I was
+supposed to invite you to,
+
+1066
+00:51:26,344 --> 00:51:28,301
+and I just drove you
+straight here, didn't I?
+
+1067
+00:51:28,302 --> 00:51:30,956
+Yeah. It's Sopapilla Night
+here at Rippy's.
+
+1068
+00:51:35,527 --> 00:51:37,049
+Counselor.
+
+1069
+00:51:37,050 --> 00:51:39,312
+- Kind sir.
+- Hey, Rip.
+
+1070
+00:51:39,313 --> 00:51:41,140
+Rippy, Kateri. Kateri, Rippy.
+
+1071
+00:51:41,141 --> 00:51:42,663
+Kateri, pleasure to meet you.
+
+1072
+00:51:46,320 --> 00:51:47,581
+-Amziah.
+- Hey.
+
+1073
+00:51:47,582 --> 00:51:49,844
+- We have guests
+-Oh, yes, we do.
+
+1074
+00:51:49,845 --> 00:51:52,064
+Folks, I want to first
+introduce you all
+
+1075
+00:51:52,065 --> 00:51:53,935
+to a new buddy of mine.
+
+1076
+00:51:53,936 --> 00:51:57,374
+Uh, recently modified
+for aerodynamics,
+
+1077
+00:51:57,375 --> 00:51:59,767
+this young man has come out
+to grace our presence tonight,
+
+1078
+00:51:59,768 --> 00:52:01,465
+along with his pre-war
+Gibson Granada,
+
+1079
+00:52:01,466 --> 00:52:03,815
+to put on a show.
+
+1080
+00:52:03,816 --> 00:52:07,514
+The one, the only Colemar!
+
+1081
+00:52:07,515 --> 00:52:10,213
+All right, Colemar!
+
+1082
+00:52:10,214 --> 00:52:11,866
+Yeah, buddy!
+
+1083
+00:52:11,867 --> 00:52:14,956
+And, uh, I don't know how many
+of y'all remember, but,
+
+1084
+00:52:14,957 --> 00:52:17,959
+uh, Kateri and her brother
+stayed
+
+1085
+00:52:17,960 --> 00:52:19,700
+with me and Glenda
+for a couple years,
+
+1086
+00:52:19,701 --> 00:52:22,356
+back when I believe you were
+about eight, nine years old.
+
+1087
+00:52:23,575 --> 00:52:27,055
+And, uh, I remember
+one evening
+
+1088
+00:52:27,056 --> 00:52:28,666
+we'd just come in
+from pulling honey,
+
+1089
+00:52:28,667 --> 00:52:30,885
+and she was all excited about
+running a fresh jar
+
+1090
+00:52:30,886 --> 00:52:34,367
+down to our neighbor,
+this older lady, Mrs. Twyman.
+
+1091
+00:52:34,368 --> 00:52:36,152
+Anyway, she went inside,
+she grabbed a jar,
+
+1092
+00:52:36,153 --> 00:52:37,762
+and she went running
+out of the house,
+
+1093
+00:52:37,763 --> 00:52:39,633
+and she... she tripped on
+the steps going outside,
+
+1094
+00:52:39,634 --> 00:52:42,158
+and she face-planted
+and broke the jar open,
+
+1095
+00:52:42,159 --> 00:52:43,942
+spilled the honey everywhere.
+You remember this?
+
+1096
+00:52:43,943 --> 00:52:45,422
+Mm-hmm.
+
+1097
+00:52:45,423 --> 00:52:47,641
+Hopped right back up,
+bloody knee and crying,
+
+1098
+00:52:47,642 --> 00:52:50,122
+marched back in the house,
+got a fresh jar of honey,
+
+1099
+00:52:50,123 --> 00:52:52,472
+ran out the house,
+this time at double speed
+
+1100
+00:52:52,473 --> 00:52:54,648
+of the first time,
+down the same steps
+
+1101
+00:52:54,649 --> 00:52:57,217
+without tripping and took that
+jar of honey to Mrs. Twyman.
+
+1102
+00:53:01,395 --> 00:53:03,180
+- Remember what we did?
+-Mm.
+
+1103
+00:53:06,487 --> 00:53:08,141
+She came back, and we, uh...
+
+1104
+00:53:09,664 --> 00:53:12,623
+we sat on those same steps,
+
+1105
+00:53:12,624 --> 00:53:15,104
+and we watched bees come in
+from miles around.
+
+1106
+00:53:17,498 --> 00:53:21,198
+Till they licked up every
+single bit of that honey.
+
+1107
+00:53:26,420 --> 00:53:27,508
+Mm.
+
+1108
+00:53:32,165 --> 00:53:33,644
+I don't know the moral
+
+1109
+00:53:33,645 --> 00:53:35,646
+of that story,
+but I do know that there was
+
+1110
+00:53:35,647 --> 00:53:37,604
+a whole bunch of bees
+that were glad
+she skinned her knees.
+
+1111
+00:53:39,303 --> 00:53:41,782
+And that, folks,
+was my way of, uh,
+
+1112
+00:53:41,783 --> 00:53:44,437
+introducing Kateri tonight
+before she does her solo!
+
+1113
+00:53:46,701 --> 00:53:47,788
+Hold on, hold on.
+I'm just kidding.
+
+1114
+00:53:47,789 --> 00:53:49,355
+I'm kidding.
+
+1115
+00:54:09,724 --> 00:54:11,813
+♪ You say you're not mine
+
+1116
+00:54:13,946 --> 00:54:15,817
+♪ What are we then?
+
+1117
+00:54:17,341 --> 00:54:19,081
+♪ Somewhere down the line
+
+1118
+00:54:21,083 --> 00:54:23,563
+♪ I lost a friend
+
+1119
+00:54:23,564 --> 00:54:28,264
+♪ And I know it's hard to know
+just what you need ♪
+
+1120
+00:54:28,265 --> 00:54:31,136
+♪ And what you want
+
+1121
+00:54:31,137 --> 00:54:35,054
+♪ But every day I try
+to win your heart ♪
+
+1122
+00:54:35,924 --> 00:54:37,447
+♪ Hope that's enough
+
+1123
+00:54:37,448 --> 00:54:39,710
+♪ Your arms are an ocean
+
+1124
+00:54:39,711 --> 00:54:42,190
+♪ Your soul and your eyes
+are crashing ♪
+
+1125
+00:54:42,191 --> 00:54:44,192
+♪ Wild and worn and blue
+
+1126
+00:54:44,193 --> 00:54:48,109
+♪ Though I've been working
+to weather the waters ♪
+
+1127
+00:54:48,110 --> 00:54:50,198
+♪ I'll never reach the rocks
+
+1128
+00:54:50,199 --> 00:54:52,984
+♪ And get to your hands
+and heart ♪
+
+1129
+00:54:52,985 --> 00:54:56,335
+♪ And works of art
+that break apart ♪
+
+1130
+00:54:56,336 --> 00:54:59,164
+♪ The smarter thoughts in me
+
+1131
+00:54:59,165 --> 00:55:01,949
+♪ But how does a sailor
+fight the ways ♪
+
+1132
+00:55:01,950 --> 00:55:06,476
+♪ That a siren sparkles
+in the light? ♪
+
+1133
+00:55:06,477 --> 00:55:08,609
+♪ You say you're not mine
+
+1134
+00:55:10,481 --> 00:55:12,221
+♪ What are we then?
+
+1135
+00:55:13,745 --> 00:55:15,399
+♪ Somewhere down the line
+
+1136
+00:55:17,401 --> 00:55:20,316
+♪ I lost a friend
+
+1137
+00:55:20,317 --> 00:55:23,144
+♪ And I know
+it's hard to know ♪
+
+1138
+00:55:23,145 --> 00:55:24,972
+♪ Just what you need
+
+1139
+00:55:24,973 --> 00:55:27,453
+♪ And what you want
+
+1140
+00:55:27,454 --> 00:55:30,064
+♪ Yes, I know
+it's hard to know ♪
+
+1141
+00:55:30,065 --> 00:55:31,762
+♪ Just what you need
+
+1142
+00:55:31,763 --> 00:55:34,155
+♪ And what you want
+
+1143
+00:55:34,156 --> 00:55:36,810
+♪ Yes, I know
+it's hard to know ♪
+
+1144
+00:55:36,811 --> 00:55:38,682
+♪ Just what you need ♪
+
+1145
+00:55:38,683 --> 00:55:41,337
+♪ And what you want
+
+1146
+00:55:41,338 --> 00:55:45,819
+♪ But every day I try
+to win your heart ♪
+
+1147
+00:55:45,820 --> 00:55:47,908
+♪ I hope that's enough
+
+1148
+00:55:47,909 --> 00:55:51,390
+♪ Ah, ah, ah
+
+1149
+00:55:51,391 --> 00:55:53,959
+♪ Ah-ah-ah-ah
+
+1150
+00:56:01,880 --> 00:56:04,361
+♪ You say you're not mine
+
+1151
+00:56:05,753 --> 00:56:07,320
+♪ What are we then?
+
+1152
+00:56:09,104 --> 00:56:10,671
+♪ Somewhere down the line
+
+1153
+00:56:13,108 --> 00:56:15,196
+♪ I lost a friend
+
+1154
+00:56:15,197 --> 00:56:18,156
+♪ And I know
+it's hard to know ♪
+
+1155
+00:56:18,157 --> 00:56:20,158
+♪ Just what you need ♪
+
+1156
+00:56:20,159 --> 00:56:22,943
+♪ And what you want
+
+1157
+00:56:22,944 --> 00:56:26,600
+♪ But every day I try
+to win your heart ♪
+
+1158
+00:56:28,080 --> 00:56:30,386
+♪ Hope that's enough
+
+1159
+00:58:43,128 --> 00:58:44,215
+Hey.
+
+1160
+00:58:44,216 --> 00:58:46,523
+Hey. Hey, hey, hey, hey.
+
+1161
+00:58:47,175 --> 00:58:48,741
+I'm here.
+
+1162
+00:58:48,742 --> 00:58:49,787
+I'm here, okay?
+
+1163
+00:58:50,570 --> 00:58:52,658
+I-I'm gonna get you up.
+
+1164
+00:58:52,659 --> 00:58:54,704
+Please, you got to help me,
+'cause I can't...
+
+1165
+00:58:54,705 --> 00:58:56,183
+I can't do this, okay?
+
+1166
+00:58:56,184 --> 00:58:57,924
+I need you to get up.
+
+1167
+00:58:57,925 --> 00:58:59,491
+I need you to get up,
+please, okay?
+
+1168
+00:58:59,492 --> 00:59:02,407
+Please, please, please,
+please, please.
+
+1169
+00:59:02,408 --> 00:59:06,411
+Please. I need you to get up.
+
+1170
+00:59:06,412 --> 00:59:09,197
+I need you
+to get up for me, please.
+
+1171
+00:59:09,981 --> 00:59:11,285
+Please.
+
+1172
+00:59:11,286 --> 00:59:14,419
+Please help me.
+
+1173
+00:59:14,420 --> 00:59:16,030
+Please!
+
+1174
+00:59:24,822 --> 00:59:27,432
+So, there was
+no lethal physical trauma
+
+1175
+00:59:27,433 --> 00:59:28,868
+on the examination,
+
+1176
+00:59:28,869 --> 00:59:31,218
+which means that he was
+unharmed on the outside.
+
+1177
+00:59:31,219 --> 00:59:33,438
+They ran a toxicology
+screening on him,
+
+1178
+00:59:33,439 --> 00:59:35,483
+and all the results
+came back negative.
+
+1179
+00:59:35,484 --> 00:59:37,703
+And they did
+a full-body X-ray.
+
+1180
+00:59:37,704 --> 00:59:41,577
+And they did note that
+there was some calcification
+
+1181
+00:59:41,578 --> 00:59:44,536
+on his arteries
+and on his heart.
+
+1182
+00:59:44,537 --> 00:59:47,191
+And they said that
+there was a, um...
+
+1183
+00:59:47,192 --> 00:59:52,326
+a 98% occlusion in his left
+anterior descending artery.
+
+1184
+00:59:52,327 --> 00:59:57,897
+And that in and of itself
+is lethal.
+
+1185
+00:59:57,898 --> 00:59:59,899
+With foul play being
+ruled out, there won't be
+
+1186
+00:59:59,900 --> 01:00:02,381
+any further investigation
+into his death, Kateri.
+
+1187
+01:00:04,731 --> 01:00:06,427
+Officer Sunderland here
+will be your contact
+
+1188
+01:00:06,428 --> 01:00:09,474
+for the theft investigation.
+
+1189
+01:00:09,475 --> 01:00:11,998
+Kateri, we just want to
+let you know that we are out
+
+1190
+01:00:11,999 --> 01:00:15,480
+looking for anyone
+involved in a theft, okay?
+
+1191
+01:00:15,481 --> 01:00:19,049
+I can imagine you don't want
+to talk to us right now,
+
+1192
+01:00:19,050 --> 01:00:21,660
+but we would love to get
+as much information from you
+
+1193
+01:00:21,661 --> 01:00:23,489
+as we can
+when you feel like it.
+
+1194
+01:00:24,708 --> 01:00:26,926
+My number is
+on this, uh, card.
+
+1195
+01:00:26,927 --> 01:00:28,276
+And that's my mobile.
+
+1196
+01:00:29,277 --> 01:00:30,801
+So please reach out, okay?
+
+1197
+01:00:32,280 --> 01:00:33,978
+Amziah was a good man.
+
+1198
+01:00:35,022 --> 01:00:36,545
+And we'll do right by him.
+
+1199
+01:00:37,938 --> 01:00:43,160
+♪ When peace like a river
+
+1200
+01:00:43,161 --> 01:00:48,078
+♪ Attendeth my way
+
+1201
+01:00:48,079 --> 01:00:54,955
+♪ When sorrows
+like sea billows roll ♪
+
+1202
+01:00:56,783 --> 01:01:01,265
+♪ Whatever my lot
+
+1203
+01:01:01,266 --> 01:01:06,270
+♪ Thou hast taught me to say
+
+1204
+01:01:06,271 --> 01:01:15,193
+♪ It is well with my soul
+
+1205
+01:01:16,498 --> 01:01:21,894
+♪ It is well
+
+1206
+01:01:21,895 --> 01:01:26,159
+♪ With my soul
+
+1207
+01:01:26,160 --> 01:01:31,817
+♪ It is well
+
+1208
+01:01:31,818 --> 01:01:36,475
+♪ With my soul
+
+1209
+01:01:38,782 --> 01:01:40,392
+Do you have
+family anywhere?
+
+1210
+01:01:42,220 --> 01:01:43,700
+Anywhere you can go?
+
+1211
+01:01:44,701 --> 01:01:45,789
+No.
+
+1212
+01:01:48,574 --> 01:01:49,967
+None of your
+other foster parents?
+
+1213
+01:01:51,533 --> 01:01:54,057
+No.
+
+1214
+01:01:54,058 --> 01:01:57,409
+Can you tell me what happened
+with you guys after Amziah?
+
+1215
+01:01:59,193 --> 01:02:00,716
+You mean when we were kids?
+
+1216
+01:02:00,717 --> 01:02:03,022
+Mmm-hmm.
+
+1217
+01:02:03,023 --> 01:02:08,202
+We were with him and Glenda
+for about two years.
+
+1218
+01:02:10,422 --> 01:02:11,771
+Then Glenda died.
+
+1219
+01:02:12,946 --> 01:02:14,599
+And they took us away
+from Amziah
+
+1220
+01:02:14,600 --> 01:02:16,645
+and put us in a family
+with two parents.
+
+1221
+01:02:17,908 --> 01:02:20,388
+Then my mom got custody
+of us again.
+
+1222
+01:02:22,173 --> 01:02:24,000
+Then where'd you go?
+
+1223
+01:02:24,001 --> 01:02:25,523
+Everywhere.
+
+1224
+01:02:25,524 --> 01:02:27,743
+We'd go town to town.
+
+1225
+01:02:27,744 --> 01:02:29,310
+Anywhere that had
+work for her.
+
+1226
+01:02:30,050 --> 01:02:31,181
+What'd she do?
+
+1227
+01:02:31,182 --> 01:02:32,531
+She worked on farms.
+
+1228
+01:02:33,967 --> 01:02:36,099
+And then she got caught up
+with some police.
+
+1229
+01:02:36,100 --> 01:02:39,233
+And she didn't do what
+they wanted her to do, so...
+
+1230
+01:02:40,931 --> 01:02:42,280
+she got sentenced.
+
+1231
+01:02:44,543 --> 01:02:47,720
+And then she hung herself
+in her cell.
+
+1232
+01:02:49,766 --> 01:02:52,333
+And Joel and I...
+
+1233
+01:02:53,900 --> 01:02:55,466
+had a few more homes
+
+1234
+01:02:55,467 --> 01:02:57,208
+till we were old enough
+to be on our own.
+
+1235
+01:02:59,079 --> 01:03:00,298
+And now I'm here.
+
+1236
+01:03:05,172 --> 01:03:06,652
+So what all do we need to do?
+
+1237
+01:03:08,610 --> 01:03:12,918
+Well, um, there's a lot
+to navigate.
+
+1238
+01:03:12,919 --> 01:03:16,966
+But Amziah did update
+the will, so that's good.
+
+1239
+01:03:16,967 --> 01:03:19,490
+He left you the honey plant.
+
+1240
+01:03:19,491 --> 01:03:23,189
+But the business didn't make
+enough the past few years
+
+1241
+01:03:23,190 --> 01:03:24,930
+to be profitable.
+
+1242
+01:03:24,931 --> 01:03:27,890
+Now, there were a few guys
+that came around
+
+1243
+01:03:27,891 --> 01:03:29,326
+and tried to buy it
+off of him,
+
+1244
+01:03:29,327 --> 01:03:32,503
+but he liked
+doing it too much.
+
+1245
+01:03:32,504 --> 01:03:34,244
+And he was also giving away
+
+1246
+01:03:34,245 --> 01:03:36,376
+almost as much honey
+as he sold.
+
+1247
+01:03:36,377 --> 01:03:38,204
+So he has some debt
+
+1248
+01:03:38,205 --> 01:03:40,598
+that probably would have been
+covered by this year's crop.
+
+1249
+01:03:40,599 --> 01:03:42,861
+What does that mean for me?
+What do I need to do?
+
+1250
+01:03:42,862 --> 01:03:44,558
+It means you got
+to take on the debt
+
+1251
+01:03:44,559 --> 01:03:45,733
+that the business accrued.
+
+1252
+01:03:45,734 --> 01:03:46,823
+How much?
+
+1253
+01:03:47,345 --> 01:03:48,607
+$30,000.
+
+1254
+01:03:51,479 --> 01:03:54,525
+Now, we can liquidate
+the business assets
+
+1255
+01:03:54,526 --> 01:03:57,745
+and... and probably
+cover the debt that way.
+
+1256
+01:03:57,746 --> 01:04:00,270
+Or try to see
+if one of these guys
+
+1257
+01:04:00,271 --> 01:04:03,056
+is still interested in buying
+the business without the bees.
+
+1258
+01:04:03,491 --> 01:04:04,883
+No.
+
+1259
+01:04:04,884 --> 01:04:06,319
+There's also Chimmy.
+
+1260
+01:04:06,320 --> 01:04:07,799
+What about him? What happened?
+
+1261
+01:04:07,800 --> 01:04:09,932
+He got a DUI.
+
+1262
+01:04:09,933 --> 01:04:12,369
+He got drunk
+after he heard Amziah died.
+
+1263
+01:04:12,370 --> 01:04:15,851
+Then he got pulled over,
+and he was carrying, too.
+
+1264
+01:04:15,852 --> 01:04:19,506
+So it could be 6 to 12 months.
+
+1265
+01:04:19,507 --> 01:04:22,510
+Which means you're
+without qualified help.
+
+1266
+01:04:23,468 --> 01:04:24,861
+Plus, you don't have a crop.
+
+1267
+01:04:25,949 --> 01:04:27,558
+You're without bees,
+
+1268
+01:04:27,559 --> 01:04:30,082
+and you got to take on
+the debt that the business...
+
+1269
+01:04:30,083 --> 01:04:31,041
+Stop.
+
+1270
+01:04:34,740 --> 01:04:37,960
+Is this what you want to do?
+
+1271
+01:04:37,961 --> 01:04:39,745
+Live here and keep
+the plant running?
+
+1272
+01:04:40,746 --> 01:04:41,921
+Yes.
+
+1273
+01:04:42,704 --> 01:04:44,096
+Even without Amziah?
+
+1274
+01:04:44,097 --> 01:04:45,142
+Yes.
+
+1275
+01:04:46,273 --> 01:04:47,318
+Why?
+
+1276
+01:04:49,015 --> 01:04:50,887
+Because he left it to me.
+
+1277
+01:04:54,934 --> 01:04:56,761
+All right.
+
+1278
+01:04:56,762 --> 01:04:58,198
+I'll get the paperwork going.
+
+1279
+01:05:00,331 --> 01:05:02,072
+I'm going to find out
+who stole them.
+
+1280
+01:05:05,684 --> 01:05:07,120
+There's ways to know.
+
+1281
+01:05:09,427 --> 01:05:11,036
+Someone watched him
+and learned
+
+1282
+01:05:11,037 --> 01:05:12,342
+where he kept everything
+
+1283
+01:05:12,343 --> 01:05:15,520
+and deliberately set out
+to take it all.
+
+1284
+01:05:17,696 --> 01:05:18,958
+They followed him.
+
+1285
+01:05:19,785 --> 01:05:20,786
+They stalked him.
+
+1286
+01:05:22,614 --> 01:05:24,790
+They pulled into
+the pastures at night...
+
+1287
+01:05:26,357 --> 01:05:29,621
+and loaded up everything
+he built and took it all away.
+
+1288
+01:05:33,016 --> 01:05:34,408
+I'm going to find them.
+
+1289
+01:05:36,280 --> 01:05:37,934
+And I'm going to
+take it all back.
+
+1290
+01:05:40,371 --> 01:05:41,633
+I hope you do.
+
+1291
+01:05:50,163 --> 01:05:51,816
+Don't look for the honey.
+
+1292
+01:05:51,817 --> 01:05:53,470
+-Don't look?
+- Don't look for the honey, no.
+
+1293
+01:05:53,471 --> 01:05:55,298
+I need the honey, Chimmy.
+
+1294
+01:05:55,299 --> 01:05:57,256
+We don't have any money.
+That's how we'll get money.
+
+1295
+01:05:57,257 --> 01:05:58,910
+Look for the bees.
+
+1296
+01:05:58,911 --> 01:06:00,390
+- Look for the bees?
+- Yeah.
+
+1297
+01:06:00,391 --> 01:06:01,392
+Just look for the bees.
+
+1298
+01:06:01,914 --> 01:06:03,567
+How? Where?
+
+1299
+01:06:03,568 --> 01:06:06,918
+- Not here. Not close by.
+- Not close by?
+
+1300
+01:06:06,919 --> 01:06:09,268
+Well, he probably moved them.
+Whoever stole them moved them.
+
+1301
+01:06:09,269 --> 01:06:10,661
+He moved them?
+
+1302
+01:06:10,662 --> 01:06:13,185
+Yeah, like at least
+200 miles away.
+
+1303
+01:06:13,186 --> 01:06:14,926
+They're 200 miles away.
+
+1304
+01:06:14,927 --> 01:06:16,536
+Yeah, look for people
+who bought bees
+
+1305
+01:06:16,537 --> 01:06:18,190
+at least 200 miles away.
+
+1306
+01:06:18,191 --> 01:06:19,757
+I'm looking for
+a beekeeping operation
+
+1307
+01:06:19,758 --> 01:06:21,019
+somewhere around here.
+
+1308
+01:06:21,020 --> 01:06:22,151
+Do you know
+anybody around here
+
+1309
+01:06:22,152 --> 01:06:23,935
+that makes honey
+or keeps bees?
+
+1310
+01:06:23,936 --> 01:06:25,328
+I'm looking for
+a beekeeping operation
+
+1311
+01:06:25,329 --> 01:06:27,199
+somewhere around here.
+
+1312
+01:06:27,200 --> 01:06:28,853
+Yes, I'm calling to see if you
+took delivery of any hives
+
+1313
+01:06:28,854 --> 01:06:30,594
+between May 10th and May 18th.
+
+1314
+01:06:30,595 --> 01:06:31,943
+...calling to see if you
+bought any hives in May.
+
+1315
+01:06:31,944 --> 01:06:33,031
+Sorry, did you say
+you think you did?
+
+1316
+01:06:33,032 --> 01:06:34,902
+Who is this?
+
+1317
+01:06:34,903 --> 01:06:36,817
+Hi. Yes, I'm calling to see if
+you took delivery of any hives
+
+1318
+01:06:36,818 --> 01:06:38,036
+between May 10th and May 18th.
+
+1319
+01:06:38,037 --> 01:06:39,777
+I know you called earlier.
+
+1320
+01:06:39,778 --> 01:06:41,997
+And I want you take me off
+your call list
+
+1321
+01:06:41,998 --> 01:06:43,868
+and do not call me back.
+
+1322
+01:06:43,869 --> 01:06:45,783
+They hang up on me,
+I go search their hives.
+
+1323
+01:06:45,784 --> 01:06:47,654
+They sound suspicious,
+I go search their hives.
+
+1324
+01:06:47,655 --> 01:06:50,048
+They get defensive,
+I go search their hives.
+
+1325
+01:06:50,049 --> 01:06:52,398
+Do you know if you bought
+any hives after May 10th?
+
+1326
+01:06:52,399 --> 01:06:54,052
+Well, I don't,
+but I wanted to know
+
+1327
+01:06:54,053 --> 01:06:55,619
+what you were asking for
+and who you were.
+
+1328
+01:06:55,620 --> 01:06:57,099
+Don't tell them who you are.
+
+1329
+01:06:57,100 --> 01:06:58,535
+Don't tell them
+who I am?
+
+1330
+01:06:58,536 --> 01:07:00,189
+No. Think of something.
+
+1331
+01:07:00,190 --> 01:07:02,148
+- Think of something?
+- Mm.
+
+1332
+01:07:05,760 --> 01:07:06,891
+My name
+is Chelsea Holden.
+
+1333
+01:07:06,892 --> 01:07:08,327
+I'm the assistant director
+
+1334
+01:07:08,328 --> 01:07:10,199
+of the State
+Agricultural Board,
+
+1335
+01:07:10,200 --> 01:07:12,070
+and we're calling to see
+if you bought any hives
+any time in May.
+
+1336
+01:07:12,071 --> 01:07:13,854
+-Hello?
+- Sorry.
+
+1337
+01:07:13,855 --> 01:07:15,378
+This is... This is Chelsea
+with State Agricultural Board.
+
+1338
+01:07:15,379 --> 01:07:16,901
+I'm calling to see
+if you purchased any bees
+
+1339
+01:07:16,902 --> 01:07:18,468
+around May 10th.
+
+1340
+01:07:18,469 --> 01:07:19,904
+You're gonna start
+to piss people off,
+
+1341
+01:07:19,905 --> 01:07:21,601
+you're calling around
+like this.
+
+1342
+01:07:21,602 --> 01:07:23,299
+Have someone look for a queen.
+
+1343
+01:07:23,300 --> 01:07:24,865
+All the queens are
+painted green by this guy.
+
+1344
+01:07:24,866 --> 01:07:26,432
+- And check the supers.
+-Okay, hold on.
+
+1345
+01:07:26,433 --> 01:07:28,391
+The supers would have a K
+woodburned into them.
+
+1346
+01:07:28,392 --> 01:07:30,088
+Can you hold on, please?
+
+1347
+01:07:30,089 --> 01:07:32,003
+You said there's
+something in the supers?
+
+1348
+01:07:32,004 --> 01:07:34,832
+Yes, supers would have
+a K woodburned into them.
+
+1349
+01:07:34,833 --> 01:07:36,616
+Okay, I can't deal
+with this right now.
+
+1350
+01:07:36,617 --> 01:07:38,227
+If we can,
+we'll call you back, okay?
+
+1351
+01:07:38,228 --> 01:07:39,706
+You know, this thing, it's...
+it's a lot bigger
+
+1352
+01:07:39,707 --> 01:07:42,231
+than just your crop
+or the colonies.
+
+1353
+01:07:42,232 --> 01:07:44,494
+Have you talked to
+the Runyon operation?
+
+1354
+01:07:44,495 --> 01:07:46,539
+I don't keep honey anymore.
+
+1355
+01:07:46,540 --> 01:07:49,151
+You got the wrong damn number.
+
+1356
+01:07:49,152 --> 01:07:52,632
+I had a buddy that had
+a pickup stolen full of bees.
+
+1357
+01:07:52,633 --> 01:07:55,940
+Now, you can steal
+what you want around here,
+
+1358
+01:07:55,941 --> 01:07:58,770
+but you can't steal
+a man's pickup.
+
+1359
+01:08:03,775 --> 01:08:06,777
+I'm running
+out of honey and money.
+
+1360
+01:08:06,778 --> 01:08:09,475
+I've been driving
+almost 500 miles a day.
+
+1361
+01:08:09,476 --> 01:08:12,913
+You're never gonna find
+those stolen bees, honey.
+
+1362
+01:08:12,914 --> 01:08:14,437
+I'm sorry.
+
+1363
+01:08:14,438 --> 01:08:16,700
+Look, no one wants
+to tell you this,
+
+1364
+01:08:16,701 --> 01:08:20,096
+but you guys are probably just
+gonna need to close up shop.
+
+1365
+01:08:27,146 --> 01:08:28,929
+Hello?
+
+1366
+01:08:28,930 --> 01:08:30,235
+I heard
+you were calling around
+
+1367
+01:08:30,236 --> 01:08:31,671
+about stolen honey.
+
+1368
+01:08:31,672 --> 01:08:33,543
+Sorry?
+
+1369
+01:08:33,544 --> 01:08:34,979
+I think you guys
+might have had
+
+1370
+01:08:34,980 --> 01:08:36,459
+a barrel of our stolen honey
+
+1371
+01:08:36,460 --> 01:08:38,201
+come through your plant
+a while back.
+
+1372
+01:08:42,335 --> 01:08:43,945
+I think we could help you.
+
+1373
+01:08:48,689 --> 01:08:50,212
+So we had
+our beeyards rustled,
+
+1374
+01:08:50,213 --> 01:08:52,127
+and three of our barrels
+went missing.
+
+1375
+01:08:52,128 --> 01:08:54,607
+I was sick at the time and
+didn't have a good inventory.
+
+1376
+01:08:54,608 --> 01:08:56,566
+But then our barrels
+got mixed in
+
+1377
+01:08:56,567 --> 01:08:57,958
+with a bunch of others
+
+1378
+01:08:57,959 --> 01:09:00,223
+and somehow ended up
+with you guys.
+
+1379
+01:09:01,398 --> 01:09:02,573
+During an investigation.
+
+1380
+01:09:04,052 --> 01:09:06,402
+Where'd you learn that?
+
+1381
+01:09:06,403 --> 01:09:08,404
+We got a call
+from an investigator
+
+1382
+01:09:08,405 --> 01:09:10,537
+who learned we were looking
+for our stolen barrels, so...
+
+1383
+01:09:12,539 --> 01:09:14,237
+We think it's two guys
+working together,
+
+1384
+01:09:15,325 --> 01:09:16,586
+one who steals everything
+
+1385
+01:09:16,587 --> 01:09:18,065
+with a crew of foreigners
+
+1386
+01:09:18,066 --> 01:09:19,415
+that don't know
+what he's doing
+
+1387
+01:09:19,416 --> 01:09:22,505
+and then someone
+he offloads it all to.
+
+1388
+01:09:22,506 --> 01:09:24,115
+How'd you figure that?
+
+1389
+01:09:24,116 --> 01:09:26,466
+'Cause there were skid steer
+tracks in our beeyards.
+
+1390
+01:09:38,130 --> 01:09:40,392
+That's why we think
+someone's backing him.
+
+1391
+01:09:40,393 --> 01:09:42,264
+And then we think
+he hides the colonies
+
+1392
+01:09:42,265 --> 01:09:44,484
+and sells the honey
+to bigger operators.
+
+1393
+01:09:52,753 --> 01:09:54,712
+This isn't just theft.
+
+1394
+01:09:57,062 --> 01:10:00,151
+There's a design
+and a cruelty to this
+
+1395
+01:10:00,152 --> 01:10:02,153
+that we didn't know
+we'd ever run into
+
+1396
+01:10:02,154 --> 01:10:03,460
+being as small as we are.
+
+1397
+01:10:40,888 --> 01:10:42,541
+Hello?
+
+1398
+01:10:42,542 --> 01:10:44,891
+Hi. This is Cathy again
+from Victory Orchards.
+
+1399
+01:10:44,892 --> 01:10:45,893
+Is this Chelsea?
+
+1400
+01:10:46,938 --> 01:10:48,591
+Yes, this is Chelsea.
+
+1401
+01:10:48,592 --> 01:10:50,288
+So we talked a while back,
+
+1402
+01:10:50,289 --> 01:10:52,116
+and we were finally able
+to open a few hives.
+
+1403
+01:10:52,117 --> 01:10:55,119
+And we did find a few supers
+with the K's burned in,
+
+1404
+01:10:55,120 --> 01:10:56,687
+and we were able
+to fish out a few queens,
+
+1405
+01:10:57,644 --> 01:10:58,862
+and they were green.
+
+1406
+01:10:58,863 --> 01:11:01,778
+So that's proof enough for me.
+
+1407
+01:11:01,779 --> 01:11:04,215
+And I'm looking back,
+and we bought six hives
+
+1408
+01:11:04,216 --> 01:11:05,825
+from a gentleman named Pete.
+
+1409
+01:11:05,826 --> 01:11:07,784
+So I tried to call him,
+
+1410
+01:11:07,785 --> 01:11:09,742
+but it looks like he gave us
+a fake name and number.
+
+1411
+01:11:09,743 --> 01:11:12,223
+But I also took a look at
+some security footage
+
+1412
+01:11:12,224 --> 01:11:13,356
+and found
+a license plate, too.
+
+1413
+01:11:14,313 --> 01:11:15,966
+Would you like that?
+
+1414
+01:11:15,967 --> 01:11:17,360
+More than anything.
+
+1415
+01:11:23,322 --> 01:11:24,975
+I need a favor.
+
+1416
+01:11:24,976 --> 01:11:27,499
+I have a license plate
+of a guy.
+
+1417
+01:11:27,500 --> 01:11:30,503
+He stole our hives,
+and I need his address.
+
+1418
+01:11:32,679 --> 01:11:34,114
+Well, you need to go
+to Sad Abe's.
+
+1419
+01:11:34,115 --> 01:11:36,292
+- Sad Abe's?
+- Yeah.
+
+1420
+01:11:52,917 --> 01:11:54,483
+-You're Kateri?
+- Yeah.
+
+1421
+01:11:54,484 --> 01:11:55,615
+You have the plates?
+
+1422
+01:12:00,968 --> 01:12:02,795
+Did your mom
+really name you Oat?
+
+1423
+01:12:02,796 --> 01:12:04,710
+She did.
+
+1424
+01:12:04,711 --> 01:12:06,321
+So fuck my mom.
+
+1425
+01:12:06,322 --> 01:12:07,844
+Well, not really. She's dead.
+
+1426
+01:12:07,845 --> 01:12:09,149
+Otis is looking for Oat,
+
+1427
+01:12:09,150 --> 01:12:10,412
+but Otis sounds like
+I should be
+
+1428
+01:12:10,413 --> 01:12:12,022
+a bingo manager or a bowler.
+
+1429
+01:12:12,023 --> 01:12:13,676
+- You know what I mean?
+- You're working at Sad Abe's.
+
+1430
+01:12:13,677 --> 01:12:15,721
+Then maybe I fulfilled
+my destiny.
+
+1431
+01:12:15,722 --> 01:12:17,375
+- Is the food any good here?
+- I like it.
+
+1432
+01:12:17,376 --> 01:12:19,029
+I'd avoid the oysters, though.
+
+1433
+01:12:19,030 --> 01:12:20,726
+I knew a guy that lost
+all the feeling in his limbs
+
+1434
+01:12:20,727 --> 01:12:22,249
+after eating the oysters.
+
+1435
+01:12:22,250 --> 01:12:23,729
+And then he died.
+
+1436
+01:12:23,730 --> 01:12:25,252
+You know anything else
+about this guy?
+
+1437
+01:12:25,253 --> 01:12:27,124
+- No.
+- What do you want to know?
+
+1438
+01:12:27,125 --> 01:12:30,083
+I want his phone records from
+the summer, specifically May,
+
+1439
+01:12:30,084 --> 01:12:32,216
+any numbers he has,
+home, cell,
+
+1440
+01:12:32,217 --> 01:12:35,088
+and I need his address and
+anything else you can get me.
+
+1441
+01:12:35,089 --> 01:12:37,134
+- How much for all of that?
+- $200.
+
+1442
+01:12:37,135 --> 01:12:40,224
+- You ever been caught?
+- Not since I got out.
+
+1443
+01:12:40,225 --> 01:12:42,661
+- What'd you do time for?
+- Fraud.
+
+1444
+01:12:42,662 --> 01:12:43,967
+You have this guy's
+disconnected number?
+
+1445
+01:12:43,968 --> 01:12:46,099
+- Yes.
+- Anything else?
+
+1446
+01:12:46,100 --> 01:12:47,580
+Not today.
+
+1447
+01:13:01,333 --> 01:13:02,942
+So someone named
+Wenyon Stone
+
+1448
+01:13:02,943 --> 01:13:05,075
+sold six of our hives
+to Victory Orchards.
+
+1449
+01:13:05,076 --> 01:13:07,251
+He gave them
+the fake name Pete
+
+1450
+01:13:07,252 --> 01:13:08,861
+and he gave them
+a disconnected number.
+
+1451
+01:13:08,862 --> 01:13:10,037
+You heard of a Wenyon Stone?
+
+1452
+01:13:11,256 --> 01:13:12,257
+Wenyon Stone?
+
+1453
+01:13:12,910 --> 01:13:13,997
+Got shut down.
+
+1454
+01:13:13,998 --> 01:13:15,128
+Got shut down?
+
+1455
+01:13:15,129 --> 01:13:17,609
+Yeah, by the state.
+
+1456
+01:13:17,610 --> 01:13:19,916
+He sold people sick bees.
+
+1457
+01:13:19,917 --> 01:13:23,223
+Bees with mites,
+bees with pesticides.
+
+1458
+01:13:23,224 --> 01:13:24,834
+Then those bees
+kill off your colonies.
+
+1459
+01:13:24,835 --> 01:13:26,357
+They kill off colonies?
+
+1460
+01:13:26,358 --> 01:13:28,141
+Yeah.
+
+1461
+01:13:28,142 --> 01:13:29,578
+You think he stole our bees?
+
+1462
+01:13:29,579 --> 01:13:31,015
+I don't know.
+
+1463
+01:13:32,320 --> 01:13:33,538
+Anyone here?
+
+1464
+01:13:33,539 --> 01:13:35,235
+These are all the people
+he called
+
+1465
+01:13:35,236 --> 01:13:37,803
+on the night of the theft
+or over the next few days.
+
+1466
+01:13:37,804 --> 01:13:39,066
+Do you recognize anyone else?
+
+1467
+01:13:41,547 --> 01:13:42,939
+Oh, yeah.
+
+1468
+01:13:42,940 --> 01:13:44,375
+Dob McCoy.
+
+1469
+01:13:44,376 --> 01:13:45,855
+Dob McCoy?
+
+1470
+01:13:45,856 --> 01:13:48,379
+Yeah, he's a businessman.
+He buys farms.
+
+1471
+01:13:48,380 --> 01:13:50,686
+And he puts little people
+out of business.
+
+1472
+01:13:50,687 --> 01:13:52,384
+Dob McCoy tried to buy
+Amziah's honey.
+
+1473
+01:13:54,168 --> 01:13:55,342
+He tried to buy
+Amziah's honey?
+
+1474
+01:13:55,343 --> 01:13:57,997
+Yeah, at least once.
+
+1475
+01:13:57,998 --> 01:13:59,346
+Stone called him
+three times
+
+1476
+01:13:59,347 --> 01:14:00,392
+on the night of the theft.
+
+1477
+01:14:02,960 --> 01:14:04,440
+Do you think he started
+all of this?
+
+1478
+01:14:05,571 --> 01:14:07,355
+Get Stone to steal our bees?
+
+1479
+01:14:09,140 --> 01:14:10,923
+I don't know.
+
+1480
+01:14:10,924 --> 01:14:12,752
+But I think you're gonna
+have to follow him and find out.
+
+1481
+01:18:09,423 --> 01:18:10,686
+Hey!
+
+1482
+01:18:12,296 --> 01:18:13,601
+Hey!
+
+1483
+01:18:14,690 --> 01:18:15,691
+Hey!
+
+1484
+01:18:33,970 --> 01:18:36,145
+Hey! Hey! Hey!
+
+1485
+01:18:36,146 --> 01:18:37,625
+Help!
+
+1486
+01:18:44,720 --> 01:18:45,721
+I found the bees.
+
+1487
+01:18:46,765 --> 01:18:49,072
+- Where?
+- Out by Santa Mira Mills.
+
+1488
+01:18:50,247 --> 01:18:51,987
+Are they Amziah's?
+
+1489
+01:18:51,988 --> 01:18:54,337
+I think so.
+
+1490
+01:18:54,338 --> 01:18:56,601
+Tracked a guy out there,
+but there's a ton of land.
+
+1491
+01:18:57,384 --> 01:18:58,776
+Can you find a way in?
+
+1492
+01:18:58,777 --> 01:19:00,039
+I tried.
+
+1493
+01:19:01,911 --> 01:19:04,174
+I went back out there,
+but I can't get to them.
+
+1494
+01:19:08,831 --> 01:19:09,875
+There's a river.
+
+1495
+01:19:11,007 --> 01:19:12,399
+There's several gates.
+
+1496
+01:19:13,618 --> 01:19:15,619
+And the road is full of holes.
+
+1497
+01:19:15,620 --> 01:19:17,708
+Can you get them with...
+with a trailer?
+
+1498
+01:19:17,709 --> 01:19:18,710
+A trailer would get stuck.
+
+1499
+01:19:20,756 --> 01:19:22,844
+I'm telling you,
+the roads and river
+are cutting them off.
+
+1500
+01:19:22,845 --> 01:19:25,194
+I got lucky that I saw them
+the first time.
+
+1501
+01:19:25,195 --> 01:19:27,152
+Well, if you think those bees
+are still out there
+
+1502
+01:19:27,153 --> 01:19:28,980
+and you can get in there
+and get them out
+
+1503
+01:19:28,981 --> 01:19:31,287
+without getting caught,
+
+1504
+01:19:31,288 --> 01:19:33,071
+you could start to rebuild
+the whole business.
+
+1505
+01:19:33,072 --> 01:19:35,030
+I know.
+
+1506
+01:19:35,031 --> 01:19:36,858
+You think you can find
+that colony?
+
+1507
+01:19:36,859 --> 01:19:38,294
+I don't know.
+
+1508
+01:19:38,295 --> 01:19:39,644
+So what do you need?
+
+1509
+01:19:41,646 --> 01:19:44,474
+If I thought I could get
+those hives out of there,
+
+1510
+01:19:44,475 --> 01:19:46,390
+I still need someone
+who could help me find them.
+
+1511
+01:19:48,261 --> 01:19:52,351
+And if I found them,
+I'd need help moving them.
+
+1512
+01:19:52,352 --> 01:19:54,659
+And I need someone who's
+worked with bees before.
+
+1513
+01:19:55,965 --> 01:19:57,662
+Preferably someone
+who knew Amziah.
+
+1514
+01:19:59,229 --> 01:20:00,796
+Because I can't pay anyone.
+
+1515
+01:20:02,623 --> 01:20:04,799
+And it would be even better
+if it was someone
+
+1516
+01:20:04,800 --> 01:20:06,845
+who wasn't afraid
+of breaking the law.
+
+1517
+01:20:16,812 --> 01:20:18,551
+I'm on parole right now
+with an anklet.
+
+1518
+01:20:18,552 --> 01:20:20,118
+So before you
+tell me anything,
+
+1519
+01:20:20,119 --> 01:20:21,772
+will we be going outside
+of Sweetwater County
+
+1520
+01:20:21,773 --> 01:20:23,992
+for more than a week?
+
+1521
+01:20:23,993 --> 01:20:26,429
+'Cause if so, I got to decide
+if it's worth it.
+
+1522
+01:20:26,430 --> 01:20:28,518
+No. We'd be out by
+Santa Mira Mills.
+
+1523
+01:20:28,519 --> 01:20:29,780
+We'd be stealing back
+some honey?
+
+1524
+01:20:29,781 --> 01:20:30,869
+And bees.
+
+1525
+01:20:32,218 --> 01:20:34,132
+These are the guys
+who stole Amziah's colonies?
+
+1526
+01:20:34,133 --> 01:20:35,308
+Yes.
+
+1527
+01:20:36,309 --> 01:20:38,093
+After we get these bees back,
+
+1528
+01:20:38,094 --> 01:20:40,704
+should go get a crew and burn
+their fucking houses down.
+
+1529
+01:20:40,705 --> 01:20:42,620
+Probably be smarter
+to go solo.
+
+1530
+01:20:45,188 --> 01:20:46,449
+Why is that?
+
+1531
+01:20:46,450 --> 01:20:48,452
+'Cause people talk.
+
+1532
+01:20:49,714 --> 01:20:51,802
+- So you ever move bees before?
+- Just honey.
+
+1533
+01:20:51,803 --> 01:20:53,369
+Well, it's a bitch.
+
+1534
+01:20:53,370 --> 01:20:55,545
+And these aren't yours,
+so that's a double bitch.
+
+1535
+01:20:55,546 --> 01:20:57,852
+How do you mean?
+
+1536
+01:20:57,853 --> 01:21:00,202
+Well, let's start
+with where they are.
+
+1537
+01:21:00,203 --> 01:21:02,030
+So there's a dirt road in,
+but after that
+
+1538
+01:21:02,031 --> 01:21:04,467
+it gets super windy
+and the gates got closed.
+
+1539
+01:21:04,468 --> 01:21:05,947
+Plus there's a river
+that got flooded.
+
+1540
+01:21:05,948 --> 01:21:07,992
+But the hives
+are somewhere in there...
+
+1541
+01:21:07,993 --> 01:21:09,646
+but I don't know where.
+
+1542
+01:21:09,647 --> 01:21:11,430
+You have any empty barrels
+with no honey in 'em?
+
+1543
+01:21:11,431 --> 01:21:13,824
+I only have empty barrels
+with no honey in them.
+
+1544
+01:21:13,825 --> 01:21:15,826
+Ah, damn, dog. I forgot.
+
+1545
+01:21:15,827 --> 01:21:17,436
+Sorry, my mind sometimes
+slips back
+
+1546
+01:21:17,437 --> 01:21:19,569
+to when things
+weren't so shitty.
+
+1547
+01:21:19,570 --> 01:21:22,268
+I would say
+this is our best way in
+without getting caught.
+
+1548
+01:21:23,269 --> 01:21:24,923
+That's a lot
+of forest to cover.
+
+1549
+01:21:25,793 --> 01:21:27,620
+Yeah, but this field
+has good forage.
+
+1550
+01:21:27,621 --> 01:21:29,274
+Makes me think the bees
+are between here
+
+1551
+01:21:29,275 --> 01:21:31,189
+and the back of
+Santa Mira Mills property.
+
+1552
+01:21:31,190 --> 01:21:33,409
+That's where any
+good beekeeper would put 'em.
+
+1553
+01:21:33,410 --> 01:21:35,933
+We can avoid
+being seen this way?
+
+1554
+01:21:35,934 --> 01:21:38,457
+That's the only way
+I would do this.
+
+1555
+01:21:38,458 --> 01:21:40,329
+We just have to pack light
+and use what we have
+
+1556
+01:21:40,330 --> 01:21:42,548
+at that colony to get
+those bees out of there.
+
+1557
+01:21:42,549 --> 01:21:43,681
+What do you mean?
+
+1558
+01:21:44,377 --> 01:21:45,943
+I'm working on that.
+
+1559
+01:21:45,944 --> 01:21:47,424
+So can you load them up
+at the plant?
+
+1560
+01:21:47,946 --> 01:21:48,904
+Why?
+
+1561
+01:21:50,644 --> 01:21:53,081
+Do you want plausible
+deniability or not?
+
+1562
+01:21:53,082 --> 01:21:56,562
+- How many?
+- Okay. Thank you. 10 or 12.
+
+1563
+01:21:56,563 --> 01:21:58,564
+-When?
+-Tonight.
+
+1564
+01:21:58,565 --> 01:22:00,305
+And make sure the lids
+are tight with no leaks.
+
+1565
+01:22:00,306 --> 01:22:01,959
+Main thing is
+we just gotta start
+
+1566
+01:22:01,960 --> 01:22:04,396
+looking for the hives early,
+like... like sunrise,
+
+1567
+01:22:04,397 --> 01:22:07,226
+so if we do find 'em, we'll be
+able to move 'em by sundown.
+
+1568
+01:22:08,488 --> 01:22:10,011
+This is gonna take all day.
+
+1569
+01:22:11,491 --> 01:22:13,276
+If we're even able to
+pull it off at all.
+
+1570
+01:22:19,673 --> 01:22:21,892
+And you said
+they're in camouflaged boxes?
+
+1571
+01:22:21,893 --> 01:22:23,939
+Yeah.
+He transferred them
+to hide them.
+
+1572
+01:22:25,331 --> 01:22:26,505
+We're gonna
+need a trailer
+
+1573
+01:22:26,506 --> 01:22:27,811
+to get this all out of here.
+
+1574
+01:22:27,812 --> 01:22:29,291
+I know.
+
+1575
+01:22:29,292 --> 01:22:30,466
+Get the trailer loaded up
+
+1576
+01:22:30,467 --> 01:22:31,858
+and park it on this bridge.
+
+1577
+01:22:31,859 --> 01:22:34,035
+We gotta do that before
+the sun comes up.
+
+1578
+01:22:34,036 --> 01:22:36,254
+I'll meet you at 5:15 a.m.
+in the morning.
+
+1579
+01:22:36,255 --> 01:22:37,647
+And then from here,
+we'll take my ride
+
+1580
+01:22:37,648 --> 01:22:38,909
+up to the alfalfa field
+
+1581
+01:22:38,910 --> 01:22:40,259
+and start our hike
+to the river.
+
+1582
+01:23:01,106 --> 01:23:03,064
+When you park
+on the bridge,
+
+1583
+01:23:03,065 --> 01:23:05,197
+unhook the battery
+so no one'll steal the truck.
+
+1584
+01:23:11,290 --> 01:23:13,117
+'Cause, at the end of the day,
+we're gonna need
+
+1585
+01:23:13,118 --> 01:23:14,597
+that truck and trailer
+waiting for us
+
+1586
+01:23:14,598 --> 01:23:15,903
+if we want to
+get away with this.
+
+1587
+01:23:24,129 --> 01:23:25,956
+Hey, put this on.
+
+1588
+01:23:25,957 --> 01:23:28,437
+In case anyone finds us,
+we'll look like we're hunting.
+
+1589
+01:23:28,438 --> 01:23:29,917
+No one I know
+hunts in a beret.
+
+1590
+01:23:31,658 --> 01:23:33,312
+French Resistance did.
+
+1591
+01:23:34,400 --> 01:23:36,097
+Also, careful
+with that backpack,
+
+1592
+01:23:36,098 --> 01:23:38,229
+'cause there's Velcro on it.
+
+1593
+01:23:38,230 --> 01:23:39,578
+Until we know
+there's no one around,
+
+1594
+01:23:39,579 --> 01:23:40,667
+don't go openin' it.
+
+1595
+01:23:43,148 --> 01:23:44,453
+I was in this strip club once,
+
+1596
+01:23:44,454 --> 01:23:46,542
+and the music
+suddenly stopped.
+
+1597
+01:23:46,543 --> 01:23:48,414
+Everybody heard me
+open my Velcro wallet.
+
+1598
+01:24:03,125 --> 01:24:05,040
+That's it! There they are.
+Look, through the trees.
+
+1599
+01:24:06,432 --> 01:24:07,825
+Oh, shit. Nice spot.
+
+1600
+01:24:09,653 --> 01:24:11,175
+Well, this would be
+the binocular moment,
+
+1601
+01:24:11,176 --> 01:24:13,395
+if I hadn't filled our bags
+with other shit.
+
+1602
+01:24:13,396 --> 01:24:15,180
+Looks like we're gonna
+have to get wet.
+
+1603
+01:24:16,486 --> 01:24:17,530
+You can swim, right?
+
+1604
+01:24:18,662 --> 01:24:19,924
+I'm Native. What do you think?
+
+1605
+01:24:21,752 --> 01:24:23,927
+I'm gonna look racist
+either way I answer that.
+
+1606
+01:24:23,928 --> 01:24:25,885
+What does that mean?
+
+1607
+01:24:25,886 --> 01:24:27,583
+Well, my knowledge
+of Native-ness is,
+
+1608
+01:24:27,584 --> 01:24:29,542
+unfortunately, mostly
+that Pocahontas movie.
+
+1609
+01:24:31,979 --> 01:24:33,893
+Well, there's your answer.
+
+1610
+01:24:33,894 --> 01:24:35,809
+Yeah, but she's in a canoe
+in that.
+
+1611
+01:25:31,038 --> 01:25:32,691
+Holy shit.
+
+1612
+01:26:03,158 --> 01:26:06,029
+Motherfucker...
+
+1613
+01:26:09,468 --> 01:26:11,949
+You're gonna make
+so much money off of this.
+
+1614
+01:26:17,563 --> 01:26:19,347
+When's the last time
+you got stung?
+
+1615
+01:26:19,348 --> 01:26:21,827
+They don't sting me.
+
+1616
+01:26:21,828 --> 01:26:24,569
+What, you haven't been around
+any but Amziah's bees?
+
+1617
+01:26:24,570 --> 01:26:27,964
+That's not...
+particularly true.
+
+1618
+01:26:27,965 --> 01:26:31,315
+Oh, shit.
+You still haven't been stung?
+
+1619
+01:26:31,316 --> 01:26:33,013
+I'm telling you,
+they don't sting me.
+
+1620
+01:26:34,276 --> 01:26:36,191
+Is that like a Native thing?
+
+1621
+01:26:37,453 --> 01:26:39,845
+You could say that.
+
+1622
+01:26:39,846 --> 01:26:42,675
+What's that mysterious shit
+supposed to mean, huh?
+
+1623
+01:26:47,202 --> 01:26:50,073
+Lay these out
+maybe four by four,
+
+1624
+01:26:50,074 --> 01:26:51,335
+then we're gonna
+fasten them together.
+
+1625
+01:26:51,336 --> 01:26:53,251
+There's screws and zip ties.
+
+1626
+01:26:54,992 --> 01:26:56,776
+Use the zip ties sparingly.
+
+1627
+01:26:57,777 --> 01:26:59,736
+- Okay.
+- Jesus.
+
+1628
+01:27:16,448 --> 01:27:18,232
+How's this gonna float?
+
+1629
+01:27:18,233 --> 01:27:19,886
+Oh, don't worry.
+It'll all make sense.
+
+1630
+01:27:21,758 --> 01:27:23,629
+First, I need to message
+one of my associates.
+
+1631
+01:27:24,848 --> 01:27:26,371
+Who?
+
+1632
+01:28:30,914 --> 01:28:33,263
+They said
+I was predictable.
+
+1633
+01:28:33,264 --> 01:28:35,310
+I'm anything but predictable,
+am I right?
+
+1634
+01:28:40,880 --> 01:28:42,360
+Who says you're predictable?
+
+1635
+01:28:44,884 --> 01:28:45,972
+No one.
+
+1636
+01:28:47,452 --> 01:28:49,324
+Just the enemies
+I make up in my head.
+
+1637
+01:28:54,372 --> 01:28:55,678
+Were you
+a Boy Scout or something?
+
+1638
+01:28:57,506 --> 01:28:58,897
+Mm-hmm.
+
+1639
+01:28:58,898 --> 01:29:00,509
+All the way up through Basic.
+
+1640
+01:29:02,032 --> 01:29:03,076
+Which branch?
+
+1641
+01:29:04,034 --> 01:29:05,122
+The Marines.
+
+1642
+01:29:07,298 --> 01:29:08,908
+And then I did that
+for two years...
+
+1643
+01:29:11,302 --> 01:29:13,652
+...and then I got
+a dishonorable discharge.
+
+1644
+01:29:14,871 --> 01:29:15,959
+For what?
+
+1645
+01:29:18,962 --> 01:29:20,311
+Drugs.
+
+1646
+01:29:22,661 --> 01:29:23,880
+Those tours will fuck you up.
+
+1647
+01:29:26,709 --> 01:29:29,493
+I'd never even
+been on a plane...
+
+1648
+01:29:29,494 --> 01:29:30,974
+and then you're
+in some other country...
+
+1649
+01:29:32,628 --> 01:29:33,672
+...killin' people.
+
+1650
+01:29:37,284 --> 01:29:38,764
+What'd you do after that?
+
+1651
+01:29:40,375 --> 01:29:43,246
+Well, I got busted after
+as a civilian,
+
+1652
+01:29:43,247 --> 01:29:44,857
+then I did 18 months.
+
+1653
+01:29:46,250 --> 01:29:47,424
+And then
+when I came back home,
+
+1654
+01:29:47,425 --> 01:29:48,557
+Amziah took me in.
+
+1655
+01:29:50,472 --> 01:29:52,212
+He let me live with him
+for a year...
+
+1656
+01:29:54,737 --> 01:29:56,826
+...and he gave me work
+when no one else would.
+
+1657
+01:29:59,176 --> 01:30:00,872
+He never cared about
+anyone's record.
+
+1658
+01:30:00,873 --> 01:30:03,049
+He had a lot of guys working
+for him that did time.
+
+1659
+01:30:08,098 --> 01:30:09,491
+You got me with my guard down.
+
+1660
+01:30:11,188 --> 01:30:12,842
+I'm not usually
+this forthright.
+
+1661
+01:30:15,148 --> 01:30:16,671
+But, hey, I guess someone's
+gotta know this stuff
+
+1662
+01:30:16,672 --> 01:30:18,456
+in case I die
+on the way out of this place.
+
+1663
+01:30:22,591 --> 01:30:24,983
+Also, this is
+a fuckload of honey.
+
+1664
+01:30:24,984 --> 01:30:26,768
+I won't lie,
+I wasn't expecting this much
+
+1665
+01:30:26,769 --> 01:30:29,074
+when I was doing
+my amateur calculations.
+
+1666
+01:30:29,075 --> 01:30:31,033
+You're going to need to be
+very aware that some of these
+
+1667
+01:30:31,034 --> 01:30:32,818
+might not make it
+all the way down the river.
+
+1668
+01:30:34,603 --> 01:30:36,343
+And the sun's gonna
+go down soon...
+
+1669
+01:30:38,215 --> 01:30:40,304
+...which means we need to
+get these bees on these rafts.
+
+1670
+01:30:51,097 --> 01:30:52,663
+All right, Kateri,
+keep these off the riverbank
+
+1671
+01:30:52,664 --> 01:30:54,143
+and in the middle
+of the water.
+
+1672
+01:30:54,144 --> 01:30:55,405
+Otherwise, they're gonna
+bottom out,
+
+1673
+01:30:55,406 --> 01:30:56,712
+and then we're fucked.
+
+1674
+01:31:28,570 --> 01:31:30,093
+- All right. You ready?
+- Yeah!
+
+1675
+01:31:41,017 --> 01:31:42,148
+Goddang!
+
+1676
+01:31:52,898 --> 01:31:53,943
+Whoo.
+
+1677
+01:32:22,885 --> 01:32:25,061
+Well, I'd say I've earned
+a smoke treat.
+
+1678
+01:33:11,107 --> 01:33:13,500
+It's a proud day for
+Blue Armadillo Propane.
+
+1679
+01:34:35,887 --> 01:34:37,453
+Did you know
+whose bees those were?
+
+1680
+01:34:37,454 --> 01:34:39,150
+I didn't know,
+and I didn't care
+
+1681
+01:34:39,151 --> 01:34:41,457
+'cause they were abandoned,
+and I needed bees.
+
+1682
+01:34:41,458 --> 01:34:42,764
+How'd you hear about them?
+
+1683
+01:34:44,548 --> 01:34:46,157
+From some migrant workers
+that pull cabbage nearby.
+
+1684
+01:34:46,158 --> 01:34:48,203
+They said they were abandoned.
+
+1685
+01:34:48,204 --> 01:34:49,291
+The reason
+they were abandoned
+
+1686
+01:34:49,292 --> 01:34:51,120
+is 'cause the owner died.
+
+1687
+01:34:53,078 --> 01:34:55,514
+There was an accident
+in his extraction plant.
+
+1688
+01:34:57,256 --> 01:34:59,257
+He was keeping his hives
+on his family's land,
+
+1689
+01:34:59,258 --> 01:35:02,260
+and so they inherited
+everything after he passed.
+
+1690
+01:35:02,261 --> 01:35:05,873
+The family installed
+cameras on their land
+for poachers.
+
+1691
+01:35:05,874 --> 01:35:08,310
+So it doesn't look good.
+
+1692
+01:35:08,311 --> 01:35:10,921
+They're not happy
+about the theft or
+the trespassing.
+
+1693
+01:35:10,922 --> 01:35:13,184
+The family doesn't want
+to press any charges.
+
+1694
+01:35:13,185 --> 01:35:14,795
+They just want to properly
+
+1695
+01:35:14,796 --> 01:35:17,319
+sell the bees and honey
+through auction.
+
+1696
+01:35:17,320 --> 01:35:19,930
+- What'll happen to the bees?
+- They'll stay here a few days,
+
+1697
+01:35:19,931 --> 01:35:22,454
+and we'll keep
+an officer around.
+
+1698
+01:35:22,455 --> 01:35:23,978
+And then we'll hold
+an auction for them,
+
+1699
+01:35:23,979 --> 01:35:25,414
+as well as the honey.
+
+1700
+01:35:25,415 --> 01:35:26,850
+And you can buy them
+all back at that point,
+
+1701
+01:35:26,851 --> 01:35:28,113
+if you'd still like to.
+
+1702
+01:35:32,552 --> 01:35:35,119
+If I agree to that,
+will Remick get released, too?
+
+1703
+01:35:35,120 --> 01:35:36,686
+He's not getting
+arrested for the honey.
+
+1704
+01:35:36,687 --> 01:35:38,383
+He's getting arrested
+for breaking parole.
+
+1705
+01:35:38,384 --> 01:35:40,777
+He needed to check back in
+the last 12 hours,
+
+1706
+01:35:40,778 --> 01:35:42,562
+and I understand
+he was a no show.
+
+1707
+01:35:46,523 --> 01:35:47,524
+Then we'll do an auction.
+
+1708
+01:35:49,395 --> 01:35:51,614
+I'll draw up an agreement
+of absolution,
+
+1709
+01:35:51,615 --> 01:35:53,878
+and I want both parties
+to sign tonight.
+
+1710
+01:35:58,100 --> 01:36:00,710
+Did some talking to Remick.
+
+1711
+01:36:00,711 --> 01:36:02,626
+He said you brought those
+all the way down river.
+
+1712
+01:36:03,453 --> 01:36:04,888
+We did.
+
+1713
+01:36:04,889 --> 01:36:06,673
+- Just the two of you?
+- Mm-hmm.
+
+1714
+01:36:07,718 --> 01:36:09,632
+Hell of a thing.
+
+1715
+01:36:09,633 --> 01:36:11,460
+So, you're gonna get real sick
+of hearing my voice today,
+
+1716
+01:36:11,461 --> 01:36:13,244
+if you haven't already.
+
+1717
+01:36:13,245 --> 01:36:14,855
+We're gonna do the honey first
+and then the bees second.
+
+1718
+01:36:14,856 --> 01:36:17,422
+So this is just
+for the 388 gallons of honey.
+
+1719
+01:36:17,423 --> 01:36:19,033
+Is everybody clear on that?
+
+1720
+01:36:19,034 --> 01:36:21,035
+Some of us pulled you
+some money together,
+
+1721
+01:36:21,036 --> 01:36:23,428
+and this should get you up
+to around $10,000.
+
+1722
+01:36:23,429 --> 01:36:25,735
+- Who did this?
+- Is everybody clear on that?
+
+1723
+01:36:25,736 --> 01:36:27,737
+- Don't worry about that.
+-Okay.
+
+1724
+01:36:27,738 --> 01:36:30,609
+For the lot
+of 388 gallons of honey,
+
+1725
+01:36:30,610 --> 01:36:32,089
+we are gonna start at 5,000.
+
+1726
+01:36:32,090 --> 01:36:35,353
+Now you go in there
+and take it all back.
+
+1727
+01:36:35,354 --> 01:36:36,833
+5,500. Can I get a 6,000?
+6,000? 6,000?
+
+1728
+01:36:36,834 --> 01:36:38,443
+I need a 6,000.
+I've got a 6,000.
+
+1729
+01:36:38,444 --> 01:36:39,923
+Can I get a 6,500? 6,500?
+
+1730
+01:36:39,924 --> 01:36:41,055
+Thank you, sir. 6,500.
+
+1731
+01:36:41,056 --> 01:36:42,665
+Now 7,000. 7,000. 7,000.
+
+1732
+01:36:42,666 --> 01:36:44,580
+7,000. And I need a 7,500.
+7,500.
+
+1733
+01:36:44,581 --> 01:36:46,800
+7,500.
+I need 8,000, 8,000, 8,000.
+
+1734
+01:36:46,801 --> 01:36:48,366
+Can I get an 8,000?
+I have an 8,000.
+
+1735
+01:36:48,367 --> 01:36:49,759
+Can I get an 8,500? 8,500?
+
+1736
+01:36:49,760 --> 01:36:51,543
+8,500! Now 9,000.
+9,000, 9,000.
+
+1737
+01:36:51,544 --> 01:36:53,415
+Can I get a 9,000? 9,000!
+
+1738
+01:36:53,416 --> 01:36:55,765
+And 9,500? 9,500?
+Can I get a 9,500?
+
+1739
+01:36:55,766 --> 01:36:57,158
+9,500. Now 10,000.
+10,000, 10,000.
+
+1740
+01:36:57,159 --> 01:36:59,116
+Would you give a 10,000?
+10,000. Now 10,500.
+
+1741
+01:36:59,117 --> 01:37:01,292
+10,500. 10,500.
+10,500, I've got it.
+
+1742
+01:37:01,293 --> 01:37:03,468
+Can I get 11,000?
+11,000? 11,000?
+
+1743
+01:37:03,469 --> 01:37:04,818
+Would you give 11,000?
+
+1744
+01:37:04,819 --> 01:37:06,994
+11,000 going once,
+
+1745
+01:37:06,995 --> 01:37:08,126
+11,000 going twice...
+
+1746
+01:37:09,345 --> 01:37:11,128
+Sold to Dob McCoy!
+
+1747
+01:37:11,129 --> 01:37:12,651
+Right. Moving on
+to the bees now.
+
+1748
+01:37:12,652 --> 01:37:15,263
+We have 37 hives...
+that's 3-7...
+
+1749
+01:37:15,264 --> 01:37:16,873
+with 222 supers in total,
+
+1750
+01:37:16,874 --> 01:37:19,833
+and we are gonna start
+the bidding at deja vu 5,000.
+
+1751
+01:37:19,834 --> 01:37:21,138
+So can I get
+a 5,000, 5,000, 5,000?
+
+1752
+01:37:21,139 --> 01:37:24,359
+5,000! Now 5,500? 5,500?
+5,500? 5,500.
+
+1753
+01:37:24,360 --> 01:37:26,143
+Can I get a 6,000? 6,000?
+6,000? I need at 6,000.
+
+1754
+01:37:26,144 --> 01:37:27,666
+I've got 6,000.
+Can I get a 6,500?
+
+1755
+01:37:27,667 --> 01:37:29,451
+6,500? 6,500.
+Now 7,000? 7,000?
+
+1756
+01:37:29,452 --> 01:37:31,453
+Can I get a 7,000?
+7,000! Now 7,500?
+
+1757
+01:37:31,454 --> 01:37:33,803
+7,500? 7,500!
+Can I get an 8,000? 8,000?
+
+1758
+01:37:33,804 --> 01:37:35,544
+8,000? I need an 8,000.
+I have an 8,000.
+
+1759
+01:37:35,545 --> 01:37:37,938
+Can I get an 8,500?
+8,500? 8,500!
+
+1760
+01:37:37,939 --> 01:37:39,765
+Now 9,000? 9,000? 9,000?
+Can I get a 9,000?
+
+1761
+01:37:39,766 --> 01:37:41,593
+Holding 8,500. I need a 9,000.
+
+1762
+01:37:41,594 --> 01:37:43,204
+9,000! And I need a 9,500.
+
+1763
+01:37:43,205 --> 01:37:45,946
+9,500! Now 10,000?
+10,000. I've got 10,000.
+
+1764
+01:37:45,947 --> 01:37:47,817
+Can I get a 10,500? 10,500?
+10,500!
+
+1765
+01:37:47,818 --> 01:37:49,471
+Now 11,000? 11,000?
+Can I get an 11,000?
+
+1766
+01:37:49,472 --> 01:37:51,081
+11,000? 11,000?
+
+1767
+01:37:51,082 --> 01:37:52,822
+Would you give 11,000?
+Would you give 11,000?
+
+1768
+01:37:52,823 --> 01:37:54,171
+11,000 going once,
+
+1769
+01:37:54,172 --> 01:37:55,173
+going twice...
+
+1770
+01:37:56,958 --> 01:37:59,655
+Sold to Dob McCoy.
+
+1771
+01:37:59,656 --> 01:38:01,570
+Thank you.
+
+1772
+01:38:01,571 --> 01:38:03,094
+Thank you, Mr. McCoy.
+
+1773
+01:38:10,232 --> 01:38:11,797
+You're in a different level
+than this guy.
+
+1774
+01:38:11,798 --> 01:38:13,277
+You know that, right?
+
+1775
+01:38:13,278 --> 01:38:14,670
+- What does that mean?
+- It means he's like
+
+1776
+01:38:14,671 --> 01:38:17,281
+- a big local ag horse cock.
+- In what?
+
+1777
+01:38:17,282 --> 01:38:18,935
+- Business?
+- What businesses?
+
+1778
+01:38:18,936 --> 01:38:20,763
+He's got
+a farm chemicals company...
+
+1779
+01:38:20,764 --> 01:38:23,548
+slaughterhouse,
+spraying fleet, livestock,
+
+1780
+01:38:23,549 --> 01:38:25,550
+castor processing plant,
+whatever that is.
+
+1781
+01:38:25,551 --> 01:38:27,378
+It's a crop.
+It's a little seed.
+
+1782
+01:38:27,379 --> 01:38:29,206
+It'll kill you if you
+don't process it right.
+
+1783
+01:38:29,207 --> 01:38:31,382
+- Where'd you learn that?
+- Mom was a laborer on farms.
+
+1784
+01:38:31,383 --> 01:38:33,732
+Well, at least
+she didn't name you Otis.
+
+1785
+01:38:33,733 --> 01:38:36,126
+- What'd you get on him?
+- Tons of shit.
+
+1786
+01:38:36,127 --> 01:38:38,128
+Medical bills,
+phone shit, bank shit.
+
+1787
+01:38:38,129 --> 01:38:40,261
+There's an article some
+newspaper girl's working on
+
+1788
+01:38:40,262 --> 01:38:41,698
+about all the people
+he's fucked over.
+
+1789
+01:38:42,307 --> 01:38:43,829
+It's good shit.
+
+1790
+01:38:43,830 --> 01:38:45,483
+I was told
+you could tell me
+
+1791
+01:38:45,484 --> 01:38:48,356
+- about Dob McCoy.
+-Yeah. He's a dog.
+
+1792
+01:38:48,357 --> 01:38:51,402
+He has a corn business
+and drops his prices so low
+
+1793
+01:38:51,403 --> 01:38:54,231
+that it put several of us
+out of business.
+
+1794
+01:38:54,232 --> 01:38:55,798
+He knew what
+he was doing, too.
+
+1795
+01:38:55,799 --> 01:38:57,408
+Do you know about cut ants?
+
+1796
+01:38:57,409 --> 01:38:59,193
+Well, everyone around here
+who has a farm
+
+1797
+01:38:59,194 --> 01:39:01,064
+one season got cut ants.
+
+1798
+01:39:01,065 --> 01:39:03,675
+They eat the leaves
+off of everything.
+
+1799
+01:39:03,676 --> 01:39:05,068
+Interestingly enough,
+
+1800
+01:39:05,069 --> 01:39:06,156
+the only one
+who sprayed for it
+
+1801
+01:39:06,157 --> 01:39:07,636
+was Dob McCoy.
+
+1802
+01:39:07,637 --> 01:39:09,072
+It was awful lucky that.
+
+1803
+01:39:09,073 --> 01:39:11,814
+He was the one
+who sprayed for that.
+
+1804
+01:39:11,815 --> 01:39:13,337
+So I don't like
+to talk about this,
+
+1805
+01:39:13,338 --> 01:39:15,905
+but I bought 25 heifers
+from a guy,
+
+1806
+01:39:15,906 --> 01:39:19,169
+which a heifer is just a cow
+that hasn't had a calf yet.
+
+1807
+01:39:19,170 --> 01:39:21,606
+So it turns out
+that they were pregnant
+
+1808
+01:39:21,607 --> 01:39:23,347
+with high-birth-weight bulls.
+
+1809
+01:39:23,348 --> 01:39:27,482
+So, a heifer's body
+is not built to have calves
+
+1810
+01:39:27,483 --> 01:39:29,484
+that are out of
+a high-birth-weight bull.
+
+1811
+01:39:29,485 --> 01:39:31,181
+When the heifers
+started calving,
+
+1812
+01:39:31,182 --> 01:39:33,401
+the calves were way too big.
+
+1813
+01:39:33,402 --> 01:39:36,230
+We had to pull them
+with a chain,
+
+1814
+01:39:36,231 --> 01:39:38,406
+we had to cut them
+out of the heifers,
+
+1815
+01:39:38,407 --> 01:39:41,235
+which either
+paralyzed the heifer
+or killed the heifer.
+
+1816
+01:39:41,236 --> 01:39:43,585
+And most of the time,
+the calf did not survive.
+
+1817
+01:39:43,586 --> 01:39:46,414
+It turns out the guy
+I bought them from
+
+1818
+01:39:46,415 --> 01:39:47,893
+was just a middleman
+
+1819
+01:39:47,894 --> 01:39:50,984
+that was hired
+by a guy named Dob.
+
+1820
+01:39:50,985 --> 01:39:52,855
+- And that won't take him down?
+- No.
+
+1821
+01:39:52,856 --> 01:39:55,640
+Pushed the case so long
+that they all went broke.
+
+1822
+01:39:55,641 --> 01:39:57,252
+And with one, the judge
+threw out their case.
+
+1823
+01:39:59,123 --> 01:40:00,732
+- Why is this name in here?
+- Who?
+
+1824
+01:40:00,733 --> 01:40:02,343
+- Sunderland.
+- This is old.
+
+1825
+01:40:02,344 --> 01:40:03,779
+He's been trying to
+take him down for years.
+
+1826
+01:40:03,780 --> 01:40:06,260
+- Why isn't he doing anything?
+- He tried.
+
+1827
+01:40:06,261 --> 01:40:08,479
+He set up a whole anonymous
+local interview thing
+
+1828
+01:40:08,480 --> 01:40:10,481
+with people in the area,
+and it went nowhere.
+
+1829
+01:40:10,482 --> 01:40:12,179
+- Why?
+- 'Cause everyone got scared.
+
+1830
+01:40:12,180 --> 01:40:13,745
+And then he didn't
+have enough to
+
+1831
+01:40:13,746 --> 01:40:15,225
+start a full investigation.
+
+1832
+01:40:15,226 --> 01:40:17,314
+And Dob knows how not
+to be close to a crime.
+
+1833
+01:40:17,315 --> 01:40:18,924
+And anyway,
+it doesn't matter because
+
+1834
+01:40:18,925 --> 01:40:20,665
+any judge that would
+pass it up to the next level
+
+1835
+01:40:20,666 --> 01:40:22,580
+is an investor in
+one of the McCoy businesses,
+
+1836
+01:40:22,581 --> 01:40:24,800
+or an in-law, or an old friend
+from high school.
+
+1837
+01:40:24,801 --> 01:40:26,236
+Get it?
+
+1838
+01:40:26,237 --> 01:40:28,108
+And by the way,
+Dob knows he's just
+
+1839
+01:40:28,109 --> 01:40:30,284
+one raid away
+from going to jail,
+
+1840
+01:40:30,285 --> 01:40:32,287
+which means he's
+even more careful
+and more protected.
+
+1841
+01:40:34,419 --> 01:40:37,291
+Now if you really wanna ruin
+someone's life like him,
+
+1842
+01:40:37,292 --> 01:40:39,119
+you wanna really
+make him suffer.
+
+1843
+01:40:39,120 --> 01:40:41,034
+You take away everything.
+
+1844
+01:40:41,035 --> 01:40:43,210
+You get him thrown in jail.
+
+1845
+01:40:43,211 --> 01:40:44,776
+He'll never get caught
+in a crime.
+
+1846
+01:40:44,777 --> 01:40:46,474
+He's too smart for that
+
+1847
+01:40:46,475 --> 01:40:47,562
+and he's got too many people
+working for him
+
+1848
+01:40:47,563 --> 01:40:48,998
+to cover his tracks.
+
+1849
+01:40:48,999 --> 01:40:50,652
+No one can afford
+to beat him in court.
+
+1850
+01:40:50,653 --> 01:40:52,175
+No one can get a ruling
+in their favor,
+
+1851
+01:40:52,176 --> 01:40:54,221
+no one can pass the case up
+out of county,
+
+1852
+01:40:54,222 --> 01:40:55,613
+and no one from state
+can come in
+
+1853
+01:40:55,614 --> 01:40:57,224
+and dig through his shit
+to prove anything.
+
+1854
+01:40:57,225 --> 01:40:59,226
+The only way
+to get him to jail
+
+1855
+01:40:59,227 --> 01:41:00,792
+is to get him next to a crime,
+
+1856
+01:41:00,793 --> 01:41:02,142
+and that triggers
+an investigation
+
+1857
+01:41:02,143 --> 01:41:04,144
+where he could be a suspect.
+
+1858
+01:41:04,145 --> 01:41:05,232
+Then he's fucked.
+
+1859
+01:41:05,233 --> 01:41:07,538
+And trust me, he knows that.
+
+1860
+01:41:07,539 --> 01:41:09,366
+Is that what he needs
+in order to do something?
+
+1861
+01:41:09,367 --> 01:41:11,238
+- Who?
+- Sunderland.
+
+1862
+01:41:11,239 --> 01:41:13,631
+Oh, shit. Uh... yeah.
+
+1863
+01:41:13,632 --> 01:41:15,372
+He needs something
+close enough to Dob
+
+1864
+01:41:15,373 --> 01:41:16,939
+to come in and start digging
+through his life.
+
+1865
+01:41:16,940 --> 01:41:18,636
+Any investigation
+can take a person down
+
+1866
+01:41:18,637 --> 01:41:20,116
+if they're hiding enough shit,
+
+1867
+01:41:20,117 --> 01:41:21,509
+but Dob's already
+planned for that
+
+1868
+01:41:21,510 --> 01:41:22,858
+'cause he knows
+it could happen.
+
+1869
+01:41:22,859 --> 01:41:24,642
+But McCoy
+would probably just flee.
+
+1870
+01:41:24,643 --> 01:41:26,427
+- How?
+- 'Cause he's got access
+
+1871
+01:41:26,428 --> 01:41:28,646
+to a little private plane
+and, like, a landing airstrip
+
+1872
+01:41:28,647 --> 01:41:30,822
+on one of his fields that
+he just flies in and out of.
+
+1873
+01:41:30,823 --> 01:41:33,564
+And he's got bank accounts
+in other countries.
+
+1874
+01:41:33,565 --> 01:41:35,915
+Sounds like someone
+just needs to take him out.
+
+1875
+01:41:50,147 --> 01:41:52,367
+You keep bees.
+
+1876
+01:41:53,977 --> 01:41:55,457
+You got supers on your bed?
+
+1877
+01:41:57,633 --> 01:41:59,938
+I used to.
+
+1878
+01:41:59,939 --> 01:42:01,767
+Sounds like somebody
+had a colony collapse.
+
+1879
+01:42:02,855 --> 01:42:04,247
+- Three.
+- Oh.
+
+1880
+01:42:04,248 --> 01:42:06,075
+Almost overnight.
+
+1881
+01:42:06,076 --> 01:42:07,599
+That's a tough break.
+I'm sorry.
+
+1882
+01:42:08,687 --> 01:42:10,210
+Thank you.
+
+1883
+01:42:10,211 --> 01:42:12,255
+I have some guys running bees
+in my business,
+
+1884
+01:42:12,256 --> 01:42:14,649
+but we have
+so many colonies now,
+
+1885
+01:42:14,650 --> 01:42:16,303
+can't even keep count of 'em.
+
+1886
+01:42:16,304 --> 01:42:18,914
+I mean, all over the state now
+pretty much.
+
+1887
+01:42:18,915 --> 01:42:20,917
+It's a lot bigger
+than I ever thought it'd be.
+
+1888
+01:42:23,049 --> 01:42:24,398
+What's your honey?
+
+1889
+01:42:24,399 --> 01:42:25,443
+White clover.
+
+1890
+01:42:26,923 --> 01:42:28,881
+- White clover?
+- Yeah.
+
+1891
+01:42:30,883 --> 01:42:32,928
+That's a pretty rare crop.
+
+1892
+01:42:32,929 --> 01:42:34,713
+Well, I don't make
+a lot of it yet.
+
+1893
+01:42:36,411 --> 01:42:40,023
+There was a guy had
+white clover honey out by...
+
+1894
+01:42:40,719 --> 01:42:42,199
+Ashley in Bokchito.
+
+1895
+01:42:43,461 --> 01:42:45,810
+- Is that right?
+- Yeah.
+
+1896
+01:42:45,811 --> 01:42:47,551
+That honey's special.
+
+1897
+01:42:47,552 --> 01:42:49,423
+I mean, that white clover
+grows really fast,
+
+1898
+01:42:49,424 --> 01:42:53,731
+and that nectar has
+a real specific quality to it.
+
+1899
+01:42:53,732 --> 01:42:58,040
+If I could, I'd make all
+my crops white clover honey.
+
+1900
+01:42:58,041 --> 01:42:59,563
+You got a good thing there.
+
+1901
+01:43:02,176 --> 01:43:03,177
+What kind of dog is he?
+
+1902
+01:43:05,309 --> 01:43:06,918
+Oh, he's just a mutt.
+
+1903
+01:43:06,919 --> 01:43:07,920
+He no good.
+
+1904
+01:43:10,140 --> 01:43:12,794
+He stopped being
+worth the price of dog food
+
+1905
+01:43:12,795 --> 01:43:14,013
+a long time ago.
+
+1906
+01:43:16,929 --> 01:43:19,017
+He'd cry all day
+
+1907
+01:43:19,018 --> 01:43:20,890
+if I don't load him up
+and take him with me.
+
+1908
+01:43:22,500 --> 01:43:25,328
+- What's his name?
+- Churchill.
+
+1909
+01:43:25,329 --> 01:43:27,025
+You know,
+like the prime minister.
+
+1910
+01:43:27,026 --> 01:43:29,245
+I'm kind of
+a big history buff.
+
+1911
+01:43:29,246 --> 01:43:30,768
+How long you had him?
+
+1912
+01:43:30,769 --> 01:43:32,118
+About 12 years now.
+
+1913
+01:43:34,512 --> 01:43:36,121
+He's the best dog I ever had.
+
+1914
+01:43:38,212 --> 01:43:39,386
+Aren't you, baby?
+
+1915
+01:43:39,387 --> 01:43:41,519
+Well, all right then.
+
+1916
+01:43:43,869 --> 01:43:45,262
+You take care, little one.
+
+1917
+01:43:45,784 --> 01:43:47,002
+You too.
+
+1918
+01:44:46,018 --> 01:44:47,367
+Hey.
+
+1919
+01:46:17,588 --> 01:46:19,154
+What's wrong with his wife?
+
+1920
+01:46:19,155 --> 01:46:21,199
+She's sick.
+
+1921
+01:46:21,200 --> 01:46:22,853
+I don't remember with what.
+
+1922
+01:46:22,854 --> 01:46:24,072
+Something that's not
+rinky-dink.
+
+1923
+01:46:24,073 --> 01:46:25,813
+That's all I know.
+
+1924
+01:46:25,814 --> 01:46:27,032
+She's had it
+for a while, though.
+
+1925
+01:46:28,469 --> 01:46:30,166
+He didn't even know who I was.
+
+1926
+01:46:33,387 --> 01:46:34,953
+It's like he'd never
+seen me before.
+
+1927
+01:46:36,215 --> 01:46:37,303
+Well, in my world...
+
+1928
+01:46:38,870 --> 01:46:40,002
+people not seeing you...
+
+1929
+01:46:41,438 --> 01:46:42,483
+is a gift.
+
+1930
+01:46:47,401 --> 01:46:50,228
+See, they're not
+all bad or all good.
+
+1931
+01:46:50,229 --> 01:46:51,535
+You know,
+they're not just one thing.
+
+1932
+01:46:52,231 --> 01:46:54,058
+It all depends.
+
+1933
+01:46:54,059 --> 01:46:59,281
+Whether they're hot, hungry,
+young, old.
+
+1934
+01:46:59,282 --> 01:47:01,239
+Each one of them got
+a different fight in them
+
+1935
+01:47:01,240 --> 01:47:02,459
+depending on the season
+or reason.
+
+1936
+01:47:26,483 --> 01:47:27,615
+You feel it?
+
+1937
+01:49:04,059 --> 01:49:10,500
+♪ Ohhhh-oh
+
+1938
+01:49:11,283 --> 01:49:19,683
+♪ Ohhhh-oh
+
+1939
+01:49:24,688 --> 01:49:26,994
+Give it up for
+Apadarko Spotlight.
+
+1940
+01:49:26,995 --> 01:49:28,691
+Following that and coming up,
+
+1941
+01:49:28,692 --> 01:49:33,087
+we still have the, uh,
+Brazoria Harmonica Club.
+
+1942
+01:49:33,088 --> 01:49:36,220
+But first, please give it up
+for Carrie Ann Hearst
+
+1943
+01:49:36,221 --> 01:49:37,527
+and Michael Trent.
+
+1944
+01:49:41,096 --> 01:49:43,097
+We're so pleased
+to be here with you.
+
+1945
+01:49:43,098 --> 01:49:45,578
+Thank you for inviting us.
+This is Johnny Come Outside.
+
+1946
+01:50:00,594 --> 01:50:01,898
+♪ Born in the summer
+
+1947
+01:50:01,899 --> 01:50:03,900
+♪ Handsome and tall
+
+1948
+01:50:03,901 --> 01:50:07,774
+♪ Golden child
+seemed to have it all ♪
+
+1949
+01:50:07,775 --> 01:50:10,559
+♪ But he was never happy,
+never sad ♪
+
+1950
+01:50:10,560 --> 01:50:12,300
+♪ Teacher says
+it's just a phase ♪
+
+1951
+01:50:12,301 --> 01:50:14,824
+♪ And he'll grow out of it
+
+1952
+01:50:14,825 --> 01:50:18,132
+♪ Older now, saw the sign
+
+1953
+01:50:18,133 --> 01:50:22,440
+♪ Looking for that magnetic,
+outgoing, shine-a-light kind ♪
+
+1954
+01:50:22,441 --> 01:50:25,226
+♪ One day
+the world just slipped ♪
+
+1955
+01:50:25,227 --> 01:50:29,057
+♪ Hush, little baby,
+on a sinking ship ♪
+
+1956
+01:50:30,928 --> 01:50:34,365
+♪ Oh, Johnny,
+won't you come outside? ♪
+
+1957
+01:50:34,366 --> 01:50:37,673
+♪ Don't you know
+it's not polite to hide? ♪
+
+1958
+01:50:37,674 --> 01:50:44,114
+♪ Oh, Johnny, won't you
+come outside, please? ♪
+
+1959
+01:50:44,115 --> 01:50:48,553
+♪ Oh, oh, Johnny,
+won't you come outside? ♪
+
+1960
+01:50:48,554 --> 01:50:52,253
+♪ Don't you know
+it's not polite to hide? ♪
+
+1961
+01:50:52,254 --> 01:50:57,781
+♪ Oh, Johnny, won't you
+come outside for me? ♪
+
+1962
+01:51:13,579 --> 01:51:15,232
+♪ Seroxat
+
+1963
+01:51:15,233 --> 01:51:16,973
+♪ Amphetamine
+
+1964
+01:51:16,974 --> 01:51:20,411
+♪ Doctor says to stimulate
+the dopamine ♪
+
+1965
+01:51:20,412 --> 01:51:23,371
+♪ Electroshock therapy
+
+1966
+01:51:23,372 --> 01:51:24,938
+♪ We'll have a well-adjusted
+
+1967
+01:51:24,939 --> 01:51:27,505
+♪ Member of society,
+you'll see ♪
+
+1968
+01:51:27,506 --> 01:51:30,857
+♪ But he dreams the meadows,
+the quiet places ♪
+
+1969
+01:51:30,858 --> 01:51:34,948
+♪ On a motorcycle riding
+through the Willamina timber ♪
+
+1970
+01:51:34,949 --> 01:51:38,168
+♪ A warm breeze, a soft trip
+
+1971
+01:51:38,169 --> 01:51:42,217
+♪ Mother's little helper
+and a morphine drip ♪
+
+1972
+01:51:47,831 --> 01:51:54,271
+♪ Oh, Johnny, won't you
+come outside for me? ♪
+
+1973
+01:51:54,272 --> 01:51:58,189
+♪ Ohhhhh
+
+1974
+01:52:15,293 --> 01:52:18,165
+Now, what is this?
+
+1975
+01:52:18,166 --> 01:52:20,167
+Somebody made up
+a meal for Janie.
+
+1976
+01:52:20,168 --> 01:52:21,473
+Is this from you?
+
+1977
+01:52:22,474 --> 01:52:24,911
+No, I found it on the counter.
+
+1978
+01:52:24,912 --> 01:52:26,477
+Must be one of
+her sweet angels
+
+1979
+01:52:26,478 --> 01:52:27,652
+looking out for her.
+
+1980
+01:52:27,653 --> 01:52:29,263
+My goodness.
+
+1981
+01:52:29,264 --> 01:52:31,482
+Aren't you all
+just a group of angels?
+
+1982
+01:52:31,483 --> 01:52:33,093
+- Come on.
+- No.
+
+1983
+01:52:33,094 --> 01:52:34,878
+I'm not,
+but I'll take the credit.
+
+1984
+01:52:41,363 --> 01:52:43,190
+She's gonna be so tickled,
+especially when I tell her
+
+1985
+01:52:43,191 --> 01:52:44,757
+it was you that spotted it.
+
+1986
+01:52:44,758 --> 01:52:46,628
+I'll be surprised
+if it makes it home.
+
+1987
+01:52:46,629 --> 01:52:48,412
+I'd be surprised, too.
+
+1988
+01:52:48,413 --> 01:52:50,153
+Don't you dare,
+
+1989
+01:52:50,154 --> 01:52:53,114
+or I'll smack you like
+a freckle-faced fourth grader.
+
+1990
+01:52:56,682 --> 01:52:58,553
+- How is Janie?
+- Ah, she's, uh...
+
+1991
+01:52:58,554 --> 01:53:01,338
+She's doing a little better
+this week.
+
+1992
+01:53:01,339 --> 01:53:02,775
+She just appreciates
+your prayers
+
+1993
+01:53:02,776 --> 01:53:03,777
+and your cards so much.
+
+1994
+01:53:05,430 --> 01:53:08,302
+Well, I think about her
+all the time.
+
+1995
+01:53:08,303 --> 01:53:10,173
+Tell her that for me, please.
+
+1996
+01:53:10,174 --> 01:53:11,609
+She's just going to
+be so thrilled
+
+1997
+01:53:11,610 --> 01:53:13,090
+that somebody
+thought of her tonight.
+
+1998
+01:53:13,874 --> 01:53:15,179
+Appreciate it.
+
+1999
+01:53:21,446 --> 01:53:25,101
+♪ Oh, Johnny,
+won't you come outside? ♪
+
+2000
+01:53:25,102 --> 01:53:28,801
+♪ Don't you know
+it's not polite to hide? ♪
+
+2001
+01:53:28,802 --> 01:53:34,589
+♪ Oh, Johnny, won't you
+come outside, please? ♪
+
+2002
+01:53:34,590 --> 01:53:39,246
+♪ Oh, oh, Johnny,
+won't you come outside? ♪
+
+2003
+01:53:39,247 --> 01:53:42,902
+♪ Don't you know
+it's not polite to hide? ♪
+
+2004
+01:53:42,903 --> 01:53:49,604
+♪ Oh, Johnny, won't you
+come outside for me? ♪
+
+2005
+01:53:49,605 --> 01:53:54,958
+♪ Ohhhhhh
+
+2006
+01:54:32,430 --> 01:54:34,344
+♪ Some people say
+I'm a no-count ♪
+
+2007
+01:54:34,345 --> 01:54:36,129
+- You see this?
+- What?
+
+2008
+01:54:36,130 --> 01:54:39,219
+- Dob McCoy's wife.
+- ♪ Others say I'm no good
+
+2009
+01:54:39,220 --> 01:54:42,483
+♪ But I'm just a natural-born
+travelin' man ♪
+
+2010
+01:54:42,484 --> 01:54:44,528
+♪ Doin' what I think
+I should ♪
+
+2011
+01:54:44,529 --> 01:54:47,618
+♪ Oh, yeah, doin'
+what I think I should ♪
+
+2012
+01:54:47,619 --> 01:54:49,403
+- We got an investigation.
+- Holy shit.
+
+2013
+01:54:49,404 --> 01:54:51,492
+♪ And I don't give a damn
+
+2014
+01:54:51,493 --> 01:54:54,060
+♪ About a greenback dollar
+
+2015
+01:54:54,061 --> 01:54:55,888
+♪ Spend it fast as I can
+
+2016
+01:54:55,889 --> 01:54:57,367
+Charlie 40, Charlie 42,
+
+2017
+01:54:57,368 --> 01:54:59,065
+heading to Castor Agriculture.
+
+2018
+01:54:59,066 --> 01:55:00,718
+Traveling via the 81.
+
+2019
+01:55:00,719 --> 01:55:02,851
+Arriving in seven minutes.
+
+2020
+01:55:02,852 --> 01:55:05,855
+♪ Oh, boy, the only things
+that I understand ♪
+
+2021
+01:55:08,814 --> 01:55:11,077
+♪ When I was a little baby
+
+2022
+01:55:12,514 --> 01:55:15,124
+♪ My mama said, hey, son
+
+2023
+01:55:15,125 --> 01:55:18,823
+♪ Travel where you will
+and grow to be a man ♪
+
+2024
+01:55:18,824 --> 01:55:20,869
+♪ And sing what must be sung
+
+2025
+01:55:20,870 --> 01:55:22,349
+Suspect is Dob McCoy...
+
+2026
+01:55:22,350 --> 01:55:24,656
+5'9", approximately
+70 years old.
+
+2027
+01:55:32,360 --> 01:55:34,709
+Charlie 40, 10-97.
+Castor Agriculture.
+
+2028
+01:55:34,710 --> 01:55:37,625
+Suspect presumed on-site.
+10-33 here.
+
+2029
+01:55:37,626 --> 01:55:39,802
+♪ Oh, yeah,
+doin' what I think I should ♪
+
+2030
+01:55:41,847 --> 01:55:43,674
+♪ And I don't give a damn
+
+2031
+01:55:43,675 --> 01:55:46,503
+- It's Dob. He's running.
+- ♪ About a greenback dollar
+
+2032
+01:55:46,504 --> 01:55:48,984
+♪ Spend it fast as I can
+
+2033
+01:55:48,985 --> 01:55:52,509
+♪ For a wailin' song
+and a good guitar ♪
+
+2034
+01:55:52,510 --> 01:55:54,903
+♪ The only things
+that I understand ♪
+
+2035
+01:55:54,904 --> 01:55:56,731
+♪ Oh, boy,
+the only things... ♪
+
+2036
+01:55:56,732 --> 01:55:58,646
+Charlie 40 in pursuit
+of a purple Dodge Ram
+
+2037
+01:55:58,647 --> 01:55:59,952
+heading south on Giller,
+
+2038
+01:55:59,953 --> 01:56:01,649
+Oklahoma license plate
+
+2039
+01:56:01,650 --> 01:56:04,391
+X-ray, Michael, Paul, Lincoln,
+Paul, Lincoln, eight.
+
+2040
+01:56:04,392 --> 01:56:05,958
+♪ Now that I'm a grown man
+
+2041
+01:56:05,959 --> 01:56:09,352
+♪ I've traveled
+here and there ♪
+
+2042
+01:56:09,353 --> 01:56:12,268
+♪ I've learned that a bottle
+of brandy and a song ♪
+
+2043
+01:56:12,269 --> 01:56:15,054
+♪ The only ones who
+ever cared, poor boy ♪
+
+2044
+01:56:15,055 --> 01:56:16,664
+Suspect
+believed to be en route
+
+2045
+01:56:16,665 --> 01:56:18,013
+to Lamplighter Airstrip.
+
+2046
+01:56:18,014 --> 01:56:20,407
+Lamplighter Airstrip.
+10-4.
+
+2047
+01:56:20,408 --> 01:56:23,105
+♪ And I don't give a damn
+about a greenback dollar ♪
+
+2048
+01:56:23,106 --> 01:56:25,325
+He's using the train
+to cut us off.
+
+2049
+01:56:25,326 --> 01:56:27,066
+♪ Spend it fast as I can
+
+2050
+01:56:27,067 --> 01:56:30,025
+♪ For a wailin' song
+and a good guitar ♪
+
+2051
+01:56:30,026 --> 01:56:33,811
+Suspect attempting to beat
+the train at Slocum Junction.
+
+2052
+01:56:33,812 --> 01:56:36,640
+♪ The only things
+that I understand ♪
+
+2053
+01:56:38,600 --> 01:56:42,124
+♪ But I'm just a natural-born
+travelin' man ♪
+
+2054
+01:56:42,125 --> 01:56:44,039
+♪ Doin' what I think
+I should ♪
+
+2055
+01:56:44,040 --> 01:56:46,085
+♪ Oh, yeah,
+doin' what I think I should ♪
+
+2056
+01:56:46,086 --> 01:56:49,305
+Eastbound on Slocum.
+Eastbound on Slocum.
+
+2057
+01:56:49,306 --> 01:56:51,742
+♪ And I don't give a damn
+
+2058
+01:56:56,226 --> 01:56:58,662
+Charlie 40,
+suspect wiped out by a train
+
+2059
+01:56:58,663 --> 01:56:59,924
+at the crossing in front of
+
+2060
+01:56:59,925 --> 01:57:01,100
+Holy Infant
+Pentadoxian Church.
+
+2061
+01:57:06,889 --> 01:57:08,108
+Fuck!
+
+2062
+01:57:18,814 --> 01:57:20,293
+-Is he all right?
+-Where is he?
+
+2063
+01:57:20,294 --> 01:57:21,730
+Where'd he go?
+
+2064
+01:57:27,083 --> 01:57:29,128
+Hey, Lonnie,
+that son of a bitch
+is stealing your truck!
+
+2065
+01:57:29,129 --> 01:57:31,130
+He stole Lonnie's truck.
+
+2066
+01:57:31,131 --> 01:57:32,435
+Lonnie,
+someone's taking your truck!
+
+2067
+01:57:32,436 --> 01:57:34,307
+You can't steal
+a man's pickup.
+
+2068
+01:57:35,874 --> 01:57:38,311
+He just did!
+Go get that son of a bitch!
+
+2069
+01:57:38,312 --> 01:57:41,270
+- What the fuck?
+- Get on the back! Now!
+
+2070
+01:57:41,271 --> 01:57:43,707
+Oh, no, no.
+You can't steal a man's truck.
+
+2071
+01:57:43,708 --> 01:57:45,058
+Oh, shit!
+
+2072
+01:57:46,059 --> 01:57:47,103
+He ain't takin' no truck!
+
+2073
+01:58:36,500 --> 01:58:37,458
+How you been?
+
+2074
+01:58:38,067 --> 01:58:39,459
+I've been good.
+
+2075
+01:58:39,460 --> 01:58:42,462
+- Back up and running yet?
+- I will be.
+
+2076
+01:58:42,463 --> 01:58:45,160
+Need a few people I can trust,
+but then I will be.
+
+2077
+01:58:45,161 --> 01:58:47,510
+Oh, you'll find your people.
+I have no doubt.
+
+2078
+01:58:47,511 --> 01:58:49,425
+People seem to like
+to look out for you.
+
+2079
+01:58:49,426 --> 01:58:50,558
+I've been blessed.
+
+2080
+01:58:51,733 --> 01:58:53,386
+You started
+your beeyards yet?
+
+2081
+01:58:53,387 --> 01:58:55,257
+I will.
+
+2082
+01:58:55,258 --> 01:58:57,217
+I'm ready to be back out
+in those fields.
+
+2083
+01:58:58,696 --> 01:58:59,741
+I miss it.
+
+2084
+01:59:01,308 --> 01:59:03,091
+Well, we're over
+on the evidence round up
+
+2085
+01:59:03,092 --> 01:59:04,659
+on the McCoy case.
+
+2086
+01:59:05,921 --> 01:59:08,662
+- The death?
+- No. The McCoy businesses.
+
+2087
+01:59:08,663 --> 01:59:10,620
+I tried to stay away
+from the homicides.
+
+2088
+01:59:10,621 --> 01:59:12,492
+People out here like
+to kill each other too much
+
+2089
+01:59:12,493 --> 01:59:14,147
+for me to even
+want to deal with that.
+
+2090
+01:59:15,060 --> 01:59:16,496
+Do you know how she died?
+
+2091
+01:59:16,497 --> 01:59:20,848
+Yeah. Ricin poisoning
+from castor beans.
+
+2092
+01:59:20,849 --> 01:59:23,764
+McCoy had a whole
+castor-processing business.
+
+2093
+01:59:23,765 --> 01:59:26,941
+- Hmm.
+- If he did it at all.
+
+2094
+01:59:26,942 --> 01:59:28,421
+But if it wasn't him,
+
+2095
+01:59:28,422 --> 01:59:31,337
+whoever did it
+did it with McCoy's crop.
+
+2096
+01:59:31,338 --> 01:59:34,557
+500 people attended
+that event that night.
+
+2097
+01:59:34,558 --> 01:59:37,082
+In my opinion, we'll never
+know who did what.
+
+2098
+01:59:39,563 --> 01:59:41,564
+Did you ever have
+any overlap with him?
+
+2099
+01:59:41,565 --> 01:59:43,610
+Of course. It was hard not to.
+
+2100
+01:59:43,611 --> 01:59:45,655
+He's a big operator.
+
+2101
+01:59:45,656 --> 01:59:48,702
+I know he wanted to
+buy Amziah's operation,
+
+2102
+01:59:48,703 --> 01:59:51,487
+but that was before
+I was ever around.
+
+2103
+01:59:51,488 --> 01:59:54,011
+Well, we've been looking
+through his stocks
+and his crops,
+
+2104
+01:59:54,012 --> 01:59:55,796
+and some of it looked
+like it was Amziah's.
+
+2105
+01:59:55,797 --> 01:59:57,972
+I'd believe that.
+
+2106
+01:59:57,973 --> 02:00:00,583
+Anyone who stole from us could
+have sold it to anyone.
+
+2107
+02:00:00,584 --> 02:00:02,324
+Do you think the people
+that stole from Amziah
+
+2108
+02:00:02,325 --> 02:00:04,718
+- are still out there?
+- I'd imagine so.
+
+2109
+02:00:04,719 --> 02:00:07,460
+- Does that matter to you?
+- Not really.
+
+2110
+02:00:07,461 --> 02:00:09,331
+And if they end up
+coming for you?
+
+2111
+02:00:09,332 --> 02:00:10,854
+I don't have any fantasies
+where I don't
+
+2112
+02:00:10,855 --> 02:00:14,467
+have competitors and rivals.
+
+2113
+02:00:14,468 --> 02:00:16,251
+And you can be prepared
+for when they show up,
+
+2114
+02:00:16,252 --> 02:00:18,688
+or you can act like they're
+not even out there,
+
+2115
+02:00:18,689 --> 02:00:20,864
+but that doesn't mean
+they don't exist,
+
+2116
+02:00:20,865 --> 02:00:22,867
+and that doesn't mean
+they're not coming for you.
+
+2117
+02:00:27,524 --> 02:00:28,569
+So what's your next move?
+
+2118
+02:00:30,048 --> 02:00:32,006
+To get some hives,
+
+2119
+02:00:32,007 --> 02:00:35,053
+get some workers,
+and take back over.
+
+2120
+02:00:35,967 --> 02:00:37,925
+I know the bees.
+
+2121
+02:00:37,926 --> 02:00:40,580
+I know the weather.
+I know the crops.
+
+2122
+02:00:40,581 --> 02:00:41,755
+I know the point
+where anyone else
+
+2123
+02:00:41,756 --> 02:00:44,148
+would give up, and I won't.
+
+2124
+02:00:44,149 --> 02:00:46,194
+And I could do this
+for the rest of my life
+
+2125
+02:00:46,195 --> 02:00:49,024
+and survive long past
+my last rival.
+
+2126
+02:00:53,028 --> 02:00:54,247
+I hope you do.
+
+2127
+02:00:57,728 --> 02:00:59,948
+Well, I just wanted you
+to know that we're around.
+
+2128
+02:01:00,775 --> 02:01:02,558
+We got our hands full.
+
+2129
+02:01:02,559 --> 02:01:06,214
+There's a lot to comb through
+out on the McCoy property.
+
+2130
+02:01:06,215 --> 02:01:08,956
+Most of it
+can't even be counted.
+
+2131
+02:01:08,957 --> 02:01:11,438
+We might not even be able
+to locate all of it.
+
+2132
+02:01:12,656 --> 02:01:13,875
+Full beeyards.
+
+2133
+02:01:15,224 --> 02:01:17,878
+Hives haven't been pulled
+this season,
+
+2134
+02:01:17,879 --> 02:01:19,402
+according to the records.
+
+2135
+02:01:20,142 --> 02:01:21,404
+Spread all out.
+
+2136
+02:01:22,840 --> 02:01:24,276
+It's a shame.
+
+2137
+02:01:27,758 --> 02:01:29,543
+That's a crying shame.
+
+2138
+02:01:41,119 --> 02:01:42,990
+And I did some asking around.
+
+2139
+02:01:42,991 --> 02:01:44,383
+And I understand
+
+2140
+02:01:44,384 --> 02:01:46,516
+your compadre's parole
+is coming up.
+
+2141
+02:02:24,380 --> 02:02:27,513
+Every hive is made
+of three kinds of bees.
+
+2142
+02:02:27,514 --> 02:02:30,603
+Let's start with the drones.
+
+2143
+02:02:30,604 --> 02:02:33,083
+Now, the drones are
+the biggest, all right?
+
+2144
+02:02:33,084 --> 02:02:35,347
+And there's not too many
+of them, but without them,
+
+2145
+02:02:35,348 --> 02:02:37,175
+there wouldn't be
+a hive at all.
+
+2146
+02:02:42,529 --> 02:02:44,486
+Then you got the worker bees.
+
+2147
+02:02:44,487 --> 02:02:46,706
+Now, these worker bees
+do everything,
+
+2148
+02:02:46,707 --> 02:02:48,490
+from cleaning to nursing
+
+2149
+02:02:48,491 --> 02:02:51,102
+to building the hive
+and taking care of the dead.
+
+2150
+02:02:53,104 --> 02:02:55,628
+They're are also the foragers,
+meaning they...
+
+2151
+02:02:55,629 --> 02:02:57,630
+they fly off and bring what
+they find out in the world
+
+2152
+02:02:57,631 --> 02:02:58,849
+back to the hive.
+
+2153
+02:03:02,157 --> 02:03:03,940
+Most of the ones you see here
+are worker bees
+
+2154
+02:03:03,941 --> 02:03:06,509
+guarding, protecting the hive
+from intruders.
+
+2155
+02:03:07,945 --> 02:03:10,120
+But I reckon they're honored
+to fight those battles
+
+2156
+02:03:10,121 --> 02:03:12,515
+'cause they... they do it
+for their community.
+
+2157
+02:03:14,125 --> 02:03:16,954
+Worker bees decide
+who will be their queen.
+
+2158
+02:03:33,841 --> 02:03:36,104
+They also decide when
+it's time for a new one.
+
+2159
+02:06:51,081 --> 02:06:53,735
+We're not done yet!
+
+2160
+02:06:53,736 --> 02:06:58,261
+We're not done yet!
+
+2161
+02:07:00,261 --> 02:07:30,261
+<font color="#ffff00">SUBTITLED BY</font>
+<font color="#ff0000">MOVELOX TEAM</font>
+

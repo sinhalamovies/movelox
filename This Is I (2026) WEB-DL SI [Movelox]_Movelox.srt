@@ -1,0 +1,5975 @@
+﻿1
+00:00:05,000 --> 00:00:25,000
+<font color="#ffff00">Movelox
+උපසිරැසි ගැන්වීමකි.</font>
+
+2
+00:02:00,458 --> 00:02:05,041
+<font color="white"><i>මම අලුත් විදිහට කොණ්ඩෙ හැදුවා</i></font><font color="white"></font>
+
+3
+00:02:05,125 --> 00:02:06,708
+{\an8}<font color="white">සෙයිකෝ මට්සුඩා</font><font color="white"></font>
+
+4
+00:02:06,791 --> 00:02:11,291
+{\an8}<font color="white"><i>ඔයා කියනවා මාව ගොඩක් වෙනස් වෙලා කියලා</i></font><font color="white"></font>
+
+5
+00:02:12,958 --> 00:02:18,416
+<font color="white"><i>ඔයා බලන්නේ ටිකක් ලැජ්ජාවෙන් වගේ</i></font><font color="white"></font>
+
+6
+00:02:19,166 --> 00:02:23,291
+<font color="white"><i>මාව පහුකරගෙන යන ගමන්</i></font><font color="white"></font>
+
+7
+00:02:24,083 --> 00:02:26,666
+<font color="white">මොන මගුලක්ද කරන්නේ?</font><font color="white">
+<font color="white">එන්න. ලෑස්ති වෙන්න.</font><font color="white"></font></font>
+
+8
+00:02:27,708 --> 00:02:29,541
+<font color="white">විහිළු කරා ඇති. ගිහින් ඇඳුම් මාරු කරගන්නවා.</font><font color="white"></font>
+
+9
+00:02:30,541 --> 00:02:32,125
+<font color="white">ඔයා නම් මහ මෝඩයෙක්!</font><font color="white"></font>
+
+10
+00:02:33,250 --> 00:02:35,333
+<font color="white">එයාට ඒ සින්දුව කියලා ඉවර කරන්න දෙන්නකෝ.</font><font color="white"></font>
+
+11
+00:02:37,750 --> 00:02:42,625
+<font color="white"><i>ඔයා හැමතිස්සෙම දෙගිඩියාවෙන්</i></font><font color="white"></font>
+
+12
+00:02:43,916 --> 00:02:49,625
+<font color="white"><i>හරියට තිරයකට මුවා වෙලා වගේ</i></font><font color="white"></font>
+
+13
+00:02:49,708 --> 00:02:52,416
+<font color="white"><i>නැවුම්, නැවුම්, නැවුම්!</i></font><font color="white"></font>
+
+14
+00:02:53,083 --> 00:02:56,041
+<font color="white"><i>ගිම්හානයට ඒ දොර අරින්න</i></font><font color="white"></font>
+
+15
+00:02:56,125 --> 00:02:58,958
+<font color="white"><i>මාව කොහේ හරි එක්කන් යන්න</i></font><font color="white"></font>
+
+16
+00:02:59,041 --> 00:03:01,791
+<font color="white"><i>නැවුම්, නැවුම්, නැවුම්!</i></font><font color="white"></font>
+
+17
+00:03:02,416 --> 00:03:05,333
+<font color="white"><i>ගිම්හානය ඒ දොර අරීවි</i></font><font color="white"></font>
+
+18
+00:03:05,416 --> 00:03:09,875
+<font color="white"><i>අපිව මේ විදිහටම භාරගනීවි</i></font><font color="white"></font>
+
+19
+00:03:10,458 --> 00:03:11,958
+<font color="white">නපුංසකයා!</font><font color="white"></font>
+
+20
+00:03:12,041 --> 00:03:13,291
+<font color="white">මහ අමුතු එකෙක්!</font><font color="white"></font>
+
+21
+00:03:13,375 --> 00:03:14,375
+<font color="white">සමනලයා!</font><font color="white"></font>
+
+22
+00:03:14,458 --> 00:03:17,833
+<font color="white">මම මේ ඇඳුම් වලටයි මේ සින්දුවටයි ආසයි!</font><font color="white"></font>
+
+23
+00:03:17,916 --> 00:03:19,333
+<font color="white">ඇයි ඔයාලා මට හිනාවෙන්නේ?</font><font color="white"></font>
+
+24
+00:03:20,833 --> 00:03:22,083
+{\an8}<font color="white">කෙන්ජි ඔනිෂි</font><font color="white">
+<font color="white">ළමා ආධුනික ගායන තරඟය</font><font color="white"></font></font>
+
+25
+00:03:22,166 --> 00:03:23,166
+{\an8}<font color="white">දුවන්න!</font><font color="white"></font>
+
+26
+00:03:24,416 --> 00:03:25,583
+<font color="white">ඊළඟ කෙනා!</font><font color="white"></font>
+
+27
+00:03:27,291 --> 00:03:28,291
+<font color="white">පෝලිමට එන්න.</font><font color="white"></font>
+
+28
+00:03:29,250 --> 00:03:30,333
+<font color="white">ලෑස්තිද?</font><font color="white"></font>
+
+29
+00:03:33,500 --> 00:03:38,458
+<font color="white"><i>වාහන පහුකරගෙන යනවා</i></font><font color="white"></font>
+
+30
+00:03:39,500 --> 00:03:45,166
+<font color="white"><i>අපි ඉන්නේ පාරවල් දෙකක</i></font><font color="white"></font>
+
+31
+00:03:45,291 --> 00:03:47,583
+<font color="white">මම පහුගිය දවසක බ්‍රා එකක් ගත්තා.</font><font color="white"></font>
+
+32
+00:03:49,708 --> 00:03:51,916
+<font color="white">-රෝස පාට.</font><font color="white">
+<font color="white">-රෝස? ඒක ලස්සනයි.</font><font color="white"></font></font>
+
+33
+00:03:52,000 --> 00:03:53,083
+<font color="white">ඔයා ටිකක් කෙට්ටු වෙලා.</font><font color="white"></font>
+
+34
+00:03:53,166 --> 00:03:55,000
+<font color="white">කෙට්ටු වෙලා? නැහැ, මගේ පපුව ලොකු වෙලා.</font><font color="white"></font>
+
+35
+00:03:55,083 --> 00:03:57,208
+<font color="white">-ඇත්තද?</font><font color="white">
+<font color="white">-මම ඒ ගැන කල්පනා කළා.</font><font color="white"></font></font>
+
+36
+00:03:58,250 --> 00:04:01,125
+<font color="white"><i>ඔයා මට ආදරෙයි කියනවද?</i></font><font color="white"></font>
+
+37
+00:04:01,208 --> 00:04:03,166
+<font color="white">ආදරණීය ටකේෂි - ඔයා හැමතිස්සෙම</font><font color="white">
+<font color="white">ධනාත්මකව හිතන විදිහට මම ආසයි</font><font color="white"></font></font>
+
+38
+00:04:04,416 --> 00:04:06,250
+<font color="white"><i>ඔයා සිරාවටමද කියන්නේ?</i></font><font color="white"></font>
+
+39
+00:04:06,333 --> 00:04:07,333
+<font color="white">කෙන්ජිගෙන්</font><font color="white"></font>
+
+40
+00:04:09,500 --> 00:04:10,666
+<font color="white">ටකේෂිට</font><font color="white"></font>
+
+41
+00:04:10,750 --> 00:04:15,500
+<font color="white"><i>ඒත් හැමෝම මං දිහා බලනවා</i></font><font color="white"></font>
+
+42
+00:04:16,875 --> 00:04:22,666
+<font color="white"><i>ඔයා කොහොමද මට එහෙම කළේ?</i></font><font color="white"></font>
+
+43
+00:04:22,750 --> 00:04:25,833
+<font color="white"><i>නැවුම්, නැවුම්, නැවුම්!</i></font><font color="white"></font>
+
+44
+00:04:25,916 --> 00:04:27,083
+<font color="white">අර ඉන්නේ ගෑනු පිරිමියා!</font><font color="white"></font>
+
+45
+00:04:27,166 --> 00:04:28,166
+<font color="white">මහ අමුතු එකෙක්!</font><font color="white"></font>
+
+46
+00:04:28,250 --> 00:04:29,291
+<font color="white">මොන විකාරයක්ද!</font><font color="white"></font>
+
+47
+00:04:29,375 --> 00:04:30,375
+<font color="white">ගෑනු පිරිමියාගෙන් ලියුමක් ඇවිත්</font><font color="white"></font>
+
+48
+00:04:33,750 --> 00:04:34,916
+<font color="white">ඒයි, ඔනිෂි!</font><font color="white"></font>
+
+49
+00:04:38,708 --> 00:04:40,291
+<font color="white">ඇයි එයාලා මට හිනාවෙන්නේ?</font><font color="white"></font>
+
+50
+00:04:50,333 --> 00:04:51,458
+<font color="white">මගේ තියෙන වැරැද්ද මොකක්ද?</font><font color="white"></font>
+
+51
+00:04:58,625 --> 00:05:00,000
+<font color="white">මම කවුද?</font><font color="white"></font>
+
+52
+00:05:07,541 --> 00:05:08,791
+<font color="white">මම කවුද?</font><font color="white"></font>
+
+53
+00:05:10,250 --> 00:05:11,791
+<font color="white">ඔයා හොඳටම බීලා, වඩැ.</font><font color="white"></font>
+
+54
+00:05:12,708 --> 00:05:13,958
+<font color="white">ඔයා කවුද? ඔයා දොස්තර කෙනෙක්.</font><font color="white"></font>
+
+55
+00:05:14,666 --> 00:05:15,708
+<font color="white">දොස්තර කෙනෙක්?</font><font color="white"></font>
+
+56
+00:05:16,416 --> 00:05:17,541
+<font color="white">මමද?</font><font color="white"></font>
+
+57
+00:05:18,500 --> 00:05:21,833
+<font color="white">ඔයා OIM එකට බැඳුණු ගමන්ම</font><font color="white">
+<font color="white">ශල්‍ය වෛද්‍යවරයෙක් වෙන එක නැවැත්තුවේ නැද්ද?</font><font color="white"></font></font>
+
+58
+00:05:23,375 --> 00:05:25,208
+<font color="white">ඔයාට දක්ෂකම තියෙනවා,</font><font color="white">
+<font color="white">ඒත් ඔයා ටිකක් අමුතුයි.</font><font color="white"></font></font>
+
+59
+00:05:26,250 --> 00:05:28,291
+<font color="white">ඉතින්? මොකද වුණේ?</font><font color="white"></font>
+
+60
+00:05:34,250 --> 00:05:35,250
+<font color="white">අපිට කියන්න!</font><font color="white"></font>
+
+61
+00:05:35,333 --> 00:05:36,458
+<font color="white">මුකුත් වුණේ නැහැ.</font><font color="white"></font>
+
+62
+00:05:38,666 --> 00:05:39,666
+<font color="white">ඒත්</font><font color="white"></font>
+
+63
+00:05:41,625 --> 00:05:44,208
+<font color="white">ශල්‍ය වෛද්‍යවරු ලෙඩ්ඩු ගැන හිතන්නේ නැහැ.</font><font color="white"></font>
+
+64
+00:05:45,000 --> 00:05:46,791
+<font color="white">එයාලට ඕනෙ ශල්‍යකර්ම කරන්න විතරයි.</font><font color="white"></font>
+
+65
+00:05:48,875 --> 00:05:51,208
+<font color="white">ඔය ශල්‍ය වෛද්‍යවරු ලෙඩ්ඩු ගැන හිතන්නේ නැහැ.</font><font color="white"></font>
+
+66
+00:05:52,000 --> 00:05:55,291
+<font color="white">ඔයාලා මිනිස්සුන්ව සනීප කරන්නේ නැහැ.</font><font color="white">
+<font color="white">නිකන් අණ්ඩ දානවා විතරයි.</font><font color="white"></font></font>
+
+67
+00:05:56,583 --> 00:05:58,916
+<font color="white">ඔයා කවුද එහෙම කියන්න?</font><font color="white"></font>
+
+68
+00:06:00,291 --> 00:06:03,541
+<font color="white">බැලූ බැල්මට ඔයාට හොඳයි</font><font color="white">
+<font color="white">ප්ලාස්ටික් සර්ජරි පැත්තට ගියා නම්.</font><font color="white"></font></font>
+
+69
+00:06:04,375 --> 00:06:07,083
+<font color="white">අපි ජීවිත බේරනවා!</font><font color="white"></font>
+
+70
+00:06:07,166 --> 00:06:08,375
+<font color="white">ඔයා හරි.</font><font color="white"></font>
+
+71
+00:06:10,583 --> 00:06:13,041
+<font color="white">මම ජීවිත බේරනවා නොවෙන්න පුළුවන්.</font><font color="white"></font>
+
+72
+00:06:14,416 --> 00:06:19,291
+<font color="white">මම නිකන්ම නිකන් අණ්ඩ දාන දොස්තර කෙනෙක් වෙන්න පුළුවන්.</font><font color="white"></font>
+
+73
+00:06:21,291 --> 00:06:22,416
+<font color="white">ඒත් ඔයා වගේ නෙවෙයි,</font><font color="white"></font>
+
+74
+00:06:23,875 --> 00:06:25,375
+<font color="white">මම හිතනවා</font><font color="white"></font>
+
+75
+00:06:27,208 --> 00:06:28,666
+<font color="white">දොස්තර කෙනෙක් වෙනවා කියන්නේ</font><font color="white"></font>
+
+76
+00:06:30,583 --> 00:06:32,250
+<font color="white">ඇත්තටම මොකක්ද කියලා.</font><font color="white"></font>
+
+77
+00:06:32,875 --> 00:06:35,291
+<font color="white">-විසි කරන්න එපා!</font><font color="white">
+<font color="white">-කෑම වලින් ගහගන්න බැහැ.</font><font color="white"></font></font>
+
+78
+00:06:35,375 --> 00:06:39,375
+<font color="white">මෙන්න ඔයාගෙ ආදරණීය මස්! ඕක කපන්න!</font><font color="white"></font>
+
+79
+00:06:45,583 --> 00:06:46,583
+<font color="white">ඔයා කියන කතාව හරි වෙන්න පුළුවන්.</font><font color="white"></font>
+
+80
+00:06:47,333 --> 00:06:49,041
+<font color="white">මෙතන හරිම සද්දෙයි.</font><font color="white"></font>
+
+81
+00:06:49,125 --> 00:06:52,083
+<font color="white">-මෙතන හැමදාම මෙහෙමයි. අපි කමු!</font><font color="white">
+<font color="white">-මොකක්?</font><font color="white"></font></font>
+
+82
+00:06:52,166 --> 00:06:53,416
+<font color="white">-ඒයි.</font><font color="white">
+<font color="white">-මොකක්ද?</font><font color="white"></font></font>
+
+83
+00:06:54,250 --> 00:06:57,750
+<font color="white">මට හෙට ඉස්කෝලෙ නොගිහින් ඉන්න පුළුවන්ද?</font><font color="white"></font>
+
+84
+00:06:57,833 --> 00:06:59,083
+<font color="white">මගේ බඩ රිදෙනවා.</font><font color="white"></font>
+
+85
+00:06:59,166 --> 00:07:00,708
+<font color="white">හෙට වෙද්දි ඒක හරියයි.</font><font color="white"></font>
+
+86
+00:07:01,791 --> 00:07:02,791
+<font color="white">මම ටිකක් අතගාන්නද?</font><font color="white"></font>
+
+87
+00:07:04,625 --> 00:07:06,958
+<font color="white">මේක පුරුද්දකට යවාගන්න එපා.</font><font color="white">
+<font color="white">ඔයා ඉස්කෝලෙ යන්නම ඕනේ.</font><font color="white"></font></font>
+
+88
+00:07:07,916 --> 00:07:08,958
+<font color="white">මම යන්නම්.</font><font color="white"></font>
+
+89
+00:07:10,583 --> 00:07:12,208
+<font color="white">මොකක්? ඔයා දැන් යනවද?</font><font color="white"></font>
+
+90
+00:07:12,291 --> 00:07:13,791
+<font color="white">කටවහපන්, මෝඩයා. ටොයිලට් එකට යන්නේ.</font><font color="white"></font>
+
+91
+00:07:13,875 --> 00:07:14,875
+<font color="white">ඔව් ඉතින්.</font><font color="white"></font>
+
+92
+00:07:14,958 --> 00:07:17,458
+<font color="white">-කාලා ඉන්න!</font><font color="white">
+<font color="white">-මම කන්නම්! දැන්මම!</font><font color="white"></font></font>
+
+93
+00:07:25,333 --> 00:07:26,500
+<font color="white">මාව අතාරිනවා!</font><font color="white"></font>
+
+94
+00:07:29,208 --> 00:07:30,708
+<font color="white">කරුණාකරලා නවත්තන්න!</font><font color="white"></font>
+
+95
+00:07:34,125 --> 00:07:35,333
+<font color="white">මගුල!</font><font color="white"></font>
+
+96
+00:07:35,416 --> 00:07:37,750
+<font color="white">මැරියන්, ගෑනු පිරිමියා!</font><font color="white"></font>
+
+97
+00:07:40,791 --> 00:07:42,625
+<font color="white">අපි බලමු උඹට ඇත්තටම</font><font color="white">
+<font color="white">පිරිමි අවයවයක් තියෙනවද කියලා.</font><font color="white"></font></font>
+
+98
+00:07:43,208 --> 00:07:45,166
+<font color="white">මේකප් ටිකක් ගෑවා නම්</font><font color="white">
+<font color="white">උඹ මීට වඩා ලස්සනට ඉඳීවි.</font><font color="white"></font></font>
+
+99
+00:07:45,666 --> 00:07:47,875
+<font color="white">-නවත්තන්න!</font><font color="white">
+<font color="white">-දඟලන්නේ නැතුව ඉඳපන්!</font><font color="white"></font></font>
+
+100
+00:08:00,000 --> 00:08:01,083
+<font color="white">මොකක්ද ප්‍රශ්නෙ?</font><font color="white"></font>
+
+101
+00:08:01,666 --> 00:08:02,750
+<font color="white">මිස්… සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font>
+
+102
+00:08:04,375 --> 00:08:07,333
+<font color="white">මට තවත් මේක දරාගන්න බැහැ…</font><font color="white"></font>
+
+103
+00:08:10,875 --> 00:08:12,000
+<font color="white">කරුණාකරලා මට උදව් කරන්න.</font><font color="white"></font>
+
+104
+00:08:13,125 --> 00:08:14,250
+<font color="white">මිස්ටර් ඔනිෂි.</font><font color="white"></font>
+
+105
+00:08:15,083 --> 00:08:18,166
+<font color="white">ඔයා සමහරවිට ඔයා ගැනම පොඩ්ඩක් හිතලා බැලුවොත් හොඳයි.</font><font color="white"></font>
+
+106
+00:08:19,250 --> 00:08:23,375
+<font color="white">ඔයා ගෑනු ළමයෙක් වගේ හැසිරෙන එක නවත්තලා</font><font color="white">
+<font color="white">පිරිමියෙක් වගේ ඉන්න ඕනේ.</font><font color="white"></font></font>
+
+107
+00:08:43,333 --> 00:08:44,958
+<font color="white">ගෑනු ළමයෙක් වගේ කියන්නේ මොකක්ද?</font><font color="white"></font>
+
+108
+00:08:49,125 --> 00:08:51,208
+<font color="white">මම ඉන්නේ මගේ විදිහට.</font><font color="white"></font>
+
+109
+00:09:04,333 --> 00:09:06,333
+<font color="white">මම කවුද?</font><font color="white"></font>
+
+110
+00:09:11,875 --> 00:09:13,958
+<font color="white">කාටහරි මට කියන්න පුළුවන්ද?</font><font color="white"></font>
+
+111
+00:10:09,000 --> 00:10:13,625
+<font color="white">ජෝර්ඩන් පබ්</font><font color="white"></font>
+
+112
+00:11:06,333 --> 00:11:08,375
+<font color="white">විවේකයක්! විවේකයක් ගන්න.</font><font color="white"></font>
+
+113
+00:11:08,458 --> 00:11:10,833
+<font color="white">මෙගුමි! ඔයා හිනාවෙනවා මදි.</font><font color="white"></font>
+
+114
+00:11:10,916 --> 00:11:13,208
+<font color="white">-සමාවෙන්න.</font><font color="white">
+<font color="white">-ජෙනිෆර්. ඔය නැටුම් ටික හරියට කරන්න.</font><font color="white"></font></font>
+
+115
+00:11:13,291 --> 00:11:14,708
+<font color="white">-හරි.</font><font color="white">
+<font color="white">-එතකොට මරුමි.</font><font color="white"></font></font>
+
+116
+00:11:15,208 --> 00:11:17,541
+<font color="white">-ඔයා වැඩියි. තව ටිකක් සැහැල්ලු වෙන්න.</font><font color="white">
+<font color="white">-හරි.</font><font color="white"></font></font>
+
+117
+00:11:17,625 --> 00:11:20,041
+<font color="white">අපි ආයෙත් මුල ඉඳන්ම කරමු.</font><font color="white"></font>
+
+118
+00:11:20,750 --> 00:11:22,000
+<font color="white">ඉතින්…</font><font color="white"></font>
+
+119
+00:11:22,083 --> 00:11:23,708
+<font color="white">ඔයා කවුද?</font><font color="white"></font>
+
+120
+00:11:26,750 --> 00:11:28,583
+<font color="white">මම හිතුවා ඔයා හරිම ලස්සනයි කියලා.</font><font color="white"></font>
+
+121
+00:11:29,250 --> 00:11:32,583
+<font color="white">ඒත් මට හිතුණා</font><font color="white">
+<font color="white">ඔයා සාමාන්‍ය ගෑනු කෙනෙක් නෙවෙයි කියලා.</font><font color="white"></font></font>
+
+122
+00:11:32,666 --> 00:11:34,041
+<font color="white">මට දැනගන්න ආස හිතුණා.</font><font color="white"></font>
+
+123
+00:11:35,000 --> 00:11:36,250
+<font color="white">ඔයාට හොඳට තේරෙනවා.</font><font color="white"></font>
+
+124
+00:11:36,750 --> 00:11:40,250
+<font color="white">ගොඩක් අයට හොයාගන්න බැහැ මම පිරිමියෙක් කියලා.</font><font color="white"></font>
+
+125
+00:11:41,166 --> 00:11:42,291
+<font color="white">මම…</font><font color="white"></font>
+
+126
+00:11:44,083 --> 00:11:46,916
+<font color="white">මටත් තාරකාවක් වෙන්න ඕනෙ. සෙයිකෝ මට්සුඩා වගේ.</font><font color="white"></font>
+
+127
+00:11:47,000 --> 00:11:48,666
+<font color="white">සමාවෙන්න, මොකක්?</font><font color="white"></font>
+
+128
+00:11:50,083 --> 00:11:51,875
+<font color="white">කරුණාකරලා මට මෙතන වැඩ කරන්න දෙන්න.</font><font color="white"></font>
+
+129
+00:11:53,125 --> 00:11:57,541
+<font color="white">ඔයාලා දැන් කළා වගේ</font><font color="white">
+<font color="white">මටත් සින්දු කියන්නයි නටන්නයි ඕනේ.</font><font color="white"></font></font>
+
+130
+00:12:00,208 --> 00:12:01,291
+<font color="white">ඒ වගේම…</font><font color="white"></font>
+
+131
+00:12:04,583 --> 00:12:06,000
+<font color="white">මම මීට කලින් මේ වගේ දෙයක් දැකලා නැහැ.</font><font color="white"></font>
+
+132
+00:12:09,208 --> 00:12:10,208
+<font color="white">මම…</font><font color="white"></font>
+
+133
+00:12:11,875 --> 00:12:15,041
+<font color="white">මම හැමදාම ආස කළේ</font><font color="white">
+<font color="white">ඒ වගේ ලස්සන, රැලි තියෙන සායවල් අඳින්න.</font><font color="white"></font></font>
+
+134
+00:12:15,541 --> 00:12:17,750
+<font color="white">ඒත් මට හැමතිස්සෙම කිව්වේ,</font><font color="white">
+<font color="white">"බැහැ, පිරිමි ළමයි අඳින්නේ කලිසම්" කියලා.</font><font color="white"></font></font>
+
+135
+00:12:18,958 --> 00:12:22,041
+<font color="white">ඉස්කෝලෙදි මට එයාලා සමනලයා කියලා කියනවා.</font><font color="white"></font>
+
+136
+00:12:24,250 --> 00:12:25,708
+<font color="white">මට ගෑනු පිරිමියා කියලත් කියනවා.</font><font color="white"></font>
+
+137
+00:12:26,333 --> 00:12:28,916
+<font color="white">මට මම මනුස්සයෙක් කියලාවත් දැනුණේ නැහැ,</font><font color="white">
+<font color="white">ඒක මට ගොඩක් දුකක් වුණා…</font><font color="white"></font></font>
+
+138
+00:12:29,000 --> 00:12:31,500
+<font color="white">ඔයාට දැන් ඔය රඟපෑම නවත්තන්න පුළුවන්.</font><font color="white"></font>
+
+139
+00:12:32,166 --> 00:12:33,375
+<font color="white">ජීවිතේ හැටි ඔහොම තමයි.</font><font color="white"></font>
+
+140
+00:12:34,375 --> 00:12:38,166
+<font color="white">ඔයා හිතනවද ඔයාට විතරයි අමාරු කියලා? ඔයාට වඩා</font><font color="white">
+<font color="white">ගොඩක් අමාරුවෙන් වැටුණු අය ඕනෙ තරම් ඉන්නවා.</font><font color="white"></font></font>
+
+141
+00:12:40,250 --> 00:12:43,708
+<font color="white">ඔයා විශේෂ කෙනෙක් නෙවෙයි.</font><font color="white">
+<font color="white">ඒක මතක තියාගන්න, එතකොට ඔයාට ගොඩක් දුර යන්න පුළුවන්.</font><font color="white"></font></font>
+
+142
+00:12:48,000 --> 00:12:49,375
+<font color="white">ඒත් කමක් නැහැ.</font><font color="white"></font>
+
+143
+00:12:50,500 --> 00:12:51,500
+<font color="white">මම ඔයාව බලාගන්නම්.</font><font color="white"></font>
+
+144
+00:12:53,333 --> 00:12:56,208
+<font color="white">-ඔයා ඇත්තටමද කියන්නේ?</font><font color="white">
+<font color="white">-කාන්තාවක් කවදාවත් බොරු කියන්නේ නැහැ.</font><font color="white"></font></font>
+
+145
+00:12:56,708 --> 00:12:58,666
+<font color="white">හොඳයි, සමහරවෙලාවට කියනවා.</font><font color="white"></font>
+
+146
+00:12:58,750 --> 00:13:02,125
+<font color="white">ඒත් මම ඔයාට මේ දේ කියන්නම්.</font><font color="white"></font>
+
+147
+00:13:03,666 --> 00:13:07,000
+<font color="white">ඔයාට මගේ ආයතනයේදී</font><font color="white">
+<font color="white">ඇටකටු දිරනකම්ම වැඩ කරන්න පුළුවන්,</font><font color="white"></font></font>
+
+148
+00:13:07,083 --> 00:13:08,708
+<font color="white">ඒත් ඔයාට කවදාවත් කාන්තාවක් වෙන්න බැහැ.</font><font color="white"></font>
+
+149
+00:13:09,750 --> 00:13:10,916
+<font color="white">හරි.</font><font color="white"></font>
+
+150
+00:13:12,166 --> 00:13:15,791
+<font color="white">ඒත් ඔයාට "නිව්හාෆ්" කෙනෙක් වෙන්න පුළුවන්.</font><font color="white"></font>
+
+151
+00:13:18,083 --> 00:13:19,375
+<font color="white">බොහොම ස්තූතියි!</font><font color="white"></font>
+
+152
+00:13:26,666 --> 00:13:29,875
+<font color="white">අපේ පන්තියට අනිත් පන්තිවලට වඩා</font><font color="white">
+<font color="white">හදිසි ප්‍රශ්න පත්‍ර ගොඩක් දෙනවා.</font><font color="white"></font></font>
+
+153
+00:13:29,958 --> 00:13:31,666
+<font color="white">මේක නම් මහා වදයක්.</font><font color="white"></font>
+
+154
+00:13:32,416 --> 00:13:35,791
+<font color="white">අපි හිතුවා ඉස්කෝලෙ ඇරුණම</font><font color="white">
+<font color="white">ලයිබ්‍රියට ගිහින් පාඩම් කරන්න කියලා.</font><font color="white"></font></font>
+
+155
+00:13:37,166 --> 00:13:38,583
+<font color="white">ලයිබ්‍රි එකේ පාඩම් කරනවා?</font><font color="white"></font>
+
+156
+00:13:38,666 --> 00:13:40,958
+<font color="white">අපි හැමෝම එකිනෙකාට උදව් කරගන්නවා.</font><font color="white"></font>
+
+157
+00:13:47,583 --> 00:13:48,750
+<font color="white">හරි.</font><font color="white"></font>
+
+158
+00:13:48,833 --> 00:13:50,708
+<font color="white">හොඳට පාඩම් කරන්න. පිරිමියෙක් නම් හරි දේ කරන්න ඕනෙ.</font><font color="white"></font>
+
+159
+00:13:50,791 --> 00:13:51,875
+<font color="white">අනිවාර්යයෙන්ම!</font><font color="white"></font>
+
+160
+00:13:51,958 --> 00:13:54,708
+<font color="white">මම ඔයා පොතක් අතට ගන්නවාවත් දැකලා නැහැ.</font><font color="white"></font>
+
+161
+00:13:54,791 --> 00:13:56,500
+<font color="white">-ඔයා දන්නවද?</font><font color="white">
+<font color="white">-කටවහපන්, උඹ!</font><font color="white"></font></font>
+
+162
+00:14:01,541 --> 00:14:03,791
+<font color="white">රසයි! මම අම්මගෙ මේ කෑම එකට ගොඩක් ආසයි.</font><font color="white"></font>
+
+163
+00:14:04,916 --> 00:14:07,166
+<font color="white">කෙන්ජි කියන්නේ ගොඩක් හොඳ ළමයෙක්.</font><font color="white"></font>
+
+164
+00:14:07,708 --> 00:14:08,708
+<font color="white">බලන් ඉන්නකෝ.</font><font color="white"></font>
+
+165
+00:14:09,208 --> 00:14:12,041
+<font color="white">එයා දවසක දොස්තර කෙනෙක්</font><font color="white">
+<font color="white">එහෙමත් නැත්නම් දේශපාලනඥයෙක් වෙයි.</font><font color="white"></font></font>
+
+166
+00:14:12,541 --> 00:14:14,166
+<font color="white">-ඔයාට පුළුවන්, කෙන්ජි.</font><font color="white">
+<font color="white">-පිස්සුද.</font><font color="white"></font></font>
+
+167
+00:14:14,250 --> 00:14:18,166
+<font color="white">එයා එච්චර මහන්සි වෙද්දි එහෙම කියන්න එපා.</font><font color="white"></font>
+
+168
+00:14:28,958 --> 00:14:30,875
+<font color="white">සමාවෙන්න, ආච්චි.</font><font color="white"></font>
+
+169
+00:14:32,458 --> 00:14:36,791
+<font color="white">මම දොස්තර කෙනෙක්වත් දේශපාලනඥයෙක්වත් වෙන්නේ නැහැ.</font><font color="white"></font>
+
+170
+00:14:41,416 --> 00:14:43,083
+<font color="white">මම "නිව්හාෆ්" කෙනෙක් වෙනවා.</font><font color="white"></font>
+
+171
+00:14:44,333 --> 00:14:45,625
+<font color="white">ඔයා ආයෙමත් පපුව හදාගත්තද?</font><font color="white"></font>
+
+172
+00:14:45,708 --> 00:14:48,291
+<font color="white">-ඔයාගෙ අත් ටිකකුත් හදාගත්තා නම් හරි.</font><font color="white">
+<font color="white">-වේසි!</font><font color="white"></font></font>
+
+173
+00:14:49,375 --> 00:14:50,625
+<font color="white">උඹත් එහෙම තමයි.</font><font color="white"></font>
+
+174
+00:14:51,416 --> 00:14:53,250
+<font color="white">ඒයි, උඹ දැන් කොච්චර ඩෝස් එකක් ගන්නවද?</font><font color="white"></font>
+
+175
+00:14:53,333 --> 00:14:54,791
+<font color="white">දවසට පහක්.</font><font color="white"></font>
+
+176
+00:14:54,875 --> 00:14:56,125
+<font color="white">-පහක්?</font><font color="white">
+<font color="white">-ඇත්තටමද?</font><font color="white"></font></font>
+
+177
+00:14:56,208 --> 00:14:57,583
+<font color="white">ඒක ආරක්ෂිතද?</font><font color="white"></font>
+
+178
+00:14:57,666 --> 00:14:59,958
+<font color="white">මම හැමදාම වමනේ දානවා.</font><font color="white"></font>
+
+179
+00:15:00,041 --> 00:15:01,708
+<font color="white">ඒත් පපුව ලොකු වෙන නිසා කමක් නැහැ.</font><font color="white"></font>
+
+180
+00:15:01,791 --> 00:15:02,958
+<font color="white">මාරයිනෙ!</font><font color="white"></font>
+
+181
+00:15:03,041 --> 00:15:05,333
+<font color="white">මට විශ්වාසයි! ඔයාට දැන් නියම ගෑනියෙක් වගේ දැනෙනවා ඇති.</font><font color="white"></font>
+
+182
+00:15:05,416 --> 00:15:07,208
+<font color="white">මට ඒක හොඳටම දැනෙනවා.</font><font color="white"></font>
+
+183
+00:15:07,291 --> 00:15:08,750
+<font color="white">ඔයාට "දැනෙනවා"?</font><font color="white"></font>
+
+184
+00:15:08,833 --> 00:15:10,041
+<font color="white">ඒ කතාව ඔයාට ගැළපෙන්නේ නැහැ.</font><font color="white"></font>
+
+185
+00:15:10,125 --> 00:15:12,958
+<font color="white">පිටින් පෙනුණේ නැති වුණාට,</font><font color="white">
+<font color="white">මම පිස්සුවෙන් වගේ ඉන්ජෙක්ෂන් ගහගන්නවා.</font><font color="white"></font></font>
+
+186
+00:15:13,916 --> 00:15:17,666
+<font color="white">ඒත් මම වැඩියෙන්ම කැමති</font><font color="white">
+<font color="white">මස් වලින් එන හෝමෝන වලට.</font><font color="white"></font></font>
+
+187
+00:15:17,750 --> 00:15:19,791
+<font color="white">හෝමෝන! හෝමෝන! හෝමෝන!</font><font color="white"></font>
+
+188
+00:15:19,875 --> 00:15:22,500
+<font color="white">හෝමෝන! හෝමෝන! හෝමෝන! හෝමෝන!</font><font color="white"></font>
+
+189
+00:15:23,250 --> 00:15:25,583
+<font color="white">මම මරුමි-සන් වෙනුවෙන් ඒ දේ කරන්නම්,</font><font color="white"></font>
+
+190
+00:15:25,666 --> 00:15:29,541
+<font color="white">අකි-සන්ගේ ගෙදරට ගිහින්, ඊටපස්සේ…</font><font color="white"></font>
+
+191
+00:15:46,458 --> 00:15:47,750
+<font color="white">ඒයි, අලුත් කෙනා.</font><font color="white"></font>
+
+192
+00:15:47,833 --> 00:15:49,333
+<font color="white">මට ඔයාට වැඩක් පවරන්න තියෙනවා.</font><font color="white"></font>
+
+193
+00:15:49,416 --> 00:15:50,958
+<font color="white">මට මගේ බෙහෙත් ටික ගෙනත් දෙන්න පුළුවන්ද?</font><font color="white"></font>
+
+194
+00:15:51,041 --> 00:15:53,166
+<font color="white">පුළුවන්.</font><font color="white"></font>
+
+195
+00:16:22,791 --> 00:16:24,750
+<font color="white">එයා මාර ලස්සනයි නේද?</font><font color="white"></font>
+
+196
+00:16:34,250 --> 00:16:35,958
+<font color="white">මම ගොඩක් ලස්සනයි නේද!</font><font color="white"></font>
+
+197
+00:16:41,375 --> 00:16:44,083
+<font color="white">-ඒයි, ලස්සන කෙල්ලේ!</font><font color="white">
+<font color="white">-වාව්, එයා මාර ලස්සනයි!</font><font color="white"></font></font>
+
+198
+00:16:47,333 --> 00:16:51,916
+<font color="white"><i>කරුණාකරලා කුමිකෝ යමෂිටාගේ</i></font><font color="white">
+<font color="white"><i>මේ සින්දුව රසවිඳින්න.</i></font></font><font color="white"></font>
+
+199
+00:16:52,000 --> 00:16:54,791
+<font color="white"><i>රතු පාට ඉර</i></font><font color="white"></font>
+
+200
+00:16:55,291 --> 00:16:57,166
+<font color="white"><i>ඇය පුච්චනවා, ඇය දවනවා</i></font><font color="white"></font>
+
+201
+00:16:57,250 --> 00:16:58,500
+<font color="white">මම ඔයාව එළියට එක්කන් යන්නද? සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font>
+
+202
+00:16:58,583 --> 00:17:01,333
+<font color="white"><i>රස්නෙට දිලිසෙන වාතය පවා</i></font><font color="white"></font>
+
+203
+00:17:01,958 --> 00:17:06,625
+<font color="white"><i>ඇය ඇවිදන් යද්දි පණ ගහලා එනවා</i></font><font color="white"></font>
+
+204
+00:17:07,750 --> 00:17:09,875
+<font color="white"><i>ඇගේ පිරිසිදු ලස්සන මූණත් එක්ක</i></font><font color="white"></font>
+
+205
+00:17:11,041 --> 00:17:14,625
+<font color="white"><i>ඇගේ බැල්ම</i></font><font color="white"></font>
+
+206
+00:17:14,708 --> 00:17:17,750
+<font color="white"><i>ගිම්හානයේ කැඩපතක් වගෙයි</i></font><font color="white"></font>
+
+207
+00:17:18,541 --> 00:17:21,208
+<font color="white"><i>ඇගේ ලස්සන අව්කණ්නාඩි ටිකක් පහත් කරලා</i></font><font color="white"></font>
+
+208
+00:17:21,875 --> 00:17:26,208
+<font color="white"><i>ඇගේ ඇස් ඔයාගෙ ඇස් එක්ක ගැටෙනවා</i></font><font color="white"></font>
+
+209
+00:17:27,541 --> 00:17:29,833
+<font color="white"><i>ඇය ඔයාව බයෙන් පුච්චලා දානවා</i></font><font color="white"></font>
+
+210
+00:17:31,583 --> 00:17:34,125
+<font color="white"><i>ඇය ඔයාගෙ සිතුවිලි අවුල් කරනවා</i></font><font color="white"></font>
+
+211
+00:17:35,000 --> 00:17:37,583
+<font color="white"><i>ඇය ඔයාගෙ හැඟීම් ගිනි තියන්නයි යන්නේ</i></font><font color="white"></font>
+
+212
+00:17:38,125 --> 00:17:42,750
+<font color="white"><i>ඔයාගෙ බිඳුණු හදවත</i></font><font color="white">
+<font color="white"><i>කෑලි වලට කැඩිලා යාවි</i></font></font><font color="white"></font>
+
+213
+00:17:44,916 --> 00:17:47,375
+<font color="white"><i>ඇය තමයි සමකයේ ඉන්න ලස්සනම කෙනා</i></font><font color="white"></font>
+
+214
+00:17:48,333 --> 00:17:51,250
+<font color="white"><i>ආදරය කියන්නේ රස්නෙ උපනිවර්තන කලාපයක් වගේ</i></font><font color="white"></font>
+
+215
+00:17:51,333 --> 00:17:54,166
+<font color="white"><i>ඇය තමයි සමකයේ ඉන්න ලස්සනම කෙනා</i></font><font color="white"></font>
+
+216
+00:17:54,916 --> 00:17:58,500
+<font color="white"><i>ඇගේ දැවෙන වැළඳගැනීම ගැන පරිස්සම් වෙන්න</i></font><font color="white"></font>
+
+217
+00:17:58,583 --> 00:18:00,208
+<font color="white"><i>මගේ හදවත! ඒක ගැහෙනවා!</i></font><font color="white"></font>
+
+218
+00:18:00,291 --> 00:18:01,458
+<font color="white">ස්තූතියි!</font><font color="white"></font>
+
+219
+00:18:01,958 --> 00:18:03,333
+<font color="white"><i>ඩග්-ඩග්! ඩග්-ඩග්!</i></font><font color="white"></font>
+
+220
+00:18:04,833 --> 00:18:07,416
+<font color="white"><i>ඇය තමයි සමකයේ ඉන්න ලස්සනම කෙනා</i></font><font color="white"></font>
+
+221
+00:18:08,125 --> 00:18:11,333
+<font color="white"><i>ආදරය කියන්නේ රස්නෙ උපනිවර්තන කලාපයක් වගේ</i></font><font color="white"></font>
+
+222
+00:18:11,416 --> 00:18:13,833
+<font color="white"><i>ඇය තමයි සමකයේ ඉන්න ලස්සනම කෙනා</i></font><font color="white"></font>
+
+223
+00:18:14,750 --> 00:18:18,375
+<font color="white"><i>ඇගේ දැවෙන වැළඳගැනීම ගැන පරිස්සම් වෙන්න</i></font><font color="white"></font>
+
+224
+00:18:18,458 --> 00:18:19,958
+<font color="white"><i>මගේ හදවත! ඒක ගැහෙනවා!</i></font><font color="white"></font>
+
+225
+00:18:21,791 --> 00:18:23,291
+<font color="white"><i>ඩග්-ඩග්! ඩග්-ඩග්!</i></font><font color="white"></font>
+
+226
+00:18:51,166 --> 00:18:55,708
+<font color="white">වඩා ප්ලාස්ටික් ශල්‍ය සායනය</font><font color="white">
+<font color="white">රූපලාවන්‍ය සහ ප්ලාස්ටික් ශල්‍යකර්ම</font><font color="white"></font></font>
+
+227
+00:19:22,875 --> 00:19:25,125
+<font color="white">මම කියන්නේ ඒක අවුලක් නෑ!</font><font color="white"></font>
+
+228
+00:19:25,791 --> 00:19:27,000
+<font color="white">මම ආයෙත් කියන්නද?</font><font color="white"></font>
+
+229
+00:19:27,708 --> 00:19:30,541
+<font color="white">ඔයාගෙ ඇස්වල තවත් වැඩ කරලා</font><font color="white">
+<font color="white">කිසිම තේරුමක් නැහැ.</font><font color="white"></font></font>
+
+230
+00:19:30,625 --> 00:19:35,041
+<font color="white">ඔයාට ඩබල් අයිලිඩ් නෙවෙයි,</font><font color="white">
+<font color="white">කැත විදිහට හතර ගුණයක් වේවි!</font><font color="white"></font></font>
+
+231
+00:19:36,708 --> 00:19:39,208
+<font color="white">දෙකක් නෙවෙයි. හතරක්.</font><font color="white">
+<font color="white">හයක් වුණත් වෙන්න පුළුවන්. ඔයාට ඒකද ඕනේ?</font><font color="white"></font></font>
+
+232
+00:19:39,291 --> 00:19:40,333
+<font color="white">ඔයාට මොකක්ද වෙලා තියෙන්නේ?</font><font color="white"></font>
+
+233
+00:19:41,125 --> 00:19:44,375
+<font color="white">අපි මේ ඔක්කොම කරලත්,</font><font color="white">
+<font color="white">මේකද ඔයාට කරන්න පුළුවන් හොඳම දේ?</font><font color="white"></font></font>
+
+234
+00:19:44,458 --> 00:19:46,625
+<font color="white">මම මේ කියන්නේ</font><font color="white">
+<font color="white">ඔයාට හොඳම දේ මොකක්ද කියන එකයි.</font><font color="white"></font></font>
+
+235
+00:19:47,166 --> 00:19:49,666
+<font color="white">අනික ඔයාගෙ නහයෙ සර්ජරි එක</font><font color="white">
+<font color="white">වරද්දපු කෙනා පස්සෙ යන්න.</font><font color="white"></font></font>
+
+236
+00:19:49,750 --> 00:19:51,916
+<font color="white">සල්ලි අරගෙන, මාගාවට එන්න.</font><font color="white">
+<font color="white">මට පුළුවන් උපරිමෙන් මම ඒක හදලා දෙන්නම්.</font><font color="white"></font></font>
+
+237
+00:19:52,000 --> 00:19:53,333
+<font color="white">කමක් නෑ. මම යනවා.</font><font color="white"></font>
+
+238
+00:19:56,250 --> 00:19:58,041
+<font color="white">මේ තැන නම් මහා ජරාවක්!</font><font color="white"></font>
+
+239
+00:19:58,125 --> 00:19:59,291
+<font color="white">මම වෙන තැනකට යනවා!</font><font color="white"></font>
+
+240
+00:20:00,583 --> 00:20:03,416
+<font color="white">කරුණාකරලා යන්න එපා.</font><font color="white">
+<font color="white">ඔයාගෙ සල්ලි නාස්ති වෙන එක විතරයි වෙන්නේ…</font><font color="white"></font></font>
+
+241
+00:20:04,708 --> 00:20:05,708
+<font color="white">මගුල…</font><font color="white"></font>
+
+242
+00:20:05,791 --> 00:20:06,791
+<font color="white">සමාවෙන්න.</font><font color="white"></font>
+
+243
+00:20:16,708 --> 00:20:19,250
+<font color="white">වඩා ප්ලාස්ටික් ශල්‍ය සායනය</font><font color="white">
+<font color="white">ප්‍රෙමරින් - ජෝර්ඩන් පබ්</font><font color="white"></font></font>
+
+244
+00:20:24,583 --> 00:20:27,458
+<font color="white">අපි ඇත්තටම හරිම ලස්සනයි.</font><font color="white"></font>
+
+245
+00:20:27,541 --> 00:20:29,166
+<font color="white">ඒක අමුතුවෙන් කියන්න ඕනෙ දෙයක් නෙවෙයිනේ.</font><font color="white"></font>
+
+246
+00:20:29,250 --> 00:20:30,250
+<font color="white">මම ඔයා එක්ක නෙවෙයි කතා කළේ.</font><font color="white"></font>
+
+247
+00:20:31,000 --> 00:20:32,750
+<font color="white">මම කතා කළේ මගේ ඡායාව එක්ක.</font><font color="white"></font>
+
+248
+00:20:33,250 --> 00:20:36,083
+<font color="white">හරි, වයසට යද්දි අත්දැකීම් ලැබෙනවා තමයි.</font><font color="white"></font>
+
+249
+00:20:36,583 --> 00:20:38,166
+<font color="white">මට ඔයාට දෙයක් දෙකක් උගන්නන්න පුළුවන්.</font><font color="white"></font>
+
+250
+00:20:39,166 --> 00:20:42,208
+<font color="white">-මම හොඳින්, ස්තූතියි.</font><font color="white">
+<font color="white">-අනේ ඔයා.</font><font color="white"></font></font>
+
+251
+00:20:42,291 --> 00:20:43,541
+<font color="white">සමාවෙන්න.</font><font color="white"></font>
+
+252
+00:20:45,500 --> 00:20:47,250
+<font color="white">දොස්තරට හොඳටම කේන්ති ගිහින් හිටියේ.</font><font color="white"></font>
+
+253
+00:20:48,541 --> 00:20:51,541
+<font color="white">මම බය වුණා, ඒ නිසා මම අපේ බිස්නස් කාඩ් එක තියලා ආවා.</font><font color="white"></font>
+
+254
+00:20:52,083 --> 00:20:53,500
+<font color="white">සිරාවටම?</font><font color="white"></font>
+
+255
+00:20:55,333 --> 00:20:58,500
+<font color="white">ඔව්, එයා ටිකක් බයහිතෙන කෙනෙක් වෙන්න පුළුවන්.</font><font color="white"></font>
+
+256
+00:20:58,583 --> 00:21:00,041
+<font color="white">ඒත් ඔයා දිහා බලන්නකෝ!</font><font color="white"></font>
+
+257
+00:21:01,083 --> 00:21:02,541
+<font color="white">මේ පෙනුම ඔයාට හොඳටම ගැළපෙනවා.</font><font color="white"></font>
+
+258
+00:21:03,291 --> 00:21:04,333
+<font color="white">නේද?</font><font color="white"></font>
+
+259
+00:21:04,500 --> 00:21:05,750
+<font color="white">බොහොම ස්තූතියි!</font><font color="white"></font>
+
+260
+00:21:06,500 --> 00:21:08,250
+<font color="white">ඔව්, ඒත් මේක මතක තියාගන්න.</font><font color="white"></font>
+
+261
+00:21:08,958 --> 00:21:11,083
+<font color="white">ඔයාට තාමත් තව ටිකක්</font><font color="white">
+<font color="white">ලොකු වෙන්න තියෙනවා.</font><font color="white"></font></font>
+
+262
+00:21:11,708 --> 00:21:13,791
+<font color="white">මම ඔයාට කියන්නම්. මටත් එහෙම වුණා.</font><font color="white"></font>
+
+263
+00:21:13,875 --> 00:21:17,125
+<font color="white">සමහරුන්ගේ වැඩිවියට පත්වීම පරක්කුයි,</font><font color="white">
+<font color="white">හැබැයි ඒක කෝච්චියක් හැප්පෙනවා වගේ දැනෙයි.</font><font color="white"></font></font>
+
+264
+00:21:17,208 --> 00:21:18,416
+<font color="white">ඔයා හැප්පුණේ නම් කෝච්චියක තමයි.</font><font color="white"></font>
+
+265
+00:21:18,500 --> 00:21:21,125
+<font color="white">ඒක නම් ඇත්ත, සහෝදරී.</font><font color="white"></font>
+
+266
+00:21:21,208 --> 00:21:23,958
+<font color="white">-අනිවාර්යයෙන්ම.</font><font color="white">
+<font color="white">-ඔයා මොනවද කෑවේ? ඔයා නිකන්ම පිම්බුණානෙ!</font><font color="white"></font></font>
+
+267
+00:22:16,125 --> 00:22:17,250
+<font color="white">මොකක්ද ප්‍රශ්නෙ, කෙන්ජි?</font><font color="white"></font>
+
+268
+00:22:18,000 --> 00:22:19,000
+<font color="white">සනීප මදිද?</font><font color="white"></font>
+
+269
+00:22:20,875 --> 00:22:22,416
+<font color="white">මම හිතන්නේ කෑව දේ අවුලක්.</font><font color="white"></font>
+
+270
+00:22:25,833 --> 00:22:27,208
+<font color="white">ඒක එළියට දැම්මට පස්සේ මට දැන් ටිකක් හොඳයි.</font><font color="white"></font>
+
+271
+00:22:28,625 --> 00:22:30,666
+<font color="white">-ඔයාගෙ මූණ සුදුමැලි වෙලා.</font><font color="white">
+<font color="white">-මම හොඳින්.</font><font color="white"></font></font>
+
+272
+00:22:32,291 --> 00:22:34,625
+<font color="white">ඔයා ටිකක් විවේක ගන්න ඕනේ.</font><font color="white"></font>
+
+273
+00:22:41,750 --> 00:22:44,875
+<font color="white">ඔයා ගොඩක් වැඩිපුර බෙහෙත් බීලා.</font><font color="white"></font>
+
+274
+00:22:48,208 --> 00:22:50,041
+<font color="white">මේවා අරක්කු නෙවෙයි. මේවා පෙති.</font><font color="white"></font>
+
+275
+00:22:50,875 --> 00:22:51,875
+<font color="white">ඔයා ඔයාගෙ ඇඟ විනාශ කරගනීවි.</font><font color="white"></font>
+
+276
+00:22:55,916 --> 00:22:56,916
+<font color="white">මට සමාවෙන්න.</font><font color="white"></font>
+
+277
+00:22:59,458 --> 00:23:00,583
+<font color="white">මම මීට වඩා පරිස්සම් වෙන්නම්.</font><font color="white"></font>
+
+278
+00:23:01,708 --> 00:23:02,833
+<font color="white">හොඳයි.</font><font color="white"></font>
+
+279
+00:23:03,666 --> 00:23:05,041
+<font color="white">අපි කතා කරලා ඉවරයි. යන්න.</font><font color="white"></font>
+
+280
+00:23:10,000 --> 00:23:13,333
+<font color="white">ඒත් තව එක දෙයක් තියෙනවා.</font><font color="white"></font>
+
+281
+00:23:16,875 --> 00:23:18,125
+<font color="white">ඒ මොකක්ද?</font><font color="white"></font>
+
+282
+00:23:20,250 --> 00:23:22,625
+<font color="white">මම ඔයාව ස්ටේජ් එකට දාන්නයි යන්නේ.</font><font color="white"></font>
+
+283
+00:23:24,916 --> 00:23:25,916
+<font color="white">ඇත්තටම?</font><font color="white"></font>
+
+284
+00:23:27,125 --> 00:23:28,458
+<font color="white">"අයි" කියන නමට කැමතිද?</font><font color="white"></font>
+
+285
+00:23:30,958 --> 00:23:31,958
+<font color="white">අයි?</font><font color="white"></font>
+
+286
+00:23:32,041 --> 00:23:33,291
+<font color="white">ඔයාගෙ ස්ටේජ් එකේ නමට.</font><font color="white"></font>
+
+287
+00:23:33,375 --> 00:23:35,375
+<font color="white">ඔයාට තවත් "කෙන්ජි" කියලා යන්න බැහැ.</font><font color="white"></font>
+
+288
+00:23:36,208 --> 00:23:38,791
+<font color="white">"අයි" කියන නම ඔයාට ලැබිය යුතු ආදරය ලබාදේවි.</font><font color="white"></font>
+
+289
+00:23:44,583 --> 00:23:45,583
+<font color="white">අයි.</font><font color="white"></font>
+
+290
+00:23:47,875 --> 00:23:51,000
+<font color="white">කෙන්ජි දැන් ගොඩක් රෑ වෙලානේ</font><font color="white">
+<font color="white">ගෙදර එන්නේ, නේද?</font><font color="white"></font></font>
+
+291
+00:23:52,083 --> 00:23:55,083
+<font color="white">එයා ඉස්කෝලේ යන එකත් නැවැත්තුවා,</font><font color="white">
+<font color="white">ඉතින් එයා මොන මගුලක් කරනවා ඇද්ද?</font><font color="white"></font></font>
+
+292
+00:23:55,833 --> 00:23:57,708
+<font color="white">ඔයා එච්චරම බයවෙලා නම් එයාගෙන් අහන්නකෝ?</font><font color="white"></font>
+
+293
+00:23:57,791 --> 00:24:00,541
+<font color="white">මෝඩයෙක් වෙන්න එපා. ඒක අම්මගෙ වැඩක්.</font><font color="white"></font>
+
+294
+00:24:02,041 --> 00:24:03,250
+<font color="white">අම්මේ. මේක ඔයාගෙද?</font><font color="white"></font>
+
+295
+00:24:04,000 --> 00:24:05,083
+<font color="white">මට මේක බිම වැටිලා තියෙද්දි හම්බවුණේ.</font><font color="white"></font>
+
+296
+00:24:08,291 --> 00:24:09,958
+<font color="white">මට ඔය වගේ ගොඩක් දීප්තිමත් පාටවල් අඳින්න බැහැ.</font><font color="white"></font>
+
+297
+00:24:10,041 --> 00:24:11,166
+<font color="white">බැරිද?</font><font color="white"></font>
+
+298
+00:24:12,833 --> 00:24:13,833
+<font color="white">තමුසේ.</font><font color="white"></font>
+
+299
+00:24:14,791 --> 00:24:15,916
+<font color="white">මම කිසිම දෙයක් දන්නේ නැහැ.</font><font color="white"></font>
+
+300
+00:24:16,000 --> 00:24:20,541
+<font color="white">මම පොරොන්දු වුණා නේද?</font><font color="white">
+<font color="white">මම කිව්වා මගේ හොර වැඩ දැන් ඉවරයි කියලා.</font><font color="white"></font></font>
+
+301
+00:24:20,625 --> 00:24:23,000
+<font color="white">-මොකක්ද කිව්වේ?</font><font color="white">
+<font color="white">-තාත්තා නම් අමාරුවක වැටිලා. සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font></font>
+
+302
+00:25:37,791 --> 00:25:39,208
+<font color="white">බොහොම ස්තූතියි!</font><font color="white"></font>
+
+303
+00:25:39,791 --> 00:25:41,166
+<font color="white">මේක ජීවිතේටයි ඇට දෙකටයි සම්බන්ධ ප්‍රශ්නයක්!</font><font color="white"></font>
+
+304
+00:25:44,208 --> 00:25:45,833
+<font color="white">මේක නම් මාර අමුතු තැනක්.</font><font color="white"></font>
+
+305
+00:26:06,666 --> 00:26:13,375
+<font color="white"><i>වැල්ලෙ තනි අඩිපාරක්</i></font><font color="white"></font>
+
+306
+00:26:13,458 --> 00:26:17,750
+<font color="white"><i>මටම කියලා නිදහස් වෙලාවක්</i></font><font color="white"></font>
+
+307
+00:26:21,750 --> 00:26:24,333
+<font color="white"><i>මම හැරිලා බලනවා</i></font><font color="white"></font>
+
+308
+00:26:25,375 --> 00:26:28,250
+<font color="white"><i>ඈතින් ඉන්න අමුතු කෙනෙක් දිහා</i></font><font color="white"></font>
+
+309
+00:26:28,333 --> 00:26:32,875
+<font color="white"><i>එයා වෙරළ දිගේ මා දිහාට දුවගෙන එනවා</i></font><font color="white"></font>
+
+310
+00:26:35,708 --> 00:26:41,625
+<font color="white"><i>එකපාරටම මගේ පිට දිගේ සීතලක් යනවා</i></font><font color="white"></font>
+
+311
+00:26:41,708 --> 00:26:47,083
+<font color="white"><i>ඒ තමයි ආදරයේ මිහිරි පෙරනිමිත්තක්</i></font><font color="white"></font>
+
+312
+00:26:47,166 --> 00:26:49,000
+<font color="white"><i>මට දැනෙනවා</i></font><font color="white"></font>
+
+313
+00:26:49,083 --> 00:26:52,458
+<font color="white"><i>අපේ හමුවීම</i></font><font color="white"></font>
+
+314
+00:26:52,541 --> 00:26:56,375
+<font color="white"><i>හරිම සෙමින් වෙන්නේ</i></font><font color="white"></font>
+
+315
+00:26:56,458 --> 00:26:59,583
+<font color="white"><i>පොඩි කැරකෙන ගතියක් එක්ක</i></font><font color="white"></font>
+
+316
+00:27:00,083 --> 00:27:03,208
+<font color="white"><i>ඒක අපිව ඇතුළට අඬගහනවා</i></font><font color="white"></font>
+
+317
+00:27:03,791 --> 00:27:07,208
+<font color="white"><i>අපේ හමුවීම</i></font><font color="white"></font>
+
+318
+00:27:07,291 --> 00:27:10,791
+<font color="white"><i>හරිම සෙමින් වෙන්නේ</i></font><font color="white"></font>
+
+319
+00:27:11,291 --> 00:27:14,416
+<font color="white"><i>මගේ ඇස්වලට</i></font><font color="white"></font>
+
+320
+00:27:15,000 --> 00:27:20,833
+<font color="white"><i>ඔයාගෙ මේ රූපය</i></font><font color="white"></font>
+
+321
+00:27:28,708 --> 00:27:30,708
+<font color="white">ඉතින්, ඔයා මොනවද කරන්නේ?</font><font color="white"></font>
+
+322
+00:27:33,083 --> 00:27:34,166
+<font color="white">මම හිතන්නේ මම දොස්තර කෙනෙක්.</font><font color="white"></font>
+
+323
+00:27:35,208 --> 00:27:36,208
+<font color="white">ඔයා දොස්තර කෙනෙක්ද?</font><font color="white"></font>
+
+324
+00:27:38,291 --> 00:27:40,333
+<font color="white">හොඳයි එහෙනම්, ඩොක්ටර්.</font><font color="white"></font>
+
+325
+00:27:40,958 --> 00:27:42,458
+<font color="white">මගේ රඟපෑම කොහොමද?</font><font color="white"></font>
+
+326
+00:27:44,208 --> 00:27:45,208
+<font color="white">ඔයා ඒකෙන් මොකක්ද අදහස් කරන්නේ?</font><font color="white"></font>
+
+327
+00:27:45,750 --> 00:27:48,958
+<font color="white">ඒක මගේ පළවෙනිම රඟපෑම.</font><font color="white"></font>
+
+328
+00:27:50,708 --> 00:27:51,708
+<font color="white">ඒක එහෙමද?</font><font color="white"></font>
+
+329
+00:27:54,208 --> 00:27:55,458
+<font color="white">මම හිතන්නේ ඔයා…</font><font color="white"></font>
+
+330
+00:28:01,375 --> 00:28:02,500
+<font color="white">පුදුම සහගතයි.</font><font color="white"></font>
+
+331
+00:28:05,625 --> 00:28:07,291
+<font color="white">ඔයාට කිසිම බයක් තිබුණේ නැහැ.</font><font color="white"></font>
+
+332
+00:28:10,208 --> 00:28:12,458
+<font color="white">හරියට ඔයා ඉපදිලා තියෙන්නේ ස්ටේජ් එකටමයි වගේ.</font><font color="white"></font>
+
+333
+00:28:19,583 --> 00:28:20,791
+<font color="white">මා දිහා බලන්න. මම හොඳටම බීලා.</font><font color="white"></font>
+
+334
+00:29:15,208 --> 00:29:18,291
+<font color="white">මගේ අම්මා තමයි මට ඒ රැලි තියෙන සාය මහලා දුන්නේ.</font><font color="white"></font>
+
+335
+00:29:18,791 --> 00:29:20,166
+<font color="white">එයාද දුන්නේ?</font><font color="white"></font>
+
+336
+00:29:21,166 --> 00:29:23,333
+<font color="white">ඉතින් ඔයා ගායන තරඟයට</font><font color="white">
+<font color="white">ලස්සනට ඇඳගෙන ගියාද?</font><font color="white"></font></font>
+
+337
+00:29:26,041 --> 00:29:27,916
+<font color="white">ඔක්කොම පිරිමි ළමයි මට හිනාවුණා.</font><font color="white"></font>
+
+338
+00:29:29,958 --> 00:29:31,041
+<font color="white">එයාලා ඔක්කොම පස්සට ගියා.</font><font color="white"></font>
+
+339
+00:29:32,583 --> 00:29:33,875
+<font color="white">කිව්වා මම අමුතු එකෙක් කියලා.</font><font color="white"></font>
+
+340
+00:29:35,958 --> 00:29:36,958
+<font color="white">අමුතු එකෙක්?</font><font color="white"></font>
+
+341
+00:29:39,458 --> 00:29:40,458
+<font color="white">මොකක්?</font><font color="white"></font>
+
+342
+00:29:41,958 --> 00:29:42,958
+<font color="white">මුකුත් නැහැ.</font><font color="white"></font>
+
+343
+00:29:43,583 --> 00:29:44,791
+<font color="white">ඒක මට හිතෙන විදිහ විතරයි.</font><font color="white"></font>
+
+344
+00:29:46,500 --> 00:29:49,333
+<font color="white">ඒත් මිනිස්සු ඔයාට "අමුතු එකෙක්" කිව්වම,</font><font color="white">
+<font color="white">ඒකෙන් කියවෙන්නේ එයාලට ඔයාව තේරෙන්නේ නැහැ කියන එකයි.</font><font color="white"></font></font>
+
+345
+00:29:51,041 --> 00:29:55,291
+<font color="white">එක්කෙනෙක්ට හරි ඔයාව තේරෙනවා නම්,</font><font color="white">
+<font color="white">ඒකෙන් කියවෙන්නේ ඔයා අමුතු එකෙක් නෙවෙයි කියන එකයි.</font><font color="white"></font></font>
+
+346
+00:30:00,375 --> 00:30:01,375
+<font color="white">සමාවෙන්න. ඒක ටිකක් අමුතු කතාවක් වුණා.</font><font color="white"></font>
+
+347
+00:30:02,875 --> 00:30:05,291
+<font color="white">ඔයා දිහා බලන්නකෝ.</font><font color="white">
+<font color="white">ඔයාට හොඳ දේවල් කියන්නත් පුළුවන්.</font><font color="white"></font></font>
+
+348
+00:30:09,625 --> 00:30:12,083
+<font color="white">ඔයාට එහෙම හිතෙන නිසා,</font><font color="white">
+<font color="white">මට ඔයාගෙන් දෙයක් අහන්න තියෙනවා.</font><font color="white"></font></font>
+
+349
+00:30:12,666 --> 00:30:13,666
+<font color="white">ඒ මොකක්ද?</font><font color="white"></font>
+
+350
+00:30:15,083 --> 00:30:17,750
+<font color="white">-ඒක සල්ලි සම්බන්ධ දෙයක් නෙවෙයි නම්--</font><font color="white">
+<font color="white">-මේක සල්ලි නෙවෙයි.</font><font color="white"></font></font>
+
+351
+00:30:21,041 --> 00:30:22,458
+<font color="white">මට ඕනේ ඔයා මගේ ඇට දෙක අයින් කරනවාට.</font><font color="white"></font>
+
+352
+00:30:25,666 --> 00:30:26,791
+<font color="white">ඔයාගෙ ඇට දෙක?</font><font color="white"></font>
+
+353
+00:30:31,000 --> 00:30:32,125
+<font color="white">ඔයාගෙ වෘෂණ කෝෂ?</font><font color="white"></font>
+
+354
+00:30:36,250 --> 00:30:37,416
+<font color="white">මම ඒ ගැන හොයලා බැලුවා.</font><font color="white"></font>
+
+355
+00:30:38,875 --> 00:30:42,750
+<font color="white">එතනින් තමයි පිරිමි හෝමෝන හැදෙන්නේ.</font><font color="white"></font>
+
+356
+00:30:43,583 --> 00:30:44,625
+<font color="white">ඉතින්,</font><font color="white"></font>
+
+357
+00:30:46,083 --> 00:30:48,125
+<font color="white">ඒවගෙන් මාව තවත් පිරිමියෙක් වගේ කරනවා.</font><font color="white"></font>
+
+358
+00:30:50,500 --> 00:30:53,125
+<font color="white">ඉතින් මම ඒවා අයින් කළොත්--</font><font color="white"></font>
+
+359
+00:30:53,208 --> 00:30:54,375
+<font color="white">ඔයා තවත් ගෑනු කෙනෙක් වගේ වේවි.</font><font color="white"></font>
+
+360
+00:30:56,708 --> 00:30:57,708
+<font color="white">ඔයාට ඒක කරන්න පුළුවන්ද?</font><font color="white"></font>
+
+361
+00:30:57,791 --> 00:31:01,666
+<font color="white">තාක්ෂණිකව… අපිට බැරිකමක් නැහැ…</font><font color="white"></font>
+
+362
+00:31:04,166 --> 00:31:06,083
+<font color="white">ඒත් ඒක ඊට වඩා සංකීර්ණයි.</font><font color="white"></font>
+
+363
+00:31:07,000 --> 00:31:08,916
+<font color="white">පරවේණි ආරක්ෂක නීතියක් තියෙනවා.</font><font color="white"></font>
+
+364
+00:31:09,000 --> 00:31:10,583
+<font color="white">වෘෂණ කෝෂ ඉවත් කිරීමක් කළොත්…</font><font color="white"></font>
+
+365
+00:31:12,250 --> 00:31:15,916
+<font color="white">කාගෙහරි ඇට දෙකක් අයින් කරන එකෙන්</font><font color="white">
+<font color="white">දොස්තරවරු හිරේ යන්න වුණත් පුළුවන්.</font><font color="white"></font></font>
+
+366
+00:31:17,625 --> 00:31:19,916
+<font color="white">ඔයා අහුවෙනවාට මම කැමති නැහැ.</font><font color="white"></font>
+
+367
+00:31:22,791 --> 00:31:24,125
+<font color="white">ඔයා දන්නවද?</font><font color="white"></font>
+
+368
+00:31:27,708 --> 00:31:32,250
+<font color="white">මම හැමදාම හිතුවා මගේ කකුල් දෙක අස්සේ</font><font color="white">
+<font color="white">තියෙන මේ දේ දවසක වැටිලා යයි කියලා.</font><font color="white"></font></font>
+
+369
+00:31:35,666 --> 00:31:37,875
+<font color="white">එතකොට මට පුළුවන් වෙයි මගේ නියම විදිහට ඉන්න.</font><font color="white"></font>
+
+370
+00:31:42,250 --> 00:31:43,875
+<font color="white">මම බලාපොරොත්තු වුණේ එහෙමයි.</font><font color="white"></font>
+
+371
+00:31:47,083 --> 00:31:49,625
+<font color="white">ඒත් ඒක කවදාවත් එහෙම වුණේ නැහැ. ඒක තාම තියෙනවා.</font><font color="white"></font>
+
+372
+00:31:52,875 --> 00:31:54,833
+<font color="white">දැන් මට රැවුලකුත් එනවා…</font><font color="white"></font>
+
+373
+00:31:57,583 --> 00:31:59,166
+<font color="white">මගේ කටහඬත් ගොරෝසු වෙනවා.</font><font color="white"></font>
+
+374
+00:32:04,416 --> 00:32:05,625
+<font color="white">මට තවත් මේක දරාගන්න බැහැ.</font><font color="white"></font>
+
+375
+00:32:11,208 --> 00:32:12,208
+<font color="white">මට මේක එපා.</font><font color="white"></font>
+
+376
+00:32:14,583 --> 00:32:16,125
+<font color="white">මට මේ විදිහට ජීවත් වෙන්න ඕනෙ නැහැ.</font><font color="white"></font>
+
+377
+00:32:18,666 --> 00:32:19,666
+<font color="white">මම මේකට වෛර කරනවා.</font><font color="white"></font>
+
+378
+00:32:37,208 --> 00:32:38,208
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+379
+00:32:39,166 --> 00:32:40,166
+<font color="white">මොකක්ද?</font><font color="white"></font>
+
+380
+00:32:40,250 --> 00:32:42,458
+<font color="white">ඔයා දන්නවනෙ මට ඕනෙ දේ. මට සර්ජරි එක කරන්න ඕනේ.</font><font color="white"></font>
+
+381
+00:32:44,375 --> 00:32:46,250
+<font color="white">මට තව ටිකක් කල් දෙන්න.</font><font color="white"></font>
+
+382
+00:32:47,750 --> 00:32:48,750
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+383
+00:32:58,958 --> 00:33:01,291
+<font color="white">ඩොක්ටර් වඩා. මට සර්ජරි එක කරන්න ඕනේ.</font><font color="white"></font>
+
+384
+00:33:01,916 --> 00:33:04,083
+<font color="white">මේක එහෙම ලේසියෙන් තීරණය කරන්න පුළුවන් දෙයක් නෙවෙයි.</font><font color="white"></font>
+
+385
+00:33:27,500 --> 00:33:31,041
+<font color="white">අපි ඔක්කොම ඉවරයි. ඔයා නියමෙට කළා.</font><font color="white"></font>
+
+386
+00:33:34,750 --> 00:33:36,000
+<font color="white">ඒත්…</font><font color="white"></font>
+
+387
+00:33:37,916 --> 00:33:39,375
+<font color="white">ඒක ඇත්තටම එච්චරද?</font><font color="white"></font>
+
+388
+00:33:40,958 --> 00:33:42,083
+<font color="white">ඔව්.</font><font color="white"></font>
+
+389
+00:33:44,208 --> 00:33:45,541
+<font color="white">කරුණාකරලා මේක හදන්න.</font><font color="white"></font>
+
+390
+00:33:46,666 --> 00:33:50,416
+<font color="white">ඔයාට මීට වඩා හොඳට මේක කරන්න පුළුවන්!</font><font color="white"></font>
+
+391
+00:33:51,250 --> 00:33:52,708
+<font color="white">ශල්‍යකර්මය සාර්ථකයි.</font><font color="white"></font>
+
+392
+00:33:53,541 --> 00:33:55,083
+<font color="white">අපි ඔයාගෙ ජීවිතේ බේරගත්තා.</font><font color="white"></font>
+
+393
+00:33:57,916 --> 00:33:59,000
+<font color="white">නැහැ, ඔයා එහෙම කළේ නැහැ.</font><font color="white"></font>
+
+394
+00:33:59,958 --> 00:34:02,083
+<font color="white">මම කොහොමද මේ විදිහට ජීවත් වෙන්නේ?</font><font color="white"></font>
+
+395
+00:34:10,875 --> 00:34:11,875
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+396
+00:34:11,958 --> 00:34:14,125
+<font color="white">ඔයාට හොඳයිද? ඇයි මූණ එල්ලගෙන?</font><font color="white"></font>
+
+397
+00:34:15,583 --> 00:34:17,083
+<font color="white">ඒකෙන් ඇත්තටම අදහස් වෙන්නේ මොකක්ද?</font><font color="white"></font>
+
+398
+00:34:19,041 --> 00:34:20,708
+<font color="white">ජීවිතයක් බේරනවා කියන එකේ තේරුම මොකක්ද?</font><font color="white"></font>
+
+399
+00:34:21,916 --> 00:34:22,916
+<font color="white">ආ?</font><font color="white"></font>
+
+400
+00:34:23,875 --> 00:34:25,625
+<font color="white">මම මටම කතා කරගත්තා. සමාවෙන්න.</font><font color="white"></font>
+
+401
+00:34:57,375 --> 00:34:58,458
+<font color="white">ඩොක්ටර් වඩා! සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font>
+
+402
+00:35:04,875 --> 00:35:05,875
+<font color="white">අයි.</font><font color="white"></font>
+
+403
+00:35:08,625 --> 00:35:09,708
+<font color="white">ඔයාගෙ සර්ජරි එක.</font><font color="white"></font>
+
+404
+00:35:12,041 --> 00:35:13,041
+<font color="white">අපි ඒක කරමු.</font><font color="white"></font>
+
+405
+00:35:16,416 --> 00:35:17,458
+<font color="white">ඇත්තටම?</font><font color="white"></font>
+
+406
+00:35:18,291 --> 00:35:20,708
+<font color="white">මම දන්නවා මම කැමති වෙනකම්</font><font color="white">
+<font color="white">ඔයා පස්සට යන්නේ නැහැ කියලා.</font><font color="white"></font></font>
+
+407
+00:35:22,875 --> 00:35:24,125
+<font color="white">හැබැයි එක කොන්දේසියක් පිට.</font><font color="white"></font>
+
+408
+00:35:26,250 --> 00:35:27,250
+<font color="white">මොකක්ද?</font><font color="white"></font>
+
+409
+00:35:29,500 --> 00:35:31,625
+<font color="white">ඔයා ඔයාගෙ දෙමව්පියන්ට කියන්න ඕනේ.</font><font color="white"></font>
+
+410
+00:35:33,416 --> 00:35:35,291
+<font color="white">සර්ජරි එක ගැන නැතත්,</font><font color="white"></font>
+
+411
+00:35:36,916 --> 00:35:38,625
+<font color="white">අඩුම තරමේ ඔයාගෙ හිතේ තියෙන දේවත්.</font><font color="white"></font>
+
+412
+00:35:44,333 --> 00:35:45,333
+<font color="white">මාර රසයි.</font><font color="white"></font>
+
+413
+00:35:48,833 --> 00:35:49,666
+<font color="white">ඒක රසයි.</font><font color="white"></font>
+
+414
+00:35:50,375 --> 00:35:53,333
+<font color="white">එයා මට ගහයි.</font><font color="white"></font>
+
+415
+00:35:53,416 --> 00:35:55,208
+<font color="white">මොකද වෙන්නේ?</font><font color="white"></font>
+
+416
+00:35:55,291 --> 00:35:57,583
+<font color="white">මුකුත් නෑ. පොඩ්ඩක් ඉන්න.</font><font color="white"></font>
+
+417
+00:35:58,541 --> 00:36:01,166
+<font color="white">ටිකක් එක්සයිටිං, මම දන්නෙ නෑ ඉතින්!</font><font color="white"></font>
+
+418
+00:36:02,583 --> 00:36:03,583
+<font color="white">මාර රසයි.</font><font color="white"></font>
+
+419
+00:36:07,833 --> 00:36:09,416
+<font color="white">-ඒයි.</font><font color="white">
+<font color="white">-ඔව්.</font><font color="white"></font></font>
+
+420
+00:36:09,958 --> 00:36:12,708
+<font color="white">අම්මා කොහෙද?</font><font color="white"></font>
+
+421
+00:36:13,250 --> 00:36:16,041
+<font color="white">අසල්වැසි සමිතියේ වැඩකට</font><font color="white">
+<font color="white">එයාට යන්න වුණා.</font><font color="white"></font></font>
+
+422
+00:36:17,166 --> 00:36:18,416
+<font color="white">ආහ්.</font><font color="white"></font>
+
+423
+00:36:23,291 --> 00:36:24,333
+<font color="white">ඉතින්…</font><font color="white"></font>
+
+424
+00:36:25,291 --> 00:36:26,666
+<font color="white">ඒයි. ගිහින් අතනින් වාඩි වෙන්න.</font><font color="white"></font>
+
+425
+00:36:27,416 --> 00:36:28,416
+<font color="white">මොකක්?</font><font color="white"></font>
+
+426
+00:36:29,666 --> 00:36:31,000
+<font color="white">-මට වෙන එකක් ගන්න පුළුවන්ද?</font><font color="white">
+<font color="white">-පුළුවන්, පුළුවන්.</font><font color="white"></font></font>
+
+427
+00:36:31,083 --> 00:36:32,083
+<font color="white">නියමයි!</font><font color="white"></font>
+
+428
+00:36:41,208 --> 00:36:44,250
+<font color="white">ඉතින්, මොකක්ද?</font><font color="white">
+<font color="white">ඉක්මනට කියන්න, රේස් එක පටන්ගන්න කලින්.</font><font color="white"></font></font>
+
+429
+00:36:45,625 --> 00:36:47,291
+<font color="white">අහන්නකො තාත්තේ.</font><font color="white"></font>
+
+430
+00:36:49,833 --> 00:36:50,875
+<font color="white">මම…</font><font color="white"></font>
+
+431
+00:36:50,958 --> 00:36:52,291
+<font color="white">ඔව්?</font><font color="white"></font>
+
+432
+00:36:53,666 --> 00:36:56,000
+<font color="white">මේක ඔයාට ලොකු කම්පනයක් වෙයි.</font><font color="white"></font>
+
+433
+00:36:59,166 --> 00:37:00,166
+<font color="white">මම…</font><font color="white"></font>
+
+434
+00:37:09,708 --> 00:37:11,333
+<font color="white">මට ගෑනු කෙනෙක් වෙන්න ඕනේ.</font><font color="white"></font>
+
+435
+00:37:15,458 --> 00:37:17,208
+<font color="white">මම දන්නවා මම ඉපදුණේ පිරිමි ළමයෙක් විදිහට කියලා</font><font color="white"></font>
+
+436
+00:37:18,458 --> 00:37:20,666
+<font color="white">ඒත් මට ඕනෙ ගෑනු කෙනෙක් විදිහට ජීවත් වෙන්න.</font><font color="white"></font>
+
+437
+00:38:04,041 --> 00:38:05,083
+<font color="white">හරි.</font><font color="white"></font>
+
+438
+00:38:09,250 --> 00:38:12,708
+<font color="white">ඒක ඔයාගෙ ජීවිතේ.</font><font color="white">
+<font color="white">ඔයාට ඕනෙ දෙයක් කරන්න පුළුවන්.</font><font color="white"></font></font>
+
+439
+00:38:16,000 --> 00:38:17,166
+<font color="white">ඒ කියන්නේ…</font><font color="white"></font>
+
+440
+00:38:20,958 --> 00:38:22,125
+<font color="white">ඔයා මුල ඉඳන්ම දැනගෙන හිටියද?</font><font color="white"></font>
+
+441
+00:38:26,583 --> 00:38:29,458
+<font color="white">මම ඔයාගෙ තාත්තා.</font><font color="white"></font>
+
+442
+00:38:34,000 --> 00:38:38,041
+<font color="white">මම හිතුවා බේස්බෝල් ගැහුවම</font><font color="white">
+<font color="white">ඔයාගෙ පිරිමිකම ඉස්මතු වෙයි කියලා, ඒත්…</font><font color="white"></font></font>
+
+443
+00:38:39,458 --> 00:38:40,458
+<font color="white">මට සමාවෙන්න.</font><font color="white"></font>
+
+444
+00:38:47,791 --> 00:38:49,083
+<font color="white">මට එක පොරොන්දුවක් වෙන්න.</font><font color="white"></font>
+
+445
+00:38:50,458 --> 00:38:51,458
+<font color="white">ඒ මොකක්ද?</font><font color="white"></font>
+
+446
+00:38:53,291 --> 00:38:56,208
+<font color="white">මට ඕනෙ ඔයා මේ ගැන ස්ථිර තීරණයක ඉන්නවා දකින්න.</font><font color="white"></font>
+
+447
+00:38:59,125 --> 00:39:00,625
+<font color="white">ඔයාගෙ ශරීරය පරිස්සම් කරගන්න.</font><font color="white"></font>
+
+448
+00:39:02,708 --> 00:39:05,291
+<font color="white">පිරිමියෙක් විදිහට කියනවා නම්, අංක එක වෙන්න.</font><font color="white"></font>
+
+449
+00:39:08,541 --> 00:39:10,625
+<font color="white">ඒක කරුණු තුනක්නෙ.</font><font color="white"></font>
+
+450
+00:39:11,208 --> 00:39:12,208
+<font color="white">අනික,</font><font color="white"></font>
+
+451
+00:39:13,208 --> 00:39:15,083
+<font color="white">මම දැන් කිව්වා විතරයි</font><font color="white">
+<font color="white">මට ගෑනු කෙනෙක් වෙන්න ඕනෙ කියලා.</font><font color="white"></font></font>
+
+452
+00:39:15,166 --> 00:39:17,250
+<font color="white">-ඉතින්?</font><font color="white">
+<font color="white">-මම පොරොන්දු වෙනවා.</font><font color="white"></font></font>
+
+453
+00:39:18,375 --> 00:39:19,750
+<font color="white">මම පොරොන්දු වෙනවා.</font><font color="white"></font>
+
+454
+00:39:20,750 --> 00:39:21,916
+<font color="white">තව එක දෙයක්.</font><font color="white"></font>
+
+455
+00:39:23,791 --> 00:39:27,000
+<font color="white">ඔයාගෙ අම්මට නම් කියන්න එපා.</font><font color="white"></font>
+
+456
+00:39:28,750 --> 00:39:29,833
+<font color="white">ඒක එයාට දරාගන්න බැරි වෙයි.</font><font color="white"></font>
+
+457
+00:39:39,041 --> 00:39:40,208
+<font color="white">ඔයාට මේ ගැන විශ්වාසද?</font><font color="white"></font>
+
+458
+00:39:41,875 --> 00:39:42,875
+<font color="white">ඔව්.</font><font color="white"></font>
+
+459
+00:39:45,583 --> 00:39:46,625
+<font color="white">විශ්වාසයි, ඒත්…</font><font color="white"></font>
+
+460
+00:39:49,333 --> 00:39:51,333
+<font color="white">මට අම්මා ගැන පව් කියලත් හිතෙනවා.</font><font color="white"></font>
+
+461
+00:39:54,416 --> 00:39:56,666
+<font color="white">එයා වදාපු නිරෝගී පිරිමි ළමයාට</font><font color="white">
+<font color="white">මේ දේ කරන එක ගැන.</font><font color="white"></font></font>
+
+462
+00:39:58,416 --> 00:39:59,583
+<font color="white">ඔයාට තාමත් පස්සට යන්න පුළුවන්.</font><font color="white"></font>
+
+463
+00:39:59,666 --> 00:40:00,708
+<font color="white">බැහැ.</font><font color="white"></font>
+
+464
+00:40:01,583 --> 00:40:03,000
+<font color="white">මම දවසක එයාගෙන් සමාව ගන්නවා.</font><font color="white"></font>
+
+465
+00:40:14,333 --> 00:40:15,541
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+466
+00:40:15,625 --> 00:40:16,625
+<font color="white">මොකක්ද?</font><font color="white"></font>
+
+467
+00:40:17,916 --> 00:40:19,791
+<font color="white">මගේ ඇට දෙක අයින් කරන කාරණාවෙදි,</font><font color="white"></font>
+
+468
+00:40:21,708 --> 00:40:23,541
+<font color="white">මට මතක් වුණ එකම කෙනා ඔයා විතරයි.</font><font color="white"></font>
+
+469
+00:40:28,375 --> 00:40:29,583
+<font color="white">ඇයි මාව?</font><font color="white"></font>
+
+470
+00:40:30,666 --> 00:40:31,958
+<font color="white">ඔයා මට කියපු දේ නිසා.</font><font color="white"></font>
+
+471
+00:40:37,666 --> 00:40:39,208
+<font color="white">ඔයා කිව්වා මම පුදුම සහගතයි කියලා.</font><font color="white"></font>
+
+472
+00:40:42,791 --> 00:40:43,791
+<font color="white">මට දැනුණේ…</font><font color="white"></font>
+
+473
+00:40:46,833 --> 00:40:48,541
+<font color="white">හරිම සතුටක්.</font><font color="white"></font>
+
+474
+00:40:57,291 --> 00:40:58,500
+<font color="white">මම ඔයාට කියන්නම ඕනේ.</font><font color="white"></font>
+
+475
+00:41:04,416 --> 00:41:06,583
+<font color="white">ඔයා අමුතු කෙනෙක් නෙවෙයි.</font><font color="white"></font>
+
+476
+00:41:13,791 --> 00:41:15,916
+<font color="white">මම දන්නවා මම තෝරගත්තේ හරි කෙනාව කියලා.</font><font color="white"></font>
+
+477
+00:41:19,250 --> 00:41:20,333
+<font color="white">ඔයා දන්නවද?</font><font color="white"></font>
+
+478
+00:41:20,958 --> 00:41:23,125
+<font color="white">මට තාරකාවක් වෙන්න ඕනේ.</font><font color="white"></font>
+
+479
+00:41:25,791 --> 00:41:27,541
+<font color="white">සෙයිකෝ මට්සුඩා වගේ.</font><font color="white"></font>
+
+480
+00:41:29,541 --> 00:41:31,750
+<font color="white">මට ඕනෙ දීප්තිමත්ව බබළන තාරකාවක් වෙන්න.</font><font color="white"></font>
+
+481
+00:41:50,375 --> 00:41:51,375
+<font color="white">ඔයාට එහෙම වෙන්න පුළුවන්.</font><font color="white"></font>
+
+482
+00:41:53,125 --> 00:41:54,166
+<font color="white">මම දන්නවා ඔයාට පුළුවන් කියලා.</font><font color="white"></font>
+
+483
+00:42:25,583 --> 00:42:27,625
+<font color="white">ඒවා හොඳටම ඉදිමිලානෙ!</font><font color="white"></font>
+
+484
+00:42:27,708 --> 00:42:30,041
+<font color="white">ඇට දෙක නම් අයින් කරලා,</font><font color="white">
+<font color="white">ඒත් කෝෂය තාම එහෙම්මමයි.</font><font color="white"></font></font>
+
+485
+00:42:30,125 --> 00:42:32,750
+<font color="white">ඒයි, ඒක පේන්නේ මොකක් වගේද දන්නවද?</font><font color="white"></font>
+
+486
+00:42:32,833 --> 00:42:34,208
+<font color="white">මාගාව ෆොටෝ එකක් තියෙනවා!</font><font color="white"></font>
+
+487
+00:42:34,291 --> 00:42:35,625
+<font color="white">නවත්තන්න! ඔයාලා මාව ලැජ්ජ කරනවා.</font><font color="white"></font>
+
+488
+00:42:35,708 --> 00:42:39,166
+<font color="white">සිරාවටම. ඔහොම ඉන්නකෝ.</font><font color="white">
+<font color="white">මම ඒක කොහෙද තිබ්බේ?</font><font color="white"></font></font>
+
+489
+00:42:40,875 --> 00:42:42,166
+<font color="white">මෙතන මොකද වෙන්නේ?</font><font color="white"></font>
+
+490
+00:42:42,250 --> 00:42:44,291
+<font color="white">අයි එයාගෙ ඇට දෙක අයින් කළා.</font><font color="white"></font>
+
+491
+00:42:44,375 --> 00:42:46,291
+<font color="white">අපි ඔක්කොම ඒක දිහා බලනවා.</font><font color="white"></font>
+
+492
+00:42:47,000 --> 00:42:48,458
+<font color="white">මෙහෙට වෙන්න.</font><font color="white"></font>
+
+493
+00:42:49,208 --> 00:42:51,916
+<font color="white">ඒක දිහා බලන්නකෝ.</font><font color="white">
+<font color="white">නිකන්… රකූන් බල්ලෙක් වගේ!</font><font color="white"></font></font>
+
+494
+00:42:52,000 --> 00:42:53,000
+<font color="white">ඔව්!</font><font color="white"></font>
+
+495
+00:42:53,875 --> 00:42:54,875
+<font color="white">මෙන්න තියෙනවා!</font><font color="white"></font>
+
+496
+00:42:57,000 --> 00:42:58,625
+<font color="white">ඔයා හරි! නියමෙටම සමානයි!</font><font color="white"></font>
+
+497
+00:42:59,708 --> 00:43:01,500
+<font color="white">ඕක නවත්තන්න!</font><font color="white"></font>
+
+498
+00:43:02,375 --> 00:43:05,166
+<font color="white">ඉතින්, අයි. කොහොමද ඔයාට දැනෙන්නේ?</font><font color="white"></font>
+
+499
+00:43:05,750 --> 00:43:07,125
+<font color="white">කොහොමද දැනෙන්නේ?</font><font color="white"></font>
+
+500
+00:43:17,291 --> 00:43:19,291
+<font color="white">මට දැනෙන්නේ ලෝකෙම මගේ වගේ!</font><font color="white"></font>
+
+501
+00:43:19,875 --> 00:43:23,208
+<font color="white">-ඇත්තටම?</font><font color="white">
+<font color="white">-වාව්! සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font></font>
+
+502
+00:43:24,041 --> 00:43:26,416
+<font color="white">එහෙනම්, අපි එළිවෙනකම් නටමු!</font><font color="white"></font>
+
+503
+00:43:29,458 --> 00:43:34,625
+<font color="white">-අයි!</font><font color="white">
+<font color="white">-අයි!</font><font color="white"></font></font>
+
+504
+00:43:40,875 --> 00:43:43,083
+<font color="white">යන්න, අයි!</font><font color="white"></font>
+
+505
+00:43:43,166 --> 00:43:47,875
+<font color="white"><i>සීතල දිය උල්පතට කකුල් දාගෙන</i></font><font color="white"></font>
+
+506
+00:43:47,958 --> 00:43:51,791
+<font color="white"><i>උසම උස ගොඩනැගිලි දිහා බලන ගමන්</i></font><font color="white"></font>
+
+507
+00:43:51,875 --> 00:43:55,375
+<font color="white"><i>මං ආසම ඇඳුම් ඇඳගෙන</i></font><font color="white"></font>
+
+508
+00:43:55,458 --> 00:43:59,333
+<font color="white"><i>ඒකෙ කිසිම වැරැද්දක් නැහැ</i></font><font color="white"></font>
+
+509
+00:44:00,166 --> 00:44:04,916
+<font color="white"><i>හැන්ඩ්ල් එක අල්ලගෙන</i></font><font color="white">
+<font color="white"><i>ටවුම පුරා රේස් යනවා</i></font></font><font color="white"></font>
+
+510
+00:44:05,000 --> 00:44:09,125
+<font color="white"><i>මේ හැම විනෝදජනක වැඩක්ම කරනවා</i></font><font color="white"></font>
+
+511
+00:44:09,208 --> 00:44:13,500
+<font color="white"><i>මට ඕනෙ ඒකෙ ඇත්තම පෙනුම දකින්න</i></font><font color="white"></font>
+
+512
+00:44:13,583 --> 00:44:16,791
+<font color="white"><i>පරණ ටීවී එකකින් බලනවා වෙනුවට</i></font><font color="white"></font>
+
+513
+00:44:18,000 --> 00:44:21,916
+<font color="white"><i>කටුව වැටෙන ඒ මොහොතේම</i></font><font color="white"></font>
+
+514
+00:44:22,000 --> 00:44:24,500
+<font color="white"><i>මගේ හදවතත් මොහොතකට නතර වෙනවා</i></font><font color="white"></font>
+
+515
+00:44:24,583 --> 00:44:27,125
+<font color="white"><i>ඩොක්ටර් වඩා නේද අයිගෙ ඇට දෙක අයින් කළේ?</i></font><font color="white"></font>
+
+516
+00:44:27,208 --> 00:44:29,708
+<font color="white">අපි අහලා තියෙනවා ඔයා "නිව්හාෆ්" ලට</font><font color="white">
+<font color="white">ගොඩක් හිතවත් දොස්තර කෙනෙක් කියලා.</font><font color="white"></font></font>
+
+517
+00:44:29,791 --> 00:44:33,208
+<font color="white">කන්සායි වල වටේම ඉන්න හැමෝම</font><font color="white">
+<font color="white">දැන් ඔයාගාවට එන්න පටන් අරන්.</font><font color="white"></font></font>
+
+518
+00:44:33,291 --> 00:44:35,000
+<font color="white">දඟලන්නේ නැතුව ඉන්න. මට මේක අලවන්න බැහැ.</font><font color="white"></font>
+
+519
+00:44:35,083 --> 00:44:41,041
+<font color="white"><i>මට මහන්සි වුණත්, වෛර කළත්, වයසට ගියත්</i></font><font color="white">
+<font color="white"><i>මට නවතින්න බැහැ</i></font></font><font color="white"></font>
+
+520
+00:44:43,541 --> 00:44:47,125
+<font color="white"><i>ඒවා හරියට දියමන්ති වගේ</i></font><font color="white"></font>
+
+521
+00:44:49,166 --> 00:44:51,625
+<font color="white"><i>ආහ්, මම බලන බලන හැම දිහාම</i></font><font color="white"></font>
+
+522
+00:44:52,208 --> 00:44:57,291
+<font color="white"><i>ආහ්, මට ඒක වචනෙන් කියන්න අමාරුයි</i></font><font color="white"></font>
+
+523
+00:44:57,375 --> 00:44:59,625
+<font color="white"><i>ඒත් ඒවා මහා නිධානයන්</i></font><font color="white"></font>
+
+524
+00:45:01,000 --> 00:45:04,500
+<font color="white"><i>මට හිතුණු දේ හරි</i></font><font color="white"></font>
+
+525
+00:45:05,083 --> 00:45:09,166
+<font color="white"><i>ආහ්, ඒක හරියටම මම හිතුවා වගේමයි</i></font><font color="white"></font>
+
+526
+00:45:09,250 --> 00:45:14,375
+<font color="white"><i>ආහ්, ඒක මාව ක්‍රියාශීලී කරනවා</i></font><font color="white"></font>
+
+527
+00:45:14,458 --> 00:45:17,416
+<font color="white"><i>මගේ මේ හැඟීම</i></font><font color="white"></font>
+
+528
+00:45:20,875 --> 00:45:22,125
+<font color="white">බලනවා තමුන් කරපු දේ?</font><font color="white"></font>
+
+529
+00:45:25,333 --> 00:45:26,416
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+530
+00:45:40,833 --> 00:45:43,375
+<font color="white">ඔයාගෙ සාමාන්‍ය ලෙඩ්ඩු ගැන මොකද කියන්නේ?</font><font color="white"></font>
+
+531
+00:45:43,458 --> 00:45:45,458
+<font color="white">මැරියන්</font><font color="white"></font>
+
+532
+00:45:46,291 --> 00:45:47,791
+<font color="white">මිනිස්සුන්ට මොකද වෙලා තියෙන්නේ?</font><font color="white"></font>
+
+533
+00:45:50,125 --> 00:45:53,291
+<font color="white">මගේ ලෙඩ්ඩු එයාලගෙ ජීවිතේ හොඳටම ගත කරනවා,</font><font color="white"></font>
+
+534
+00:45:53,375 --> 00:45:55,375
+<font color="white">මේ වගේ වැඩ කරන මෝඩයන්ට වඩා.</font><font color="white"></font>
+
+535
+00:46:02,000 --> 00:46:03,833
+<font color="white">ඔයා මෙහේද වැඩ කරන්නේ?</font><font color="white"></font>
+
+536
+00:46:07,625 --> 00:46:08,875
+<font color="white">ඔව්.</font><font color="white"></font>
+
+537
+00:46:08,958 --> 00:46:10,958
+<font color="white">මම ටෙන්මා බටහිර පොලිසියේ සුරුකු.</font><font color="white"></font>
+
+538
+00:46:12,333 --> 00:46:16,458
+<font color="white">මේ හරියේ සද්දෙ වැඩියි කියලයි සෙනඟ වැඩියි කියලයි</font><font color="white">
+<font color="white">අපිට පැමිණිලි ලැබිලා තියෙනවා,</font><font color="white"></font></font>
+
+539
+00:46:17,041 --> 00:46:21,291
+<font color="white">මේ "අමුතු" ජාතියෙ අය ගැන.</font><font color="white"></font>
+
+540
+00:46:24,208 --> 00:46:25,291
+<font color="white">මට සමාවෙන්න.</font><font color="white"></font>
+
+541
+00:46:26,041 --> 00:46:27,875
+<font color="white">අපි සද්දෙ අඩු කරගන්නම්.</font><font color="white"></font>
+
+542
+00:46:27,958 --> 00:46:29,083
+<font color="white">අපි ඒක අගය කරනවා.</font><font color="white"></font>
+
+543
+00:46:30,125 --> 00:46:33,125
+<font color="white">අපි දන්නවා මේ වගේ නොමඟ ගිය අයව</font><font color="white">
+<font color="white">පාලනය කරන එක කොච්චර අමාරුද කියලා.</font><font color="white"></font></font>
+
+544
+00:46:33,208 --> 00:46:34,916
+<font color="white">ඒක නම් හරිම කැත විදිහක්.</font><font color="white"></font>
+
+545
+00:46:38,000 --> 00:46:39,125
+<font color="white">මම ගිහින් එන්නම්.</font><font color="white"></font>
+
+546
+00:46:52,125 --> 00:46:54,875
+<font color="white">අයි! ඔයාගෙන් නම් මට කවදාවත් ඇතිවෙන්නේ නැහැ.</font><font color="white"></font>
+
+547
+00:46:56,125 --> 00:46:58,291
+<font color="white">-ටකුයා. ඔයා දන්නවනෙ.</font><font color="white">
+<font color="white">-මොකක්ද?</font><font color="white"></font></font>
+
+548
+00:46:59,166 --> 00:47:01,291
+<font color="white">මම අනිත් ගෑනු ළමයි වගේ නෙවෙයි.</font><font color="white"></font>
+
+549
+00:47:01,375 --> 00:47:02,791
+<font color="white">මට ඒකෙන් කමක් නෑ.</font><font color="white"></font>
+
+550
+00:47:08,375 --> 00:47:09,708
+<font color="white">මට ඉවසන්න බැහැ!</font><font color="white"></font>
+
+551
+00:47:10,541 --> 00:47:11,708
+<font color="white">ඔයා මාත් එක්ක එකට ජීවත් වෙන්න එනවද?</font><font color="white"></font>
+
+552
+00:47:13,833 --> 00:47:15,583
+<font color="white">-හරි.</font><font color="white">
+<font color="white">-යෙස්!</font><font color="white"></font></font>
+
+553
+00:47:15,666 --> 00:47:16,666
+<font color="white">-ඇත්තටම?</font><font color="white">
+<font color="white">-ඔව්.</font><font color="white"></font></font>
+
+554
+00:47:16,750 --> 00:47:18,208
+<font color="white">-පොරොන්දු වෙනවද?</font><font color="white">
+<font color="white">-ඔව්!</font><font color="white"></font></font>
+
+555
+00:47:19,166 --> 00:47:22,125
+<font color="white">ෂිට්. මගේ වෙලාව හරි.</font><font color="white">
+<font color="white">මම පස්සෙ හම්බවෙන්නම්.</font><font color="white"></font></font>
+
+556
+00:47:25,416 --> 00:47:26,583
+<font color="white">එනවා නේද?</font><font color="white"></font>
+
+557
+00:47:27,583 --> 00:47:28,625
+<font color="white">සමාවෙන්න!</font><font color="white"></font>
+
+558
+00:47:33,208 --> 00:47:34,208
+<font color="white">අයි.</font><font color="white"></font>
+
+559
+00:47:35,541 --> 00:47:36,625
+<font color="white">අකි-සන්?</font><font color="white"></font>
+
+560
+00:47:37,958 --> 00:47:39,666
+<font color="white">මැද්දට පනිනවට මට සමාවෙන්න.</font><font color="white"></font>
+
+561
+00:47:40,583 --> 00:47:45,041
+<font color="white">ඒත් "නිව්හාෆ්" ලා පස්සෙ යන කොල්ලො</font><font color="white">
+<font color="white">අන්තිමේදි නවතින්නේ ඇත්තම ගෑනු ළමයි ගාව.</font><font color="white"></font></font>
+
+562
+00:47:50,750 --> 00:47:53,041
+<font color="white">ඔයා ඒකට ලෑස්ති වෙලා ඉන්න ඕනේ.</font><font color="white"></font>
+
+563
+00:48:06,541 --> 00:48:08,791
+<font color="white">එහෙනම්, මම යන්නම්.</font><font color="white"></font>
+
+564
+00:48:10,000 --> 00:48:12,250
+<font color="white">මට නම් ඔයාව ගොඩක් මතක් වෙයි.</font><font color="white"></font>
+
+565
+00:48:12,333 --> 00:48:13,958
+<font color="white">එයා රට යන්නේ නැහැනෙ.</font><font color="white"></font>
+
+566
+00:48:14,041 --> 00:48:15,041
+<font color="white">නෑ, ඒත්…</font><font color="white"></font>
+
+567
+00:48:15,125 --> 00:48:17,833
+<font color="white">-අනික ඔයා. ආයෙත් මේ පැත්තේ ඇවිත් යන්න.</font><font color="white">
+<font color="white">-අනිවාර්යයෙන්ම.</font><font color="white"></font></font>
+
+568
+00:48:20,708 --> 00:48:23,000
+<font color="white">ඒයි. ඔයා එනවද?</font><font color="white"></font>
+
+569
+00:48:23,791 --> 00:48:25,083
+<font color="white">කෙන්ජිට සමුදෙන්න එන්න.</font><font color="white"></font>
+
+570
+00:48:25,875 --> 00:48:27,375
+<font color="white">මම කාර්යබහුලයි.</font><font color="white"></font>
+
+571
+00:48:37,083 --> 00:48:38,250
+<font color="white">ගිහින් එන්නම්.</font><font color="white"></font>
+
+572
+00:48:39,625 --> 00:48:40,666
+<font color="white">පරිස්සමින්.</font><font color="white"></font>
+
+573
+00:49:17,125 --> 00:49:18,125
+<font color="white">ටකුයා!</font><font color="white"></font>
+
+574
+00:49:18,208 --> 00:49:21,041
+<font color="white">-අයි!</font><font color="white">
+<font color="white">-එයයි මමයි! ඒක ලොකු ප්‍රවෘත්තියක්!</font><font color="white"></font></font>
+
+575
+00:49:28,041 --> 00:49:30,875
+<font color="white"><i>ඒක මාරාන්තික ආදර සෙල්ලමක්</i></font><font color="white"></font>
+
+576
+00:49:30,958 --> 00:49:33,750
+<font color="white"><i>තහනම් කරපු ප්‍රවෘත්තියක්</i></font><font color="white"></font>
+
+577
+00:49:33,833 --> 00:49:36,750
+<font color="white"><i>මම ඔයාට කොච්චර ආදරේ කළත්</i></font><font color="white"></font>
+
+578
+00:49:36,833 --> 00:49:39,208
+<font color="white"><i>ඔයා තාමත් අයිති එයාට</i></font><font color="white"></font>
+
+579
+00:49:39,958 --> 00:49:41,416
+<font color="white">අපි කමු!</font><font color="white"></font>
+
+580
+00:49:41,500 --> 00:49:43,916
+<font color="white"><i>අපි පූල් එක ගාවදි සිපගත්තා</i></font><font color="white"></font>
+
+581
+00:49:44,500 --> 00:49:46,666
+<font color="white"><i>ඊටපස්සේ ඔයා ඇඬුවා</i></font><font color="white"></font>
+
+582
+00:49:46,750 --> 00:49:49,083
+<font color="white"><i>මම ඔයාව පිටිපස්සෙන් තුරුළු කරගත්තා</i></font><font color="white"></font>
+
+583
+00:49:49,166 --> 00:49:51,791
+<font color="white">-තව තියෙනවා.</font><font color="white">
+<font color="white">-ඇත්තද?</font><font color="white"></font></font>
+
+584
+00:49:53,166 --> 00:49:59,500
+<font color="white"><i>මට ඔයාට ආදරේ කරන එක නවත්තන්න බැහැ</i></font><font color="white"></font>
+
+585
+00:49:59,583 --> 00:50:05,083
+<font color="white"><i>ඒක තහනම් වුණත්</i></font><font color="white"></font>
+
+586
+00:50:06,125 --> 00:50:11,625
+<font color="white"><i>මට ඔයාව අතාරින්න පුළුවන් නම්</i></font><font color="white"></font>
+
+587
+00:50:12,833 --> 00:50:14,041
+<font color="white"><i>එහෙනම් ඔයාට සිද්ධ වෙන්නේ නැහැ--</i></font><font color="white"></font>
+
+588
+00:50:17,625 --> 00:50:19,583
+<font color="white">-ඒ කවුද දන්නේ නෑ?</font><font color="white">
+<font color="white">-කාටද ඕනෙ?</font><font color="white"></font></font>
+
+589
+00:50:19,666 --> 00:50:20,958
+<font color="white">අපිට එයාලව එහෙම මඟහරින්න බැහැ.</font><font color="white"></font>
+
+590
+00:50:21,041 --> 00:50:22,375
+<font color="white">-ඇයි බැරි?</font><font color="white">
+<font color="white">-එනවා!</font><font color="white"></font></font>
+
+591
+00:50:25,333 --> 00:50:26,333
+<font color="white">හලෝ?</font><font color="white"></font>
+
+592
+00:50:32,541 --> 00:50:33,708
+<font color="white">කවුද ඒ?</font><font color="white"></font>
+
+593
+00:50:34,916 --> 00:50:36,250
+<font color="white">ඒක නිකන් බොරු වැඩක්.</font><font color="white"></font>
+
+594
+00:50:36,333 --> 00:50:38,458
+<font color="white">සමහරවිට අසල්වැසියෙක් වෙන්න ඇති</font><font color="white">
+<font color="white">අපි සද්දෙ වැඩියි කියලා කියන්න.</font><font color="white"></font></font>
+
+595
+00:50:38,541 --> 00:50:40,166
+<font color="white">එහෙම නෙවෙයි. එන්නකො, අපි ආයෙත් ඇතුළට යමු.</font><font color="white"></font>
+
+596
+00:50:40,250 --> 00:50:41,583
+<font color="white">ඇතුළට ගිහින් මොකක් කරන්නද?</font><font color="white"></font>
+
+597
+00:50:41,666 --> 00:50:43,125
+<font color="white">ඉතුරු ටික කරන්න තමයි!</font><font color="white"></font>
+
+598
+00:50:50,458 --> 00:50:51,458
+<font color="white">ඒයි.</font><font color="white"></font>
+
+599
+00:50:52,708 --> 00:50:54,458
+<font color="white">මට මීට වඩා නම් සතුටු වෙන්න බැහැ.</font><font color="white"></font>
+
+600
+00:50:57,250 --> 00:50:58,291
+<font color="white">මටත් එහෙමයි.</font><font color="white"></font>
+
+601
+00:50:58,375 --> 00:50:59,791
+<font color="white">-ඔව්ද?</font><font color="white">
+<font color="white">-ඔව්. සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font></font>
+
+602
+00:51:18,000 --> 00:51:19,000
+<font color="white">අයි.</font><font color="white"></font>
+
+603
+00:51:20,583 --> 00:51:22,458
+<font color="white">අපිට අද රෑ ඒක කරන්න පුළුවන්ද?</font><font color="white"></font>
+
+604
+00:51:23,458 --> 00:51:26,291
+<font color="white">පුළුවන්, ඒත්…</font><font color="white"></font>
+
+605
+00:51:26,375 --> 00:51:27,541
+<font color="white">මම පරිස්සමින් කරන්නම්.</font><font color="white"></font>
+
+606
+00:51:28,041 --> 00:51:30,250
+<font color="white">-මාව විශ්වාස කරන්න.</font><font color="white">
+<font color="white">-නෑ, පොඩ්ඩක් ඉන්න…</font><font color="white"></font></font>
+
+607
+00:51:31,125 --> 00:51:32,375
+<font color="white">නවත්තන්න.</font><font color="white"></font>
+
+608
+00:51:32,458 --> 00:51:34,166
+<font color="white">-නවත්තන්න.</font><font color="white">
+<font color="white">-ප්‍රශ්නයක් නෑ.</font><font color="white"></font></font>
+
+609
+00:51:34,250 --> 00:51:36,666
+<font color="white">-ප්‍රශ්නයක් නෑ.</font><font color="white">
+<font color="white">-කලින් නම් එහෙම වුණේ නෑ.</font><font color="white"></font></font>
+
+610
+00:51:37,708 --> 00:51:38,708
+<font color="white">ඔයාට මුකුත් වෙන්නේ නෑ.</font><font color="white"></font>
+
+611
+00:51:38,791 --> 00:51:42,291
+<font color="white">ඒක ඇතුළට යන්නේ නෑ. රිදෙනවා!</font><font color="white"></font>
+
+612
+00:51:46,791 --> 00:51:47,958
+<font color="white">මට සමාවෙන්න.</font><font color="white"></font>
+
+613
+00:51:56,083 --> 00:51:57,250
+<font color="white">හරි, වැඩේ ඉවරයි.</font><font color="white"></font>
+
+614
+00:51:58,125 --> 00:51:59,166
+<font color="white">ඒකෙන් ඔක්කොම මූඩ් එක ගියා.</font><font color="white"></font>
+
+615
+00:52:09,791 --> 00:52:11,166
+<font color="white">කමක් නෑ.</font><font color="white"></font>
+
+616
+00:52:12,125 --> 00:52:13,208
+<font color="white">ඔයා…</font><font color="white"></font>
+
+617
+00:52:14,875 --> 00:52:15,875
+<font color="white">ඔයා ඔයාම තමයි.</font><font color="white"></font>
+
+618
+00:52:18,958 --> 00:52:20,125
+<font color="white">මම නිදාගන්න යනවා.</font><font color="white"></font>
+
+619
+00:53:28,666 --> 00:53:30,041
+<font color="white">-පස්සෙ හම්බවෙමු.</font><font color="white">
+<font color="white">-හරි.</font><font color="white"></font></font>
+
+620
+00:53:30,125 --> 00:53:31,541
+<font color="white">ගොඩක් රෑ වෙනකම් එළියෙ ඉන්න එපා.</font><font color="white"></font>
+
+621
+00:53:31,625 --> 00:53:32,625
+<font color="white">හරි.</font><font color="white"></font>
+
+622
+00:53:41,625 --> 00:53:42,916
+<font color="white">මොකද වුණේ?</font><font color="white"></font>
+
+623
+00:53:47,000 --> 00:53:48,250
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+624
+00:53:49,333 --> 00:53:50,708
+<font color="white">මාව ගෑනියෙක් කරන්න.</font><font color="white"></font>
+
+625
+00:53:51,750 --> 00:53:52,750
+<font color="white">ගෑනියෙක්?</font><font color="white"></font>
+
+626
+00:53:55,375 --> 00:53:58,708
+<font color="white">නෑ, නෑ. ඒ විදිහට නෙවෙයි.</font><font color="white"></font>
+
+627
+00:54:00,291 --> 00:54:01,416
+<font color="white">නේද?</font><font color="white"></font>
+
+628
+00:54:06,833 --> 00:54:08,333
+<font color="white">ඒක ලේසි වෙන එකක් නැහැ.</font><font color="white"></font>
+
+629
+00:54:12,875 --> 00:54:15,916
+<font color="white">වෘෂණ කෝෂ අයින් කරනවාට වඩා</font><font color="white">
+<font color="white">මේක ගොඩක් සංකීර්ණයි.</font><font color="white"></font></font>
+
+630
+00:54:17,833 --> 00:54:20,375
+<font color="white">යෝනි මාර්ගයක් හදන්න</font><font color="white">
+<font color="white">ඔයාගෙ ලිංගය කපන්න සිද්ධ වෙනවා.</font><font color="white"></font></font>
+
+631
+00:54:22,750 --> 00:54:24,583
+<font color="white">ඇත්තටම, ඒක නිකන්ම කපනවාට වඩා දෙයක්.</font><font color="white"></font>
+
+632
+00:54:25,291 --> 00:54:27,500
+<font color="white">අපිට සිද්ධ වෙනවා ඔයාගෙ මූත්‍රා පද්ධතිය</font><font color="white">
+<font color="white">ආරක්ෂා කරගන්න ගමන්</font><font color="white"></font></font>
+
+633
+00:54:27,583 --> 00:54:29,833
+<font color="white">අලුත් යෝනි මාර්ගයට පුළුවන් වෙන්න ඕනෙ</font><font color="white">
+<font color="white">ලිංගිකව එක්වෙන එක දරාගන්න.</font><font color="white"></font></font>
+
+634
+00:54:31,125 --> 00:54:32,708
+<font color="white">මේක තියෙන්නේ දෙවියන්ගෙ අතේ.</font><font color="white"></font>
+
+635
+00:54:36,958 --> 00:54:38,000
+<font color="white">ඊටත් වඩා…</font><font color="white"></font>
+
+636
+00:54:41,333 --> 00:54:43,666
+<font color="white">සමහරවිට නිර්වින්දනය කළාට පස්සේ</font><font color="white">
+<font color="white">ඔයා ආයෙත් අවදි නොවෙන්නත් පුළුවන්.</font><font color="white"></font></font>
+
+637
+00:54:49,291 --> 00:54:50,833
+<font color="white">ඇයි මට දිනන්න බැරි වුණේ?</font><font color="white"></font>
+
+638
+00:54:52,333 --> 00:54:53,458
+<font color="white">මොකක්?</font><font color="white"></font>
+
+639
+00:54:54,375 --> 00:54:57,375
+<font color="white">ජීවිතේ කියන්නේ 50-50 අවස්ථාවක්.</font><font color="white">
+<font color="white">ඇයි මට දිනන්න බැරි වුණේ?</font><font color="white"></font></font>
+
+640
+00:55:03,291 --> 00:55:05,875
+<font color="white">මම කෙල්ලෙක් වෙලා ඉපදුණා නම්</font><font color="white">
+<font color="white">මට මෙහෙම දැනෙන එකක් නෑ.</font><font color="white"></font></font>
+
+641
+00:55:18,458 --> 00:55:20,500
+<font color="white">මම ආයෙ අවදි නොවුණත් මට කමක් නෑ.</font><font color="white"></font>
+
+642
+00:55:24,541 --> 00:55:26,416
+<font color="white">මට ගෑනියෙක් වෙන්න ඕනේ.</font><font color="white"></font>
+
+643
+00:55:30,208 --> 00:55:31,750
+<font color="white">ඒ වෙනුවෙන් මැරෙන්න වුණත් මම ලෑස්තියි.</font><font color="white"></font>
+
+644
+00:55:37,416 --> 00:55:39,208
+<font color="white">ලිංගික වෙනස්කම් කිරීමේ ශල්‍යකර්ම</font><font color="white">
+<font color="white">සිදුකළ වෛද්‍යවරුන්</font><font color="white"></font></font>
+
+645
+00:55:39,291 --> 00:55:41,041
+<font color="white">පරවේණි ආරක්ෂක නීතිය</font><font color="white">
+<font color="white">උල්ලංඝනය කරමින්</font><font color="white"></font></font>
+
+646
+00:55:41,125 --> 00:55:43,708
+<font color="white">සංක්‍රාන්ති ලිංගිකයන්ට උදව් කරන්නන්</font><font color="white">
+<font color="white">අපරාධකරුවන්ද?</font><font color="white"></font></font>
+
+647
+00:55:47,541 --> 00:55:50,916
+<font color="white">ලිංගික වෙනස්කම් කිරීමේ ශල්‍යකර්ම කිරීමේ</font><font color="white">
+<font color="white">වරදට වරදකරුවන් වේ</font><font color="white"></font></font>
+
+648
+00:55:52,875 --> 00:55:54,041
+<font color="white">සමාවෙන්න.</font><font color="white"></font>
+
+649
+00:55:59,875 --> 00:56:01,583
+<font color="white">ඔයා මොකක්ද කරන්න යන්නේ?</font><font color="white"></font>
+
+650
+00:56:05,500 --> 00:56:08,500
+<font color="white">ඔයා මේක දිගටම කරගෙන ගියොත්</font><font color="white">
+<font color="white">ඔයාගෙ ලයිසන් එක නැතිවෙයි.</font><font color="white"></font></font>
+
+651
+00:56:08,583 --> 00:56:10,250
+<font color="white">ඔයා හිරේ යන්න වුණත් පුළුවන්.</font><font color="white"></font>
+
+652
+00:56:19,791 --> 00:56:21,708
+<font color="white">මම උත්සාහ කරලා බලන්න කැමතියි.</font><font color="white"></font>
+
+653
+00:56:25,875 --> 00:56:27,500
+<font color="white">ඒත් මම දන්නේ නෑ…</font><font color="white"></font>
+
+654
+00:56:29,666 --> 00:56:31,916
+<font color="white">මට මේකෙන් ගැලවෙන්න පුළුවන් වෙයිද කියලා මම දන්නේ නෑ.</font><font color="white"></font>
+
+655
+00:57:05,541 --> 00:57:11,458
+<font color="white"><i>ඒ ඔක්කොම දැන් මට තේරෙනවා</i></font><font color="white"></font>
+
+656
+00:57:12,291 --> 00:57:17,083
+<font color="white"><i>මම අලුත් කෙනෙක්</i></font><font color="white"></font>
+
+657
+00:57:18,791 --> 00:57:25,250
+<font color="white"><i>නැව වේගයෙන් ඉස්සරහට යද්දි</i></font><font color="white"></font>
+
+658
+00:57:25,333 --> 00:57:31,375
+<font color="white"><i>සුදු පාට රැළි ඒ පිටිපස්සෙන් නටනවා</i></font><font color="white"></font>
+
+659
+00:57:32,041 --> 00:57:38,208
+<font color="white"><i>මම ඔයාට පොරොන්දුවක් වුණා</i></font><font color="white"></font>
+
+660
+00:57:38,791 --> 00:57:39,833
+<font color="white"><i>මම ඒක රකිනවා…</i></font><font color="white"></font>
+
+661
+00:57:39,916 --> 00:57:42,083
+<font color="white">මම කල්පනා කළේ මූත්‍රා මාර්ගය පාවිච්චි කරලා</font><font color="white">
+<font color="white">ඇතුළ ආවරණය කරන්න.</font><font color="white"></font></font>
+
+662
+00:57:42,666 --> 00:57:44,375
+<font color="white">එතකොට ඒක ඉබේම ලිහිසි වෙයි.</font><font color="white"></font>
+
+663
+00:57:45,166 --> 00:57:51,833
+<font color="white"><i>මගේ හදවතේ තියෙන මේ ආදරණීය මල</i></font><font color="white"></font>
+
+664
+00:57:51,916 --> 00:57:57,916
+<font color="white"><i>ඒක භාරගන්න කියලා මම ප්‍රාර්ථනා කරනවා</i></font><font color="white"></font>
+
+665
+00:57:59,166 --> 00:58:05,583
+<font color="white"><i>වැහිලිහිණියන් පියාසර කරන මේ නිල් අහස</i></font><font color="white"></font>
+
+666
+00:58:05,666 --> 00:58:11,083
+<font color="white"><i>ඒ තමයි මගේ අනාගතයේ කැන්වසය</i></font><font color="white"></font>
+
+667
+00:58:12,500 --> 00:58:18,583
+<font color="white"><i>නිදහසේ අඳින්න, නිදහසේ පාට කරන්න</i></font><font color="white"></font>
+
+668
+00:58:19,166 --> 00:58:24,916
+<font color="white"><i>අපි දෙන්නව නිදහසේ හැඩගස්වන්න</i></font><font color="white"></font>
+
+669
+00:58:35,375 --> 00:58:36,500
+<font color="white">මම…</font><font color="white"></font>
+
+670
+00:58:38,250 --> 00:58:39,375
+<font color="white">මම බයවෙලා හිටියේ.</font><font color="white"></font>
+
+671
+00:58:42,458 --> 00:58:43,500
+<font color="white">ඇයි ඒ?</font><font color="white"></font>
+
+672
+00:58:45,916 --> 00:58:47,250
+<font color="white">මම මේ සර්ජරි එක කළොත්,</font><font color="white"></font>
+
+673
+00:58:48,958 --> 00:58:51,333
+<font color="white">ඒකෙන් ඔයාගෙ ජීවිතේ නැතිවෙන්න පුළුවන්.</font><font color="white"></font>
+
+674
+00:58:59,208 --> 00:59:00,416
+<font color="white">ඒත් පස්සේ මට තේරුණා…</font><font color="white"></font>
+
+675
+00:59:04,333 --> 00:59:06,791
+<font color="white">ඔයා ඔය පිරිමි ශරීරය ඇතුළේ හිරවෙලා හිටියොත්…</font><font color="white"></font>
+
+676
+00:59:09,541 --> 00:59:13,291
+<font color="white">ඒක ඔයාගෙ ආත්මයම විනාශ කරලා දාවි.</font><font color="white"></font>
+
+677
+00:59:26,166 --> 00:59:27,958
+<font color="white">ඒත් මට සමහරවිට ඔයාව බේරගන්න පුළුවන් වෙයි.</font><font color="white"></font>
+
+678
+00:59:36,875 --> 00:59:41,500
+<font color="white">සාර්ථක සර්ජරි එකක් කරන්න</font><font color="white">
+<font color="white">මට ප්‍රමාණවත් තරම් ධෛර්යයක් තියෙනවා නම්.</font><font color="white"></font></font>
+
+679
+00:59:48,041 --> 00:59:49,041
+<font color="white">අයි.</font><font color="white"></font>
+
+680
+00:59:54,500 --> 00:59:55,583
+<font color="white">සර්ජරි එක.</font><font color="white"></font>
+
+681
+00:59:57,375 --> 00:59:58,375
+<font color="white">මම ඒක කරන්නම්.</font><font color="white"></font>
+
+682
+01:00:00,583 --> 01:00:01,708
+<font color="white">ඩොක්ටර් වඩා…</font><font color="white"></font>
+
+683
+01:00:08,583 --> 01:00:12,291
+<font color="white">මට ඕනෙ ඔයාගෙ ජීවිතේ බේරගන්න.</font><font color="white"></font>
+
+684
+01:00:15,458 --> 01:00:18,958
+<font color="white">ඒ වගේම ඔයාගෙ ආත්මයත්.</font><font color="white"></font>
+
+685
+01:00:24,166 --> 01:00:25,666
+<font color="white">මට සර්ජරි එක කරන්න දෙන්න.</font><font color="white"></font>
+
+686
+01:00:38,791 --> 01:00:39,958
+<font color="white">ස්තූතියි.</font><font color="white"></font>
+
+687
+01:00:44,416 --> 01:00:45,666
+<font color="white">ගොඩක් ස්තූතියි.</font><font color="white"></font>
+
+688
+01:00:51,333 --> 01:00:52,583
+<font color="white"><i>මොකද වෙන්නේ, කෙන්ජි?</i></font><font color="white"></font>
+
+689
+01:00:53,750 --> 01:00:55,708
+<font color="white"><i>ඔයා වැඩිය කෝල් කරන්නේ නැහැනෙ.</i></font><font color="white"></font>
+
+690
+01:00:57,458 --> 01:00:59,333
+<font color="white">අහන්නකො අම්මේ.</font><font color="white"></font>
+
+691
+01:01:02,041 --> 01:01:03,166
+<font color="white">මොකක්ද?</font><font color="white"></font>
+
+692
+01:01:05,583 --> 01:01:06,708
+<font color="white">මම…</font><font color="white"></font>
+
+693
+01:01:13,833 --> 01:01:14,875
+<font color="white">දෙවියනේ.</font><font color="white"></font>
+
+694
+01:01:16,500 --> 01:01:18,333
+<font color="white">මම කියන්න ආපු දේ මට අමතක වුණා.</font><font color="white"></font>
+
+695
+01:01:20,250 --> 01:01:21,500
+<font color="white">මොකක්?</font><font color="white"></font>
+
+696
+01:01:22,208 --> 01:01:23,208
+<font color="white">පිස්සා.</font><font color="white"></font>
+
+697
+01:01:23,291 --> 01:01:25,041
+<font color="white">ඔව්, ඒ මම තමයි.</font><font color="white"></font>
+
+698
+01:01:39,291 --> 01:01:40,708
+<font color="white">මම දැන් තියනවා.</font><font color="white"></font>
+
+699
+01:01:41,958 --> 01:01:43,208
+<font color="white">කිම්පිරා ටික කරවෙයි.</font><font color="white"></font>
+
+700
+01:01:43,916 --> 01:01:47,875
+<font color="white">මම අම්මගෙ කිම්පිරා වලට මාර ආසයි.</font><font color="white"></font>
+
+701
+01:01:50,958 --> 01:01:52,125
+<font color="white">මට ආයෙත් ඒක කන්න ආසයි. සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font>
+
+702
+01:01:53,708 --> 01:01:55,083
+<font color="white">ඒවා එච්චර විශේෂ කෑමක් නෙවෙයි.</font><font color="white"></font>
+
+703
+01:01:56,625 --> 01:01:58,541
+<font color="white">මම හිතන්නේ ඔයාට හොඳ රස නහර තියෙන්න ඕනේ.</font><font color="white"></font>
+
+704
+01:02:01,833 --> 01:02:02,833
+<font color="white">පස්සෙ හම්බවෙමු.</font><font color="white"></font>
+
+705
+01:02:29,333 --> 01:02:30,416
+<font color="white">වෙලාව හරි.</font><font color="white"></font>
+
+706
+01:02:32,166 --> 01:02:33,333
+<font color="white">තාමත් මේක කරන්න ඕනෙද?</font><font color="white"></font>
+
+707
+01:02:35,750 --> 01:02:37,208
+<font color="white">අනිවාර්යයෙන්ම.</font><font color="white"></font>
+
+708
+01:02:42,666 --> 01:02:46,708
+<font color="white">දෙවියන් අතින් පොඩි වැරැද්දක් වුණා</font><font color="white"></font>
+
+709
+01:02:47,625 --> 01:02:49,666
+<font color="white">ඔයාව ඔය පිරිමි ශරීරය ඇතුළට දාපු එකෙන්.</font><font color="white"></font>
+
+710
+01:02:53,875 --> 01:02:55,291
+<font color="white">මම ඒ වැරැද්ද හදන්නම්.</font><font color="white"></font>
+
+711
+01:02:59,500 --> 01:03:00,583
+<font color="white">ඔයා අවදි වෙද්දි,</font><font color="white"></font>
+
+712
+01:03:01,708 --> 01:03:03,625
+<font color="white">ඔයා ඉන්න ඕනෙ විදිහටම ඔයා ඉඳීවි.</font><font color="white"></font>
+
+713
+01:03:07,291 --> 01:03:08,541
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+714
+01:03:11,166 --> 01:03:12,166
+<font color="white">මොකක්ද?</font><font color="white"></font>
+
+715
+01:03:14,166 --> 01:03:15,208
+<font color="white">මම ප්‍රාර්ථනා කරනවා…</font><font color="white"></font>
+
+716
+01:03:17,833 --> 01:03:20,583
+<font color="white">මට පුංචි කාලෙ මටම කතා කරන්න පුළුවන් නම් කියලා.</font><font color="white"></font>
+
+717
+01:03:23,666 --> 01:03:25,000
+<font color="white">"හැමදේම හරියයි."</font><font color="white"></font>
+
+718
+01:03:29,125 --> 01:03:31,458
+<font color="white">"ඔයා දවසක ගෑනු කෙනෙක් වේවි."</font><font color="white"></font>
+
+719
+01:03:36,875 --> 01:03:39,333
+<font color="white">එහෙනම් යමු.</font><font color="white"></font>
+
+720
+01:03:54,166 --> 01:04:01,083
+<font color="white"><i>මම අලුත්</i></font><font color="white"></font>
+
+721
+01:04:02,041 --> 01:04:06,416
+<font color="white"><i>කොණ්ඩෙ හැදුවා</i></font><font color="white"></font>
+
+722
+01:04:09,291 --> 01:04:16,291
+<font color="white"><i>ඔයා කියනවා මාව ගොඩක් වෙනස් වෙලා කියලා</i></font><font color="white"></font>
+
+723
+01:04:19,958 --> 01:04:25,916
+<font color="white"><i>ඔයා බලන්නේ</i></font><font color="white"></font>
+
+724
+01:04:28,000 --> 01:04:31,750
+<font color="white"><i>ටිකක් ලැජ්ජාවෙන් වගේ</i></font><font color="white"></font>
+
+725
+01:04:34,791 --> 01:04:41,791
+<font color="white"><i>මාව පහුකරගෙන යන ගමන්</i></font><font color="white"></font>
+
+726
+01:04:57,541 --> 01:04:59,541
+<font color="white">මැරියන්, ගෑනු පිරිමියා!</font><font color="white"></font>
+
+727
+01:04:59,625 --> 01:05:01,958
+<font color="white">අපි බලමු උඹට ඇත්තටම</font><font color="white">
+<font color="white">පිරිමි අවයවයක් තියෙනවද කියලා.</font><font color="white"></font></font>
+
+728
+01:05:27,708 --> 01:05:29,291
+<font color="white">මූව අල්ලගනිල්ලා!</font><font color="white"></font>
+
+729
+01:05:33,875 --> 01:05:35,166
+<font color="white">අර ඉන්නේ ගෑනු පිරිමියා!</font><font color="white"></font>
+
+730
+01:05:35,250 --> 01:05:37,916
+<font color="white">-මහ අමුතු එකෙක්!</font><font color="white">
+<font color="white">-මොන විකාරයක්ද!</font><font color="white"></font></font>
+
+731
+01:06:21,916 --> 01:06:23,625
+<font color="white">අයි, මේක මාර සනීපයි.</font><font color="white"></font>
+
+732
+01:06:24,416 --> 01:06:25,625
+<font color="white">ටකුයා…</font><font color="white"></font>
+
+733
+01:06:40,208 --> 01:06:43,625
+<font color="white">මම ගෑනියෙක් විදිහට අයිට ආදරෙයි.</font><font color="white"></font>
+
+734
+01:06:48,291 --> 01:06:49,333
+<font color="white">මොකද වුණේ?</font><font color="white"></font>
+
+735
+01:06:50,875 --> 01:06:52,041
+<font color="white">ඒ සතුටු කඳුළුද?</font><font color="white"></font>
+
+736
+01:06:53,958 --> 01:06:55,000
+<font color="white">එහෙම නෙවෙයි.</font><font color="white"></font>
+
+737
+01:06:55,541 --> 01:06:57,250
+<font color="white">මොකක්? එහෙනම් මොකක්ද?</font><font color="white"></font>
+
+738
+01:06:58,666 --> 01:07:00,458
+<font color="white">මම ඔයාට රිදෙව්වද? ඒකද ඔයා අඬන්නේ?</font><font color="white"></font>
+
+739
+01:07:04,625 --> 01:07:05,791
+<font color="white">මම හිතන්නේ මට ඉරිසියයි.</font><font color="white"></font>
+
+740
+01:07:07,250 --> 01:07:08,583
+<font color="white">ඉරිසියයි?</font><font color="white"></font>
+
+741
+01:07:13,416 --> 01:07:14,791
+<font color="white">කාටද ඉරිසියා කරන්නේ?</font><font color="white"></font>
+
+742
+01:07:17,291 --> 01:07:18,625
+<font color="white">මම කල්පනා කළේ…</font><font color="white"></font>
+
+743
+01:07:20,958 --> 01:07:23,333
+<font color="white">ඔයා දැන් ගොඩක් සතුටින් හිටියේ.</font><font color="white"></font>
+
+744
+01:07:26,250 --> 01:07:30,291
+<font color="white">සමහරවිට ඔයාට ඕනෙ වෙන්න ඇති…</font><font color="white"></font>
+
+745
+01:07:33,000 --> 01:07:35,000
+<font color="white">මුල ඉඳන්ම ගෑනු කෙනෙක් එක්ක ඉන්න.</font><font color="white"></font>
+
+746
+01:07:37,166 --> 01:07:38,208
+<font color="white">සමහරවිට</font><font color="white"></font>
+
+747
+01:07:39,708 --> 01:07:42,833
+<font color="white">මම පිරිමියෙක් වෙලා ඉද්දි ඔයා මට කවදාවත් කැමති වෙන්න නැතුව ඇති.</font><font color="white"></font>
+
+748
+01:07:44,083 --> 01:07:45,166
+<font color="white">ඔයාට පිස්සුද?</font><font color="white"></font>
+
+749
+01:07:46,041 --> 01:07:48,333
+<font color="white">-පිස්සුද, මම කැමති වුණා!</font><font color="white">
+<font color="white">-මම දන්නවා.</font><font color="white"></font></font>
+
+750
+01:07:51,833 --> 01:07:52,958
+<font color="white">ඒත් ඉතින්…</font><font color="white"></font>
+
+751
+01:07:55,125 --> 01:07:56,541
+<font color="white">මට ඉරිසියා හිතෙන එක වළක්වන්න බැහැ.</font><font color="white"></font>
+
+752
+01:08:00,958 --> 01:08:02,750
+<font color="white">මම ගෑනුන්ට ඉරිසියා කරනවා.</font><font color="white"></font>
+
+753
+01:08:06,416 --> 01:08:09,750
+<font color="white">පිරිමි එයාලගෙ ශරීරවලට ආසයි</font><font color="white">
+<font color="white">කිසිම මහන්සියක් නැතුව.</font><font color="white"></font></font>
+
+754
+01:08:16,833 --> 01:08:17,833
+<font color="white">ඒයි.</font><font color="white"></font>
+
+755
+01:08:19,708 --> 01:08:25,125
+<font color="white">ගෑනියෙක් විදිහට මාත් එක්ක</font><font color="white">
+<font color="white">මේ දේ කරනවට ඔයා ආස නැද්ද?</font><font color="white"></font></font>
+
+756
+01:08:25,958 --> 01:08:26,958
+<font color="white">මෝඩයෙක් වෙන්න එපා.</font><font color="white"></font>
+
+757
+01:08:30,208 --> 01:08:31,791
+<font color="white">මම ඒකට ආසයි.</font><font color="white"></font>
+
+758
+01:08:31,875 --> 01:08:33,166
+<font color="white">දැක්කා නේද?</font><font color="white"></font>
+
+759
+01:08:33,666 --> 01:08:35,708
+<font color="white">ඒ වගේම මමත් ඒකට ආසයි.</font><font color="white"></font>
+
+760
+01:08:36,416 --> 01:08:37,791
+<font color="white">මම ගෑනියෙක් විදිහට ඔයාට ආදරෙයි.</font><font color="white"></font>
+
+761
+01:08:41,541 --> 01:08:42,583
+<font color="white">ටකුයා…</font><font color="white"></font>
+
+762
+01:08:53,625 --> 01:08:54,875
+<font color="white">ජීව දත්ත කොහොමද?</font><font color="white"></font>
+
+763
+01:08:55,375 --> 01:08:58,666
+<font color="white">නාඩි 80යි. රුධිර පීඩනය 73ට 126යි.</font><font color="white"></font>
+
+764
+01:08:58,750 --> 01:08:59,750
+<font color="white">හුස්ම ගැනීම සාමාන්‍යයි.</font><font color="white"></font>
+
+765
+01:08:59,833 --> 01:09:00,833
+<font color="white">එහෙනම් අපි පටන්ගමු.</font><font color="white"></font>
+
+766
+01:09:01,458 --> 01:09:03,041
+<font color="white">-ස්කැල්පල් එක.</font><font color="white">
+<font color="white">-මෙන්න.</font><font color="white"></font></font>
+
+767
+01:09:24,250 --> 01:09:27,500
+<font color="white">අතීතයේදී කරපු ලිංගික වෙනස්කම් කිරීමේ</font><font color="white">
+<font color="white">ශල්‍යකර්ම ප්‍රමාණය දිහා බැලුවම,</font><font color="white"></font></font>
+
+768
+01:09:27,583 --> 01:09:31,583
+<font color="white"><i>ශල්‍යකර්මයෙන් පස්සේ ඇලීම් වලක්වන එක</i></font><font color="white">
+<font color="white"><i>අපේ ප්‍රධානම අභියෝගයක් වුණා.</i></font></font><font color="white"></font>
+
+769
+01:09:32,750 --> 01:09:36,333
+<font color="white"><i>තායිලන්තයේදී, යෝනි මාර්ගය පුළුල් කරන්න</i></font><font color="white">
+<font color="white"><i>එයාලා ඝන කරපු ඉටිපන්දම් පාවිච්චි කරනවා,</i></font></font><font color="white"></font>
+
+770
+01:09:37,000 --> 01:09:40,500
+<font color="white">ඒත් ප්‍රතිඵල එච්චර හොඳ නැහැ,</font><font color="white">
+<font color="white">අනික ඒක ලෙඩ්ඩුන්ට මහා වදයක්.</font><font color="white"></font></font>
+
+771
+01:09:41,916 --> 01:09:47,208
+<font color="white">මම කැමතියි ඔයාලගෙ සිලිකන් තාක්ෂණය පාවිච්චි කරලා</font><font color="white">
+<font color="white">මේ කාන්තාවන්ගේ ජීවිත යහපත් කරන්න</font><font color="white"></font></font>
+
+772
+01:09:47,291 --> 01:09:51,166
+<font color="white">අලුත් යෝනි මාර්ගය වැහෙන එක වළක්වන්න</font><font color="white">
+<font color="white">එකතුවෙලා සිලිකන් ඩිලේටරයක් හදන්න.</font><font color="white"></font></font>
+
+773
+01:09:52,750 --> 01:09:55,916
+<font color="white">මම විශ්වාස කරනවා මේක මේ නව වෛද්‍ය ක්ෂේත්‍රයට</font><font color="white">
+<font color="white">ලොකු හැරවුම් ලක්ෂ්‍යයක් වෙයි කියලා.</font><font color="white"></font></font>
+
+774
+01:09:56,750 --> 01:09:59,041
+<font color="white">ඔයාලා මාත් එක්ක වැඩ කරයි කියලා මම බලාපොරොත්තු වෙනවා.</font><font color="white"></font>
+
+775
+01:10:14,625 --> 01:10:17,208
+<font color="white">අම්මයි තාත්තයි ගොඩක් සතුටින් ඉන්නේ.</font><font color="white"></font>
+
+776
+01:10:17,291 --> 01:10:19,416
+<font color="white">එයාලා හැමෝම ඔයාව හම්බවෙන්න ඇඟිලි ගනිමිනුයි හිටියේ.</font><font color="white"></font>
+
+777
+01:10:19,916 --> 01:10:21,250
+<font color="white">ඔයාට විශ්වාසද මම මෙතන ඉන්නවට ඔයා කැමතියි කියලා?</font><font color="white"></font>
+
+778
+01:10:21,333 --> 01:10:22,916
+<font color="white">අනිවාර්යයෙන්ම මම කැමතියි ඔයා මෙතන ඉන්නවට.</font><font color="white"></font>
+
+779
+01:10:23,000 --> 01:10:25,375
+<font color="white">මේක එච්චර තදබද උත්සවයක් නෙවෙයි.</font><font color="white"></font>
+
+780
+01:10:25,458 --> 01:10:27,208
+<font color="white">අනික එයාලා ඔක්කොම නෑදෑයන්ටත් කියලා.</font><font color="white"></font>
+
+781
+01:10:30,291 --> 01:10:33,125
+<font color="white">-ඒක නම් විශිෂ්ට නිර්මාණයක්.</font><font color="white">
+<font color="white">-අනිවාර්යයෙන්ම.</font><font color="white"></font></font>
+
+782
+01:10:33,208 --> 01:10:35,666
+<font color="white">අනික ටකුයා හැමදාම මහ අඬන්නෙක්.</font><font color="white"></font>
+
+783
+01:10:35,750 --> 01:10:38,750
+<font color="white">එහෙමද? එයාව එහෙම පේන්නේ නැහැනෙ.</font><font color="white"></font>
+
+784
+01:10:38,833 --> 01:10:41,458
+<font color="white">අනේ. ඕක නවත්තන්නකෝ.</font><font color="white">
+<font color="white">මට ඔය කතාව අහලා එපා වෙලා.</font><font color="white"></font></font>
+
+785
+01:10:41,541 --> 01:10:43,666
+<font color="white">අපොයි, මට යාළුවෙක්ව හම්බවෙන්න තියෙනවා.</font><font color="white"></font>
+
+786
+01:10:43,750 --> 01:10:45,083
+<font color="white">මම පොඩ්ඩක් ගිහින් එන්නම්.</font><font color="white"></font>
+
+787
+01:10:45,666 --> 01:10:46,791
+<font color="white">මම ඉක්මනට එන්නම්.</font><font color="white"></font>
+
+788
+01:10:46,875 --> 01:10:48,791
+<font color="white">-පරිස්සමින්.</font><font color="white">
+<font color="white">-හරි, හරි.</font><font color="white"></font></font>
+
+789
+01:10:49,375 --> 01:10:52,125
+<font color="white">-පස්සෙ හම්බවෙමු.</font><font color="white">
+<font color="white">-බායි-බායි!</font><font color="white"></font></font>
+
+790
+01:10:54,333 --> 01:10:56,375
+<font color="white">මේක මාර රසයි.</font><font color="white"></font>
+
+791
+01:10:57,166 --> 01:10:59,250
+<font color="white">අනේ, ස්තූතියි දුවේ.</font><font color="white"></font>
+
+792
+01:10:59,333 --> 01:11:00,333
+<font color="white">ඒයි.</font><font color="white"></font>
+
+793
+01:11:05,708 --> 01:11:08,583
+<font color="white">ළමයි. ගිහින් ටිකක් එළියෙන් සෙල්ලම් කරන්නකො.</font><font color="white"></font>
+
+794
+01:11:09,250 --> 01:11:10,583
+<font color="white">-හරි.</font><font color="white">
+<font color="white">-හරි.</font><font color="white"></font></font>
+
+795
+01:11:10,666 --> 01:11:11,666
+<font color="white">එන්න, අපි යමු.</font><font color="white"></font>
+
+796
+01:11:11,750 --> 01:11:13,166
+<font color="white">ගිහින් එන්නම්.</font><font color="white"></font>
+
+797
+01:11:27,458 --> 01:11:28,666
+<font color="white">අයි.</font><font color="white"></font>
+
+798
+01:11:30,000 --> 01:11:31,208
+<font color="white">කරුණාකරලා.</font><font color="white"></font>
+
+799
+01:11:33,666 --> 01:11:35,166
+<font color="white">ඔයාට පුළුවන්ද… ටකුයාගෙන් අයින් වෙන්න?</font><font color="white"></font>
+
+800
+01:11:38,416 --> 01:11:39,541
+<font color="white">මොකක්?</font><font color="white"></font>
+
+801
+01:11:39,625 --> 01:11:42,958
+<font color="white">ඔයා ගොඩක් හොඳ කෙනෙක්. සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font>
+
+802
+01:11:43,041 --> 01:11:44,375
+<font color="white">අපි ඇත්තටම ඔයාට ගොඩක් කැමතියි.</font><font color="white"></font>
+
+803
+01:11:44,875 --> 01:11:46,541
+<font color="white">ඒ වගේම ඔයා ගොඩක් ලස්සනයි.</font><font color="white"></font>
+
+804
+01:11:47,750 --> 01:11:50,041
+<font color="white">ඒත් ඔයාට…</font><font color="white"></font>
+
+805
+01:11:51,375 --> 01:11:52,666
+<font color="white">ඔයාට ළමයි හදන්න බැහැ.</font><font color="white"></font>
+
+806
+01:11:55,791 --> 01:11:59,041
+<font color="white">ටකුයා ළමයින්ට ගොඩක් ආදරෙයි.</font><font color="white"></font>
+
+807
+01:12:00,708 --> 01:12:03,541
+<font color="white">ඉතින් එයා ඔයා එක්ක හිටියොත්,</font><font color="white"></font>
+
+808
+01:12:04,541 --> 01:12:06,833
+<font color="white">එයාට එයාව සතුටු කරන</font><font color="white">
+<font color="white">ලොකුම දෙයක් නැතිවෙනවා.</font><font color="white"></font></font>
+
+809
+01:12:09,833 --> 01:12:11,125
+<font color="white">ඒක නැතිවෙනවා.</font><font color="white"></font>
+
+810
+01:12:17,458 --> 01:12:18,875
+<font color="white">කරුණාකරලා.</font><font color="white"></font>
+
+811
+01:12:35,958 --> 01:12:38,833
+<font color="white">ඒක නම් ඇත්ත, සහෝදරී.</font><font color="white"></font>
+
+812
+01:12:54,541 --> 01:12:55,541
+<font color="white">ඉතින්?</font><font color="white"></font>
+
+813
+01:12:56,708 --> 01:12:57,875
+<font color="white">ටකුයා ගැනද?</font><font color="white"></font>
+
+814
+01:13:04,916 --> 01:13:07,458
+<font color="white">මට ඔයාගෙන් මුකුත් හංගන්න බැහැනෙ.</font><font color="white"></font>
+
+815
+01:13:08,291 --> 01:13:10,541
+<font color="white">කාන්තාවකට හැමදේම තේරෙනවා.</font><font color="white"></font>
+
+816
+01:13:11,333 --> 01:13:12,458
+<font color="white">ඒක හොඳටම පැහැදිලියි.</font><font color="white"></font>
+
+817
+01:13:15,833 --> 01:13:16,916
+<font color="white">මම හොඳින් ඉඳීවි.</font><font color="white"></font>
+
+818
+01:13:19,708 --> 01:13:21,750
+<font color="white">මේ දේ මට තනියම කරන්න වෙනවා.</font><font color="white"></font>
+
+819
+01:13:25,041 --> 01:13:26,041
+<font color="white">හොඳයි එහෙනම්.</font><font color="white"></font>
+
+820
+01:13:45,416 --> 01:13:46,416
+<font color="white">හලෝ?</font><font color="white"></font>
+
+821
+01:14:15,208 --> 01:14:16,208
+<font color="white">කෙන්ජි.</font><font color="white"></font>
+
+822
+01:14:17,208 --> 01:14:18,500
+<font color="white">ආච්චි කොහෙද?</font><font color="white"></font>
+
+823
+01:14:22,000 --> 01:14:23,125
+<font color="white">එයා මෙතන ඉන්නවා.</font><font color="white"></font>
+
+824
+01:14:48,375 --> 01:14:49,375
+<font color="white">කෙන්ජි.</font><font color="white"></font>
+
+825
+01:14:58,916 --> 01:15:00,000
+<font color="white">ආච්චි.</font><font color="white"></font>
+
+826
+01:15:13,250 --> 01:15:14,458
+<font color="white">ආච්චි.</font><font color="white"></font>
+
+827
+01:15:21,458 --> 01:15:22,583
+<font color="white">ආච්චි.</font><font color="white"></font>
+
+828
+01:15:33,916 --> 01:15:34,916
+<font color="white">ආච්චි…</font><font color="white"></font>
+
+829
+01:15:36,750 --> 01:15:38,791
+<font color="white">එයා හැමතිස්සෙම ඔයා ගැන වදවුණා.</font><font color="white"></font>
+
+830
+01:15:39,791 --> 01:15:40,791
+<font color="white">ඇත්තද?</font><font color="white"></font>
+
+831
+01:15:41,750 --> 01:15:43,541
+<font color="white">"එයා හොඳින් ඇති කියලා හිතනවා."</font><font color="white"></font>
+
+832
+01:15:45,833 --> 01:15:47,375
+<font color="white"><i>අනික ඔයා දන්නවද?</i></font><font color="white"></font>
+
+833
+01:15:49,125 --> 01:15:50,125
+<font color="white"><i>මොකක්ද?</i></font><font color="white"></font>
+
+834
+01:15:53,666 --> 01:15:56,666
+<font color="white"><i>එයා හැමතිස්සෙම කිව්වේ,</i></font><font color="white">
+<font color="white"><i>"කෙන්ජි කියන්නේ ශක්තිමත් ළමයෙක්" කියලා…</i></font></font><font color="white"></font>
+
+835
+01:15:56,750 --> 01:15:59,583
+<font color="white">සෙයිකෝ මට්සුඩා</font><font color="white">
+<font color="white">අයිඩල් බුක්</font><font color="white"></font></font>
+
+836
+01:15:59,666 --> 01:16:02,833
+<font color="white"><i>…"එයා එයාගෙ උපරිමයෙන් ජීවත් වෙනවා ඇති."</i></font><font color="white"></font>
+
+837
+01:16:32,833 --> 01:16:33,833
+<font color="white">ඒයි.</font><font color="white"></font>
+
+838
+01:16:34,333 --> 01:16:36,625
+<font color="white">-ඔයා මොනවද මේ--</font><font color="white">
+<font color="white">-මම ඔයාට කලින්ම කිව්වනෙ.</font><font color="white"></font></font>
+
+839
+01:16:36,708 --> 01:16:37,916
+<font color="white">නෑ, ඔයා කිව්වේ නෑ.</font><font color="white"></font>
+
+840
+01:16:38,000 --> 01:16:40,250
+<font color="white">-ඇයි එකපාරටම මේ--</font><font color="white">
+<font color="white">-ඔක්කොම ඉවරයි.</font><font color="white"></font></font>
+
+841
+01:16:40,333 --> 01:16:41,666
+<font color="white">මම ටෝකියෝ යනවා.</font><font color="white"></font>
+
+842
+01:16:41,750 --> 01:16:43,833
+<font color="white">පොඩ්ඩක් ඉන්න. නෑ, පොඩ්ඩක් ඉන්න…</font><font color="white"></font>
+
+843
+01:16:45,416 --> 01:16:47,458
+<font color="white">මම හිතුවා ඔයා මට ආදරෙයි කියලා?</font><font color="white"></font>
+
+844
+01:16:47,541 --> 01:16:48,666
+<font color="white">ඒක ගැන නම්…</font><font color="white"></font>
+
+845
+01:16:49,333 --> 01:16:52,416
+<font color="white">මේක නිකන්ම නිකන් විනෝදෙට කරපු දෙයක් විතරයි.</font><font color="white"></font>
+
+846
+01:16:52,500 --> 01:16:53,875
+<font color="white">විනෝදෙට?</font><font color="white"></font>
+
+847
+01:16:54,875 --> 01:16:55,875
+<font color="white">ගිහින් එන්නම්.</font><font color="white"></font>
+
+848
+01:16:55,958 --> 01:16:57,833
+<font color="white">පොඩ්ඩක් ඉන්න. ඒයි!</font><font color="white"></font>
+
+849
+01:16:59,333 --> 01:17:00,500
+<font color="white">ඔහොම නිකන්ම යනවද?</font><font color="white"></font>
+
+850
+01:17:20,250 --> 01:17:25,125
+<font color="white"><i>මම තනි වුණාම</i></font><font color="white"></font>
+
+851
+01:17:25,875 --> 01:17:31,666
+<font color="white"><i>මම ආසම සින්දුව අහනවා</i></font><font color="white"></font>
+
+852
+01:17:32,750 --> 01:17:39,000
+<font color="white"><i>මොකද ඔලිවියා</i></font><font color="white"></font>
+
+853
+01:17:39,083 --> 01:17:46,083
+<font color="white"><i>මගේ තනිවුණු හදවත සනසනවා</i></font><font color="white"></font>
+
+854
+01:17:47,500 --> 01:17:52,333
+<font color="white"><i>මගේ ජැස්මින් තේ කෝප්පය</i></font><font color="white"></font>
+
+855
+01:17:53,041 --> 01:17:58,583
+<font color="white"><i>මාව නිදි කරවනවා</i></font><font color="white"></font>
+
+856
+01:17:59,458 --> 01:18:05,458
+<font color="white"><i>මට ඕනෙ මගේ දවස ඉවර වෙන්න</i></font><font color="white"></font>
+
+857
+01:18:06,208 --> 01:18:12,583
+<font color="white"><i>අද රෑ මට ඕනෙ විදිහටම</i></font><font color="white"></font>
+
+858
+01:18:14,250 --> 01:18:16,833
+<font color="white"><i>අපි මුලින්ම හම්බවුණු දවසේ</i></font><font color="white"></font>
+
+859
+01:18:17,625 --> 01:18:20,208
+<font color="white"><i>මට කවදාවත් හිතාගන්න බැරි වුණා</i></font><font color="white"></font>
+
+860
+01:18:21,041 --> 01:18:25,583
+<font color="white"><i>මේ වගේ දවසක් එයි කියලා</i></font><font color="white"></font>
+
+861
+01:18:30,458 --> 01:18:33,750
+<font color="white"><i>නැහැ, ඒක දැනටමත් සිද්ධ වෙලා</i></font><font color="white"></font>
+
+862
+01:18:33,833 --> 01:18:40,041
+<font color="white"><i>ඒ නිකන්ම කාලය ගෙවිලා ගිය නිසා</i></font><font color="white"></font>
+
+863
+01:18:40,541 --> 01:18:47,083
+<font color="white"><i>ඔයා ආදරේ කරලා දැන් ගොඩක් මහන්සියි</i></font><font color="white"></font>
+
+864
+01:18:47,166 --> 01:18:52,791
+<font color="white"><i>මගේ බොරු රූපයකට</i></font><font color="white"></font>
+
+865
+01:19:12,708 --> 01:19:14,750
+<font color="white">මම ඕනෙ දෙයක් කරන්නම්. මම පොරොන්දු වෙනවා!</font><font color="white"></font>
+
+866
+01:19:15,708 --> 01:19:16,833
+<font color="white">ඔයා පිරිමියෙක්ද?</font><font color="white"></font>
+
+867
+01:19:17,750 --> 01:19:19,541
+<font color="white">සමාවෙන්න, අපිට ඔයාට උදව් කරන්න බැහැ.</font><font color="white"></font>
+
+868
+01:19:20,291 --> 01:19:21,791
+<font color="white">මට තාරකාවක් වෙන්න ඕනේ.</font><font color="white"></font>
+
+869
+01:19:22,666 --> 01:19:25,375
+<font color="white">අපි ආසයි ඔයාව ගන්න, ඔයා ගෑනු කෙනෙක් වුණා නම්.</font><font color="white"></font>
+
+870
+01:19:28,458 --> 01:19:30,166
+<font color="white">මට වෙන කාටත් වඩා මේක ඕනේ!</font><font color="white"></font>
+
+871
+01:19:31,375 --> 01:19:32,875
+<font color="white">ඔව්, මම ඔයාට කැමතියි.</font><font color="white"></font>
+
+872
+01:19:32,958 --> 01:19:34,583
+<font color="white">මම දන්නවා ඔයාට ගැළපෙනම තැනක්.</font><font color="white"></font>
+
+873
+01:19:35,166 --> 01:19:36,750
+<font color="white">-ඔයා දන්නවද?</font><font color="white">
+<font color="white">-අනිවාර්යයෙන්ම!</font><font color="white"></font></font>
+
+874
+01:19:36,833 --> 01:19:39,583
+<font color="white">එයාලා ඉන්නේ වැඩිහිටි කර්මාන්තයේ.</font><font color="white">
+<font color="white">එයාලා හොයන්නේ ඔයා වගේ අයව තමයි.</font><font color="white"></font></font>
+
+875
+01:19:40,625 --> 01:19:41,625
+<font color="white">මොකක්?</font><font color="white"></font>
+
+876
+01:19:41,708 --> 01:19:44,458
+<font color="white">අපේ සමහර කස්ටමර්ස්ලට</font><font color="white">
+<font color="white">විශේෂ ආසාවල් තියෙනවා.</font><font color="white"></font></font>
+
+877
+01:19:52,000 --> 01:19:55,208
+<font color="white">ඇත්තටම? ඒක මාරයිනෙ.</font><font color="white"></font>
+
+878
+01:19:55,291 --> 01:19:57,333
+<font color="white">ඒක තාම තියෙන්නේ පරීක්ෂණ මට්ටමේ.</font><font color="white"></font>
+
+879
+01:19:58,833 --> 01:20:02,250
+<font color="white">ඒත් ඒක සාර්ථක වුණොත්, ඔයා වගේ අයට</font><font color="white">
+<font color="white">උදව් කරන්න යන වියදම ගොඩක් අඩුවෙයි.</font><font color="white"></font></font>
+
+880
+01:20:03,625 --> 01:20:06,708
+<font color="white">පේන විදිහට ඔයාගෙ වැඩ ඔක්කොම හොඳට වෙනවා වගේ.</font><font color="white"></font>
+
+881
+01:20:08,375 --> 01:20:11,375
+<font color="white">ඔයාට කොහොමද? ටෝකියෝ වල වැඩ කොහොමද?</font><font color="white"></font>
+
+882
+01:20:11,458 --> 01:20:15,291
+<font color="white">හොඳටම හොඳයි!</font><font color="white">
+<font color="white">මගේ ෂෙඩියුල් එක දවස් ගාණකටම පිරිලා.</font><font color="white"></font></font>
+
+883
+01:20:16,083 --> 01:20:17,958
+<font color="white">ටෝකියෝ මට මහ කජ්ජක් නෙවෙයි.</font><font color="white"></font>
+
+884
+01:20:18,500 --> 01:20:19,916
+<font color="white">ඒක අහන්නත් සතුටුයි.</font><font color="white"></font>
+
+885
+01:20:21,666 --> 01:20:23,375
+<font color="white">සමාවෙන්න, මම පස්සෙ කතා කරන්නම්.</font><font color="white"></font>
+
+886
+01:20:23,458 --> 01:20:26,000
+<font color="white">හරි. මම පස්සෙ ආයෙත් ගන්නම්.</font><font color="white"></font>
+
+887
+01:20:26,083 --> 01:20:27,083
+<font color="white"><i>බායි.</i></font><font color="white"></font>
+
+888
+01:20:35,625 --> 01:20:37,166
+<font color="white">දවස් ගාණකට පිරිලා?</font><font color="white"></font>
+
+889
+01:20:43,958 --> 01:20:45,083
+<font color="white">කවුද ඒ?</font><font color="white"></font>
+
+890
+01:20:49,916 --> 01:20:52,541
+<font color="white">ආයෙත් බොරු වැඩක් වෙන්න ඇති.</font><font color="white"></font>
+
+891
+01:20:58,333 --> 01:20:59,333
+<font color="white">අම්මා?</font><font color="white"></font>
+
+892
+01:21:04,083 --> 01:21:05,083
+<font color="white">ස්තූතියි.</font><font color="white"></font>
+
+893
+01:21:15,291 --> 01:21:16,625
+<font color="white">මොකද මේ පැත්තේ?</font><font color="white"></font>
+
+894
+01:21:20,083 --> 01:21:21,250
+<font color="white">මම දික්කසාද වෙනවා.</font><font color="white"></font>
+
+895
+01:21:23,250 --> 01:21:24,583
+<font color="white">එයා වෙන කෙනෙක් එක්ක සම්බන්ධයක් තිබිලා.</font><font color="white"></font>
+
+896
+01:21:28,000 --> 01:21:29,000
+<font color="white">ඇත්තද?</font><font color="white"></font>
+
+897
+01:21:31,916 --> 01:21:34,458
+<font color="white">මට තවත් මේක දරාගන්න බැරි වුණා.</font><font color="white"></font>
+
+898
+01:21:36,500 --> 01:21:38,541
+<font color="white">එයා වගේ කෙනෙක් වුණත්,</font><font color="white">
+<font color="white">දික්කසාද වෙනවා කියලා හිතුවට පස්සේ,</font><font color="white"></font></font>
+
+899
+01:21:39,375 --> 01:21:41,416
+<font color="white">හිතට එක එක විදිහේ</font><font color="white">
+<font color="white">දේවල් එන්න ගන්නවා.</font><font color="white"></font></font>
+
+900
+01:21:46,500 --> 01:21:49,500
+<font color="white">ඉතින්, ඔයා ආවේ ඒක මට කියන්නද?</font><font color="white"></font>
+
+901
+01:21:50,666 --> 01:21:51,958
+<font color="white">මොකද ඔයා මගේ දරුවා.</font><font color="white"></font>
+
+902
+01:21:56,250 --> 01:22:00,833
+<font color="white">ඔයා දන්නවා මම මේ වෙලාවේ කොයි වගේ තත්ත්වෙකද ඉන්නේ කියලා.</font><font color="white"></font>
+
+903
+01:22:01,958 --> 01:22:03,250
+<font color="white">කාන්තාවකගෙ හිත වැඩ කරන විදිහ.</font><font color="white"></font>
+
+904
+01:22:08,666 --> 01:22:09,666
+<font color="white">මොකක්?</font><font color="white"></font>
+
+905
+01:22:17,166 --> 01:22:22,791
+<font color="white">ඔයා හැමතිස්සෙම කාන්තාවක් වගේ හිටියෙ නේද?</font><font color="white"></font>
+
+906
+01:22:27,000 --> 01:22:30,708
+<font color="white">ඔයාට තවත් ඒක මාගෙන් හංගන්න ඕනෙ නැහැ.</font><font color="white"></font>
+
+907
+01:22:42,458 --> 01:22:43,458
+<font color="white">මට සමාවෙන්න.</font><font color="white"></font>
+
+908
+01:22:45,833 --> 01:22:49,625
+<font color="white">ඔයාව මේ විදිහට බිහිකළාට මට සමාවෙන්න.</font><font color="white"></font>
+
+909
+01:22:50,208 --> 01:22:51,333
+<font color="white">එහෙම කියන්න එපා!</font><font color="white"></font>
+
+910
+01:22:52,208 --> 01:22:53,625
+<font color="white">ඔයා කිසිම වරදක් කළේ නැහැ.</font><font color="white"></font>
+
+911
+01:22:54,708 --> 01:22:56,666
+<font color="white">අම්මා කෙනෙක් හැමතිස්සෙම</font><font color="white">
+<font color="white">එයාගෙ දරුවා ගැන වගකියන්න ඕනේ.</font><font color="white"></font></font>
+
+912
+01:23:01,375 --> 01:23:06,041
+<font color="white">ආච්චි නැතිවුණාම මට ගොඩක් දුක හිතුණා.</font><font color="white"></font>
+
+913
+01:23:08,291 --> 01:23:11,125
+<font color="white">ඔයා බලෙන් පිරිමියෙක් විදිහට පෙනී හිටියා.</font><font color="white"></font>
+
+914
+01:23:11,958 --> 01:23:13,875
+<font color="white">ඔයාගෙ ඇත්තම ආත්මය මරාගෙන.</font><font color="white"></font>
+
+915
+01:23:18,041 --> 01:23:21,041
+<font color="white">මම හිතුවා, මමයි ඔයාට මේ දේ කළේ කියලා.</font><font color="white"></font>
+
+916
+01:23:22,083 --> 01:23:23,458
+<font color="white">මට ඔයාගෙ මූණ බලන්න බැරි වුණා.</font><font color="white"></font>
+
+917
+01:23:25,958 --> 01:23:27,000
+<font color="white">ඒකයි…</font><font color="white"></font>
+
+918
+01:23:28,375 --> 01:23:30,291
+<font color="white">ඒකයි මම හැංගිලා හිටියේ.</font><font color="white"></font>
+
+919
+01:23:34,833 --> 01:23:36,291
+<font color="white">එදා විතරක් නෙවෙයි.</font><font color="white"></font>
+
+920
+01:23:37,958 --> 01:23:40,750
+<font color="white">ඔයා පොඩි කාලෙ ඉඳන්ම</font><font color="white">
+<font color="white">මම ඒක මඟහැරියා.</font><font color="white"></font></font>
+
+921
+01:23:44,625 --> 01:23:46,291
+<font color="white">ඒ කියන්නේ අම්මා මුල ඉඳන්ම දැනගෙන හිටියද.</font><font color="white"></font>
+
+922
+01:23:47,708 --> 01:23:50,166
+<font color="white">අනිවාර්යයෙන්ම මම දැනගෙන හිටියා. මම ඔයාගෙ අම්මානෙ.</font><font color="white"></font>
+
+923
+01:23:55,458 --> 01:23:56,500
+<font color="white">අම්මේ…</font><font color="white"></font>
+
+924
+01:23:59,375 --> 01:24:01,708
+<font color="white">මම හිතුවේ අම්මා මට වෛර කරනවා කියලා.</font><font color="white"></font>
+
+925
+01:24:02,708 --> 01:24:04,083
+<font color="white">පිස්සුද!</font><font color="white"></font>
+
+926
+01:24:06,291 --> 01:24:09,666
+<font color="white">මම ඔයාව බලන්නත් ආවා.</font><font color="white"></font>
+
+927
+01:24:11,666 --> 01:24:13,125
+<font color="white"><i>මට ඒ ගැන කතා කරන්න ඕනෙ වුණා.</i></font><font color="white"></font>
+
+928
+01:24:14,291 --> 01:24:15,750
+<font color="white"><i>මට ඒකට මුහුණ දෙන්න ඕනෙ වුණා.</i></font><font color="white"></font>
+
+929
+01:24:20,041 --> 01:24:22,625
+<font color="white">-ඒ කවුද දන්නේ නෑ?</font><font color="white">
+<font color="white">-කාටද ඕනෙ.</font><font color="white"></font></font>
+
+930
+01:24:22,708 --> 01:24:23,833
+<font color="white">අපිට එයාලව එහෙම මඟහරින්න බැහැ.</font><font color="white"></font>
+
+931
+01:24:27,375 --> 01:24:29,000
+<font color="white">එනවා!</font><font color="white"></font>
+
+932
+01:24:33,833 --> 01:24:35,208
+<font color="white">කවුද ඒ?</font><font color="white"></font>
+
+933
+01:24:35,291 --> 01:24:36,333
+<font color="white">නිකන් බොරු වැඩක්.</font><font color="white"></font>
+
+934
+01:24:36,416 --> 01:24:38,416
+<font color="white">සමහරවිට අසල්වැසියෙක් වෙන්න ඇති</font><font color="white">
+<font color="white">අපි සද්දෙ වැඩියි කියලා කියන්න.</font><font color="white"></font></font>
+
+935
+01:24:38,500 --> 01:24:40,166
+<font color="white">එහෙම නෙවෙයි. එන්නකො, අපි ආයෙත් ඇතුළට යමු.</font><font color="white"></font>
+
+936
+01:24:40,250 --> 01:24:42,375
+<font color="white">-ඇතුළට ගිහින් මොකක් කරන්නද?</font><font color="white">
+<font color="white">-ඉතුරු ටික කරන්න තමයි!</font><font color="white"></font></font>
+
+937
+01:24:49,291 --> 01:24:51,291
+<font color="white">මට කලින් මේක දෙන්න බැරි වුණා.</font><font color="white"></font>
+
+938
+01:24:51,375 --> 01:24:53,041
+<font color="white">මේ ඔයාගෙ කැමතිම එක.</font><font color="white"></font>
+
+939
+01:25:08,208 --> 01:25:11,625
+<font color="white">අම්මා කෙනෙක් විදිහට ඔයාගෙ ළඟින්</font><font color="white">
+<font color="white">ඉන්න බැරි වුණාට මට සමාවෙන්න.</font><font color="white"></font></font>
+
+940
+01:25:14,833 --> 01:25:15,833
+<font color="white">මට සමාවෙන්න.</font><font color="white"></font>
+
+941
+01:25:17,375 --> 01:25:18,375
+<font color="white">මොනවද මේ කියන්නේ?</font><font color="white"></font>
+
+942
+01:25:22,208 --> 01:25:23,500
+<font color="white">මමයි…</font><font color="white"></font>
+
+943
+01:25:25,625 --> 01:25:26,666
+<font color="white">සමාව ගන්න ඕනේ.</font><font color="white"></font>
+
+944
+01:25:31,708 --> 01:25:32,708
+<font color="white">මම…</font><font color="white"></font>
+
+945
+01:25:38,041 --> 01:25:40,833
+<font color="white">අම්මා දුන්න මේ ශරීරයට මම මේ දේ කළා…</font><font color="white"></font>
+
+946
+01:25:41,541 --> 01:25:42,875
+<font color="white">ඔයා සමාව ගන්න ඕනෙ නැහැ.</font><font color="white"></font>
+
+947
+01:25:43,583 --> 01:25:44,875
+<font color="white">ඔයා පිරිමි ළමයෙක් වුණත්,</font><font color="white"></font>
+
+948
+01:25:45,583 --> 01:25:46,625
+<font color="white">ගෑනු ළමයෙක් වුණත්,</font><font color="white"></font>
+
+949
+01:25:47,416 --> 01:25:49,541
+<font color="white">ඔයා මගේ දරුවා.</font><font color="white"></font>
+
+950
+01:25:52,125 --> 01:25:54,208
+<font color="white">ඔයා මගේ ආදරණීය දරුවා.</font><font color="white"></font>
+
+951
+01:25:59,125 --> 01:26:00,250
+<font color="white">අම්මේ…</font><font color="white"></font>
+
+952
+01:26:22,708 --> 01:26:24,958
+<font color="white">මට උදව්වක් ඕනේ, අයි.</font><font color="white"></font>
+
+953
+01:26:29,416 --> 01:26:30,708
+<font color="white">මොකක්ද?</font><font color="white"></font>
+
+954
+01:26:31,750 --> 01:26:35,416
+<font color="white">අම්මා දැන් මට කිව්වේ අයි කියලා.</font><font color="white"></font>
+
+955
+01:26:38,000 --> 01:26:41,291
+<font color="white">කෙන්ජි කියනවා වෙනුවට.</font><font color="white"></font>
+
+956
+01:26:47,291 --> 01:26:50,083
+<font color="white">ඔයාට පුළුවන්ද මට මේකප් එකක් දාන්න?</font><font color="white"></font>
+
+957
+01:26:52,083 --> 01:26:53,458
+<font color="white">ඔයාට මේකප් එකක්?</font><font color="white"></font>
+
+958
+01:26:54,041 --> 01:27:00,541
+<font color="white">මම හොරෙන්ම බාර් එකට ඇවිත් ඔයා නටනවා බැලුවා.</font><font color="white"></font>
+
+959
+01:27:01,375 --> 01:27:02,375
+<font color="white">ඇත්තද?</font><font color="white"></font>
+
+960
+01:27:04,208 --> 01:27:05,625
+<font color="white">ඔයා ගොඩක් ලස්සනයි.</font><font color="white"></font>
+
+961
+01:27:06,791 --> 01:27:08,708
+<font color="white">ඔයා හරිම, හරිම ලස්සනයි.</font><font color="white"></font>
+
+962
+01:27:11,125 --> 01:27:12,666
+<font color="white">මට ගොඩක් ආඩම්බර හිතුණා.</font><font color="white"></font>
+
+963
+01:27:19,458 --> 01:27:21,000
+<font color="white">මට ඉරිසියා හිතුණා</font><font color="white"></font>
+
+964
+01:27:22,583 --> 01:27:24,833
+<font color="white">ඔයාගෙ ඒ ලස්සන, දිලිසෙන මේකප් එකට.</font><font color="white"></font>
+
+965
+01:27:26,458 --> 01:27:30,041
+<font color="white"><i>කාලයට යට වුණු හීන</i></font><font color="white"></font>
+
+966
+01:27:30,125 --> 01:27:36,791
+<font color="white"><i>හැමදාමත් එච්චර ලස්සනට පේන්නේ ඇයි?</i></font><font color="white"></font>
+
+967
+01:27:36,875 --> 01:27:40,333
+<font color="white"><i>ඒ ආදරය</i></font><font color="white"></font>
+
+968
+01:27:40,416 --> 01:27:44,791
+<font color="white"><i>අතීතයේ ඉඳන් තාමත්</i></font><font color="white"></font>
+
+969
+01:27:44,875 --> 01:27:50,708
+<font color="white"><i>මිහිරි මතකයක්</i></font><font color="white"></font>
+
+970
+01:27:50,791 --> 01:27:54,250
+<font color="white"><i>මිහිරි මතකයන්</i></font><font color="white"></font>
+
+971
+01:28:00,583 --> 01:28:02,875
+<font color="white">මෙන්න ලියකියවිලි ටික</font><font color="white">
+<font color="white">හෙට උපදේශනයට.</font><font color="white"></font></font>
+
+972
+01:28:02,958 --> 01:28:04,666
+<font color="white">නියමයි, ස්තූතියි.</font><font color="white"></font>
+
+973
+01:28:04,750 --> 01:28:06,416
+<font color="white">ඔයා වැඩිය මහන්සි වෙනවා නෙවෙයි නේද?</font><font color="white"></font>
+
+974
+01:28:06,916 --> 01:28:07,916
+<font color="white">ඔයා ගැන මොකද කියන්නේ?</font><font color="white"></font>
+
+975
+01:28:08,416 --> 01:28:09,958
+<font color="white">සමාවෙන්න, අපි අද වහලා--</font><font color="white"></font>
+
+976
+01:28:10,041 --> 01:28:12,625
+<font color="white">හොඳයි, දැන් ඔයා ඒක</font><font color="white">
+<font color="white">හංගන්නවත් උත්සාහ කරන්නේ නැහැ.</font><font color="white"></font></font>
+
+977
+01:28:14,208 --> 01:28:15,208
+<font color="white">මොකක්ද හංගන්නේ?</font><font color="white"></font>
+
+978
+01:28:16,916 --> 01:28:23,500
+<font color="white">ට්‍රාන්ස් අයගෙ මූණුවලට පොඩි වෙනසක් කරන එක</font><font color="white">
+<font color="white">එච්චර ලොකු දෙයක් නෙවෙයි.</font><font color="white"></font></font>
+
+979
+01:28:26,708 --> 01:28:31,166
+<font color="white">ඔයා මේ මාසෙට විතරක්</font><font color="white">
+<font color="white">පිරිමි අවයව කීයක් කපලා දැම්මද?</font><font color="white"></font></font>
+
+980
+01:28:33,750 --> 01:28:35,875
+<font color="white">-ඔයා කරන චෝදනා ගැන පරිස්සම් වෙන්න.</font><font color="white">
+<font color="white">-සමාවෙන්න.</font><font color="white"></font></font>
+
+981
+01:28:36,416 --> 01:28:37,416
+<font color="white">කට වැරදුණා.</font><font color="white"></font>
+
+982
+01:28:38,666 --> 01:28:43,541
+<font color="white">ඒත් අපි දකින විදිහට,</font><font color="white">
+<font color="white">මේ ගැන හරියට පරීක්ෂණයක් කරන්න ඕනේ.</font><font color="white"></font></font>
+
+983
+01:28:44,041 --> 01:28:47,500
+<font color="white">මේක ජීවිතාරක්ෂක වෛද්‍ය සේවයක්.</font><font color="white"></font>
+
+984
+01:28:47,583 --> 01:28:49,875
+<font color="white">ඒක තීරණය කරන්න ඕනෙ ඔයා නෙවෙයි.</font><font color="white"></font>
+
+985
+01:28:52,000 --> 01:28:53,416
+<font color="white">ඒක නීතියේ වැඩක්.</font><font color="white"></font>
+
+986
+01:28:59,166 --> 01:29:02,458
+<font color="white">අම්මෝ, සිරාවට? ඔයා ඇත්තටම පිරිමියෙක්ද?</font><font color="white"></font>
+
+987
+01:29:04,750 --> 01:29:07,625
+<font color="white">සමහරවිට ඔයා ඕක රහසක් විදිහට තියාගත්තා නම් හොඳයි.</font><font color="white"></font>
+
+988
+01:29:07,708 --> 01:29:09,000
+<font color="white">අනිවාර්යයෙන්ම ඔයාට පාස් වෙන්න පුළුවන්.</font><font color="white"></font>
+
+989
+01:29:10,250 --> 01:29:13,583
+<font color="white">මගේ හීනේ තාරකාවක් වෙන එක,</font><font color="white">
+<font color="white">ඉතින් මට ඕනෙ කෙළින් වැඩ කරන්න.</font><font color="white"></font></font>
+
+990
+01:29:15,833 --> 01:29:17,916
+<font color="white">මම කැමතියි. මම ඔයාව ගන්නම්.</font><font color="white"></font>
+
+991
+01:29:18,000 --> 01:29:20,708
+<font color="white">අපි ඔයාගෙ ෂෙඩියුල් එක දවස් ගාණකට පුරවමු.</font><font color="white"></font>
+
+992
+01:29:22,833 --> 01:29:24,250
+<font color="white">ගොඩක් ස්තූතියි!</font><font color="white"></font>
+
+993
+01:29:26,333 --> 01:29:27,625
+<font color="white">ඔයා හරිම ලස්සනයි!</font><font color="white"></font>
+
+994
+01:29:30,666 --> 01:29:33,083
+<font color="white">හලෝ, හැමෝටම!</font><font color="white"></font>
+
+995
+01:29:33,708 --> 01:29:36,041
+<font color="white">අද ආවට ඔයාලා හැමෝටම ගොඩක් ස්තූතියි!</font><font color="white"></font>
+
+996
+01:29:36,125 --> 01:29:37,666
+<font color="white">මගේ නම අයි.</font><font color="white"></font>
+
+997
+01:29:37,750 --> 01:29:41,041
+<font color="white">මම ආවේ ඔසාකා ඉඳන්,</font><font color="white">
+<font color="white">මම මෙහේ ආවේ ටෝකියෝ වලට මගේ උපරිමය දෙන්න!</font><font color="white"></font></font>
+
+998
+01:29:43,916 --> 01:29:45,958
+<font color="white">මට්සුසකායා</font><font color="white">
+<font color="white">නොමිලේ පුණ්‍ය සංගීත උළෙල</font><font color="white"></font></font>
+
+999
+01:29:46,041 --> 01:29:48,375
+<font color="white">ඒයි, අර බලන්නකො! මහ අමුතු එකෙක්!</font><font color="white"></font>
+
+1000
+01:29:53,500 --> 01:29:57,166
+<font color="white">මම අහලා තියෙනවා අද ඉන්න නළුවට ලොකු එකක් තියෙනවා කියලා.</font><font color="white"></font>
+
+1001
+01:29:59,500 --> 01:30:01,708
+<font color="white">ඒයි. අපි අපේ පපුව පෙන්නලා</font><font color="white">
+<font color="white">හොඳම දේ කරමු!</font><font color="white"></font></font>
+
+1002
+01:30:03,166 --> 01:30:05,833
+<font color="white">එයාලා මේ ගැන කිව්වේ නෑ.</font><font color="white">
+<font color="white">මට මේක අඳින්න බෑ.</font><font color="white"></font></font>
+
+1003
+01:30:07,583 --> 01:30:09,750
+<font color="white">මම මොකක් කරන්න කියලද ඔයා කියන්නේ?</font><font color="white"></font>
+
+1004
+01:30:09,833 --> 01:30:11,625
+<font color="white">ඔෆිස් එකෙන් කිව්වා අවුලක් නෑ කියලා.</font><font color="white"></font>
+
+1005
+01:30:12,250 --> 01:30:14,708
+<font color="white">ට්‍රාන්ස් අයට කොහොමත්</font><font color="white">
+<font color="white">ලැජ්ජාවක් නෑනෙ.</font><font color="white"></font></font>
+
+1006
+01:30:15,458 --> 01:30:17,708
+<font color="white">ඇට දෙකට වඩා කොල්ලො</font><font color="white"></font>
+
+1007
+01:30:31,666 --> 01:30:33,750
+<font color="white">මම කවුද?</font><font color="white"></font>
+
+1008
+01:30:41,708 --> 01:30:43,791
+<font color="white">ඩොක්ටර් වඩා, ඉක්මනට එන්න. ඩොක්ටර්! සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font>
+
+1009
+01:30:47,291 --> 01:30:49,583
+<font color="white">-මොකක්ද ප්‍රශ්නෙ?</font><font color="white">
+<font color="white">-හදිසි තත්ත්වයක්! ලෙඩාට v-fib තත්ත්වයක්!</font><font color="white"></font></font>
+
+1010
+01:30:49,666 --> 01:30:50,666
+<font color="white">මම බලන්නම්.</font><font color="white"></font>
+
+1011
+01:30:51,166 --> 01:30:52,416
+<font color="white">-එයාට IV එකක් දෙන්න.</font><font color="white">
+<font color="white">-හරි!</font><font color="white"></font></font>
+
+1012
+01:30:52,500 --> 01:30:54,250
+<font color="white">-DC. ඇඩ්‍රිනලින්.</font><font color="white">
+<font color="white">-ඔයාට මාව ඇහෙනවද?</font><font color="white"></font></font>
+
+1013
+01:30:54,333 --> 01:30:55,708
+<font color="white">-හරි!</font><font color="white">
+<font color="white">-ඔයා ඉන්නවද?</font><font color="white"></font></font>
+
+1014
+01:30:56,375 --> 01:30:57,916
+<font color="white">මට නාඩි අහුවෙන්නේ නැහැ.</font><font color="white"></font>
+
+1015
+01:31:00,125 --> 01:31:01,208
+<font color="white">-DC එක කොහෙද?</font><font color="white">
+<font color="white">-ගෙනාවා!</font><font color="white"></font></font>
+
+1016
+01:31:01,291 --> 01:31:02,666
+<font color="white">ඇම්බු බෑග් එකට මාරු කරනවා.</font><font color="white"></font>
+
+1017
+01:31:24,708 --> 01:31:26,666
+<font color="white">මේක මට ටිකක් පැහැදිලි කරනවද?</font><font color="white"></font>
+
+1018
+01:31:29,041 --> 01:31:33,958
+<font color="white">ගොඩක් වෛද්‍ය වචන තියෙනවා,</font><font color="white">
+<font color="white">මට මුකුත් තේරෙන්නේ නැහැ.</font><font color="white"></font></font>
+
+1019
+01:31:38,958 --> 01:31:42,333
+<font color="white">ඇයි මැරුණු ට්‍රාන්ස් කෙනෙක්</font><font color="white"></font>
+
+1020
+01:31:43,333 --> 01:31:46,375
+<font color="white">ඔයාගෙ ශල්‍යාගාර ඇඳ උඩ හිටියේ?</font><font color="white"></font>
+
+1021
+01:31:48,791 --> 01:31:51,416
+<font color="white">අපි තාමත් මරණයට හේතුව</font><font color="white">
+<font color="white">පරීක්ෂා කරනවා.</font><font color="white"></font></font>
+
+1022
+01:31:54,166 --> 01:31:55,208
+<font color="white">ඇත්තද?</font><font color="white"></font>
+
+1023
+01:31:59,000 --> 01:32:00,333
+<font color="white">මම අනුමානයක් කරනවා නම්,</font><font color="white"></font>
+
+1024
+01:32:01,083 --> 01:32:04,125
+<font color="white">මම කියන්නේ මේක ARDS වලින් ඇතිවුණු</font><font color="white">
+<font color="white">නිර්වින්දන සංකූලතාවයක් කියලයි.</font><font color="white"></font></font>
+
+1025
+01:32:05,166 --> 01:32:08,041
+<font color="white">ARDS හැදෙන්න හේතුවක් දන්නේ නැහැ.</font><font color="white">
+<font color="white">ඒක වළක්වන්න ක්‍රමයකුත් නැහැ.</font><font color="white"></font></font>
+
+1026
+01:32:08,125 --> 01:32:12,375
+<font color="white">එතකොට, ඔයා කියන්නේ</font><font color="white">
+<font color="white">ඔයාගෙ අතින් වරදක් වුණේ නෑ කියලද?</font><font color="white"></font></font>
+
+1027
+01:32:18,125 --> 01:32:20,666
+<font color="white">මම නිකන් කියන්නේ</font><font color="white">
+<font color="white">වෙන්න පුළුවන් සාධාරණම දේ විතරයි.</font><font color="white"></font></font>
+
+1028
+01:32:22,583 --> 01:32:25,666
+<font color="white">මැරුණු ලෙඩා වෙනුවෙන් මට කරන්න පුළුවන්</font><font color="white">
+<font color="white">අවම දේ ඒකයි.</font><font color="white"></font></font>
+
+1029
+01:32:27,333 --> 01:32:29,583
+<font color="white">ආහ්.</font><font color="white"></font>
+
+1030
+01:32:32,041 --> 01:32:34,125
+<font color="white">හොඳයි, හොඳයි.</font><font color="white"></font>
+
+1031
+01:32:34,833 --> 01:32:36,458
+<font color="white">කොහොම වුණත්, ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+1032
+01:32:38,583 --> 01:32:42,125
+<font color="white">මම මේක ඔයාගෙන් අහන්නමයි හිටියේ.</font><font color="white"></font>
+
+1033
+01:32:44,625 --> 01:32:47,125
+<font color="white">ඇයි ඔයා මේ අය ගැන මෙච්චර උනන්දු?</font><font color="white"></font>
+
+1034
+01:32:49,541 --> 01:32:52,500
+<font color="white">සමහරවිට ඔයාටත් ඒ විනෝදාංශයම තියෙනවද?</font><font color="white"></font>
+
+1035
+01:32:55,416 --> 01:32:57,000
+<font color="white">එහෙම නැත්නම්…</font><font color="white"></font>
+
+1036
+01:33:00,250 --> 01:33:02,375
+<font color="white">සමහරවිට ඔයාට පොඩි ආතල් එකක් එනවා ඇති…</font><font color="white"></font>
+
+1037
+01:33:04,833 --> 01:33:06,708
+<font color="white">කාගෙහරි පිරිමිකමක් කපලා දාද්දි.</font><font color="white"></font>
+
+1038
+01:33:14,208 --> 01:33:15,375
+<font color="white">කොහොම වුණත්,</font><font color="white"></font>
+
+1039
+01:33:16,666 --> 01:33:18,291
+<font color="white">අපි මේකෙ මුලටම යනවා.</font><font color="white"></font>
+
+1040
+01:33:23,916 --> 01:33:24,958
+<font color="white">ඒන්ජල් නෙස්ට්</font><font color="white"></font>
+
+1041
+01:33:25,041 --> 01:33:29,291
+{\an8}<font color="white">-සැන්ගෙන්-චායා වල ඉන්න එක ගණන් නේද?</font><font color="white">
+<font color="white">-අහන්න ලැබුණු විදිහට නම්…</font><font color="white"></font></font>
+
+1042
+01:33:29,375 --> 01:33:30,958
+<font color="white">ඒක "මිත්‍රශීලී" තැනක්.</font><font color="white"></font>
+
+1043
+01:33:31,041 --> 01:33:33,250
+<font color="white">ඔයා වගේ නෙවෙයි.</font><font color="white"></font>
+
+1044
+01:33:33,333 --> 01:33:36,166
+<font color="white">ඕක නවත්තන්න. ඇයි ඔයා මට හිනාවෙන්නේ?</font><font color="white"></font>
+
+1045
+01:33:36,250 --> 01:33:40,750
+<font color="white">කොහොම වුණත්, අයි.</font><font color="white">
+<font color="white">මේක ඔයාට තියෙන හොඳ තැනක්.</font><font color="white"></font></font>
+
+1046
+01:33:41,791 --> 01:33:43,666
+<font color="white">මම මේක කරන්නේ යාළුවෙක් වෙනුවෙන්.</font><font color="white"></font>
+
+1047
+01:33:43,750 --> 01:33:46,500
+<font color="white">මගේ විනෝදාස්වාද වැඩ තාමත් කාර්යබහුලයි,</font><font color="white">
+<font color="white">මම බැහැ කියන්නයි හිටියේ, ඒත්…</font><font color="white"></font></font>
+
+1048
+01:33:46,583 --> 01:33:48,541
+<font color="white">ඉතින් මොකද? ඔයාට හොඳට වැඩ තියෙනවනෙ.</font><font color="white"></font>
+
+1049
+01:33:49,166 --> 01:33:51,166
+<font color="white">මම ටෝකියෝ ආපු එක ගැන ගොඩක් සතුටුයි.</font><font color="white"></font>
+
+1050
+01:33:51,708 --> 01:33:54,666
+<font color="white">ඒකෙන් මට මතක් වුණේ.</font><font color="white">
+<font color="white">මට ඔයාට දෙයක් පෙන්නන්න ඕනෙ වුණා.</font><font color="white"></font></font>
+
+1051
+01:33:54,750 --> 01:33:56,291
+<font color="white">-මොකක්ද ඒ?</font><font color="white">
+<font color="white">-මේක.</font><font color="white"></font></font>
+
+1052
+01:33:57,666 --> 01:33:58,666
+<font color="white">මෙන්න.</font><font color="white"></font>
+
+1053
+01:34:01,750 --> 01:34:07,041
+{\an8}<font color="white">මිස් ඉන්ටර්නැෂනල් ක්වීන්?</font><font color="white"></font>
+
+1054
+01:34:07,125 --> 01:34:11,125
+<font color="white">ඔව්. ලෝකෙ ඉන්න ලස්සනම</font><font color="white">
+<font color="white">ට්‍රාන්ස් කාන්තාව හොයන්න.</font><font color="white"></font></font>
+
+1055
+01:34:11,208 --> 01:34:13,333
+<font color="white">අයි, ඔයා ලස්සනයි. ඔයා සහභාගි වෙන්න ඕනේ.</font><font color="white"></font>
+
+1056
+01:34:13,416 --> 01:34:16,416
+<font color="white">-නේද?</font><font color="white">
+<font color="white">-මම ආසයි, ඒත් මම කාර්යබහුල වැඩියි.</font><font color="white"></font></font>
+
+1057
+01:34:16,500 --> 01:34:19,750
+<font color="white">ඔයා යන්නේ නැත්නම්, මම යනවා.</font><font color="white">
+<font color="white">මම ජපානේ නියෝජනය කරනවා!</font><font color="white"></font></font>
+
+1058
+01:34:19,833 --> 01:34:21,833
+<font color="white">අනේ කරුණාකරලා යන්න එපා.</font><font color="white"></font>
+
+1059
+01:34:21,916 --> 01:34:23,416
+<font color="white">ඔයා රටම විනාශ කරයි.</font><font color="white"></font>
+
+1060
+01:34:23,500 --> 01:34:25,916
+<font color="white">වේසි! කොහොමද එහෙම කියන්නේ.</font><font color="white"></font>
+
+1061
+01:34:26,000 --> 01:34:27,041
+<font color="white">ඒක නම් ඇත්ත.</font><font color="white"></font>
+
+1062
+01:34:27,125 --> 01:34:29,375
+<font color="white">-"ඒක නම් ඇත්ත" කියන එක හරියන්නේ නෑ.</font><font color="white">
+<font color="white">-සිරාවටම.</font><font color="white"></font></font>
+
+1063
+01:34:31,916 --> 01:34:34,708
+<font color="white">-අයි, ඔයා ඩොක්ටර් වඩා ගැන ඇහුවද?</font><font color="white">
+<font color="white">-එයාට මොකද වුණේ?</font><font color="white"></font></font>
+
+1064
+01:34:34,791 --> 01:34:37,041
+<font color="white">කවුදෝ කෙනෙක් ක්ලිනික් එකේදි මැරිලා.</font><font color="white"></font>
+
+1065
+01:34:38,041 --> 01:34:39,125
+<font color="white">ඇත්තද?</font><font color="white"></font>
+
+1066
+01:34:40,083 --> 01:34:44,541
+<font color="white">ඒත් ඒක එයාගෙ වරදක් නෙවෙයිනෙ,</font><font color="white">
+<font color="white">ඉතින් මට ෂුවර් එයාට මුකුත් වෙන එකක් නෑ.</font><font color="white"></font></font>
+
+1067
+01:34:45,375 --> 01:34:46,958
+<font color="white">ඒයි, මගේ බබල්ස් ටික ගියා.</font><font color="white"></font>
+
+1068
+01:34:47,041 --> 01:34:49,541
+<font color="white">-ඔයා ඒක එකපාර බීගෙන යන්න ඕනේ.</font><font color="white">
+<font color="white">-ඒක නම් ඇත්ත, සහෝදරී.</font><font color="white"></font></font>
+
+1069
+01:34:51,083 --> 01:34:52,208
+<font color="white">අර ඉන්නේ!</font><font color="white"></font>
+
+1070
+01:34:52,291 --> 01:34:53,375
+<font color="white">ඩොක්ටර් වඩා!</font><font color="white"></font>
+
+1071
+01:34:53,458 --> 01:34:55,583
+<font color="white">-ඩොක්ටර් වඩා!</font><font color="white">
+<font color="white">-මියගිය කෙනා ගැන මොනවහරි කියන්න තියෙනවද?</font><font color="white"></font></font>
+
+1072
+01:34:55,666 --> 01:34:59,416
+<font color="white">-ඔයා පවුලේ අයට කිව්වද?</font><font color="white">
+<font color="white">-ලිංගික වෙනස්කම් කිරීමේ ශල්‍යකර්ම ගැන ඔයාගෙ මතය මොකක්ද?</font><font color="white"></font></font>
+
+1073
+01:34:59,500 --> 01:35:01,083
+<font color="white">ඔයා ඇත්තටම</font><font color="white">
+<font color="white">නිර්වින්දන ඩෝස් එක වැරැද්දුවද?</font><font color="white"></font></font>
+
+1074
+01:35:01,166 --> 01:35:03,333
+<font color="white">-ඔයා හිතනවද ඔයා අතින් වරදක් වුණා කියලා?</font><font color="white">
+<font color="white">-සමාවෙන්න.</font><font color="white"></font></font>
+
+1075
+01:35:07,166 --> 01:35:08,250
+<font color="white">ඔයාට හොඳයිද?</font><font color="white"></font>
+
+1076
+01:35:08,333 --> 01:35:09,416
+<font color="white">ඔව්.</font><font color="white"></font>
+
+1077
+01:35:10,250 --> 01:35:12,750
+<font color="white">අපි කොහොමද මේ විදිහට ආයෙත් අරින්නේ?</font><font color="white"></font>
+
+1078
+01:35:13,291 --> 01:35:15,958
+<font color="white">-ඩොක්ටර් වඩා. මෙන්න.</font><font color="white">
+<font color="white">-මොකක්ද මේ?</font><font color="white"></font></font>
+
+1079
+01:35:16,041 --> 01:35:17,875
+<font color="white">මේ සර්ජරි වලට ඉන්න අයගෙ ලිස්ට් එක.</font><font color="white"></font>
+
+1080
+01:35:18,541 --> 01:35:20,833
+<font color="white">මේ මාසේ ඉල්ලුම් කරපු අය තවත් වැඩියි.</font><font color="white"></font>
+
+1081
+01:35:22,833 --> 01:35:23,916
+<font color="white">මේ තරම්?</font><font color="white"></font>
+
+1082
+01:35:25,250 --> 01:35:26,375
+<font color="white">ඔව්.</font><font color="white"></font>
+
+1083
+01:35:38,791 --> 01:35:39,875
+{\an8}<font color="white">ස්තූතියි, ඩොක්ටර් වඩා</font><font color="white"></font>
+
+1084
+01:35:39,958 --> 01:35:41,958
+{\an8}<font color="white">මම දීප්තිමත්ව බබළනවා</font><font color="white">
+<font color="white">- අයිගෙන්</font><font color="white"></font></font>
+
+1085
+01:35:53,375 --> 01:35:54,958
+<font color="white"><i>හැමෝම හොඳින් ඉන්නවද?</i></font><font color="white"></font>
+
+1086
+01:35:57,708 --> 01:36:01,333
+<font color="white"><i>හොඳින්ද? ඒ ඇයි දන්නේ නෑ.</i></font><font color="white"></font>
+
+1087
+01:36:01,416 --> 01:36:03,500
+<font color="white"><i>ඒයි, දන්නවද?</i></font><font color="white"></font>
+
+1088
+01:36:04,208 --> 01:36:07,208
+<font color="white"><i>හරියටම හරි. මම අන්තිමේදි නගෝයා වලට ආවා.</i></font><font color="white"></font>
+
+1089
+01:36:09,041 --> 01:36:10,041
+<font color="white"><i>ස්තූතියි.</i></font><font color="white"></font>
+
+1090
+01:36:11,916 --> 01:36:17,125
+<font color="white"><i>මම හැම ගිම්හානයකම ටුවර් එකක් යනවා,</i></font><font color="white"></font>
+
+1091
+01:36:17,208 --> 01:36:23,750
+<font color="white"><i>ඒත් මේ අවුරුද්දේ මම ටිකක් පරක්කු වුණා,</i></font><font color="white">
+<font color="white"><i>දැන් අපි ඉන්නේ සීතල නොවැම්බර් මාසේ.</i></font></font><font color="white"></font>
+
+1092
+01:36:23,833 --> 01:36:27,708
+<font color="white"><i>මාර සීතලයි, ඉතින්, දැන් අපිට කරන්න තියෙන එකම දේ</i></font><font color="white">
+<font color="white"><i>අපිවම උණුසුම් කරගන්න එක විතරයි.</i></font></font><font color="white"></font>
+
+1093
+01:36:28,250 --> 01:36:29,833
+<font color="white">-</font><font color="white"><font color="white"><i>ඒක හරි නේද?</i></font></font><font color="white">
+<font color="white">-හලෝ?</font><font color="white"></font></font>
+
+1094
+01:36:30,500 --> 01:36:31,666
+<font color="white"><i>ඉතින් ඒක හිතේ තියාගෙන--</i></font><font color="white"></font>
+
+1095
+01:36:31,750 --> 01:36:33,000
+<font color="white">-සමාවෙන්න!</font><font color="white">
+<font color="white">-ගොඩ කාලෙකින්.</font><font color="white"></font></font>
+
+1096
+01:36:34,916 --> 01:36:37,916
+<font color="white">-ඔයාව දැක්ක එක ගොඩක් සතුටුයි.</font><font color="white">
+<font color="white">-මාව දැක්කම සතුටුයි?</font><font color="white"></font></font>
+
+1097
+01:36:38,000 --> 01:36:41,750
+<font color="white">ඔයා දැන් මොනවද කරමින් හිටියේ?</font><font color="white">
+<font color="white">ඒ කියොන් කියොන් නේද?</font><font color="white"></font></font>
+
+1098
+01:36:42,375 --> 01:36:44,000
+<font color="white">ඔයා එයාගෙ දෙබස් කටපාඩම් කරගෙනද?</font><font color="white"></font>
+
+1099
+01:36:44,083 --> 01:36:45,916
+<font color="white">මම හැමදාම එයාව බලනවා.</font><font color="white">
+<font color="white">මට ඒවා කටපාඩම්.</font><font color="white"></font></font>
+
+1100
+01:36:46,000 --> 01:36:48,083
+<font color="white">ඇත්තද? ඉතින් ඔයා නිකන්ම කටපාඩම් කළාද?</font><font color="white"></font>
+
+1101
+01:36:49,416 --> 01:36:52,583
+<font color="white">මේක නම් මරු.</font><font color="white">
+<font color="white">තව ටිකක් එකතු කළා නම්, මේක විහිළුවක් වෙයි.</font><font color="white"></font></font>
+
+1102
+01:36:52,666 --> 01:36:54,125
+<font color="white">-ඔයාට එහෙම හිතෙනවද?</font><font color="white">
+<font color="white">-ඔව්, ඔව්.</font><font color="white"></font></font>
+
+1103
+01:36:54,208 --> 01:36:55,583
+<font color="white">මටත් හිනා ගියා.</font><font color="white"></font>
+
+1104
+01:36:56,458 --> 01:36:59,625
+<font color="white">ඒත් මම හිතන්නේ ඔයාට තාරකාවක් වෙන්න ඕනෙ නම්</font><font color="white">
+<font color="white">ඔයාට මේ වගේ විහිළු ඕනෙ නෑ.</font><font color="white"></font></font>
+
+1105
+01:36:59,708 --> 01:37:02,333
+<font color="white">මගේ අදහස විතරයි. ඔව්.</font><font color="white"></font>
+
+1106
+01:37:03,125 --> 01:37:04,583
+<font color="white">මම මොනවද ගේන්න ඕනේ?</font><font color="white"></font>
+
+1107
+01:37:06,250 --> 01:37:10,000
+<font color="white">හරි, ඉතින්, අපි මේක ආයෙත් කරමු.</font><font color="white"></font>
+
+1108
+01:37:20,375 --> 01:37:21,375
+<font color="white">මොකක්ද?</font><font color="white"></font>
+
+1109
+01:37:26,500 --> 01:37:28,541
+<font color="white">මට දැන් ශල්‍යකර්මයක් කරමින් ඉන්න තිබුණා.</font><font color="white"></font>
+
+1110
+01:37:33,208 --> 01:37:36,041
+<font color="white">ඔයාට ඕනේ මාව බිල්ලට දෙන්න විතරයි.</font><font color="white"></font>
+
+1111
+01:37:37,125 --> 01:37:40,750
+<font color="white">ඒකයි ඔයා මේක හොයලා බලන්නේ නැතුව</font><font color="white">
+<font color="white">ලේසිම දේ තෝරගත්තේ.</font><font color="white"></font></font>
+
+1112
+01:37:40,833 --> 01:37:43,791
+<font color="white">ලෙඩා මැරුණේ</font><font color="white">
+<font color="white">නිර්වින්දන ඩෝස් එක වැඩිවෙලා කියලා කියන එක.</font><font color="white"></font></font>
+
+1113
+01:37:45,583 --> 01:37:47,541
+<font color="white">හොඳයි, ඒක නම් ලැජ්ජාවක්.</font><font color="white"></font>
+
+1114
+01:37:49,083 --> 01:37:51,166
+<font color="white">ඔයා එහෙම හිතන එක ගැන මට කණගාටුයි.</font><font color="white"></font>
+
+1115
+01:37:53,791 --> 01:37:54,833
+<font color="white">අහන්න.</font><font color="white"></font>
+
+1116
+01:37:56,333 --> 01:37:58,000
+<font color="white">මට දෙයක් තේරුණා.</font><font color="white"></font>
+
+1117
+01:37:58,083 --> 01:37:59,291
+<font color="white">ඔහ්?</font><font color="white"></font>
+
+1118
+01:38:01,875 --> 01:38:03,833
+<font color="white">දොස්තරවරු ලෙඩ්ඩුව බේරගන්නේ නැහැ.</font><font color="white"></font>
+
+1119
+01:38:05,083 --> 01:38:06,291
+<font color="white">වෙන්නේ ඒකෙ අනිත් පැත්ත.</font><font color="white"></font>
+
+1120
+01:38:08,500 --> 01:38:12,500
+<font color="white">දොස්තරවරු දිගටම යන්නේ</font><font color="white">
+<font color="white">ලෙඩ්ඩුන්ට ජීවත් වෙන්න තියෙන ආසාව නිසයි.</font><font color="white"></font></font>
+
+1121
+01:38:13,458 --> 01:38:14,791
+<font color="white">ආහ්.</font><font color="white"></font>
+
+1122
+01:38:15,875 --> 01:38:17,666
+<font color="white">ඔයාට කියන්න පුළුවන් ඒක ආපහු දීමක් කියලා.</font><font color="white"></font>
+
+1123
+01:38:19,291 --> 01:38:23,416
+<font color="white">අපි මුළු හදවතින්ම වැඩ කරනවා</font><font color="white">
+<font color="white">එයාලගෙ වේදනාව චුට්ටක් හරි සමනය කරන්න.</font><font color="white"></font></font>
+
+1124
+01:38:25,000 --> 01:38:28,333
+<font color="white">කාටහරි අණ්ඩ දාන එක හරි ලෙඩක් සනීප කරන එක හරි</font><font color="white">
+<font color="white">වේදනාව අඩු කරන්න ප්‍රමාණවත් නැහැ.</font><font color="white"></font></font>
+
+1125
+01:38:28,416 --> 01:38:30,458
+<font color="white">අපි ඊට වඩා ගොඩක් වැදගත්</font><font color="white">
+<font color="white">දෙයක් වෙනුවෙන් උත්සාහ කරනවා.</font><font color="white"></font></font>
+
+1126
+01:38:31,166 --> 01:38:35,458
+<font color="white">අපි අපේ ලෙඩ්ඩු එක්ක එකට වැඩ කරනවා</font><font color="white">
+<font color="white">පුළුවන් හොඳම විදිහට එයාලව සුවපත් කරන්න.</font><font color="white"></font></font>
+
+1127
+01:38:35,541 --> 01:38:38,583
+<font color="white">දොස්තරවරු ඉන්නෙම ඒ හේතුව නිසයි.</font><font color="white"></font>
+
+1128
+01:38:43,416 --> 01:38:46,791
+<font color="white">දොස්තරවරු, වෛද්‍ය වෘත්තිය…</font><font color="white"></font>
+
+1129
+01:38:48,750 --> 01:38:51,041
+<font color="white">අපි ඉඳලා තියෙනවා</font><font color="white">
+<font color="white">මනුස්ස වර්ගයාගේ ආරම්භයේ ඉඳන්ම.</font><font color="white"></font></font>
+
+1130
+01:38:52,500 --> 01:38:55,000
+<font color="white">ඒක හැමදාම තිබුණා</font><font color="white">
+<font color="white">ජාතීන් සහ නීති වලට එහා ගිය දෙයක් විදිහට.</font><font color="white"></font></font>
+
+1131
+01:38:57,541 --> 01:39:00,416
+<font color="white">ඉතින් මම ඔයාට යටත් වෙන්නේ නැහැ.</font><font color="white"></font>
+
+1132
+01:39:29,125 --> 01:39:31,166
+<font color="white">ඒක වෙන්නෙම නෑ.</font><font color="white"></font>
+
+1133
+01:39:32,708 --> 01:39:34,083
+<font color="white">මම කවදාවත් තාරකාවක් වෙන්නේ නෑ.</font><font color="white"></font>
+
+1134
+01:39:40,250 --> 01:39:42,208
+<font color="white">මට මේක ගොඩක් ඕනෙ වුණා…</font><font color="white"></font>
+
+1135
+01:39:52,125 --> 01:39:53,125
+<font color="white">ඩොක්ටර් වඩා?</font><font color="white"></font>
+
+1136
+01:39:57,500 --> 01:39:59,083
+<font color="white">මම මේ හරියේ හිටියේ.</font><font color="white"></font>
+
+1137
+01:40:03,000 --> 01:40:04,166
+<font color="white">ඔයාට කොහොමද?</font><font color="white"></font>
+
+1138
+01:40:06,041 --> 01:40:07,625
+<font color="white">මම ඇක්සිඩන්ට් එක ගැන ඇහුවා.</font><font color="white"></font>
+
+1139
+01:40:12,625 --> 01:40:13,625
+<font color="white">ඔයාට කොහොමද?</font><font color="white"></font>
+
+1140
+01:40:15,166 --> 01:40:16,500
+<font color="white">ඔයා හොඳින්ද ඉන්නේ?</font><font color="white"></font>
+
+1141
+01:40:16,583 --> 01:40:20,000
+<font color="white">අනිවාර්යයෙන්ම! මගේ දේවල් හොඳටම වෙනවා.</font><font color="white"></font>
+
+1142
+01:40:24,541 --> 01:40:25,541
+<font color="white">ඒක හොඳයි.</font><font color="white"></font>
+
+1143
+01:40:27,708 --> 01:40:29,500
+<font color="white">ඔයා මෙහෙට ආපු එක හරි තීරණයක්.</font><font color="white"></font>
+
+1144
+01:40:34,125 --> 01:40:36,250
+<font color="white">ටෝකියෝ වලත්, ඔයා ඒ විදිහටම බබළනවා.</font><font color="white"></font>
+
+1145
+01:40:43,250 --> 01:40:45,250
+<font color="white">මම කොහොමටවත්ම බබළන්නේ නැහැ.</font><font color="white"></font>
+
+1146
+01:40:50,666 --> 01:40:52,833
+<font color="white">මගේ බල්බ් එක නිවිලා ගියා.</font><font color="white"></font>
+
+1147
+01:40:57,750 --> 01:41:03,041
+<font color="white">ටෝකියෝ වලට ආවට පස්සේ</font><font color="white">
+<font color="white">මම කිසිම දෙයක් සාර්ථක කරගත්තේ නැහැ.</font><font color="white"></font></font>
+
+1148
+01:41:11,166 --> 01:41:12,708
+<font color="white">මම මෙහේ මොනවද කරන්නේ?</font><font color="white"></font>
+
+1149
+01:41:18,000 --> 01:41:19,083
+<font color="white">අහන්න.</font><font color="white"></font>
+
+1150
+01:41:21,250 --> 01:41:23,291
+<font color="white">මම විශ්වාස කරනවා ඔයා මට එළිය පෙන්නුවා කියලා.</font><font color="white"></font>
+
+1151
+01:41:27,708 --> 01:41:28,916
+<font color="white">ඔයාගෙ වෘෂණ කෝෂ අයින් කරන එක…</font><font color="white"></font>
+
+1152
+01:41:30,375 --> 01:41:31,791
+<font color="white">ඔයාගෙ ලිංගික වෙනස්කම් කිරීමේ ශල්‍යකර්මය…</font><font color="white"></font>
+
+1153
+01:41:35,416 --> 01:41:38,333
+<font color="white">ඔයා මට හරි පාර</font><font color="white">
+<font color="white">දකින්න ආලෝකය දුන්නා.</font><font color="white"></font></font>
+
+1154
+01:41:47,625 --> 01:41:48,625
+<font color="white">ඒත්…</font><font color="white"></font>
+
+1155
+01:41:52,875 --> 01:41:55,000
+<font color="white">ඒකෙන් ඔයාට කිසිම සෙතක් වුණේ නෑනෙ.</font><font color="white"></font>
+
+1156
+01:42:02,083 --> 01:42:03,083
+<font color="white">අනික…</font><font color="white"></font>
+
+1157
+01:42:06,291 --> 01:42:07,416
+<font color="white">එයා මාව විශ්වාස කළා.</font><font color="white"></font>
+
+1158
+01:42:10,083 --> 01:42:11,291
+<font color="white">මගේ ලෙඩා මාව විශ්වාස කළා.</font><font color="white"></font>
+
+1159
+01:42:13,208 --> 01:42:14,375
+<font color="white">ඒත් මම එයාව පහත් කළා.</font><font color="white"></font>
+
+1160
+01:42:23,541 --> 01:42:26,416
+<font color="white">අපි ඇත්තටම කළේ හරි දෙයක්ද?</font><font color="white"></font>
+
+1161
+01:42:34,750 --> 01:42:36,250
+<font color="white">අනිවාර්යයෙන්ම අපි කළා!</font><font color="white"></font>
+
+1162
+01:42:39,208 --> 01:42:40,666
+<font color="white">ඒක වැරැද්දක් නෙවෙයි.</font><font color="white"></font>
+
+1163
+01:42:41,500 --> 01:42:43,250
+<font color="white">අපි මේක කළේ හරි තීරණයක් අරගෙන!</font><font color="white"></font>
+
+1164
+01:42:46,500 --> 01:42:48,000
+<font color="white">ඔයාට මේක කරන්න පුළුවන්.</font><font color="white"></font>
+
+1165
+01:42:48,666 --> 01:42:49,708
+<font color="white">මටත් පුළුවන්.</font><font color="white"></font>
+
+1166
+01:42:50,291 --> 01:42:52,791
+<font color="white">අපිට තව කොච්චර දේවල් කරන්න තියෙනවද!</font><font color="white"></font>
+
+1167
+01:42:57,083 --> 01:42:58,291
+<font color="white">අපි දිලිසෙන්නයි යන්නේ.</font><font color="white"></font>
+
+1168
+01:43:13,250 --> 01:43:14,250
+<font color="white">මම යන්න ඕනේ.</font><font color="white"></font>
+
+1169
+01:43:15,875 --> 01:43:18,041
+<font color="white">හැඟීම්බර වුණාට සමාවෙන්න.</font><font color="white"></font>
+
+1170
+01:43:30,291 --> 01:43:32,750
+<font color="white">මම හෙට ඉඳන් ආයෙත්</font><font color="white">
+<font color="white">ශල්‍යකර්ම පටන්ගන්නවා.</font><font color="white"></font></font>
+
+1171
+01:43:35,291 --> 01:43:37,125
+<font color="white">ඒකයි මට ඔයාව හම්බවෙන්න ඕනෙ වුණේ.</font><font color="white"></font>
+
+1172
+01:43:44,583 --> 01:43:45,583
+<font color="white">ගිහින් එන්නම්.</font><font color="white"></font>
+
+1173
+01:43:58,333 --> 01:43:59,416
+<font color="white">3.0 නයිලෝන්.</font><font color="white"></font>
+
+1174
+01:44:01,291 --> 01:44:02,291
+<font color="white">මෙන්න.</font><font color="white"></font>
+
+1175
+01:44:10,250 --> 01:44:11,791
+<font color="white">-කූපර්.</font><font color="white">
+<font color="white">-මෙන්න. සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font></font>
+
+1176
+01:44:15,000 --> 01:44:16,416
+<font color="white"><i>ඒ වගේම මට මීට වඩා දේවල් කරන්න පුළුවන්.</i></font><font color="white"></font>
+
+1177
+01:44:16,500 --> 01:44:19,083
+<font color="white"><i>හරියට, මම අනිත් අය කරන දේවල් දකිද්දී,</i></font><font color="white"></font>
+
+1178
+01:44:19,166 --> 01:44:24,583
+<font color="white"><i>එයාලා දේවල් ගොඩනඟනවා,</i></font><font color="white">
+<font color="white"><i>පියවරෙන් පියවර, හෙමින් ඒත් ස්ථිරව.</i></font></font><font color="white"></font>
+
+1179
+01:44:24,666 --> 01:44:28,250
+<font color="white"><i>අනික, මම ඉන්න තැන ඉඳන් බලද්දි,</i></font><font color="white">
+<font color="white"><i>එයාලා ඉන්නේ ගොඩක් ඉහළින් වගේ.</i></font></font><font color="white"></font>
+
+1180
+01:44:28,916 --> 01:44:31,125
+<font color="white"><i>මම ඇත්තටම එයාලව අගය කරනවා, ඔව්?</i></font><font color="white"></font>
+
+1181
+01:44:31,208 --> 01:44:33,375
+<font color="white"><i>ඒත් මම මං දිහාම බලද්දි,</i></font><font color="white"></font>
+
+1182
+01:44:33,458 --> 01:44:37,125
+<font color="white"><i>මට හිතෙන්නේ මම මේ කරන්නේ</i></font><font color="white">
+<font color="white"><i>එකම තැන රවුමට ඇවිදිනවා වගේ.</i></font></font><font color="white"></font>
+
+1183
+01:44:38,416 --> 01:44:43,083
+{\an8}<font color="white"><i>හරියට, මාව කාටවත් පේන්නේ නෑ වගේ</i></font><font color="white">
+<font color="white"><i>මෙච්චර පල්ලෙහාට වෙලා ඉද්දි.</i></font></font><font color="white"></font>
+
+1184
+01:44:43,166 --> 01:44:45,750
+{\an8}<font color="white"><i>හොඳයි, සමහරුන්ට එහෙම හිතෙනවා ඇති,</i></font><font color="white">
+<font color="white"><i>ඒත් මට ඕනෙ මීට වඩා ලොකු කෙනෙක් වෙන්න…</i></font></font><font color="white"></font>
+
+1185
+01:44:55,166 --> 01:44:56,916
+<font color="white">"නිව්හාෆ්" කෙනෙක් මියගොස් සිටියදී හමුවේ</font><font color="white"></font>
+
+1186
+01:44:57,000 --> 01:45:00,083
+<font color="white">වැරදි ලෙස සිදුකළ රහසිගත</font><font color="white">
+<font color="white">ලිංගික වෙනස්කම් කිරීමේ ශල්‍යකර්මයක්</font><font color="white"></font></font>
+
+1187
+01:45:16,416 --> 01:45:17,791
+<font color="white">එන්න. දැන් යන්න වෙලාව හරි.</font><font color="white"></font>
+
+1188
+01:45:17,875 --> 01:45:20,458
+<font color="white">-වමත්කාරයෙක් වෙන එක මාර අමාරුයි.</font><font color="white">
+<font color="white">-ඔයා හොඳටම බීලා, මචං.</font><font color="white"></font></font>
+
+1189
+01:45:20,541 --> 01:45:24,250
+<font color="white">මට මගේ දකුණු වැලමිටට බර දෙන්න වෙනවා.</font><font color="white"></font>
+
+1190
+01:45:24,333 --> 01:45:26,916
+<font color="white">-වමත්කාරයෝ වැඩිකල් ජීවත් වෙන්නේ නෑ.</font><font color="white">
+<font color="white">-මම මේ මැරෙන්නයි යන්නේ.</font><font color="white"></font></font>
+
+1191
+01:45:27,000 --> 01:45:29,625
+<font color="white">-කවුද ස්ට්‍රෙස් වෙලා ඉන්නේ?</font><font color="white">
+<font color="white">-ඔව්, මම කෙනෙක්ව දන්නවා…</font><font color="white"></font></font>
+
+1192
+01:45:29,708 --> 01:45:30,708
+<font color="white">පොඩ්ඩක් ඉන්න!</font><font color="white"></font>
+
+1193
+01:45:32,375 --> 01:45:34,333
+<font color="white">-හලෝ?</font><font color="white">
+<font color="white">-දකුණත්කාරයෝ වැඩිකල් ජීවත් වෙනවා.</font><font color="white"></font></font>
+
+1194
+01:45:34,416 --> 01:45:37,166
+<font color="white">ඇත්තටම? ඔයා ඇවිත් යන්න එනවද?</font><font color="white"></font>
+
+1195
+01:45:37,666 --> 01:45:42,833
+<font color="white">අම්මෝ, ඔයා මාව ගොඩක් සතුටු කළා!</font><font color="white">
+<font color="white">මම ඔයා එනකම් බලන් ඉන්නවා.</font><font color="white"></font></font>
+
+1196
+01:45:43,458 --> 01:45:45,041
+<font color="white">-මොකක්ද ඒ?</font><font color="white">
+<font color="white">-කවුද එන්නේ?</font><font color="white"></font></font>
+
+1197
+01:45:45,958 --> 01:45:46,958
+<font color="white">මහත්වරුනි.</font><font color="white"></font>
+
+1198
+01:45:48,375 --> 01:45:49,791
+<font color="white">තව ටිකකින්,</font><font color="white"></font>
+
+1199
+01:45:50,791 --> 01:45:52,583
+<font color="white">අපිට තාරකාවක් මුණගැහෙන්නයි යන්නේ!</font><font color="white"></font>
+
+1200
+01:45:53,583 --> 01:45:55,125
+<font color="white">-කවුද?</font><font color="white">
+<font color="white">-මොකක්?</font><font color="white"></font></font>
+
+1201
+01:45:55,208 --> 01:45:57,916
+<font color="white">එයා තව ටිකකින් මෙතනට එයි.</font><font color="white"></font>
+
+1202
+01:45:59,041 --> 01:46:03,166
+<font color="white">-කවද ඉඳන්ද?</font><font color="white">
+<font color="white">-පිස්සුද.</font><font color="white"></font></font>
+
+1203
+01:46:11,291 --> 01:46:14,750
+<font color="white"><i>මට හිතාගන්න බැහැ! සරාගීද? හුරතල්ද?</i></font><font color="white"></font>
+
+1204
+01:46:14,833 --> 01:46:16,958
+<font color="white"><i>ඔයා වඩාත් කැමති මොකටද?</i></font><font color="white"></font>
+
+1205
+01:46:17,041 --> 01:46:18,625
+<font color="white"><i>මට හිතාගන්න බැහැ!</i></font><font color="white"></font>
+
+1206
+01:46:18,708 --> 01:46:20,041
+<font color="white">මේ තමා අයිඩල්.</font><font color="white"></font>
+
+1207
+01:46:20,125 --> 01:46:23,416
+<font color="white"><i>මොකද මම පිරිසිදු හදවතක් තියෙන සුරූපී තරුණියක්</i></font><font color="white"></font>
+
+1208
+01:46:23,500 --> 01:46:25,958
+<font color="white"><i>මොකද මම ඔයාට ආදරෙයි</i></font><font color="white"></font>
+
+1209
+01:46:44,625 --> 01:46:49,000
+<font color="white"><i>හලෝ ටෝකියෝ, මේ මමයි. ආයා මට්සුරා!</i></font><font color="white"></font>
+
+1210
+01:46:49,083 --> 01:46:51,000
+<font color="white">-ආයා!</font><font color="white">
+<font color="white">-ඒ අයායා!</font><font color="white"></font></font>
+
+1211
+01:46:52,250 --> 01:46:53,458
+<font color="white"><i>අද</i></font><font color="white"></font>
+
+1212
+01:46:54,958 --> 01:46:56,083
+<font color="white"><i>උදේ,</i></font><font color="white"></font>
+
+1213
+01:46:57,250 --> 01:46:59,291
+<font color="white"><i>මම නැගිට්ටේ 9:00ට.</i></font><font color="white"></font>
+
+1214
+01:47:01,250 --> 01:47:03,666
+<font color="white"><i>ඉතින් මම මූණ හෝදන්න ගියා.</i></font><font color="white"></font>
+
+1215
+01:47:03,750 --> 01:47:06,375
+<font color="white"><i>මං ගාව ටූත්පේස්ට් එක තියෙනවා,</i></font><font color="white"></font>
+
+1216
+01:47:07,458 --> 01:47:08,875
+<font color="white"><i>ටූත්පේස්ට් එකට එහා පැත්තෙන්,</i></font><font color="white"></font>
+
+1217
+01:47:09,375 --> 01:47:11,458
+<font color="white"><i>මගේ ෆේස් ක්ලෙන්සර් එක තියෙනවා.</i></font><font color="white"></font>
+
+1218
+01:47:12,750 --> 01:47:16,125
+<font color="white"><i>මම ටියුබ් එක අරගෙන</i></font><font color="white"></font>
+
+1219
+01:47:17,250 --> 01:47:19,416
+<font color="white"><i>මූණ හෝදන්න පටන් ගත්තා.</i></font><font color="white"></font>
+
+1220
+01:47:20,708 --> 01:47:23,875
+<font color="white"><i>එතකොට මට හිතුණා…</i></font><font color="white"></font>
+
+1221
+01:47:23,958 --> 01:47:26,458
+<font color="white"><i>මේ ක්ලෙන්සර් එක වෙනස් වගේනෙ කියලා.</i></font><font color="white"></font>
+
+1222
+01:47:26,541 --> 01:47:27,541
+<font color="white">එයාගෙ මූණ!</font><font color="white"></font>
+
+1223
+01:47:28,333 --> 01:47:30,291
+<font color="white"><i>එතකොටයි මට තේරුණේ.</i></font><font color="white"></font>
+
+1224
+01:47:30,375 --> 01:47:33,916
+<font color="white"><i>අයියෝ! ගත්තේ වැරදි එක.</i></font><font color="white"></font>
+
+1225
+01:47:35,625 --> 01:47:40,416
+<font color="white"><i>"යේ! අද නිවාඩු දවසක්!"</i></font><font color="white"></font>
+
+1226
+01:47:40,500 --> 01:47:43,500
+<font color="white"><i>යේ! අද නිවාඩු දවසක්!</i></font><font color="white"></font>
+
+1227
+01:47:43,583 --> 01:47:46,791
+<font color="white"><i>ඒක තමයි මේ ගිම්හානයේ මගේ ප්‍රාර්ථනාව</i></font><font color="white"></font>
+
+1228
+01:47:46,875 --> 01:47:50,291
+<font color="white"><i>යේ! ගිම්හාන කාලෙට පනින්න</i></font><font color="white"></font>
+
+1229
+01:47:50,375 --> 01:47:52,583
+<font color="white"><i>මට ආදරේ කරන්න ඕනේ</i></font><font color="white"></font>
+
+1230
+01:47:58,833 --> 01:48:00,916
+<font color="white">අයි! අයි!</font><font color="white"></font>
+
+1231
+01:48:01,000 --> 01:48:03,958
+<font color="white">මට හිතුණේ ඔයාට තාරකාවක් වෙන්න ඕනෙ කියලයි?</font><font color="white">
+<font color="white">මේ මොකක්ද මේ කරන්නේ?</font><font color="white"></font></font>
+
+1232
+01:48:04,750 --> 01:48:06,125
+<font color="white">මම ඒ ගැන ටිකක් කල්පනා කළා.</font><font color="white"></font>
+
+1233
+01:48:06,208 --> 01:48:08,833
+<font color="white">මට තේරුණා මට කරන්න පුළුවන්</font><font color="white">
+<font color="white">මම දක්ෂම දේ විතරයි කියලා.</font><font color="white"></font></font>
+
+1234
+01:48:08,916 --> 01:48:10,458
+<font color="white">මාරයිනෙ!</font><font color="white"></font>
+
+1235
+01:48:11,250 --> 01:48:13,750
+<font color="white">ඒක මරු. නියමයි!</font><font color="white">
+<font color="white">නෑ, ඒක උපරිමයි!</font><font color="white"></font></font>
+
+1236
+01:48:13,833 --> 01:48:17,583
+<font color="white">මම ඔයාව මගේ ප්‍රඩියුසර්ට සම්බන්ධ කරන්නද?</font><font color="white"></font>
+
+1237
+01:48:17,666 --> 01:48:19,375
+<font color="white">-ඇත්තටම?</font><font color="white">
+<font color="white">-පිස්සු හැදෙයි!</font><font color="white"></font></font>
+
+1238
+01:48:19,458 --> 01:48:21,208
+<font color="white">නෑ, මම සිරාවට කිව්වේ.</font><font color="white"></font>
+
+1239
+01:48:22,458 --> 01:48:26,000
+<font color="white"><i>මට හිතාගන්න බැහැ! සරාගීද? හුරතල්ද?</i></font><font color="white"></font>
+
+1240
+01:48:26,083 --> 01:48:27,708
+<font color="white"><i>ඔයා වඩාත් කැමති මොකටද?</i></font><font color="white"></font>
+
+1241
+01:48:27,791 --> 01:48:31,583
+<font color="white"><i>මට හිතාගන්න බැහැ! මට ඕනේ ඔයාගෙ හිත ගන්න</i></font><font color="white"></font>
+
+1242
+01:48:31,666 --> 01:48:34,000
+<font color="white"><i>මොකද මම පිරිසිදු හදවතක් තියෙන සුරූපී තරුණියක්</i></font><font color="white"></font>
+
+1243
+01:48:34,083 --> 01:48:37,041
+<font color="white"><i>මොකද මම ඔයාට ආදරෙයි</i></font><font color="white"></font>
+
+1244
+01:48:42,750 --> 01:48:44,375
+<font color="white">එයා නියම තරුවක්.</font><font color="white"></font>
+
+1245
+01:48:45,083 --> 01:48:47,166
+<font color="white">ඔව් එහෙමයි.</font><font color="white"></font>
+
+1246
+01:48:49,708 --> 01:48:53,708
+<font color="white"><i>"යේ! අද නිවාඩු දවසක්!"</i></font><font color="white"></font>
+
+1247
+01:48:53,791 --> 01:48:57,333
+<font color="white"><i>යේ! අද නිවාඩු දවසක්!</i></font><font color="white"></font>
+
+1248
+01:48:57,416 --> 01:49:00,666
+<font color="white"><i>ඒක තමයි මේ ගිම්හානයේ මගේ ප්‍රාර්ථනාව</i></font><font color="white"></font>
+
+1249
+01:49:00,750 --> 01:49:04,000
+<font color="white"><i>යේ! ගිම්හාන කාලෙට පනින්න</i></font><font color="white"></font>
+
+1250
+01:49:04,083 --> 01:49:05,958
+<font color="white"><i>මට ආදරේ කරන්න ඕනේ</i></font><font color="white"></font>
+
+1251
+01:49:06,041 --> 01:49:07,208
+<font color="white">මෙන්න එනවා!</font><font color="white"></font>
+
+1252
+01:49:08,041 --> 01:49:09,458
+<font color="white"><i>යේ!</i></font><font color="white"></font>
+
+1253
+01:49:10,208 --> 01:49:11,208
+<font color="white">නියමයි!</font><font color="white"></font>
+
+1254
+01:49:11,291 --> 01:49:13,500
+<font color="white">-</font><font color="white"><font color="white"><i>ඔයා මාර විහිළුකාරයෙක්!</i></font></font><font color="white">
+<font color="white">-මේක නම් පට්ට!</font><font color="white"></font></font>
+
+1255
+01:49:13,583 --> 01:49:17,708
+<font color="white"><i>හලෝ! අද අපේ ආරාධිත අමුත්තා තමයි අයි හරුනා.</i></font><font color="white"></font>
+
+1256
+01:49:17,791 --> 01:49:20,958
+<font color="white"><i>හලෝ, මම අයි හරුනා.</i></font><font color="white">
+<font color="white"><i>මට ආරාධනා කළාට ස්තූතියි.</i></font></font><font color="white"></font>
+
+1257
+01:49:21,041 --> 01:49:22,958
+<font color="white"><i>ආවට ස්තූතියි!</i></font><font color="white"></font>
+
+1258
+01:49:23,041 --> 01:49:24,416
+<font color="white"><i>ඔයා නම් මාරම කියුට්.</i></font><font color="white"></font>
+
+1259
+01:49:24,500 --> 01:49:25,500
+<font color="white"><i>ඔයාට එහෙම හිතෙනවද?</i></font><font color="white"></font>
+
+1260
+01:49:25,583 --> 01:49:27,583
+<font color="white"><i>මම කැමතියි දවසක ඔයාව එළියට එක්කන් යන්න.</i></font><font color="white"></font>
+
+1261
+01:49:27,666 --> 01:49:29,458
+<font color="white"><i>මෙයා කලින් පිරිමියෙක්.</i></font><font color="white"></font>
+
+1262
+01:49:29,541 --> 01:49:31,041
+<font color="white"><i>ගෑනු පිරිමියෙක්? අපෝ, එපා ස්තූතියි.</i></font><font color="white"></font>
+
+1263
+01:49:31,125 --> 01:49:33,125
+<font color="white"><i>ඔන්න ඔයා ආයෙත් පටන් ගත්තා!</i></font><font color="white"></font>
+
+1264
+01:49:35,458 --> 01:49:36,583
+<font color="white">පුදුමයි…</font><font color="white"></font>
+
+1265
+01:49:36,666 --> 01:49:39,750
+<font color="white">-</font><font color="white"><font color="white"><i>කියන්නම බෑ. එයා හරියටම ගෑනු කෙනෙක් වගේ.</i></font></font><font color="white">
+<font color="white"><i>-ඇත්තටම එහෙමද?</i></font></font><font color="white"></font>
+
+1266
+01:49:39,833 --> 01:49:42,708
+<font color="white"><i>-මම ඔයාට කැමතියි. මං ඔයාව තියාගන්නවා.</i></font><font color="white">
+<font color="white"><i>-මට යන්න දෙන්න, ස්තූතියි.</i></font></font><font color="white"></font>
+
+1267
+01:49:42,791 --> 01:49:45,750
+<font color="white"><i>ඔන්න ආයෙත්! ඔයා දන්නවා ඔයා මට ආදරෙයි කියලා.</i></font><font color="white"></font>
+
+1268
+01:49:48,958 --> 01:49:50,541
+<font color="white"><i>ඔයා මේ ටිකේ ගොඩක් ජනප්‍රියයිනෙ…</i></font><font color="white"></font>
+
+1269
+01:50:02,416 --> 01:50:03,916
+<font color="white">ටෙන්මා බටහිර පොලිසිය වෙතට</font><font color="white"></font>
+
+1270
+01:50:04,000 --> 01:50:07,000
+<font color="white">නිල ප්‍රකාශය</font><font color="white">
+<font color="white">වඩා ප්ලාස්ටික් ශල්‍ය සායනය</font><font color="white"></font></font>
+
+1271
+01:50:07,083 --> 01:50:10,666
+<font color="white">මරණයට හේතුව සම්බන්ධයෙන්,</font><font color="white">
+<font color="white">මගේ නිල නිගමනය නම්…</font><font color="white"></font></font>
+
+1272
+01:50:20,458 --> 01:50:22,208
+<font color="white">මට පුළුවන් උපරිමය මම කළා.</font><font color="white"></font>
+
+1273
+01:50:22,291 --> 01:50:27,291
+<font color="white">ජීවිතයක් බේරගන්න බැරි වුණු එකට</font><font color="white">
+<font color="white">මට දඬුවම් දෙනවා නම්…</font><font color="white"></font></font>
+
+1274
+01:50:27,375 --> 01:50:30,166
+<font color="white"><i>ඔන්න ආයෙත් පටන් ගත්තා!</i></font><font color="white"></font>
+
+1275
+01:51:00,583 --> 01:51:01,708
+<font color="white">ඔන්න හරි.</font><font color="white"></font>
+
+1276
+01:51:04,833 --> 01:51:05,916
+<font color="white">අම්මෝ.</font><font color="white"></font>
+
+1277
+01:51:07,541 --> 01:51:08,916
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+1278
+01:51:09,750 --> 01:51:11,291
+<font color="white">නැගිටින්න.</font><font color="white"></font>
+
+1279
+01:51:18,875 --> 01:51:19,875
+<font color="white">ඩොක්ටර් වඩා?</font><font color="white"></font>
+
+1280
+01:51:27,583 --> 01:51:28,583
+<font color="white">ඩොක්ටර් වඩා?</font><font color="white"></font>
+
+1281
+01:51:32,500 --> 01:51:36,458
+<font color="white">අම්මෝ. ඔයා එළියෙදි නියමයිනෙ අයි!</font><font color="white"></font>
+
+1282
+01:51:36,541 --> 01:51:38,666
+<font color="white">ගිය සතියේ වගේම ඔයා එයාලව</font><font color="white">
+<font color="white">හොඳටම හිනාගැස්සුවා.</font><font color="white"></font></font>
+
+1283
+01:51:38,750 --> 01:51:40,750
+<font color="white">ඒක අහන්නත් සතුටුයි.</font><font color="white"></font>
+
+1284
+01:51:40,833 --> 01:51:43,000
+<font color="white">හැමෝම ඔයා ගැනයි කතා කරන්නේ.</font><font color="white"></font>
+
+1285
+01:51:43,083 --> 01:51:46,625
+<font color="white">ප්‍රේක්ෂකයෝ විතරක් නෙවෙයි.</font><font color="white">
+<font color="white">ස්ටාෆ් එකේ හැමෝමත් ඔයාට ආදරෙයි.</font><font color="white"></font></font>
+
+1286
+01:51:46,708 --> 01:51:47,708
+<font color="white">අපි ඇත්තටම ආදරෙයි.</font><font color="white"></font>
+
+1287
+01:51:47,791 --> 01:51:49,500
+<font color="white">ඒ ඔක්කොම ඔයා නිසයි.</font><font color="white"></font>
+
+1288
+01:51:49,583 --> 01:51:52,041
+<font color="white">ඔයා තමයි දැන් අපේ දිලිසෙන තරුව, අයි.</font><font color="white"></font>
+
+1289
+01:51:52,125 --> 01:51:54,333
+<font color="white">-ලබන සතියෙත් හම්බවෙමු නේද?</font><font color="white">
+<font color="white">-අනිවාර්යයෙන්ම!</font><font color="white"></font></font>
+
+1290
+01:51:54,416 --> 01:51:56,125
+<font color="white">-පස්සෙ හම්බවෙමු!</font><font color="white">
+<font color="white">-හරි.</font><font color="white"></font></font>
+
+1291
+01:51:56,208 --> 01:51:57,875
+<font color="white">-ලබන සතියෙත් මේ වෙලාවටම.</font><font color="white">
+<font color="white">-මේ වෙලාවටම, ඔව්!</font><font color="white"></font></font>
+
+1292
+01:51:57,958 --> 01:51:59,625
+<font color="white">-පස්සෙ හම්බවෙමු.</font><font color="white">
+<font color="white">-බායි.</font><font color="white"></font></font>
+
+1293
+01:52:08,708 --> 01:52:09,958
+<font color="white">හලෝ?</font><font color="white"></font>
+
+1294
+01:52:10,041 --> 01:52:12,875
+<font color="white"><i>හලෝ? මම වඩා ක්ලිනික් එකේ</i></font><font color="white">
+<font color="white"><i>කියෝමියා.</i></font></font><font color="white"></font>
+
+1295
+01:52:12,958 --> 01:52:14,875
+<font color="white">ගොඩ කාලෙකින්.</font><font color="white"></font>
+
+1296
+01:52:29,166 --> 01:52:33,208
+<font color="white">වෛද්‍ය කෝජි වඩා අභාවප්‍රාප්ත වී ඇත.</font><font color="white"></font>
+
+1297
+01:52:33,291 --> 01:52:36,791
+<font color="white">සායනය වසා ඇත.</font><font color="white"></font>
+
+1298
+01:53:03,958 --> 01:53:07,041
+<font color="white">ඩොක්ටර් වඩා</font><font color="white"></font>
+
+1299
+01:53:26,166 --> 01:53:27,375
+<font color="white">ඒ ආරංචිය…</font><font color="white"></font>
+
+1300
+01:53:29,375 --> 01:53:30,625
+<font color="white">අපි හැමෝවම කම්පනයට පත් කළා.</font><font color="white"></font>
+
+1301
+01:53:35,708 --> 01:53:38,375
+<font color="white">ඒ සිදුවීමෙන් එයා ගොඩක්</font><font color="white">
+<font color="white">පීඩාවට පත්වෙන්න ඇති. සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font></font>
+
+1302
+01:53:40,250 --> 01:53:45,000
+<font color="white">එයා කවදාවත් නීතීඥයෙක්ව ගාවගත්තේ නැහැ.</font><font color="white"></font>
+
+1303
+01:53:45,500 --> 01:53:47,458
+<font color="white">එයාට ඕනෙ වුණේ ඇත්ත</font><font color="white">
+<font color="white">එයාගෙම වචන වලින් කියන්න.</font><font color="white"></font></font>
+
+1304
+01:53:50,791 --> 01:53:52,083
+<font color="white">අන්තිමේදී,</font><font color="white"></font>
+
+1305
+01:53:53,125 --> 01:53:57,791
+<font color="white">එයා නිර්වින්දන ඩෝස් එක වැරැද්දුවා කියලා</font><font color="white">
+<font color="white">එයාලා එයාව නීතියට භාර දුන්නා.</font><font color="white"></font></font>
+
+1306
+01:54:01,541 --> 01:54:02,541
+<font color="white">ඒත්,</font><font color="white"></font>
+
+1307
+01:54:04,083 --> 01:54:06,583
+<font color="white">ලෙඩ්ඩු එයා වෙනුවෙන්</font><font color="white">
+<font color="white">එළියේ පෝලිම් ගැහිලා හිටියා.</font><font color="white"></font></font>
+
+1308
+01:54:07,375 --> 01:54:10,125
+<font color="white">එයා නිදිමරගෙනත්</font><font color="white">
+<font color="white">දිගටම ශල්‍යකර්ම කළා.</font><font color="white"></font></font>
+
+1309
+01:54:15,000 --> 01:54:16,333
+<font color="white">එයාට හොඳටම මහන්සියි.</font><font color="white"></font>
+
+1310
+01:54:17,708 --> 01:54:19,791
+<font color="white">එයා මහන්සි වුණු තරමටම එයාට නින්ද නොයන රෝගයක් හැදුණා.</font><font color="white"></font>
+
+1311
+01:54:20,916 --> 01:54:22,708
+<font color="white">ඉතින් එයා නිර්වින්දන බෙහෙත් වලට යොමු වුණා.</font><font color="white"></font>
+
+1312
+01:54:28,791 --> 01:54:30,583
+<font color="white">එයා අතින් ඩෝස් එක වැරදෙන්න ඇති.</font><font color="white"></font>
+
+1313
+01:54:32,583 --> 01:54:34,000
+<font color="white">ගෑනු ළමයි ගොඩක් ඇඬුවා.</font><font color="white"></font>
+
+1314
+01:54:34,875 --> 01:54:35,958
+<font color="white">මොන තරම් නරක මිනිහෙක්ද.</font><font color="white"></font>
+
+1315
+01:54:41,208 --> 01:54:42,250
+<font color="white">මම…</font><font color="white"></font>
+
+1316
+01:54:47,458 --> 01:54:50,166
+<font color="white">එයා මාව හම්බවෙන්න ආපු වෙලාවේ</font><font color="white">
+<font color="white">මම එයාට දෙයක් කිව්වා.</font><font color="white"></font></font>
+
+1317
+01:54:56,583 --> 01:54:58,458
+<font color="white">මම කිව්වා අපි අත්වැරදීම් නෙවෙයි කියලා.</font><font color="white"></font>
+
+1318
+01:55:01,291 --> 01:55:03,500
+<font color="white">මම කිව්වා අපි බබළන්නයි යන්නේ කියලා.</font><font color="white"></font>
+
+1319
+01:55:13,875 --> 01:55:15,875
+<font color="white">මට මීට වඩා ගොඩක් දේවල් කරන්න පුළුවන්.</font><font color="white"></font>
+
+1320
+01:55:22,333 --> 01:55:24,291
+<font color="white">එයාට ඒක බලන්න පුළුවන් වුණා නම් කොච්චර හොඳද.</font><font color="white"></font>
+
+1321
+01:55:30,833 --> 01:55:32,041
+<font color="white">ඔයා ගොඩක් දේවල් කරලා තියෙනවා.</font><font color="white"></font>
+
+1322
+01:55:32,125 --> 01:55:33,666
+<font color="white">ඒක මදි!</font><font color="white"></font>
+
+1323
+01:55:36,416 --> 01:55:37,458
+<font color="white">මේ වගේ නම් නෙවෙයි…</font><font color="white"></font>
+
+1324
+01:55:45,125 --> 01:55:48,583
+<font color="white">මම තාම බාගයක්වත් ගිහින් නැහැ.</font><font color="white"></font>
+
+1325
+01:56:11,000 --> 01:56:13,333
+<font color="white">ඔයා හිතනවද එයා මාව දකීවි කියලා…</font><font color="white"></font>
+
+1326
+01:56:17,958 --> 01:56:20,416
+<font color="white">මම තවත් වැඩියෙන් බැබළුණොත්?</font><font color="white"></font>
+
+1327
+01:56:24,625 --> 01:56:25,916
+<font color="white">අනිවාර්යයෙන්ම එයා දකීවි.</font><font color="white"></font>
+
+1328
+01:56:27,250 --> 01:56:30,416
+<font color="white">එයා තරු අතරේ ඉඳන්</font><font color="white">
+<font color="white">ඔයා දිහා බලාගෙන ඉඳීවි.</font><font color="white"></font></font>
+
+1329
+01:56:31,375 --> 01:56:34,333
+<font color="white">ඒ විදිහට ඔයා දිහාම බලාගෙන ඉඳලා,</font><font color="white">
+<font color="white">එයාගෙ ඇස් රිදෙන්න ගනීවි.</font><font color="white"></font></font>
+
+1330
+01:57:07,458 --> 01:57:09,166
+<font color="white">-පොඩ්ඩක් ඉන්න!</font><font color="white">
+<font color="white">-අයින් වෙන්න!</font><font color="white"></font></font>
+
+1331
+01:57:10,083 --> 01:57:12,250
+<font color="white">කට නෙවෙයි, කකුල් දෙක හොලවන්න.</font><font color="white"></font>
+
+1332
+01:57:12,333 --> 01:57:13,666
+<font color="white">-ඔව්.</font><font color="white">
+<font color="white">-ඉක්මනට, ඉක්මනට!</font><font color="white"></font></font>
+
+1333
+01:57:13,750 --> 01:57:16,125
+<font color="white">-අපි ආවා. අපි ආවා.</font><font color="white">
+<font color="white">-අපිට පරක්කු වෙන්නමනෙ ඕනෙ වුණේ.</font><font color="white"></font></font>
+
+1334
+01:57:16,208 --> 01:57:17,750
+<font color="white">-මෙන්න කොඩි.</font><font color="white">
+<font color="white">-අපි කොහොමහරි ආවා.</font><font color="white"></font></font>
+
+1335
+01:57:17,833 --> 01:57:19,416
+<font color="white">-ස්තූතියි.</font><font color="white">
+<font color="white">-ස්තූතියි.</font><font color="white"></font></font>
+
+1336
+01:57:20,083 --> 01:57:21,708
+<font color="white">-පටන් ගන්නයි යන්නේ.</font><font color="white">
+<font color="white">-පටන් ගන්නයි යන්නේ.</font><font color="white"></font></font>
+
+1337
+01:57:40,208 --> 01:57:45,000
+<font color="white"><i>මම අලුත් විදිහට කොණ්ඩෙ හැදුවා</i></font><font color="white"></font>
+
+1338
+01:57:46,416 --> 01:57:51,291
+<font color="white"><i>ඔයා කියනවා මාව ගොඩක් වෙනස් වෙලා කියලා</i></font><font color="white"></font>
+
+1339
+01:57:51,375 --> 01:57:52,375
+<font color="white">මාර ලස්සනයි!</font><font color="white"></font>
+
+1340
+01:57:52,458 --> 01:57:57,500
+<font color="white"><i>ඔයා බලන්නේ ටිකක් ලැජ්ජාවෙන් වගේ</i></font><font color="white"></font>
+
+1341
+01:57:58,541 --> 01:58:03,125
+<font color="white"><i>මාව පහුකරගෙන යන ගමන්</i></font><font color="white"></font>
+
+1342
+01:58:05,041 --> 01:58:09,791
+<font color="white"><i>ඔයා මට කිව්වා නම් හොඳයි කියලා හිතෙනවා</i></font><font color="white"></font>
+
+1343
+01:58:11,208 --> 01:58:16,250
+<font color="white"><i>මම ලස්සනයි කියලා ඔයාට හිතෙන විදිහ</i></font><font color="white"></font>
+
+1344
+01:58:17,416 --> 01:58:22,541
+<font color="white"><i>ඔයා හැමතිස්සෙම දෙගිඩියාවෙන්</i></font><font color="white"></font>
+
+1345
+01:58:23,541 --> 01:58:26,875
+<font color="white"><i>හරියට තිරයකට මුවා වෙලා වගේ</i></font><font color="white"></font>
+
+1346
+01:58:29,416 --> 01:58:31,791
+<font color="white"><i>නැවුම්, නැවුම්, නැවුම්!</i></font><font color="white"></font>
+
+1347
+01:58:32,708 --> 01:58:35,541
+<font color="white"><i>ගිම්හානයට ඒ දොර අරින්න</i></font><font color="white"></font>
+
+1348
+01:58:35,625 --> 01:58:38,583
+<font color="white"><i>මාව කොහේ හරි එක්කන් යන්න</i></font><font color="white"></font>
+
+1349
+01:58:38,666 --> 01:58:41,250
+<font color="white"><i>නැවුම්, නැවුම්, නැවුම්!</i></font><font color="white"></font>
+
+1350
+01:58:42,125 --> 01:58:44,500
+<font color="white"><i>ගිම්හානය ඒ දොර අරීවි</i></font><font color="white"></font>
+
+1351
+01:58:45,125 --> 01:58:51,125
+<font color="white"><i>අපිව මේ විදිහටම භාරගනීවි</i></font><font color="white"></font>
+
+1352
+02:01:08,625 --> 02:01:09,625
+<font color="white">ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+1353
+02:01:11,041 --> 02:01:12,291
+<font color="white">ඔයා මාව දකින්න තිබුණා.</font><font color="white"></font>
+
+1354
+02:01:14,583 --> 02:01:16,041
+<font color="white">මම ලෝකෙන්ම අංක එක.</font><font color="white"></font>
+
+1355
+02:01:18,583 --> 02:01:19,583
+<font color="white">ඒත්…</font><font color="white"></font>
+
+1356
+02:01:21,583 --> 02:01:23,416
+<font color="white">ඔයා මට වඩා ගොඩක් දේවල් කරලා තියෙනවා.</font><font color="white"></font>
+
+1357
+02:01:26,708 --> 02:01:28,958
+<font color="white">ඔයා නිසා පිරිමි අවයව 600කට වඩා නැතිවෙලා ගියා.</font><font color="white"></font>
+
+1358
+02:01:30,458 --> 02:01:31,750
+<font color="white">ඒක නම් පුදුම සහගතයි.</font><font color="white"></font>
+
+1359
+02:01:36,458 --> 02:01:37,833
+<font color="white">මගේ ඇට දෙක…</font><font color="white"></font>
+
+1360
+02:01:40,458 --> 02:01:41,458
+<font color="white">මගේ කපපු ලිංගය…</font><font color="white"></font>
+
+1361
+02:01:44,875 --> 02:01:46,958
+<font color="white">ඒ දෙකටම ඔයාගෙ පළවෙනියා වුණේ මම නේද?</font><font color="white"></font>
+
+1362
+02:01:51,583 --> 02:01:52,583
+<font color="white">මම…</font><font color="white"></font>
+
+1363
+02:01:55,291 --> 02:01:56,875
+<font color="white">ඔයාගෙ පළවෙනියා වුණු එක ගැන මම ආඩම්බර වෙනවා.</font><font color="white"></font>
+
+1364
+02:02:33,583 --> 02:02:34,916
+<font color="white">ඔයා වෙනුවෙන්…</font><font color="white"></font>
+
+1365
+02:02:37,166 --> 02:02:38,166
+<font color="white">මම සින්දු කියනවා…</font><font color="white"></font>
+
+1366
+02:02:40,125 --> 02:02:41,208
+<font color="white">ඒ වගේම මම නටනවා.</font><font color="white"></font>
+
+1367
+02:02:46,083 --> 02:02:47,166
+<font color="white">ඔයා ඒකට කැමති වෙයි කියලා හිතනවා.</font><font color="white"></font>
+
+1368
+02:02:50,375 --> 02:02:52,375
+<font color="white">මේ සින්දුවයි නැටුමයි…</font><font color="white"></font>
+
+1369
+02:02:55,916 --> 02:02:57,583
+<font color="white">ඔයා මුලින්ම නිර්මාණය කරපු කාන්තාවගෙන්.</font><font color="white"></font>
+
+1370
+02:03:04,708 --> 02:03:06,333
+<font color="white">ස්තූතියි, ඩොක්ටර් වඩා.</font><font color="white"></font>
+
+1371
+02:03:12,541 --> 02:03:17,583
+<font color="white">මම ඔයාව හම්බවුණේ නැත්නම්, මට විශ්වාසයි මම…</font><font color="white"></font>
+
+1372
+02:03:26,333 --> 02:03:27,375
+<font color="white">ස්තූතියි.</font><font color="white"></font>
+
+1373
+02:03:59,666 --> 02:04:04,500
+<font color="white"><i>සමුගන්න, මිහිරි වේදනාවෙනි</i></font><font color="white"></font>
+
+1374
+02:04:04,583 --> 02:04:08,166
+<font color="white"><i>කම්මුලට අත තියාගෙන</i></font><font color="white">
+<font color="white"><i>ගත කරපු ඒ රාත්‍රීන්</i></font></font><font color="white"></font>
+
+1375
+02:04:08,958 --> 02:04:12,250
+<font color="white"><i>ඊයෙයින් ඉවර වුණා</i></font><font color="white"></font>
+
+1376
+02:04:14,541 --> 02:04:19,250
+<font color="white"><i>මට සහතික කරගන්න ඕනේ</i></font><font color="white"></font>
+
+1377
+02:04:19,333 --> 02:04:23,041
+<font color="white"><i>අපි මුණගැහුණු එකේ තේරුමක් තිබුණා කියලා</i></font><font color="white"></font>
+
+1378
+02:04:23,791 --> 02:04:27,833
+<font color="white"><i>ඉතින් මම අන්ධකාරයේ මගේ ඇස් අරිනවා</i></font><font color="white"></font>
+
+1379
+02:04:29,458 --> 02:04:32,666
+<font color="white"><i>හදිසි පඩිපෙළ දිගේ අඩි සද්දයක් දුවන් එනවා</i></font><font color="white"></font>
+
+1380
+02:04:33,250 --> 02:04:34,625
+<font color="white"><i>මට ඕනෙ ඒවා දෝංකාර දෙන්න</i></font><font color="white"></font>
+
+1381
+02:04:34,708 --> 02:04:36,750
+<font color="white"><i>තද නින්දේ ඉන්න මේ ලෝකෙට</i></font><font color="white"></font>
+
+1382
+02:04:36,833 --> 02:04:40,291
+<font color="white"><i>හිස් ඉඩමක දාලා ගිය යතුරුපැදියක්</i></font><font color="white"></font>
+
+1383
+02:04:40,375 --> 02:04:41,958
+<font color="white"><i>තාප්පෙ උඩ කුරුටු ගී</i></font><font color="white"></font>
+
+1384
+02:04:42,041 --> 02:04:43,833
+<font color="white"><i>මම ඒ ඔක්කොම දිහා බලනවා</i></font><font color="white"></font>
+
+1385
+02:04:46,333 --> 02:04:47,833
+<font color="white"><i>සැබෑ ශෝකය</i></font><font color="white"></font>
+
+1386
+02:04:47,916 --> 02:04:52,333
+<font color="white"><i>සුව කරන්න පුළුවන් ඇතුළාන්තයෙන්ම විතරයි</i></font><font color="white"></font>
+
+1387
+02:04:54,000 --> 02:04:57,583
+<font color="white"><i>මට මගේ විප්ලවය තේරුම් යන්න පටන් අරන්</i></font><font color="white"></font>
+
+1388
+02:04:57,666 --> 02:05:01,208
+<font color="white"><i>මම හෙට දවස වෙනුවෙන් දේවල් වෙනස් කරනවා</i></font><font color="white"></font>
+
+1389
+02:05:01,291 --> 02:05:04,000
+<font color="white"><i>මට ඕනේ කවුරුහරි තේරුම් ගන්නවාට</i></font><font color="white"></font>
+
+1390
+02:05:04,083 --> 02:05:08,708
+<font color="white"><i>මගේ කඳුළු, මගේ හීන, දැන්මම</i></font><font color="white"></font>
+
+1391
+02:05:08,791 --> 02:05:12,250
+<font color="white"><i>ඔයා ඔයාගෙ හීන පස්සෙ යනවා නම්</i></font><font color="white"></font>
+
+1392
+02:05:12,333 --> 02:05:16,166
+<font color="white"><i>ඔයාට නිකන්ම අඬන්න බැහැ</i></font><font color="white"></font>
+
+1393
+02:05:16,250 --> 02:05:19,208
+<font color="white"><i>මේක තමයි ඔයා මට ඉගැන්නුවේ</i></font><font color="white"></font>
+
+1394
+02:05:19,291 --> 02:05:25,416
+<font color="white"><i>මගේ බිය, මගේ හීන, මම ඒවා නිදහස් කරනවා</i></font><font color="white"></font>
+
+1395
+02:05:45,125 --> 02:05:49,750
+<font color="white"><i>මගේ හදවතේ වේදනාව දැනෙන්න</i></font><font color="white"></font>
+
+1396
+02:05:49,833 --> 02:05:54,083
+<font color="white"><i>මම වටේම තියෙන්නේ හිනාවන්</i></font><font color="white"></font>
+
+1397
+02:05:54,166 --> 02:05:57,958
+<font color="white"><i>ඒත් තනිවුණු රාත්‍රීන් ගත කරන්න අමාරුයි</i></font><font color="white"></font>
+
+1398
+02:05:59,791 --> 02:06:04,375
+<font color="white"><i>මට ඒක බෙදාගන්න ඕනේ</i></font><font color="white"></font>
+
+1399
+02:06:04,458 --> 02:06:08,958
+<font color="white"><i>මගේ පෙළපොතේ මායිම්වල</i></font><font color="white">
+<font color="white"><i>කුරුටු ගාපු ඒ වචන</i></font></font><font color="white"></font>
+
+1400
+02:06:09,041 --> 02:06:12,875
+<font color="white"><i>දැන් ජීවමාන වෙනවා</i></font><font color="white"></font>
+
+1401
+02:06:12,958 --> 02:06:14,625
+<font color="white">වෛද්‍ය කෝජි වඩා ලබා දුන්නා සිංහල උපසිරැසි නිර්මාණය : sinhalasub18.com</font><font color="white"></font>
+
+1402
+02:06:14,708 --> 02:06:18,333
+<font color="white">දැඩි කැපවීමෙන් යුතුව</font><font color="white">
+<font color="white">සාධාරණ මිලකට ලිංගික තහවුරු කිරීමේ සත්කාර</font><font color="white"></font></font>
+
+1403
+02:06:18,416 --> 02:06:22,708
+<font color="white">ලිංගික අනන්‍යතා ගැටලු වලින් පීඩා විඳින</font><font color="white">
+<font color="white">බොහෝ පිරිසකට.</font><font color="white"></font></font>
+
+1404
+02:06:22,791 --> 02:06:29,583
+<font color="white">ඔහු සිය ජීවිත කාලය තුළදී</font><font color="white">
+<font color="white">ශල්‍යකර්ම 600කට අධික ප්‍රමාණයක් සිදු කර ඇත.</font><font color="white"></font></font>
+
+1405
+02:06:29,666 --> 02:06:33,333
+<font color="white"><i>තනිවෙලා ඉන්න එකේ ශක්තියක් තියෙනවා</i></font><font color="white"></font>
+
+1406
+02:06:33,416 --> 02:06:39,333
+<font color="white"><i>අනික මට ඒක මේ නගරයේ</i></font><font color="white">
+<font color="white"><i>සෙනඟ අස්සේ නැති කරගන්න ඕනෙ නැහැ</i></font></font><font color="white"></font>
+
+1407
+02:06:39,416 --> 02:06:43,041
+<font color="white"><i>මම කැමතියි මගේ විප්ලවය දිගටම හොයන්න</i></font><font color="white"></font>
+
+1408
+02:06:43,125 --> 02:06:46,708
+<font color="white"><i>මම හෙට දවස වෙනස් කරනවා</i></font><font color="white"></font>
+
+1409
+02:06:46,791 --> 02:06:49,708
+<font color="white"><i>මට ඕනේ කවුරුහරි තේරුම් ගන්නවාට</i></font><font color="white"></font>
+
+1410
+02:06:49,791 --> 02:06:54,083
+<font color="white"><i>මගේ කඳුළු, මගේ හීන, දැන්මම</i></font><font color="white"></font>
+
+1411
+02:06:54,166 --> 02:06:57,791
+<font color="white"><i>මේක තමයි මම ජීවත් වෙන විදිහ</i></font><font color="white"></font>
+
+1412
+02:06:57,875 --> 02:07:01,500
+<font color="white"><i>කාටවත් බැහැ මට ජීවත් වෙන්න ඕනෙ විදිහ කියන්න</i></font><font color="white"></font>
+
+1413
+02:07:01,583 --> 02:07:04,500
+<font color="white"><i>මට ඕනේ ඒක ඔයා එක්ක බලන්න</i></font><font color="white"></font>
+
+1414
+02:07:04,583 --> 02:07:08,958
+<font color="white"><i>මගේ බිය, මගේ හීන</i></font><font color="white">
+<font color="white"><i>මට ඒවා තදින් අල්ලගන්න ඕනේ</i></font></font><font color="white"></font>
+
+1415
+02:07:09,041 --> 02:07:12,583
+<font color="white"><i>මට මගේ විප්ලවය තේරුම් යන්න පටන් අරන්</i></font><font color="white"></font>
+
+1416
+02:07:12,666 --> 02:07:16,291
+<font color="white"><i>මම හෙට දවස වෙනුවෙන් දේවල් වෙනස් කරනවා</i></font><font color="white"></font>
+
+1417
+02:07:16,375 --> 02:07:19,333
+<font color="white"><i>මට ඕනේ කවුරුහරි තේරුම් ගන්නවාට</i></font><font color="white"></font>
+
+1418
+02:07:19,416 --> 02:07:23,666
+<font color="white"><i>මගේ කඳුළු, මගේ හීන, දැන්මම</i></font><font color="white"></font>
+
+1419
+02:07:23,750 --> 02:07:27,375
+<font color="white"><i>ඔයා ඔයාගෙ හීන පස්සෙ යනවා නම්</i></font><font color="white"></font>
+
+1420
+02:07:27,458 --> 02:07:31,041
+<font color="white"><i>ඔයාට නිකන්ම අඬන්න බැහැ</i></font><font color="white"></font>
+
+1421
+02:07:31,125 --> 02:07:34,083
+<font color="white"><i>මේක තමයි ඔයා මට ඉගැන්නුවේ</i></font><font color="white"></font>
+
+1422
+02:07:34,166 --> 02:07:41,083
+<font color="white"><i>මගේ බිය, මගේ හීන, මම ඒවා නිදහස් කරනවා</i></font><font color="white"></font>
+
+1423
+02:08:19,333 --> 02:08:24,333
+<font color="white">උපසිරැසි පරිවර්තනය: sinhalasub18.com</font><font color="white"></font>
+
+1424
+02:08:26,333 --> 02:08:56,333
+<font color="#ffff00">උපසිරැසි ගැන්වීම </font>
+Movelox උපසිරැසි අංශයේ
+<font color="#ff0000">ලකී</font>
+
