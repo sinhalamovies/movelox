@@ -1,0 +1,5881 @@
+﻿1
+00:00:00,500 --> 00:00:15,500
+STREET FIGHTER (2026)
+
+2
+00:01:08,444 --> 00:01:10,653
+Ryu! There you are.
+
+3
+00:01:10,654 --> 00:01:11,947
+You okay?
+
+4
+00:01:13,199 --> 00:01:14,532
+Yes, I'm fine.
+
+5
+00:01:14,533 --> 00:01:16,117
+What are you listening to?
+
+6
+00:01:16,118 --> 00:01:18,204
+Give it back! No. Hey!
+
+7
+00:01:18,871 --> 00:01:19,829
+What is wrong with you, Ken?
+
+8
+00:01:19,830 --> 00:01:21,081
+Let's see what we got.
+
+9
+00:01:24,460 --> 00:01:26,002
+Are you kidding me?
+
+10
+00:01:26,003 --> 00:01:28,880
+You're about to fight Sagat
+for the World Championship,
+
+11
+00:01:28,881 --> 00:01:29,798
+and you're listening to this?
+
+12
+00:01:29,799 --> 00:01:31,383
+Yes, Ken, I like this song.
+
+13
+00:01:31,884 --> 00:01:33,676
+It relaxes me.
+
+14
+00:01:33,677 --> 00:01:35,136
+That's the problem.
+
+15
+00:01:35,137 --> 00:01:36,805
+Enough, Ken!
+
+16
+00:01:36,806 --> 00:01:39,015
+Whoa! There he is.
+
+17
+00:01:39,016 --> 00:01:41,060
+Reckless fool.
+
+18
+00:01:42,019 --> 00:01:45,188
+Hey! To live... is to fight.
+
+19
+00:01:45,189 --> 00:01:47,733
+To fight is to live.
+
+20
+00:02:04,124 --> 00:02:05,709
+Come on, Ryu, you've got this!
+
+21
+00:02:06,377 --> 00:02:07,545
+Right, Master Gouken?
+
+22
+00:02:45,624 --> 00:02:46,750
+No!
+
+23
+00:02:55,551 --> 00:02:56,718
+The Dark Hado.
+
+24
+00:02:56,719 --> 00:02:58,846
+Ryu, don't give in to it.
+
+25
+00:03:16,363 --> 00:03:17,364
+What?
+
+26
+00:03:19,658 --> 00:03:21,577
+<i>Shoryuken!</i>
+
+27
+00:03:28,959 --> 00:03:30,753
+Akuma.
+
+28
+00:03:37,217 --> 00:03:38,636
+Ryu wins!
+
+29
+00:03:43,140 --> 00:03:44,933
+What was that, Master?
+
+30
+00:03:44,934 --> 00:03:46,851
+Darkness, Ken.
+
+31
+00:03:46,852 --> 00:03:48,895
+A great danger has awoken.
+
+32
+00:03:48,896 --> 00:03:50,897
+I have sensed it.
+
+33
+00:03:50,898 --> 00:03:54,442
+I know you are hurt
+at not being invited to fight.
+
+34
+00:03:54,443 --> 00:03:57,237
+But greatness is not always found
+in the ring.
+
+35
+00:03:58,447 --> 00:04:00,616
+You have a higher calling.
+
+36
+00:04:01,367 --> 00:04:03,910
+Protecting your brother.
+
+37
+00:04:03,911 --> 00:04:05,828
+Protect him?
+
+38
+00:04:05,829 --> 00:04:07,413
+He's the greatest fighter in the world.
+
+39
+00:04:07,414 --> 00:04:09,833
+What can I possibly protect him from?
+
+40
+00:04:11,710 --> 00:04:13,295
+Himself.
+
+41
+00:04:14,797 --> 00:04:18,258
+Ryu, awaken.
+
+42
+00:04:21,762 --> 00:04:23,973
+<i>Round one. Fight!</i>
+
+43
+00:04:33,148 --> 00:04:36,734
+<i>It's been six years
+since the first World Warrior Tournament,</i>
+
+44
+00:04:36,735 --> 00:04:40,656
+<i>where a newcomer named Ryu etched his name
+into the history books.</i>
+
+45
+00:04:42,324 --> 00:04:44,784
+<i>But any story about Ryu
+would be incomplete</i>
+
+46
+00:04:44,785 --> 00:04:48,329
+<i>without mentioning Ken,
+Ryu's childhood best friend</i>
+
+47
+00:04:48,330 --> 00:04:50,040
+<i>and training partner.</i>
+
+48
+00:04:50,833 --> 00:04:54,460
+<i>In their prime, these two were hyped
+as the future of fighting.</i>
+
+49
+00:04:54,461 --> 00:04:57,296
+<i>Ryu came from tragedy and darkness.</i>
+
+50
+00:04:57,297 --> 00:05:01,092
+<i>As a toddler, the death of his parents
+left him an orphan.</i>
+
+51
+00:05:01,093 --> 00:05:04,262
+<i>But Ken was abandoned in a different way.</i>
+
+52
+00:05:04,263 --> 00:05:08,141
+<i>Born into wealth and privilege,
+Ken couldn't seem to stay out of trouble.</i>
+
+53
+00:05:08,142 --> 00:05:10,977
+<i>After being expelled
+from countless boarding schools,</i>
+
+54
+00:05:10,978 --> 00:05:13,689
+<i>his family shipped him off to Japan.</i>
+
+55
+00:05:14,314 --> 00:05:17,817
+<i>There Ken and Ryu were taken in
+by Master Gouken,</i>
+
+56
+00:05:17,818 --> 00:05:20,988
+<i>who raised these broken boys
+like his own children.</i>
+
+57
+00:05:21,572 --> 00:05:23,114
+<i>And they became inseparable.</i>
+
+58
+00:05:23,115 --> 00:05:24,949
+<i>Brothers in the truest sense.</i>
+
+59
+00:05:24,950 --> 00:05:27,827
+<i>They trained hard and played harder.</i>
+
+60
+00:05:27,828 --> 00:05:30,913
+<i>Yeah, yeah, yeah
+I said, "Hey!"</i>
+
+61
+00:05:30,914 --> 00:05:31,832
+<i>Stop!</i>
+
+62
+00:05:32,499 --> 00:05:33,833
+<i>Get off stage, blondie!</i>
+
+63
+00:05:33,834 --> 00:05:34,918
+<i>You kidding me?</i>
+
+64
+00:05:37,463 --> 00:05:38,880
+<i>Yo, can I keep this?</i>
+
+65
+00:05:38,881 --> 00:05:40,131
+<i>Ah, youth.</i>
+
+66
+00:05:40,132 --> 00:05:44,761
+<i>But shortly after Ryu was crowned
+world champion, tragedy struck.</i>
+
+67
+00:05:44,762 --> 00:05:47,597
+<i>Master Gouken was found murdered,</i>
+
+68
+00:05:47,598 --> 00:05:50,266
+<i>a shock that split the boys up for good.</i>
+
+69
+00:05:50,267 --> 00:05:53,144
+<i>Fast-forward to today, 1993.</i>
+
+70
+00:05:53,145 --> 00:05:55,396
+<i>Ryu has disappeared from public life,</i>
+
+71
+00:05:55,397 --> 00:05:58,066
+<i>while Ken has become
+a fame-hungry entertainer</i>
+
+72
+00:05:58,067 --> 00:05:59,358
+<i>who nobody takes seriously--</i>
+
+73
+00:05:59,359 --> 00:06:02,529
+Dan! Didn't I tell you
+to turn this shit off?
+
+74
+00:06:04,990 --> 00:06:06,449
+- Calm down.
+- Shut up, Dan!
+
+75
+00:06:06,450 --> 00:06:10,078
+All right. Deep breath.
+Deep breath, take a seat.
+
+76
+00:06:10,079 --> 00:06:13,206
+Come here. Have a seat. Please.
+
+77
+00:06:13,207 --> 00:06:15,000
+Calm-- No, no, no...
+
+78
+00:06:15,584 --> 00:06:17,836
+Forget about him. Okay?
+
+79
+00:06:18,921 --> 00:06:20,589
+You remember who you are?
+
+80
+00:06:21,131 --> 00:06:24,550
+You're Ken Masters,
+the greatest martial artist in the world.
+
+81
+00:06:24,551 --> 00:06:28,179
+You have a sold-out arena of people
+with a thousand overflow
+
+82
+00:06:28,180 --> 00:06:32,392
+and merch flyin' off the shelves
+just to lay eyes on you.
+
+83
+00:06:33,644 --> 00:06:35,479
+You know, Taco Bell called me today.
+
+84
+00:06:36,605 --> 00:06:37,522
+Yeah.
+
+85
+00:06:37,523 --> 00:06:41,777
+They want to offer you
+your own Gordita Supreme.
+
+86
+00:06:43,403 --> 00:06:44,988
+You're on top of the world, kiddo.
+
+87
+00:06:46,156 --> 00:06:47,324
+The people love you.
+
+88
+00:06:49,284 --> 00:06:50,244
+Do they?
+
+89
+00:06:51,078 --> 00:06:52,662
+What do you mean, do they?
+
+90
+00:06:52,663 --> 00:06:55,998
+They're screaming your name right now.
+Of course they love you.
+
+91
+00:06:55,999 --> 00:06:58,085
+'Cause you give the people what they want.
+
+92
+00:07:00,712 --> 00:07:02,588
+- I do give the people what they want.
+- You do give the people what they want.
+
+93
+00:07:02,589 --> 00:07:06,009
+- Well, we give the people what they want.
+- We give the people what they want.
+
+94
+00:07:07,761 --> 00:07:09,388
+<i>Yo! You're watchin' MTV.</i>
+
+95
+00:07:10,013 --> 00:07:11,055
+<i>Wham!</i>
+
+96
+00:07:11,056 --> 00:07:13,641
+<i>I'm Ken Masters.
+This is a day in the life.</i>
+
+97
+00:07:13,642 --> 00:07:15,269
+<i>These things? They're dangerous.</i>
+
+98
+00:07:15,978 --> 00:07:18,063
+<i>What, I'm not gonna use 'em?
+I'm not gonna make money?</i>
+
+99
+00:07:22,234 --> 00:07:24,152
+<i>Dan's my closest friend and my manager.</i>
+
+100
+00:07:24,153 --> 00:07:27,364
+Who bets on the car? Idiot. Stupid.
+
+101
+00:07:28,115 --> 00:07:30,283
+What's better than takin' over the world
+with your best friend?
+
+102
+00:07:30,284 --> 00:07:32,161
+Forty-four!
+
+103
+00:07:34,163 --> 00:07:37,291
+Ken, everyone is wondering.
+Are you ever gonna fight for real again?
+
+104
+00:07:38,709 --> 00:07:39,834
+<i>All my fights are real.</i>
+
+105
+00:07:39,835 --> 00:07:42,044
+<i>That's why I power up
+with Jolt Cola, baby.</i>
+
+106
+00:07:42,045 --> 00:07:44,797
+<i>Next week I'm fighting a polar bear
+at the San Diego Zoo.</i>
+
+107
+00:07:44,798 --> 00:07:47,592
+<i>I hate bears! I always turn to Duracell.</i>
+
+108
+00:07:47,593 --> 00:07:48,760
+<i>If there's a tournament, you let me know.</i>
+
+109
+00:07:50,637 --> 00:07:51,722
+You win!
+
+110
+00:08:01,064 --> 00:08:02,149
+What a perv.
+
+111
+00:08:03,817 --> 00:08:06,444
+Yo, dawg, let's bounce. This party's wack.
+
+112
+00:08:06,445 --> 00:08:07,945
+What are you talkin' about? It's sick.
+
+113
+00:08:07,946 --> 00:08:09,280
+Let's go to a real club.
+
+114
+00:08:09,281 --> 00:08:10,531
+Let's go to Liquid.
+
+115
+00:08:10,532 --> 00:08:12,367
+There's more beers in the back!
+
+116
+00:08:28,467 --> 00:08:30,426
+<i>Twenty-five years and my life is still...</i>
+
+117
+00:08:30,427 --> 00:08:31,969
+Demetrius!
+
+118
+00:08:31,970 --> 00:08:32,971
+Yo!
+
+119
+00:08:34,139 --> 00:08:35,557
+Blast me off, son!
+
+120
+00:08:38,810 --> 00:08:40,853
+Hey... you're still the man, Ken!
+
+121
+00:08:40,854 --> 00:08:45,900
+<i>And I say, "Hey</i>
+
+122
+00:08:45,901 --> 00:08:48,694
+<i>Hey, yeah"</i>
+
+123
+00:08:48,695 --> 00:08:50,489
+<i>I said, "Hey</i>
+
+124
+00:08:51,657 --> 00:08:54,368
+<i>What's goin' on?"</i>
+
+125
+00:08:59,248 --> 00:09:00,582
+Dan!
+
+126
+00:09:04,044 --> 00:09:05,420
+Sweet dreams, kiddo.
+
+127
+00:09:17,391 --> 00:09:18,558
+No! No, no!
+
+128
+00:09:20,060 --> 00:09:23,522
+Why doesn't it work?
+
+129
+00:09:30,612 --> 00:09:31,613
+No! Shit!
+
+130
+00:09:32,823 --> 00:09:34,574
+No, no, no!
+
+131
+00:09:38,495 --> 00:09:41,205
+It's still not enough.
+
+132
+00:09:41,206 --> 00:09:42,291
+My Lord!
+
+133
+00:09:42,916 --> 00:09:44,000
+Wow.
+
+134
+00:09:44,001 --> 00:09:46,920
+At least it was better than last time.
+
+135
+00:09:50,549 --> 00:09:51,633
+Look at me.
+
+136
+00:09:52,634 --> 00:09:53,759
+I'm not big enough.
+
+137
+00:09:53,760 --> 00:09:55,345
+No.
+
+138
+00:09:55,971 --> 00:09:58,640
+My physical form is weak!
+
+139
+00:09:59,433 --> 00:10:04,438
+We must unleash the full potential
+of Psycho Power.
+
+140
+00:10:04,563 --> 00:10:07,940
+But how can I do that
+with this weak-sauce energy
+
+141
+00:10:07,941 --> 00:10:09,066
+that you're feeding me?
+
+142
+00:10:09,067 --> 00:10:13,195
+My Lord, it was harvested
+from the strongest men we could find
+
+143
+00:10:13,196 --> 00:10:14,698
+in all of Metrolao.
+
+144
+00:10:15,324 --> 00:10:17,199
+And I keep telling you,
+
+145
+00:10:17,200 --> 00:10:21,079
+bring me a warrior who possesses
+ultimate power.
+
+146
+00:10:21,580 --> 00:10:23,498
+<i>Shoryuken!</i>
+
+147
+00:10:24,207 --> 00:10:25,834
+<i>The power of the Hado.</i>
+
+148
+00:10:26,835 --> 00:10:29,628
+<i>I've been chasing it. I need it.</i>
+
+149
+00:10:29,629 --> 00:10:32,049
+I need to find him.
+
+150
+00:10:33,008 --> 00:10:33,925
+Ryu.
+
+151
+00:10:49,316 --> 00:10:51,360
+I hate when I have to do that.
+
+152
+00:10:54,529 --> 00:10:55,697
+New plan.
+
+153
+00:10:56,615 --> 00:10:59,033
+No, no, put away your stick, Juli.
+
+154
+00:10:59,034 --> 00:11:00,786
+We're gonna set a little trap.
+
+155
+00:11:06,541 --> 00:11:08,543
+Wake up that shitty newscaster.
+
+156
+00:11:25,811 --> 00:11:26,936
+Oh, please, no.
+
+157
+00:11:26,937 --> 00:11:29,438
+No, my fingernails just grew back.
+
+158
+00:11:29,439 --> 00:11:31,774
+It's your lucky day, Don Sauvage.
+
+159
+00:11:31,775 --> 00:11:34,111
+Your verbal transgressions
+have been forgiven.
+
+160
+00:11:34,611 --> 00:11:37,029
+My God, really? Thank you!
+
+161
+00:11:37,030 --> 00:11:38,532
+On one condition.
+
+162
+00:11:39,032 --> 00:11:40,575
+Anything, Miss Cammy, anything.
+
+163
+00:11:41,159 --> 00:11:42,701
+Look, I'm kissing your boot.
+
+164
+00:11:42,702 --> 00:11:43,870
+I'm licking 'em, too.
+
+165
+00:11:48,125 --> 00:11:51,544
+We're putting on a tournament
+to lure Ryu out of the shadows.
+
+166
+00:11:51,545 --> 00:11:53,295
+So you're going back on air.
+
+167
+00:11:53,296 --> 00:11:54,714
+Here's your script.
+
+168
+00:11:55,340 --> 00:11:56,883
+- Get to it.
+- What the hell?
+
+169
+00:11:59,428 --> 00:12:00,679
+And no...
+
+170
+00:12:01,430 --> 00:12:02,722
+hard...
+
+171
+00:12:04,307 --> 00:12:05,517
+dicking.
+
+172
+00:12:06,435 --> 00:12:07,394
+No hard dicking.
+
+173
+00:12:08,353 --> 00:12:10,605
+Yes, ma'am. Absolutely!
+
+174
+00:12:14,526 --> 00:12:16,944
+All right, y'all! I am back!
+
+175
+00:12:16,945 --> 00:12:19,156
+And this is <i>Combat News!</i>
+
+176
+00:12:21,908 --> 00:12:24,660
+<i>Broadcasting live,
+you're watching the latest and greatest</i>
+
+177
+00:12:24,661 --> 00:12:26,537
+<i>in combat sports news.</i>
+
+178
+00:12:26,538 --> 00:12:30,792
+<i>Can I-- Just to clarify, I am so sorry.</i>
+
+179
+00:12:31,501 --> 00:12:33,461
+<i>Lord Bison is very, very masculine</i>
+
+180
+00:12:33,462 --> 00:12:37,256
+<i>and has an appropriately
+bold sense of fashion,</i>
+
+181
+00:12:37,257 --> 00:12:42,094
+<i>contrary to whatever stupid dribble
+came out of my mouth a few months ago.</i>
+
+182
+00:12:42,095 --> 00:12:45,432
+<i>I was on a new medication,
+and I want to apologize.</i>
+
+183
+00:12:46,600 --> 00:12:47,558
+Just in!
+
+184
+00:12:47,559 --> 00:12:52,396
+<i>Lord Bison seeks to host
+the second World Warrior Tournament</i>
+
+185
+00:12:52,397 --> 00:12:54,316
+<i>here in beautiful Metrolao City!</i>
+
+186
+00:12:55,317 --> 00:12:59,738
+<i>Ryu, the reigning champion.
+Will he return to defend his honor?</i>
+
+187
+00:13:00,530 --> 00:13:03,991
+<i>But what about Ryu's former
+training partner, Ken Masters?</i>
+
+188
+00:13:03,992 --> 00:13:05,826
+<i>Will Ryu and Ken finally battle?</i>
+
+189
+00:13:05,827 --> 00:13:08,162
+<i>Who would win this epic death match?</i>
+
+190
+00:13:08,163 --> 00:13:12,584
+<i>Lord Bison seeks to answer those questions
+and many, many more.</i>
+
+191
+00:13:13,543 --> 00:13:15,586
+Ken Masters? The dude is an asshat.
+
+192
+00:13:15,587 --> 00:13:17,713
+I could whoop his butt.
+Are you kiddin' me?
+
+193
+00:13:17,714 --> 00:13:20,133
+<i>He's a loser, just like his old man.</i>
+
+194
+00:13:37,275 --> 00:13:39,653
+<i>So this is the "great" Ken Masters?</i>
+
+195
+00:13:40,070 --> 00:13:41,821
+<i>How disappointing.</i>
+
+196
+00:13:42,864 --> 00:13:43,865
+Ken.
+
+197
+00:13:44,658 --> 00:13:45,616
+Kenzo.
+
+198
+00:13:45,617 --> 00:13:46,825
+- Kendrick.
+- What?
+
+199
+00:13:46,826 --> 00:13:48,911
+Red alert. Smoking hot Asian woman.
+
+200
+00:13:48,912 --> 00:13:50,205
+- Hey, what's up?
+- Hi.
+
+201
+00:13:52,123 --> 00:13:53,499
+Help! Help me!
+
+202
+00:13:53,500 --> 00:13:54,542
+Why?
+
+203
+00:13:54,543 --> 00:13:56,211
+Wait, I've seen you before.
+
+204
+00:13:57,254 --> 00:13:58,672
+You were at my fight.
+
+205
+00:13:59,172 --> 00:14:02,883
+<i>Who's the best?</i>
+
+206
+00:14:02,884 --> 00:14:04,010
+<i>Why are you here?</i>
+
+207
+00:14:05,262 --> 00:14:06,596
+My name is Chun-Li.
+
+208
+00:14:12,185 --> 00:14:15,772
+<i>I am on a mission to find
+the greatest fighters on Earth,</i>
+
+209
+00:14:16,898 --> 00:14:20,068
+<i>to compete in the second
+World Warrior Tournament.</i>
+
+210
+00:14:22,529 --> 00:14:27,409
+<i>To be invited is the ultimate honor
+a true martial artist could receive.</i>
+
+211
+00:14:32,789 --> 00:14:35,916
+<i>Lord M. Bison is hosting this great event</i>
+
+212
+00:14:35,917 --> 00:14:37,794
+<i>at his royal coliseum.</i>
+
+213
+00:14:40,255 --> 00:14:41,463
+<i>The fiercest,</i>
+
+214
+00:14:41,464 --> 00:14:43,215
+<i>strongest,</i>
+
+215
+00:14:43,216 --> 00:14:44,509
+<i>deadliest,</i>
+
+216
+00:14:45,093 --> 00:14:48,512
+<i>most terrifying warriors
+are all readying themselves.</i>
+
+217
+00:14:48,513 --> 00:14:49,931
+You win!
+
+218
+00:14:50,807 --> 00:14:52,558
+<i>Perfect... perfect... perfect...</i>
+
+219
+00:14:52,559 --> 00:14:55,519
+<i>Eight warriors. No rules.</i>
+
+220
+00:14:55,520 --> 00:14:57,522
+<i>The only thing that matters?</i>
+
+221
+00:14:58,607 --> 00:15:00,357
+<i>Who's left standing.</i>
+
+222
+00:15:00,358 --> 00:15:02,444
+<i>The champion of the world.</i>
+
+223
+00:15:06,698 --> 00:15:08,908
+<i>Ken... will you fight?</i>
+
+224
+00:15:14,247 --> 00:15:16,498
+Yeah, I heard this wack shit
+was coming back.
+
+225
+00:15:16,499 --> 00:15:17,917
+I'm not a kid anymore.
+
+226
+00:15:18,918 --> 00:15:20,878
+I've moved on to bigger and better things.
+
+227
+00:15:20,879 --> 00:15:22,964
+You're not a warrior anymore,
+you're a sideshow.
+
+228
+00:15:24,007 --> 00:15:25,424
+A sideshow?
+
+229
+00:15:25,425 --> 00:15:27,093
+Other fighters laugh
+when they hear your name.
+
+230
+00:15:28,261 --> 00:15:30,180
+You used to care. Honor mattered.
+
+231
+00:15:30,889 --> 00:15:32,057
+What happened?
+
+232
+00:15:33,850 --> 00:15:35,018
+<i>Do it!</i>
+
+233
+00:15:35,852 --> 00:15:37,019
+Do it!
+
+234
+00:15:37,020 --> 00:15:39,731
+What are you waiting for? Ryu!
+
+235
+00:15:43,151 --> 00:15:44,444
+Is Ryu gonna show?
+
+236
+00:15:45,737 --> 00:15:48,031
+You were the last person to see him
+before he disappeared.
+
+237
+00:15:48,865 --> 00:15:49,949
+You tell me.
+
+238
+00:16:09,010 --> 00:16:12,514
+Each bowl teaches me something... new.
+
+239
+00:16:13,723 --> 00:16:14,724
+So special.
+
+240
+00:16:17,977 --> 00:16:19,479
+- Thank you.
+- Thank you!
+
+241
+00:16:20,188 --> 00:16:21,231
+Yummy.
+
+242
+00:16:22,440 --> 00:16:23,858
+An interesting smell.
+
+243
+00:16:24,943 --> 00:16:26,820
+It's very... pungent.
+
+244
+00:16:27,529 --> 00:16:29,863
+You are tasting fermented pigeon soup.
+
+245
+00:16:29,864 --> 00:16:31,825
+My master's recipe.
+
+246
+00:16:33,118 --> 00:16:34,368
+Would you like to sit?
+
+247
+00:16:34,369 --> 00:16:35,994
+- You know...
+- No, thank you. We're gonna...
+
+248
+00:16:35,995 --> 00:16:37,288
+- probably just--
+- ...I'm so full.
+
+249
+00:16:38,039 --> 00:16:39,581
+Yummy, though.
+
+250
+00:16:39,582 --> 00:16:41,793
+<i>- Konnichiwa.</i>
+- No, honey, don't do that.
+
+251
+00:16:44,421 --> 00:16:46,881
+I think that I saw a burger spot
+on 3rd Street.
+
+252
+00:16:54,723 --> 00:16:55,597
+Momo.
+
+253
+00:16:55,598 --> 00:16:56,891
+Ready for dinner?
+
+254
+00:17:00,437 --> 00:17:01,688
+Look.
+
+255
+00:17:18,204 --> 00:17:20,539
+I know I've become
+a disappointment to you.
+
+256
+00:17:20,540 --> 00:17:23,293
+But I can make you proud this time,
+Master Gouken.
+
+257
+00:17:28,715 --> 00:17:30,675
+I will make you proud.
+
+258
+00:17:33,762 --> 00:17:34,888
+I'm gonna win it all.
+
+259
+00:17:42,270 --> 00:17:45,731
+And there is nothing you can do
+
+260
+00:17:45,732 --> 00:17:46,649
+to stop me!
+
+261
+00:17:55,742 --> 00:17:57,744
+I... haven't left yet.
+
+262
+00:17:59,454 --> 00:18:01,164
+- You haven't?
+- No.
+
+263
+00:18:01,790 --> 00:18:04,249
+I told you I could give you the glory
+you so deeply desire,
+
+264
+00:18:04,250 --> 00:18:06,795
+and you sorta just... wandered off.
+
+265
+00:18:07,837 --> 00:18:09,047
+Yeah, I was thinking...
+
+266
+00:18:10,757 --> 00:18:12,509
+I accept your invitation.
+
+267
+00:18:14,135 --> 00:18:15,302
+On one condition.
+
+268
+00:18:15,303 --> 00:18:17,221
+We have to keep things professional.
+
+269
+00:18:17,222 --> 00:18:20,265
+I take a strict vow of celibacy
+every 48 hours before a fight.
+
+270
+00:18:20,266 --> 00:18:21,601
+Get packed.
+
+271
+00:18:31,444 --> 00:18:32,445
+Hey, dipshit!
+
+272
+00:18:34,447 --> 00:18:36,324
+Your homeless soup blows!
+
+273
+00:18:40,829 --> 00:18:43,122
+Everyone's palette is unique.
+
+274
+00:18:43,832 --> 00:18:46,625
+It's reflected how each noodle is crafted.
+
+275
+00:18:46,626 --> 00:18:49,378
+Repetition... and refinement.
+
+276
+00:18:49,379 --> 00:18:50,672
+Shut up, bitch!
+
+277
+00:18:59,013 --> 00:19:00,223
+What a freak.
+
+278
+00:19:30,253 --> 00:19:31,754
+How did you find me?
+
+279
+00:19:35,049 --> 00:19:36,968
+I'm paid to find champions.
+
+280
+00:19:38,219 --> 00:19:39,846
+Even if they're lost.
+
+281
+00:19:43,641 --> 00:19:46,060
+My boss is putting on a second tournament.
+
+282
+00:19:47,186 --> 00:19:48,688
+The best fighters in the world.
+
+283
+00:19:50,273 --> 00:19:51,733
+We want you there, Ryu.
+
+284
+00:19:53,610 --> 00:19:54,526
+To defend your title.
+
+285
+00:19:54,527 --> 00:19:56,529
+The path I'm on now...
+
+286
+00:19:58,031 --> 00:19:59,240
+is not one of combat.
+
+287
+00:20:00,700 --> 00:20:04,746
+These hands... used to destroy.
+
+288
+00:20:07,874 --> 00:20:09,792
+Now they only serve ramen.
+
+289
+00:20:14,255 --> 00:20:16,132
+That's honestly the stupidest thing
+I've ever heard.
+
+290
+00:20:18,176 --> 00:20:19,385
+Why didn't you block that?
+
+291
+00:20:22,513 --> 00:20:23,640
+I'm telling you.
+
+292
+00:20:25,099 --> 00:20:27,100
+I don't fight anymore.
+
+293
+00:20:27,101 --> 00:20:28,478
+I made a promise.
+
+294
+00:20:29,771 --> 00:20:31,063
+Ryu.
+
+295
+00:20:31,064 --> 00:20:33,858
+This... isn't what you're meant for.
+
+296
+00:20:34,567 --> 00:20:35,609
+You're running from yourself.
+
+297
+00:20:35,610 --> 00:20:36,945
+All right, enough.
+
+298
+00:20:38,404 --> 00:20:40,281
+How many times do I have to tell you?
+
+299
+00:20:40,990 --> 00:20:42,742
+That is not me anymore.
+
+300
+00:20:48,456 --> 00:20:50,416
+I wonder what your master would say...
+
+301
+00:20:51,167 --> 00:20:52,585
+Seeing what you've become.
+
+302
+00:20:57,840 --> 00:20:59,801
+Master Gouken would say...
+
+303
+00:21:00,551 --> 00:21:02,261
+"To wonder is to waste."
+
+304
+00:21:04,222 --> 00:21:05,847
+<i>Ryu...</i>
+
+305
+00:21:05,848 --> 00:21:08,476
+Do not give in to the darkness.
+
+306
+00:21:13,523 --> 00:21:15,817
+I'm not the same boy I was six years ago.
+
+307
+00:21:17,944 --> 00:21:19,946
+Maybe it's Ken's turn to be champion.
+
+308
+00:21:21,406 --> 00:21:23,783
+He's accepted Lord Bison's invitation.
+
+309
+00:21:25,535 --> 00:21:27,245
+He's heading to Metrolao City right now.
+
+310
+00:21:41,509 --> 00:21:45,263
+<i>You cannot hide any longer, Ryu.</i>
+
+311
+00:21:46,139 --> 00:21:49,642
+<i>You crave dominance, just like me.</i>
+
+312
+00:21:50,226 --> 00:21:52,269
+<i>Face me in combat.</i>
+
+313
+00:21:52,270 --> 00:21:54,272
+<i>Or I will destroy...</i>
+
+314
+00:21:54,772 --> 00:21:57,316
+<i>whoever wins the tournament.</i>
+
+315
+00:21:57,817 --> 00:21:58,818
+Akuma.
+
+316
+00:22:29,265 --> 00:22:32,643
+You sure it was a good idea
+to bring Master Gouken with us?
+
+317
+00:22:33,478 --> 00:22:37,023
+We are here to honor him.
+Protect him with your life.
+
+318
+00:22:50,161 --> 00:22:51,329
+Well, well, well.
+
+319
+00:22:54,207 --> 00:22:55,832
+What are you doing here?
+
+320
+00:22:55,833 --> 00:22:57,502
+Did a Toyota enter the tournament?
+
+321
+00:22:58,628 --> 00:22:59,628
+Guile!
+
+322
+00:22:59,629 --> 00:23:01,379
+You're looking porked.
+
+323
+00:23:01,380 --> 00:23:03,840
+Aren't you supposed to be greasing up
+an airplane somewhere?
+
+324
+00:23:03,841 --> 00:23:08,179
+I don't fix 'em. I fly 'em, titty-boy.
+
+325
+00:23:08,763 --> 00:23:10,014
+That's not what I hear.
+
+326
+00:23:15,353 --> 00:23:16,228
+Big Dao.
+
+327
+00:23:16,229 --> 00:23:17,313
+Attaboy.
+
+328
+00:23:17,438 --> 00:23:18,981
+Yeah, Guile, wow.
+
+329
+00:23:19,565 --> 00:23:22,067
+Looking strong, man. Veins popping.
+
+330
+00:23:22,068 --> 00:23:23,902
+Yeah, keep on working out your legs.
+
+331
+00:23:23,903 --> 00:23:26,238
+Then maybe one day they'll be big legs,
+
+332
+00:23:26,239 --> 00:23:28,365
+- like your arms are.
+- Hibiki!
+
+333
+00:23:28,366 --> 00:23:29,699
+I didn't see you there.
+
+334
+00:23:29,700 --> 00:23:31,868
+Still pretending to be Asian?
+
+335
+00:23:31,869 --> 00:23:33,703
+To sell karate lessons?
+
+336
+00:23:33,704 --> 00:23:35,539
+Of course you wouldn't know.
+I'm one-eighteenth Honshu,
+
+337
+00:23:35,540 --> 00:23:38,291
+- you sister-kissin' freak.
+- When are you gonna burn this leech off?
+
+338
+00:23:38,292 --> 00:23:39,960
+He's sucking you dry.
+
+339
+00:23:39,961 --> 00:23:41,628
+Now, nobody's sucking anybody, okay?
+
+340
+00:23:41,629 --> 00:23:43,755
+I'm not sucking on him,
+he's not sucking on me.
+
+341
+00:23:43,756 --> 00:23:45,924
+- We're partners.
+- Guile, stop punching down.
+
+342
+00:23:45,925 --> 00:23:46,842
+It's not becoming.
+
+343
+00:23:46,843 --> 00:23:48,760
+- Punching down?
+- We got a tournament to focus on, huh?
+
+344
+00:23:48,761 --> 00:23:50,929
+Easy to focus for you.
+
+345
+00:23:50,930 --> 00:23:52,306
+No Ryu in the draw.
+
+346
+00:23:56,727 --> 00:23:57,727
+Jesus.
+
+347
+00:23:57,728 --> 00:24:01,023
+Hey, you're lucky there's
+a whole lotta oxygen between us.
+
+348
+00:24:16,497 --> 00:24:17,832
+That was weird.
+
+349
+00:24:18,499 --> 00:24:20,625
+That was really weird that he would do--
+
+350
+00:24:20,626 --> 00:24:22,879
+Hey, hey, come on, let's go.
+
+351
+00:24:24,005 --> 00:24:26,464
+Don't you dare let him worm his way
+into your head.
+
+352
+00:24:26,465 --> 00:24:29,260
+He's off his rocker. Clearly insecure.
+
+353
+00:24:35,141 --> 00:24:36,475
+Who's better than you, huh?
+
+354
+00:24:39,228 --> 00:24:40,062
+Let's go.
+
+355
+00:24:44,150 --> 00:24:45,026
+Nice.
+
+356
+00:24:49,530 --> 00:24:51,532
+'Scuse me.
+
+357
+00:25:13,679 --> 00:25:15,765
+It's check-out time, asshole.
+
+358
+00:25:29,028 --> 00:25:30,363
+Good to see you, old friend.
+
+359
+00:25:31,405 --> 00:25:32,406
+Friend?
+
+360
+00:25:37,203 --> 00:25:39,330
+Akuma, no!
+
+361
+00:26:01,227 --> 00:26:02,060
+No!
+
+362
+00:26:02,061 --> 00:26:03,145
+Sensei!
+
+363
+00:26:03,813 --> 00:26:04,605
+Stay away.
+
+364
+00:26:09,443 --> 00:26:12,529
+I'm not here for you, Gouken.
+
+365
+00:26:12,530 --> 00:26:14,949
+I'm here for the champion.
+
+366
+00:26:15,950 --> 00:26:17,118
+Ryu...
+
+367
+00:26:17,785 --> 00:26:20,203
+If you want to save him,
+
+368
+00:26:20,204 --> 00:26:22,873
+face me!
+
+369
+00:26:26,544 --> 00:26:27,712
+Ryu...
+
+370
+00:26:28,296 --> 00:26:30,673
+Do not give in to the darkness.
+
+371
+00:26:32,717 --> 00:26:36,971
+My brother Gouken holds you back.
+
+372
+00:26:45,021 --> 00:26:46,313
+Ryu!
+
+373
+00:26:46,314 --> 00:26:48,733
+What are you waiting for? Do it!
+
+374
+00:26:49,650 --> 00:26:50,818
+Do it!
+
+375
+00:26:55,364 --> 00:26:57,283
+Still a boy.
+
+376
+00:26:58,034 --> 00:27:01,537
+The hatred in your heart
+is not strong enough yet.
+
+377
+00:27:02,288 --> 00:27:04,749
+Let this inspire you.
+
+378
+00:27:06,167 --> 00:27:07,335
+No, stop!
+
+379
+00:27:09,795 --> 00:27:10,796
+No!
+
+380
+00:27:12,256 --> 00:27:14,133
+Forgive me, Master.
+
+381
+00:27:14,842 --> 00:27:15,885
+No!
+
+382
+00:27:24,727 --> 00:27:27,438
+Goddamn it, Ryu,
+you could have stopped him!
+
+383
+00:27:41,285 --> 00:27:43,036
+- Still reckless.
+- What are you doing here?
+
+384
+00:27:43,037 --> 00:27:44,579
+Ken, listen to me.
+
+385
+00:27:44,580 --> 00:27:46,499
+You cannot fight in this tournament.
+
+386
+00:27:47,416 --> 00:27:48,793
+You cannot be the one who wins.
+
+387
+00:27:49,627 --> 00:27:51,462
+I don't see you for six years.
+
+388
+00:27:51,962 --> 00:27:54,172
+Six years! You just show up
+and you tell me that I--
+
+389
+00:27:54,173 --> 00:27:55,340
+- Do not argue.
+- I don't want to hear it!
+
+390
+00:27:55,341 --> 00:27:56,967
+Do not--
+
+391
+00:27:59,929 --> 00:28:00,763
+Ken.
+
+392
+00:28:01,764 --> 00:28:02,598
+Stop.
+
+393
+00:28:11,107 --> 00:28:13,233
+I should've known your ego
+couldn't handle it.
+
+394
+00:28:13,234 --> 00:28:14,693
+My ego? Handle what?
+
+395
+00:28:28,374 --> 00:28:29,208
+Sit down.
+
+396
+00:28:32,670 --> 00:28:34,963
+You can't stand the idea
+of me actually fighting,
+
+397
+00:28:34,964 --> 00:28:37,298
+and proving to everyone that
+I've always been better than you.
+
+398
+00:28:37,299 --> 00:28:40,511
+No, Ken, fighting will put you
+in grave danger.
+
+399
+00:28:41,971 --> 00:28:43,681
+You've got some nerve.
+
+400
+00:28:58,821 --> 00:29:01,030
+No, don't... don't do this.
+
+401
+00:29:01,031 --> 00:29:03,284
+Don't you do that, man.
+
+402
+00:29:04,201 --> 00:29:05,452
+Will you listen to me, Ken?
+
+403
+00:29:05,453 --> 00:29:06,620
+Stupid socks.
+
+404
+00:29:09,290 --> 00:29:10,291
+You know, you...
+
+405
+00:29:11,250 --> 00:29:14,627
+You don't understand the danger
+of this tournament.
+
+406
+00:29:14,628 --> 00:29:16,504
+The only thing that I need to understand
+
+407
+00:29:16,505 --> 00:29:18,882
+is that I am winning this tournament.
+
+408
+00:29:18,883 --> 00:29:21,260
+This time you lose!
+
+409
+00:29:21,844 --> 00:29:25,138
+Will you, for once, Ken, listen to me?
+
+410
+00:29:25,139 --> 00:29:28,225
+I finally get to prove myself!
+There is nothing you can say to stop me.
+
+411
+00:29:29,310 --> 00:29:32,604
+- Nothing!
+- Kenneth? Turn off the Skinemax!
+
+412
+00:29:32,605 --> 00:29:33,689
+My key doesn't work.
+
+413
+00:29:34,190 --> 00:29:35,191
+Fine.
+
+414
+00:29:36,358 --> 00:29:38,318
+- Fine. Good.
+- Fine.
+
+415
+00:29:38,319 --> 00:29:39,360
+- Ken! Ken!
+- Fine.
+
+416
+00:29:39,361 --> 00:29:41,029
+Dan, I swear to God!
+
+417
+00:29:41,030 --> 00:29:42,739
+- Hi, Dan.
+- Hi.
+
+418
+00:29:42,740 --> 00:29:43,657
+Ri Ri?
+
+419
+00:29:44,450 --> 00:29:45,658
+You give me no choice, Ken.
+
+420
+00:29:45,659 --> 00:29:46,869
+No choice? Wait.
+
+421
+00:29:47,453 --> 00:29:48,537
+You can't enter the competition.
+
+422
+00:29:49,163 --> 00:29:50,539
+The roster's locked.
+
+423
+00:29:51,832 --> 00:29:53,291
+And you're not on it.
+
+424
+00:29:53,292 --> 00:29:56,128
+Dan, get my things and Master Gouken.
+
+425
+00:29:56,879 --> 00:29:58,004
+We're changing hotels.
+
+426
+00:29:58,005 --> 00:29:59,672
+Well, why doesn't he just change hotels?
+
+427
+00:29:59,673 --> 00:30:01,425
+- Because that'd be much easier than--
+- Dan!
+
+428
+00:30:02,134 --> 00:30:03,384
+All right. Good seeing you, Ri.
+
+429
+00:30:03,385 --> 00:30:04,386
+Thanks, Dan.
+
+430
+00:30:05,596 --> 00:30:07,598
+Look at us. Reunited!
+
+431
+00:30:34,375 --> 00:30:36,126
+Screw you!
+
+432
+00:30:39,547 --> 00:30:42,091
+<i>Interpol headquarters
+to Agent Chun-Li, come in.</i>
+
+433
+00:30:43,634 --> 00:30:46,929
+<i>I repeat, this is Interpol headquarters
+to Agent Li.</i>
+
+434
+00:30:48,305 --> 00:30:50,306
+<i>Come on, Chun, it's Marvin.
+I'm worried about you.</i>
+
+435
+00:30:50,307 --> 00:30:52,517
+<i>Please pick up the phone. It's not--</i>
+
+436
+00:30:52,518 --> 00:30:54,394
+Marvin, give me something good.
+
+437
+00:30:54,395 --> 00:30:58,399
+<i>Thank God. I just heard that Ryu
+isn't on the fight roster.</i>
+
+438
+00:30:58,816 --> 00:31:00,526
+- What do we do?
+<i>- I'm working on it.</i>
+
+439
+00:31:01,110 --> 00:31:03,152
+<i>Doesn't the tournament start,
+like, tomorrow?</i>
+
+440
+00:31:03,153 --> 00:31:05,948
+Yeah, I'm gonna need that backup
+sooner than we thought.
+
+441
+00:31:06,490 --> 00:31:07,782
+What's the status on that?
+
+442
+00:31:07,783 --> 00:31:09,325
+You know what I'm dealing with
+around here?
+
+443
+00:31:09,326 --> 00:31:12,120
+Unfortunately, everyone else
+in this office is completely useless.
+
+444
+00:31:12,121 --> 00:31:13,455
+But I'm working hard.
+
+445
+00:31:14,331 --> 00:31:18,126
+<i>Striker knows that if we don't act now,
+we can lose our only shot at Bison, right?</i>
+
+446
+00:31:18,127 --> 00:31:21,087
+Well, that bastard is about to unleash
+some sort of psycho weapon.
+
+447
+00:31:21,088 --> 00:31:22,338
+Yeah, okay, you know what?
+
+448
+00:31:22,339 --> 00:31:27,135
+Striker was sort of bumping on the whole
+"psycho weapon" thing and...
+
+449
+00:31:27,136 --> 00:31:30,054
+hoping for some... "tangible evidence."
+
+450
+00:31:30,055 --> 00:31:31,973
+Striker's words, not mine.
+
+451
+00:31:31,974 --> 00:31:34,018
+I mean, I... I believe you.
+
+452
+00:31:34,518 --> 00:31:37,605
+I've... I've always believed in you, Chun.
+
+453
+00:31:38,981 --> 00:31:40,940
+I'm gonna have to take Bison out myself.
+
+454
+00:31:40,941 --> 00:31:41,858
+<i>What? No!</i>
+
+455
+00:31:41,859 --> 00:31:46,280
+No. Please do not do anything rash.
+
+456
+00:31:47,239 --> 00:31:49,032
+Wait, have you been drinking?
+
+457
+00:31:49,033 --> 00:31:51,994
+Promise me you're not playing with
+your nunchucks if you've been drinking.
+
+458
+00:32:00,252 --> 00:32:02,880
+Hey, help is on the way.
+
+459
+00:33:15,619 --> 00:33:17,329
+<i>I must be seeing...</i>
+
+460
+00:33:17,913 --> 00:33:19,373
+<i>a ghost.</i>
+
+461
+00:33:20,666 --> 00:33:22,584
+<i>Hello, Ozeki.</i>
+
+462
+00:33:23,627 --> 00:33:29,258
+<i>Strange... Only my friends call me Ozeki.</i>
+
+463
+00:33:34,388 --> 00:33:36,515
+<i>I've come to ask a favor.</i>
+
+464
+00:33:41,061 --> 00:33:43,355
+<i>I need...</i>
+
+465
+00:33:43,772 --> 00:33:45,649
+<i>your spot in the tournament.</i>
+
+466
+00:33:51,155 --> 00:33:53,407
+<i>I'm a generous man...</i>
+
+467
+00:33:55,951 --> 00:33:58,120
+<i>but I'm no fool.</i>
+
+468
+00:33:58,579 --> 00:34:01,582
+<i>Akuma is coming
+for the tournament's champion.</i>
+
+469
+00:34:01,957 --> 00:34:04,626
+<i>When Akuma leaves the spirit realm...</i>
+
+470
+00:34:06,253 --> 00:34:08,547
+<i>Death follows.</i>
+
+471
+00:34:09,089 --> 00:34:11,925
+<i>You don't look ready to face him.</i>
+
+472
+00:34:13,260 --> 00:34:14,720
+<i>I will be.</i>
+
+473
+00:34:15,345 --> 00:34:17,598
+<i>In that case...</i>
+
+474
+00:34:19,349 --> 00:34:21,351
+<i>We fight!</i>
+
+475
+00:34:21,894 --> 00:34:23,853
+<i>If you win...</i>
+
+476
+00:34:23,854 --> 00:34:26,023
+<i>then you may have my spot.</i>
+
+477
+00:35:59,950 --> 00:36:01,952
+<i>You're holding back.</i>
+
+478
+00:36:03,662 --> 00:36:05,205
+<i>I must.</i>
+
+479
+00:36:06,123 --> 00:36:08,458
+<i>I'm fighting what's inside of me.</i>
+
+480
+00:36:09,334 --> 00:36:11,253
+<i>Do not give in to that power.</i>
+
+481
+00:36:15,257 --> 00:36:17,092
+<i>Tatsumaki Senpukyaku!</i>
+
+482
+00:36:26,602 --> 00:36:28,687
+<i>Well played.</i>
+
+483
+00:36:29,146 --> 00:36:34,192
+<i>Now go and take my place.</i>
+
+484
+00:36:35,277 --> 00:36:36,820
+<i>And then...</i>
+
+485
+00:36:37,821 --> 00:36:39,698
+<i>win.</i>
+
+486
+00:36:41,158 --> 00:36:42,534
+<i>I will.</i>
+
+487
+00:36:43,911 --> 00:36:45,162
+<i>Hey idiot!</i>
+
+488
+00:36:45,454 --> 00:36:46,662
+<i>Don't just stand there!</i>
+
+489
+00:36:46,663 --> 00:36:48,040
+<i>Get me out of here!</i>
+
+490
+00:36:59,134 --> 00:37:03,639
+Stop that bloody racket
+before my ears bleed out!
+
+491
+00:37:04,556 --> 00:37:06,600
+Look at you, pathetic little worm.
+
+492
+00:37:07,476 --> 00:37:10,269
+Get your ass on air now.
+
+493
+00:37:10,270 --> 00:37:11,688
+Yeah, sure. Yes, ma'am.
+
+494
+00:37:15,734 --> 00:37:18,027
+<i>Combat News with Don Sauvage.</i>
+
+495
+00:37:18,028 --> 00:37:19,780
+<i>-Get out there.
+- All right, all right, all right!</i>
+
+496
+00:37:21,073 --> 00:37:22,990
+<i>Breaking news!</i>
+
+497
+00:37:22,991 --> 00:37:27,328
+<i>As the world's greatest street fighters
+gather on the eve of the tournament,</i>
+
+498
+00:37:27,329 --> 00:37:31,165
+<i>I just found out we're all gonna get
+the matchup we've been dreaming of.</i>
+
+499
+00:37:31,166 --> 00:37:35,462
+<i>Ryu vs Ken Masters!</i>
+
+500
+00:37:48,100 --> 00:37:50,559
+You know, they don't just let you
+take these home, right?
+
+501
+00:37:50,560 --> 00:37:53,188
+My best friend, Charlie, absolute--
+
+502
+00:37:53,897 --> 00:37:56,191
+Free drinks on me, baby!
+
+503
+00:37:57,109 --> 00:37:58,318
+Zangief want.
+
+504
+00:37:59,403 --> 00:38:00,821
+The hell is this guy?
+
+505
+00:38:01,405 --> 00:38:03,281
+What was your name, by the way? Doug?
+
+506
+00:38:03,865 --> 00:38:05,033
+Dhalsim.
+
+507
+00:38:05,659 --> 00:38:07,284
+You got a great look goin' on over here.
+
+508
+00:38:07,285 --> 00:38:10,204
+If you want to expand the brand at all,
+you let me know.
+
+509
+00:38:10,205 --> 00:38:12,666
+I've done some very
+innovative stuff with Ken.
+
+510
+00:38:13,583 --> 00:38:16,377
+Like what? Beating up automobiles?
+
+511
+00:38:16,378 --> 00:38:19,171
+Animals, too. Fierce ones.
+
+512
+00:38:19,172 --> 00:38:20,340
+Pandas.
+
+513
+00:38:22,300 --> 00:38:23,135
+Oh, shoot!
+
+514
+00:38:23,719 --> 00:38:26,013
+Well, this is about to get interesting.
+
+515
+00:38:27,848 --> 00:38:29,558
+...seven, eight abs!
+
+516
+00:38:30,642 --> 00:38:31,600
+Oh, hell no!
+
+517
+00:38:31,601 --> 00:38:33,144
+Ken! Ken! Cut-- Hold--
+
+518
+00:38:33,145 --> 00:38:34,270
+You know what, Dan, forget it.
+
+519
+00:38:34,271 --> 00:38:35,896
+Ryu's obsessed with me...
+
+520
+00:38:35,897 --> 00:38:37,648
+He doesn't know, does he?
+
+521
+00:38:37,649 --> 00:38:39,233
+- Classic.
+- Shut up, Guile!
+
+522
+00:38:39,234 --> 00:38:41,360
+Why don't you come arm wrestle me, Dan?
+
+523
+00:38:41,361 --> 00:38:45,406
+Hey, so... buddy, turns out...
+
+524
+00:38:45,407 --> 00:38:47,199
+Ryu is now in the tournament.
+
+525
+00:38:47,200 --> 00:38:48,410
+- What?
+- So, that's cool.
+
+526
+00:38:49,077 --> 00:38:50,286
+Are you serious?
+
+527
+00:38:50,287 --> 00:38:52,997
+- Yeah.
+- And you're just telling me this now?
+
+528
+00:38:52,998 --> 00:38:57,043
+Well, that's why I invited him here,
+so we could hash out our differences
+
+529
+00:38:57,044 --> 00:38:58,794
+over a couple of Shirley Temples.
+
+530
+00:38:58,795 --> 00:39:01,380
+I know you like those Shirley Temples.
+You like 'em, don't you?
+
+531
+00:39:01,381 --> 00:39:02,465
+- I like them.
+- Yes!
+
+532
+00:39:02,466 --> 00:39:04,717
+Dan! This is ridiculous.
+
+533
+00:39:04,718 --> 00:39:06,010
+It's not ridiculous.
+
+534
+00:39:06,011 --> 00:39:08,429
+We all studied under
+the same master, okay?
+
+535
+00:39:08,430 --> 00:39:09,890
+We should be sticking together.
+
+536
+00:39:10,474 --> 00:39:11,308
+Right?
+
+537
+00:39:40,378 --> 00:39:41,837
+What's up, pretty boy?
+
+538
+00:39:41,838 --> 00:39:43,547
+You up for some pre-game fun?
+
+539
+00:39:43,548 --> 00:39:46,426
+Well, I didn't put on a shirt for nothing.
+
+540
+00:39:48,762 --> 00:39:50,138
+I'm a child?
+
+541
+00:39:54,434 --> 00:39:58,063
+You idiot man! You wet Zangief's food!
+
+542
+00:40:01,566 --> 00:40:02,399
+Stop!
+
+543
+00:40:02,400 --> 00:40:04,068
+- Who's the child now?
+- You!
+
+544
+00:40:04,069 --> 00:40:05,153
+Me? I'm gonna kill you!
+
+545
+00:40:07,781 --> 00:40:09,281
+Come on, Dan, do something!
+
+546
+00:40:09,282 --> 00:40:11,368
+Let my people go!
+
+547
+00:40:15,455 --> 00:40:16,705
+Hey, yo, look at these scrubs.
+
+548
+00:40:16,706 --> 00:40:19,167
+I thought Bison was bringing me
+some fresh meat to beat.
+
+549
+00:40:22,546 --> 00:40:24,421
+I didn't mean that sexually.
+
+550
+00:40:24,422 --> 00:40:25,882
+Bullshit.
+
+551
+00:40:32,597 --> 00:40:34,182
+Interested in expanding your brand?
+
+552
+00:40:35,934 --> 00:40:37,018
+Let's hang back.
+
+553
+00:40:39,354 --> 00:40:41,898
+Balrog just likes to raise a little hell
+before a fight. Come on.
+
+554
+00:40:42,858 --> 00:40:43,942
+Clear out! American hero.
+
+555
+00:40:44,651 --> 00:40:46,278
+You gotta fire your barber, bro.
+
+556
+00:40:48,113 --> 00:40:49,281
+Respect this!
+
+557
+00:40:51,324 --> 00:40:53,784
+Are you ready to face the Fire of Shiva?
+
+558
+00:40:53,785 --> 00:40:55,370
+Time to bleed.
+
+559
+00:40:59,791 --> 00:41:02,085
+Hey, hey, hey, hey. Pop a squat.
+
+560
+00:41:03,211 --> 00:41:04,379
+Suck on this.
+
+561
+00:41:05,839 --> 00:41:08,008
+Great. More for Daddy.
+
+562
+00:41:09,426 --> 00:41:10,510
+Oh, it's happening.
+
+563
+00:41:22,606 --> 00:41:25,400
+Only blunders will come
+from actions done hastily.
+
+564
+00:41:28,778 --> 00:41:30,571
+Your defeat will be hasty.
+
+565
+00:41:30,572 --> 00:41:32,781
+You see that lanky Indian fella?
+
+566
+00:41:32,782 --> 00:41:36,410
+I was on a peacekeeping mission
+with him in 1986.
+
+567
+00:41:36,411 --> 00:41:37,912
+He's a good man. Good man.
+
+568
+00:41:37,913 --> 00:41:39,705
+Good to see you, old friend!
+
+569
+00:41:39,706 --> 00:41:40,790
+What's up, dawg?
+
+570
+00:41:46,963 --> 00:41:47,922
+Olé.
+
+571
+00:41:47,923 --> 00:41:49,841
+It's not a beauty pageant, Vega!
+
+572
+00:41:51,927 --> 00:41:53,303
+But if it was...
+
+573
+00:42:14,407 --> 00:42:16,117
+Yo, his dick is toast!
+
+574
+00:42:18,954 --> 00:42:21,957
+Iron crotch technique, asshole.
+
+575
+00:42:22,540 --> 00:42:23,750
+Free drinks on me!
+
+576
+00:42:28,546 --> 00:42:32,050
+I'll kick your ass every day of the week
+if you want me to, playboy.
+
+577
+00:42:38,306 --> 00:42:39,641
+Not on my watch.
+
+578
+00:42:40,141 --> 00:42:41,768
+Hold this, chatterbox.
+
+579
+00:42:47,857 --> 00:42:48,817
+Ken, check your six!
+
+580
+00:42:51,861 --> 00:42:53,280
+I got some advice.
+
+581
+00:42:54,948 --> 00:42:56,074
+Go home, freak!
+
+582
+00:42:57,075 --> 00:42:58,701
+"Freak" you say?
+
+583
+00:42:58,702 --> 00:43:00,745
+And be a family man!
+
+584
+00:43:01,496 --> 00:43:02,872
+Flash Kick!
+
+585
+00:43:07,419 --> 00:43:09,920
+Come on, seriously dude. Okay...
+
+586
+00:43:09,921 --> 00:43:11,380
+I don't even remember why we're fighting.
+
+587
+00:43:11,381 --> 00:43:13,465
+How crazy is that? I got no beef with you.
+
+588
+00:43:13,466 --> 00:43:15,175
+You ruined my beef!
+
+589
+00:43:15,176 --> 00:43:17,262
+87 ounces. Not cheap.
+
+590
+00:43:17,846 --> 00:43:19,513
+You know what, save it for tomorrow.
+
+591
+00:43:19,514 --> 00:43:21,432
+Look around you. There's no audience here.
+
+592
+00:43:21,433 --> 00:43:22,600
+What are you even--
+
+593
+00:43:34,112 --> 00:43:36,990
+My strength is much greater than yours.
+
+594
+00:43:39,117 --> 00:43:41,578
+Oh, shit!
+
+595
+00:43:44,539 --> 00:43:46,833
+Great form. Textbook.
+
+596
+00:44:01,181 --> 00:44:02,932
+Man, I hate losing.
+
+597
+00:44:19,908 --> 00:44:21,534
+- Move in, move in!
+- Get him!
+
+598
+00:44:22,660 --> 00:44:24,913
+Whoa. Whoa, whoa, whoa, hey, hey!
+
+599
+00:44:38,134 --> 00:44:39,468
+What the hell is this?
+
+600
+00:44:39,469 --> 00:44:41,762
+- We've got it under control, madam.
+- Under control?
+
+601
+00:44:41,763 --> 00:44:43,890
+These guys are supposed to fight
+in eight hours.
+
+602
+00:44:44,849 --> 00:44:46,684
+Great. Wait, we're missing one.
+
+603
+00:44:47,268 --> 00:44:48,268
+Where's Ryu?
+
+604
+00:44:48,269 --> 00:44:50,105
+He's en route to The Spire.
+
+605
+00:44:51,106 --> 00:44:51,981
+Who made that call?
+
+606
+00:44:54,275 --> 00:44:55,818
+Lord Bison.
+
+607
+00:44:55,819 --> 00:44:58,154
+He requested to see you as well.
+
+608
+00:44:58,947 --> 00:45:00,115
+First thing tomorrow.
+
+609
+00:45:04,869 --> 00:45:06,538
+Kept going on about your thighs.
+
+610
+00:45:12,669 --> 00:45:14,421
+I'm not so sure what the big deal is.
+
+611
+00:45:18,675 --> 00:45:20,427
+Well, don't just stand there, you idiots,
+let's go!
+
+612
+00:45:39,154 --> 00:45:41,489
+Sir. It's an honor to finally meet you.
+
+613
+00:45:42,699 --> 00:45:43,783
+That's far enough.
+
+614
+00:45:46,286 --> 00:45:48,037
+Oops. You dropped something.
+
+615
+00:45:48,663 --> 00:45:49,497
+Juli.
+
+616
+00:45:50,081 --> 00:45:52,250
+No... venom...
+
+617
+00:45:52,834 --> 00:45:54,544
+my little cobra.
+
+618
+00:45:57,380 --> 00:46:01,383
+At last, we finally meet, Miss Li.
+
+619
+00:46:01,384 --> 00:46:02,385
+Do you journal?
+
+620
+00:46:02,969 --> 00:46:04,137
+I don't, sir.
+
+621
+00:46:05,430 --> 00:46:06,264
+Shame.
+
+622
+00:46:07,307 --> 00:46:10,517
+Can only imagine
+what it may unlock in you.
+
+623
+00:46:10,518 --> 00:46:14,021
+The one who did what everyone else
+said was impossible:
+
+624
+00:46:14,022 --> 00:46:15,731
+deliver me Ryu.
+
+625
+00:46:15,732 --> 00:46:20,403
+My Lord, I am a woman who would die
+for what she believes in.
+
+626
+00:46:21,237 --> 00:46:22,864
+So spunky.
+
+627
+00:46:23,531 --> 00:46:25,033
+Did you hear that, Vega?
+
+628
+00:46:29,204 --> 00:46:32,123
+Oh, I heard the bitch.
+
+629
+00:46:46,888 --> 00:46:48,723
+There's a deep sadness in you.
+
+630
+00:46:50,141 --> 00:46:51,684
+And also...
+
+631
+00:46:52,519 --> 00:46:54,353
+a great potential.
+
+632
+00:46:54,354 --> 00:46:56,022
+Thank you.
+
+633
+00:46:58,399 --> 00:47:01,778
+I see something in you.
+
+634
+00:47:04,614 --> 00:47:06,114
+You deserve this.
+
+635
+00:47:06,115 --> 00:47:09,077
+You are ready to take the mark.
+
+636
+00:47:09,577 --> 00:47:11,162
+That's extremely generous.
+
+637
+00:47:21,381 --> 00:47:22,799
+Are you prepared?
+
+638
+00:47:23,299 --> 00:47:24,466
+Yes.
+
+639
+00:47:24,467 --> 00:47:25,552
+Good.
+
+640
+00:47:51,578 --> 00:47:53,663
+So good. It's almost over.
+
+641
+00:48:01,713 --> 00:48:04,674
+Embrace your shadow, my child.
+
+642
+00:48:06,259 --> 00:48:07,218
+Come here.
+
+643
+00:48:16,394 --> 00:48:18,396
+We could share this future together.
+
+644
+00:48:19,230 --> 00:48:22,191
+It took eight painters
+to achieve this masterpiece.
+
+645
+00:48:23,151 --> 00:48:23,985
+But...
+
+646
+00:48:25,361 --> 00:48:30,325
+unlike them,
+I need your absolute loyalty.
+
+647
+00:48:35,580 --> 00:48:40,293
+I trust you'll join me in my box
+for the beginning of the tournament.
+
+648
+00:48:49,927 --> 00:48:51,262
+Yes.
+
+649
+00:48:58,144 --> 00:48:59,604
+Love her.
+
+650
+00:49:02,440 --> 00:49:05,818
+I'd be careful in that dumb little outfit.
+
+651
+00:49:06,527 --> 00:49:10,656
+Stains can happen just like that.
+
+652
+00:49:10,657 --> 00:49:12,116
+- Cape!
+- Yes, sir!
+
+653
+00:49:29,425 --> 00:49:31,009
+<i>Ryu.</i>
+
+654
+00:49:31,010 --> 00:49:33,553
+<i>I have traveled many realms</i>
+
+655
+00:49:33,554 --> 00:49:36,723
+<i>searching for a worthy opponent.</i>
+
+656
+00:49:36,724 --> 00:49:40,602
+<i>You are so close
+to fulfilling your destiny.</i>
+
+657
+00:49:40,603 --> 00:49:45,149
+<i>Give in to your jealousy and hatred.</i>
+
+658
+00:49:45,983 --> 00:49:46,901
+Master...
+
+659
+00:49:49,612 --> 00:49:50,904
+Help me.
+
+660
+00:49:50,905 --> 00:49:53,574
+<i>Never forget your teachings.</i>
+
+661
+00:49:56,536 --> 00:49:59,955
+<i>Controlling the Sacred Hado
+is the ultimate goal</i>
+
+662
+00:49:59,956 --> 00:50:03,084
+<i>of we who study the Ansatsuken way.</i>
+
+663
+00:50:03,710 --> 00:50:08,004
+<i>It is the power that comes
+from discipline and sacrifice.</i>
+
+664
+00:50:08,005 --> 00:50:09,632
+<i>The power of light.</i>
+
+665
+00:50:11,384 --> 00:50:12,592
+<i>But be careful.</i>
+
+666
+00:50:12,593 --> 00:50:15,972
+<i>For one can also unlock a darker power.</i>
+
+667
+00:50:16,472 --> 00:50:19,600
+<i>The surge of killing intent.</i>
+
+668
+00:50:23,020 --> 00:50:28,150
+<i>My brother, Akuma, longed to be
+a greater fighter than I,</i>
+
+669
+00:50:28,151 --> 00:50:31,070
+<i>and he was tempted by this evil.</i>
+
+670
+00:50:33,072 --> 00:50:35,157
+<i>It poisoned his soul,</i>
+
+671
+00:50:35,158 --> 00:50:38,828
+<i>and he became... a demon.</i>
+
+672
+00:50:43,082 --> 00:50:47,378
+<i>Do not let the same fate befall you.</i>
+
+673
+00:51:05,980 --> 00:51:07,356
+<i>Hadouken!</i>
+
+674
+00:51:15,448 --> 00:51:16,407
+<i>I did it!</i>
+
+675
+00:51:18,493 --> 00:51:20,118
+<i>Remember...</i>
+
+676
+00:51:20,119 --> 00:51:25,082
+<i>Envy is the seed from which evil grows.</i>
+
+677
+00:51:36,552 --> 00:51:38,471
+Come on. Come on.
+
+678
+00:51:44,519 --> 00:51:45,561
+God!
+
+679
+00:51:56,322 --> 00:51:57,156
+Kenzo.
+
+680
+00:51:58,658 --> 00:51:59,617
+You good?
+
+681
+00:52:00,660 --> 00:52:01,660
+Oh, no.
+
+682
+00:52:01,661 --> 00:52:04,288
+He's not okay. Hold on, hold on.
+
+683
+00:52:07,291 --> 00:52:08,959
+You're about to go down there and...
+
+684
+00:52:08,960 --> 00:52:10,418
+give the people what they want, right?
+
+685
+00:52:10,419 --> 00:52:11,921
+You think he'd be proud of me?
+
+686
+00:52:14,382 --> 00:52:15,633
+Absolutely not.
+
+687
+00:52:22,640 --> 00:52:24,433
+Of course, man. You kidding me?
+
+688
+00:52:25,184 --> 00:52:26,393
+The guy loved you.
+
+689
+00:52:26,394 --> 00:52:27,687
+Do anything for you.
+
+690
+00:52:30,731 --> 00:52:31,816
+Thanks, man.
+
+691
+00:52:32,942 --> 00:52:34,026
+You're a good friend.
+
+692
+00:52:34,777 --> 00:52:35,611
+I am.
+
+693
+00:52:36,821 --> 00:52:37,864
+I love you.
+
+694
+00:52:40,616 --> 00:52:41,825
+I need you to wear a shirt
+
+695
+00:52:41,826 --> 00:52:44,244
+if we're gonna have these types
+of emotional conversations.
+
+696
+00:52:44,245 --> 00:52:46,247
+I was raised in a cold household.
+
+697
+00:52:47,957 --> 00:52:49,125
+You want to make him proud?
+
+698
+00:52:49,750 --> 00:52:52,837
+Why don't you go down there
+and win us that tournament.
+
+699
+00:53:10,563 --> 00:53:16,860
+<i>Ladies and gentlemen, welcome to the 1993
+World Warrior Showdown!</i>
+
+700
+00:53:16,861 --> 00:53:18,987
+I am Don Sauvage,
+
+701
+00:53:18,988 --> 00:53:22,408
+your host and judge of this tournament!
+
+702
+00:53:23,868 --> 00:53:28,038
+Gathered here
+are the world's best fighters,
+
+703
+00:53:28,039 --> 00:53:30,415
+but only one of which will be crowned
+
+704
+00:53:30,416 --> 00:53:34,962
+the world champion of Street Fighting!
+
+705
+00:53:45,514 --> 00:53:46,474
+Drive.
+
+706
+00:53:48,434 --> 00:53:50,227
+At your service, milady.
+
+707
+00:53:50,811 --> 00:53:55,065
+As per requested,
+more freedom of movement in the legs.
+
+708
+00:53:55,066 --> 00:53:56,608
+And I couldn't help but--
+
+709
+00:53:56,609 --> 00:53:57,568
+Oh, my God!
+
+710
+00:54:01,489 --> 00:54:03,156
+What happened to your hand?
+
+711
+00:54:03,157 --> 00:54:05,700
+I... I took the mark.
+
+712
+00:54:05,701 --> 00:54:06,994
+To prove my loyalty, see?
+
+713
+00:54:07,662 --> 00:54:10,330
+That is... very disturbing.
+
+714
+00:54:10,331 --> 00:54:14,876
+Chun-Li, your job is
+to gather intelligence, nothing more.
+
+715
+00:54:14,877 --> 00:54:17,545
+My plan is working. We're close.
+
+716
+00:54:17,546 --> 00:54:22,051
+Chun, you know that I would do
+anything for you.
+
+717
+00:54:22,551 --> 00:54:25,429
+But I gotta say, your personal attachment
+to this case...
+
+718
+00:54:26,722 --> 00:54:27,723
+It's...
+
+719
+00:54:28,432 --> 00:54:29,892
+It's problematic.
+
+720
+00:54:36,983 --> 00:54:39,442
+This is the monster
+that murdered my father!
+
+721
+00:54:39,443 --> 00:54:42,989
+Now drive... the car!
+
+722
+00:54:47,493 --> 00:54:50,538
+Okay. Sure.
+
+723
+00:54:53,207 --> 00:54:54,667
+Let's get you that backup.
+
+724
+00:55:15,146 --> 00:55:18,691
+The soles of our feet are like gateways.
+
+725
+00:55:21,068 --> 00:55:23,486
+The part of our body that holds us up.
+
+726
+00:55:23,487 --> 00:55:24,947
+Yet they live in shadow.
+
+727
+00:55:27,658 --> 00:55:28,743
+Please.
+
+728
+00:55:32,913 --> 00:55:34,457
+Eat some snails with me.
+
+729
+00:55:38,586 --> 00:55:39,837
+I'm not hungry.
+
+730
+00:55:43,424 --> 00:55:44,967
+I insist.
+
+731
+00:55:52,767 --> 00:55:54,517
+- Listen, I know you're gonna be mad at me...
+- Jesus.
+
+732
+00:55:54,518 --> 00:55:56,979
+...but I think, you know, this is sorta
+something that just had to happen.
+
+733
+00:55:59,774 --> 00:56:01,025
+Get these things away from me.
+
+734
+00:56:03,986 --> 00:56:06,322
+Agent Li. You've served admirably.
+
+735
+00:56:07,364 --> 00:56:08,991
+Striker... what is this?
+
+736
+00:56:09,784 --> 00:56:10,867
+We're bringing you in.
+
+737
+00:56:10,868 --> 00:56:14,579
+No, you can't shut me down now.
+I am the only one who can bring in Bison.
+
+738
+00:56:14,580 --> 00:56:16,372
+Look, he trusts me now.
+
+739
+00:56:16,373 --> 00:56:19,042
+He's gonna drain Ryu's energy
+to pump himself up with Psycho Power.
+
+740
+00:56:19,043 --> 00:56:20,835
+- Just stop. I'm sorry!
+- Don't touch me, Marvin!
+
+741
+00:56:20,836 --> 00:56:23,296
+You're kinda proving my point right now.
+
+742
+00:56:23,297 --> 00:56:24,631
+Okay? You've lost your shit.
+
+743
+00:56:24,632 --> 00:56:27,342
+Listen, if we miss this window,
+he's only gonna get stronger.
+
+744
+00:56:27,343 --> 00:56:28,468
+Time is running out.
+
+745
+00:56:28,469 --> 00:56:30,136
+I need to get back
+before my cover is blown.
+
+746
+00:56:30,137 --> 00:56:32,138
+That is not your choice!
+
+747
+00:56:32,139 --> 00:56:34,934
+- Now you have been blinded by your--
+- Try and stop me, bitch!
+
+748
+00:56:40,981 --> 00:56:41,982
+Fuck yes.
+
+749
+00:56:45,361 --> 00:56:46,194
+You're pathetic.
+
+750
+00:56:46,195 --> 00:56:47,404
+I am so pathetic.
+
+751
+00:56:48,823 --> 00:56:50,241
+That's my punishment.
+
+752
+00:56:51,659 --> 00:56:52,993
+Wait, take me with you!
+
+753
+00:57:00,251 --> 00:57:01,919
+Welcome back, y'all.
+
+754
+00:57:02,670 --> 00:57:04,296
+Can you believe that opening fight?
+
+755
+00:57:04,880 --> 00:57:07,340
+It's not like the rules matter
+around here, anyways.
+
+756
+00:57:07,341 --> 00:57:11,094
+For those that missed it,
+Guile got decimated by Vega.
+
+757
+00:57:11,095 --> 00:57:12,053
+Look at him.
+
+758
+00:57:12,054 --> 00:57:15,890
+A sexy... Spanish... boy toy.
+
+759
+00:57:15,891 --> 00:57:17,934
+- Dancing and all.
+- Hey, Guile, shut up!
+
+760
+00:57:17,935 --> 00:57:20,103
+You got knocked the hell out
+in the first round!
+
+761
+00:57:20,104 --> 00:57:21,980
+What are we doin'?
+It's clearly not regulated!
+
+762
+00:57:21,981 --> 00:57:23,189
+Round whatever!
+
+763
+00:57:23,190 --> 00:57:24,732
+You're a little bitch and you lost.
+
+764
+00:57:24,733 --> 00:57:26,609
+- Quit your boo-hooing.
+- I'm not boo-hooing!
+
+765
+00:57:26,610 --> 00:57:28,570
+I'm having to yell
+because you've got a megaphone!
+
+766
+00:57:28,571 --> 00:57:31,114
+Let's go, people! Come on, yeah!
+
+767
+00:57:31,115 --> 00:57:35,326
+And now, for our next fight,
+the one you've been waitin' for.
+
+768
+00:57:35,327 --> 00:57:38,371
+He's handsome, but he's dumb as rocks.
+
+769
+00:57:38,372 --> 00:57:39,748
+Ken Masters.
+
+770
+00:57:45,087 --> 00:57:47,173
+Come on!
+
+771
+00:57:53,220 --> 00:57:56,432
+I can't hear you!
+
+772
+00:57:57,057 --> 00:58:01,936
+Come on, Metrolao!
+
+773
+00:58:01,937 --> 00:58:04,481
+Give me that Kung Pao!
+
+774
+00:58:05,024 --> 00:58:07,400
+Hey, Ken. Good news.
+
+775
+00:58:07,401 --> 00:58:10,362
+I put everything I got on you... losing!
+
+776
+00:58:11,572 --> 00:58:13,489
+Why don't you come down here and say that?
+You'll get hurt, bro.
+
+777
+00:58:13,490 --> 00:58:14,407
+You'll get real hurt.
+
+778
+00:58:14,408 --> 00:58:16,827
+Hey, Dan. Bet you can't do this.
+
+779
+00:58:17,745 --> 00:58:18,913
+You ready for that?
+
+780
+00:58:19,705 --> 00:58:21,164
+You're supposed to be
+an impartial judge, Don.
+
+781
+00:58:21,165 --> 00:58:23,124
+- Dan, you're a leech.
+- I'm not a leech!
+
+782
+00:58:23,125 --> 00:58:24,042
+You're a vampire.
+
+783
+00:58:24,043 --> 00:58:25,210
+Call me a leech again!
+
+784
+00:58:25,211 --> 00:58:27,004
+I'll say it to your face, homie!
+
+785
+00:58:45,314 --> 00:58:46,440
+What are you doing here?
+
+786
+00:58:47,524 --> 00:58:48,359
+Where's Bison?
+
+787
+00:58:48,859 --> 00:58:50,694
+Lord Bison.
+
+788
+00:58:52,446 --> 00:58:53,948
+He sends his regrets.
+
+789
+00:58:57,743 --> 00:59:01,121
+Now that he's finally got his hands
+on Ryu, he's lost interest in you.
+
+790
+00:59:03,207 --> 00:59:04,707
+But I haven't.
+
+791
+00:59:04,708 --> 00:59:07,378
+I know you're up to something fishy.
+
+792
+00:59:08,420 --> 00:59:10,089
+Quite fishy.
+
+793
+00:59:15,135 --> 00:59:18,554
+<i>We must thank your little friend, Chun-Li.</i>
+
+794
+00:59:18,555 --> 00:59:23,018
+Without her, we wouldn't be enjoying
+our wonderful snail date.
+
+795
+00:59:25,521 --> 00:59:27,856
+I admire their tenacity.
+
+796
+00:59:29,233 --> 00:59:32,319
+Building their little fortresses
+around themselves.
+
+797
+00:59:34,989 --> 00:59:38,575
+Safety is its own kind of power.
+
+798
+00:59:43,080 --> 00:59:45,331
+But your power, Ryu...
+
+799
+00:59:45,332 --> 00:59:48,294
+I first saw it when you defeated Sagat.
+
+800
+00:59:49,086 --> 00:59:50,504
+<i>I was there.</i>
+
+801
+00:59:51,088 --> 00:59:53,007
+The first World Tournament.
+
+802
+00:59:53,549 --> 00:59:55,300
+When they handed you that trophy,
+
+803
+00:59:55,301 --> 00:59:58,762
+<i>you couldn't hear the roar of the crowd
+because of all the voices...</i>
+
+804
+00:59:59,722 --> 01:00:00,848
+in your head.
+
+805
+01:00:02,099 --> 01:00:03,684
+Son of a bitch!
+
+806
+01:00:06,687 --> 01:00:09,481
+I want to teach you how to quiet...
+
+807
+01:00:11,066 --> 01:00:12,234
+your mind.
+
+808
+01:00:13,944 --> 01:00:15,738
+And you can show me your power.
+
+809
+01:00:20,743 --> 01:00:22,911
+This power...
+
+810
+01:00:26,123 --> 01:00:29,710
+it would only consume the likes of you.
+
+811
+01:00:33,797 --> 01:00:37,718
+True strength is earned.
+
+812
+01:00:39,845 --> 01:00:41,847
+And you will never have it.
+
+813
+01:00:43,432 --> 01:00:44,892
+Let alone master it.
+
+814
+01:00:49,980 --> 01:00:51,148
+Now let me go.
+
+815
+01:00:55,986 --> 01:00:56,904
+No.
+
+816
+01:00:59,073 --> 01:01:00,157
+Wake up the beast.
+
+817
+01:01:04,787 --> 01:01:10,500
+The illustrious Lord M. Bison,
+has a very important update.
+
+818
+01:01:10,501 --> 01:01:13,920
+Ryu has withdrawn from the tournament.
+
+819
+01:01:13,921 --> 01:01:16,464
+Guess Joe wins by forfeit.
+
+820
+01:01:16,465 --> 01:01:17,507
+- What's that about?
+- Okay.
+
+821
+01:01:17,508 --> 01:01:18,716
+- What is that?
+- Don't worry about that.
+
+822
+01:01:18,717 --> 01:01:19,967
+Back to the action in the ring.
+
+823
+01:01:19,968 --> 01:01:23,096
+Round two: Ken versus Balrog.
+
+824
+01:01:23,097 --> 01:01:24,098
+Fight!
+
+825
+01:01:30,396 --> 01:01:33,732
+Get up! That looked horrible, but get up!
+
+826
+01:01:37,069 --> 01:01:41,073
+Round two: Balrog wins!
+
+827
+01:01:43,826 --> 01:01:46,285
+I got so much riding on this thing.
+
+828
+01:01:46,286 --> 01:01:48,037
+I'm on so many blood thinners tonight.
+
+829
+01:01:48,038 --> 01:01:48,956
+Hey, blondie.
+
+830
+01:01:49,748 --> 01:01:50,999
+I got your blood on my fists.
+
+831
+01:01:51,875 --> 01:01:52,835
+They want more.
+
+832
+01:01:53,419 --> 01:01:54,877
+Missed a spot.
+
+833
+01:01:54,878 --> 01:01:57,423
+Round three. Fight!
+
+834
+01:02:04,847 --> 01:02:05,806
+Jesus.
+
+835
+01:02:20,779 --> 01:02:21,905
+Goddamn!
+
+836
+01:02:38,046 --> 01:02:39,047
+<i>You can do this.</i>
+
+837
+01:02:39,840 --> 01:02:41,258
+<i>You'll never win with power.</i>
+
+838
+01:02:42,551 --> 01:02:43,552
+Relax.
+
+839
+01:02:48,056 --> 01:02:49,224
+Close the distance.
+
+840
+01:02:50,309 --> 01:02:51,226
+<i>Then strike.</i>
+
+841
+01:02:55,230 --> 01:02:56,607
+You missed a spot.
+
+842
+01:02:59,610 --> 01:03:02,361
+<i>Calm down. Draw him in.</i>
+
+843
+01:03:02,362 --> 01:03:03,614
+Time it.
+
+844
+01:03:07,201 --> 01:03:08,994
+There we go. He's awake!
+
+845
+01:03:12,372 --> 01:03:14,124
+There we go!
+That's what I'm talkin' about!
+
+846
+01:03:15,209 --> 01:03:16,125
+Let's go!
+
+847
+01:03:16,126 --> 01:03:17,836
+Give the people what they want!
+
+848
+01:03:21,215 --> 01:03:23,050
+Up and over!
+
+849
+01:03:23,759 --> 01:03:26,386
+Yes!
+
+850
+01:03:27,971 --> 01:03:30,098
+The winner! Ken Masters.
+
+851
+01:03:49,368 --> 01:03:51,662
+I gave you a chance to accept the carrot.
+
+852
+01:03:52,371 --> 01:03:54,915
+Now we try the stick.
+
+853
+01:04:05,634 --> 01:04:07,635
+I know what you're capable of.
+
+854
+01:04:07,636 --> 01:04:08,679
+Show me.
+
+855
+01:04:11,473 --> 01:04:13,809
+I will not use the Hado!
+
+856
+01:04:15,477 --> 01:04:17,813
+You might be able to hold it back now.
+
+857
+01:04:19,189 --> 01:04:22,317
+But wait until you meet
+my little green friend.
+
+858
+01:04:27,781 --> 01:04:29,074
+Bring him!
+
+859
+01:04:41,420 --> 01:04:44,047
+Blanka, let's go!
+
+860
+01:04:48,885 --> 01:04:51,847
+He's an orphan, just like you, Ryu.
+
+861
+01:04:52,681 --> 01:04:54,725
+Except he was raised by eels.
+
+862
+01:04:57,728 --> 01:04:59,688
+Electric eels.
+
+863
+01:05:12,659 --> 01:05:14,369
+Help me...
+
+864
+01:05:17,497 --> 01:05:19,248
+No, no, no!
+
+865
+01:05:19,249 --> 01:05:21,918
+Oh, no, no! No!
+
+866
+01:05:34,556 --> 01:05:35,599
+Damn it.
+
+867
+01:05:44,358 --> 01:05:45,651
+Smell like hot dogs.
+
+868
+01:05:57,996 --> 01:05:58,996
+Stop!
+
+869
+01:05:58,997 --> 01:06:01,874
+Beast, I do not wish to fight you.
+
+870
+01:06:01,875 --> 01:06:04,794
+I'll bet you three sheets of toilet paper
+
+871
+01:06:04,795 --> 01:06:06,672
+that Ryu dies in ten seconds.
+
+872
+01:06:10,258 --> 01:06:11,425
+Parry his shit!
+
+873
+01:06:11,426 --> 01:06:14,012
+Blanka! Blanka!
+
+874
+01:06:21,603 --> 01:06:22,688
+Okay.
+
+875
+01:06:25,232 --> 01:06:27,984
+<i>Get your bets in.
+It's time for Ryu to die.</i>
+
+876
+01:06:28,610 --> 01:06:31,446
+Blanka! Blanka! Blanka!
+
+877
+01:06:33,907 --> 01:06:39,036
+Are you freaks ready to meet
+the best of the best?
+
+878
+01:06:39,037 --> 01:06:42,206
+- Coming to the stage... Joe!
+- Oh, thanks. How you doin'?
+
+879
+01:06:42,207 --> 01:06:44,458
+Yeah? Let me make quick work of this bloke
+
+880
+01:06:44,459 --> 01:06:45,960
+<i>and I'll come back to see you.</i>
+
+881
+01:06:45,961 --> 01:06:49,505
+<i>Will this feisty little
+Chicken McNugget prevail?</i>
+
+882
+01:06:49,506 --> 01:06:52,550
+Guess so. 'Cause Vega just dropped out.
+
+883
+01:06:52,551 --> 01:06:54,719
+- Ken! Ken.
+- Oh, there she is. You know--
+
+884
+01:06:54,720 --> 01:06:55,637
+We need to talk.
+
+885
+01:06:56,513 --> 01:06:57,347
+What are you--
+
+886
+01:06:58,557 --> 01:07:00,891
+Ryu's in trouble. Bison has him captive.
+
+887
+01:07:00,892 --> 01:07:02,393
+We need to do something now.
+
+888
+01:07:02,394 --> 01:07:04,603
+Slow down. What are you--
+What are you talkin' about?
+
+889
+01:07:04,604 --> 01:07:06,522
+This tournament isn't
+what you think it is.
+
+890
+01:07:06,523 --> 01:07:08,024
+It isn't real.
+
+891
+01:07:09,901 --> 01:07:12,987
+This is the realest goddamn thing
+I've ever done in my entire life.
+
+892
+01:07:12,988 --> 01:07:15,865
+All right? I spent years
+living in Ryu's shadow,
+
+893
+01:07:15,866 --> 01:07:18,243
+and now it is my turn for glory.
+
+894
+01:07:20,120 --> 01:07:22,247
+- Ryu!
+- Kill him!
+
+895
+01:07:26,168 --> 01:07:27,043
+Damn!
+
+896
+01:07:32,883 --> 01:07:34,925
+Blanka! Do the head bite!
+
+897
+01:07:34,926 --> 01:07:36,845
+Bite him in the head! Come on!
+
+898
+01:07:40,515 --> 01:07:41,641
+I like smells.
+
+899
+01:07:47,105 --> 01:07:49,106
+Bison is using you.
+
+900
+01:07:49,107 --> 01:07:50,901
+I want my mama back.
+
+901
+01:07:52,194 --> 01:07:53,236
+He know where she is.
+
+902
+01:07:53,737 --> 01:07:56,031
+Tick-tock, Blanka.
+
+903
+01:08:01,787 --> 01:08:04,664
+Join me. I can find your mother.
+
+904
+01:08:05,916 --> 01:08:08,210
+Do not believe his lies!
+
+905
+01:08:08,710 --> 01:08:10,377
+Do you know where my mama is?
+
+906
+01:08:10,378 --> 01:08:14,006
+If we work together,
+we can get out of here.
+
+907
+01:08:14,007 --> 01:08:15,884
+Do you know where my mama is?
+
+908
+01:08:17,093 --> 01:08:20,180
+- No.
+- Then you die, okay?
+
+909
+01:08:31,650 --> 01:08:32,900
+You smell nice.
+
+910
+01:08:32,901 --> 01:08:34,819
+Let go of me, foul beast.
+
+911
+01:08:34,820 --> 01:08:35,987
+Foul?
+
+912
+01:08:44,329 --> 01:08:45,539
+Okay.
+
+913
+01:08:57,300 --> 01:09:01,096
+Stay down. I make you bleed quick.
+
+914
+01:09:10,146 --> 01:09:11,815
+<i>Tatsumaki Senpukyaku!</i>
+
+915
+01:09:15,819 --> 01:09:17,362
+I warned you.
+
+916
+01:09:22,284 --> 01:09:23,284
+Get it all.
+
+917
+01:09:23,285 --> 01:09:25,996
+Every drop of Ryu's power.
+
+918
+01:09:26,830 --> 01:09:28,414
+<i>Shinku...</i>
+
+919
+01:09:28,415 --> 01:09:29,791
+No, no, no, no, no.
+
+920
+01:09:30,625 --> 01:09:31,751
+Please don't.
+
+921
+01:09:32,836 --> 01:09:34,087
+<i>Hadouken!</i>
+
+922
+01:09:45,849 --> 01:09:47,726
+I'm sorry, My Lord. He broke it.
+
+923
+01:09:55,567 --> 01:09:56,401
+Run.
+
+924
+01:09:56,902 --> 01:09:58,194
+<i>Thank you.</i>
+
+925
+01:10:03,199 --> 01:10:06,369
+Wait! We've got a little bit
+of the Hado power.
+
+926
+01:10:09,831 --> 01:10:11,916
+Kenzo Washington! There you are.
+
+927
+01:10:11,917 --> 01:10:13,043
+I've been lookin' all over--
+
+928
+01:10:15,545 --> 01:10:17,047
+You're up next, okay?
+
+929
+01:10:20,300 --> 01:10:23,511
+I'm gonna dedicate this win
+to the memory of my dead master.
+
+930
+01:10:25,138 --> 01:10:27,182
+How's that for seeing beyond myself?
+
+931
+01:10:40,946 --> 01:10:43,072
+Air Force Commander Guile to Dhalsim.
+
+932
+01:10:43,073 --> 01:10:45,449
+Bison is moving faster than we expected.
+
+933
+01:10:45,450 --> 01:10:48,161
+Think you can throw
+a little enlightenment Ken's way?
+
+934
+01:10:48,828 --> 01:10:50,372
+<i>Copy you, Big G.</i>
+
+935
+01:10:54,793 --> 01:10:57,921
+Full power, now.
+Transponder is holding steady.
+
+936
+01:10:58,838 --> 01:10:59,839
+That's not good.
+
+937
+01:11:04,260 --> 01:11:08,263
+Yeah, yeah, oh, yeah, give it to me.
+Give, give it to me, yeah.
+
+938
+01:11:08,264 --> 01:11:11,851
+Give it to me! Come, come on! No!
+
+939
+01:11:14,688 --> 01:11:17,065
+Goddamn it, I want more!
+
+940
+01:11:19,109 --> 01:11:20,944
+My Lord, that's all we could extract.
+
+941
+01:11:30,036 --> 01:11:31,412
+Wake up!
+
+942
+01:11:31,413 --> 01:11:34,708
+This is all a setup for Bison
+to get what he really wants: Ryu.
+
+943
+01:11:36,376 --> 01:11:37,877
+Ryu can handle himself.
+
+944
+01:11:39,337 --> 01:11:41,422
+- Did you just slap me?
+- Yeah.
+
+945
+01:11:41,423 --> 01:11:43,091
+I need you to lock in, okay?
+
+946
+01:11:44,092 --> 01:11:45,176
+Listen to me!
+
+947
+01:11:46,011 --> 01:11:47,594
+You have something.
+
+948
+01:11:47,595 --> 01:11:49,471
+Gouken saw it.
+
+949
+01:11:49,472 --> 01:11:51,057
+I need you to start seeing it.
+
+950
+01:11:52,892 --> 01:11:54,143
+It's getting serious.
+
+951
+01:11:54,144 --> 01:11:58,856
+Only one round to decide
+who will face Joe in the finals.
+
+952
+01:11:58,857 --> 01:12:00,525
+Fight!
+
+953
+01:12:03,236 --> 01:12:04,404
+Come on, D.
+
+954
+01:12:13,872 --> 01:12:14,997
+What the hell is an Interpol?
+
+955
+01:12:14,998 --> 01:12:17,000
+I'm an undercover cop, you idiot!
+
+956
+01:12:18,376 --> 01:12:19,878
+I've been tracking Bison.
+
+957
+01:12:21,087 --> 01:12:22,337
+- Damn it!
+- Ken...
+
+958
+01:12:22,338 --> 01:12:27,176
+your spirit burns bright, but your mind
+is clouded by anger and despair.
+
+959
+01:12:27,177 --> 01:12:28,303
+Oh, really?
+
+960
+01:12:33,224 --> 01:12:34,349
+I need help.
+
+961
+01:12:34,350 --> 01:12:36,102
+I'm out of options.
+
+962
+01:12:36,686 --> 01:12:37,896
+Fight back, Ken!
+
+963
+01:12:44,527 --> 01:12:46,695
+Sounds like a you problem,
+not a me problem.
+
+964
+01:12:46,696 --> 01:12:48,739
+Can't you ever see beyond yourself?
+
+965
+01:12:48,740 --> 01:12:51,076
+There are things more important
+than winning a tournament.
+
+966
+01:12:57,082 --> 01:13:01,294
+Lord Shiva teaches you to let go
+of what binds you: your pride.
+
+967
+01:13:03,797 --> 01:13:04,756
+Your past.
+
+968
+01:13:05,465 --> 01:13:06,966
+Your need for victory.
+
+969
+01:13:13,723 --> 01:13:16,935
+Ken, renounce your ego,
+before I make you do so.
+
+970
+01:13:22,816 --> 01:13:23,650
+Good.
+
+971
+01:13:30,573 --> 01:13:31,407
+Better.
+
+972
+01:13:33,368 --> 01:13:35,245
+Let's go. Come on.
+
+973
+01:13:44,254 --> 01:13:47,257
+<i>Shoryuken!</i>
+
+974
+01:13:53,179 --> 01:13:54,430
+Ken wins.
+
+975
+01:13:56,558 --> 01:13:57,766
+What the hell was that?
+
+976
+01:13:57,767 --> 01:13:59,269
+Goddamn it!
+
+977
+01:14:00,395 --> 01:14:03,188
+Why did I keep betting against that guy?
+
+978
+01:14:03,189 --> 01:14:05,233
+I can't believe you had that in you.
+
+979
+01:14:05,733 --> 01:14:06,900
+Sir, we're back online.
+
+980
+01:14:06,901 --> 01:14:10,028
+But a full extraction of Ryu's power
+will kill him.
+
+981
+01:14:10,029 --> 01:14:15,034
+We all... must make sacrifices
+when called upon.
+
+982
+01:14:16,870 --> 01:14:18,371
+- Right?
+- Yes, Lord!
+
+983
+01:14:26,963 --> 01:14:31,216
+After four hard-fought battles
+and two chickenshit forfeits,
+
+984
+01:14:31,217 --> 01:14:35,471
+we've made it to the main event
+of the World Warrior Tournament.
+
+985
+01:14:36,389 --> 01:14:39,141
+Now, bow your heads, you scum!
+
+986
+01:14:39,142 --> 01:14:41,560
+All praise Lord Bison.
+
+987
+01:14:41,561 --> 01:14:43,897
+Praise his name, praise be!
+
+988
+01:14:49,777 --> 01:14:54,115
+<i>My brother Gouken holds you back.</i>
+
+989
+01:14:55,241 --> 01:14:59,037
+<i>Ryu, do not give in to the darkness.</i>
+
+990
+01:15:01,080 --> 01:15:05,376
+<i>The winner of this fight will be crowned
+the champion of the world!</i>
+
+991
+01:15:07,295 --> 01:15:09,547
+<i>Still a boy.</i>
+
+992
+01:15:11,466 --> 01:15:14,177
+<i>I can make you proud this time,
+Master Gouken.</i>
+
+993
+01:15:18,973 --> 01:15:20,892
+<i>I will make you proud.</i>
+
+994
+01:15:22,477 --> 01:15:24,229
+<i>Shorya!</i>
+
+995
+01:16:01,516 --> 01:16:03,268
+Step away from the bars!
+
+996
+01:16:03,851 --> 01:16:05,185
+On your knees.
+
+997
+01:16:05,186 --> 01:16:06,520
+Your ass is mine.
+
+998
+01:16:06,521 --> 01:16:09,273
+- I know it's you, Ken.
+- What? How could you know that?
+
+999
+01:16:09,274 --> 01:16:11,024
+It's obvious. You lack subtlety.
+
+1000
+01:16:11,025 --> 01:16:12,901
+Whatever, dumbass.
+
+1001
+01:16:12,902 --> 01:16:13,987
+I brought this for you.
+
+1002
+01:16:17,657 --> 01:16:18,741
+My gi.
+
+1003
+01:16:19,492 --> 01:16:21,411
+Don't make it weird, dude. Just put it on.
+
+1004
+01:16:30,378 --> 01:16:31,837
+There she is.
+
+1005
+01:16:31,838 --> 01:16:34,132
+The architect of this little prison break.
+
+1006
+01:16:37,010 --> 01:16:39,137
+You betrayed me.
+
+1007
+01:16:40,471 --> 01:16:41,346
+Why?
+
+1008
+01:16:41,347 --> 01:16:43,224
+You murdered my father.
+
+1009
+01:16:49,480 --> 01:16:52,025
+So... now we must fight.
+
+1010
+01:16:53,818 --> 01:16:55,110
+Exactly.
+
+1011
+01:16:55,111 --> 01:16:56,446
+Hold this, I gotta change.
+
+1012
+01:16:59,407 --> 01:17:01,158
+- Hurry.
+- It's too tight.
+
+1013
+01:17:01,159 --> 01:17:02,993
+I can't get it off, there's no zipper.
+
+1014
+01:17:02,994 --> 01:17:05,246
+- Ryu, there's no zipper!
+- Okay, catch up.
+
+1015
+01:17:06,622 --> 01:17:11,210
+The purpose of this endeavor is to rise...
+
+1016
+01:17:11,878 --> 01:17:16,257
+above the petty grievances
+of our pasts.
+
+1017
+01:17:17,675 --> 01:17:20,970
+You've already taken the mark, my child.
+
+1018
+01:17:21,554 --> 01:17:24,766
+Your journey's already begun.
+
+1019
+01:17:26,392 --> 01:17:29,687
+And yours... is about to end.
+
+1020
+01:17:38,488 --> 01:17:41,074
+Teach her, my most beautiful one.
+
+1021
+01:17:49,457 --> 01:17:50,749
+Catch up, Ken.
+
+1022
+01:17:50,750 --> 01:17:52,085
+I'm workin' on it!
+
+1023
+01:17:57,298 --> 01:17:59,800
+I've had a long day.
+All right, let's just get outta here.
+
+1024
+01:17:59,801 --> 01:18:00,718
+Come on.
+
+1025
+01:18:02,261 --> 01:18:03,471
+This way. Let's go.
+
+1026
+01:18:08,101 --> 01:18:10,019
+- How's that for technique?
+- Still sloppy.
+
+1027
+01:18:12,522 --> 01:18:14,482
+Beauty spoiled.
+
+1028
+01:18:17,443 --> 01:18:18,778
+Bitch, please.
+
+1029
+01:18:36,546 --> 01:18:38,547
+- I thought you had a tournament to win.
+- Tournament?
+
+1030
+01:18:38,548 --> 01:18:41,008
+Who needs a tournament when you
+already know you're the best?
+
+1031
+01:19:25,803 --> 01:19:27,138
+Booyah!
+
+1032
+01:19:39,358 --> 01:19:40,443
+Taste my foot, bitch.
+
+1033
+01:19:44,864 --> 01:19:46,782
+My face.
+
+1034
+01:19:50,244 --> 01:19:51,078
+Nice.
+
+1035
+01:20:07,220 --> 01:20:08,221
+Ken!
+
+1036
+01:20:10,515 --> 01:20:11,849
+Let's go. Come on.
+
+1037
+01:20:23,319 --> 01:20:24,487
+Let's do this.
+
+1038
+01:20:35,122 --> 01:20:37,291
+You had such potential.
+
+1039
+01:20:40,628 --> 01:20:42,755
+It's true what your philosophers
+have said.
+
+1040
+01:20:43,381 --> 01:20:47,467
+The most hopeless and desperate adversary
+
+1041
+01:20:47,468 --> 01:20:49,679
+is the most dangerous.
+
+1042
+01:20:54,934 --> 01:20:56,227
+You talk too much.
+
+1043
+01:20:59,814 --> 01:21:01,732
+Psycho Crusher!
+
+1044
+01:21:11,325 --> 01:21:12,368
+For you...
+
+1045
+01:21:13,703 --> 01:21:15,621
+this is the day you die.
+
+1046
+01:21:16,956 --> 01:21:18,332
+But for me...
+
+1047
+01:21:22,670 --> 01:21:23,921
+it's Tuesday.
+
+1048
+01:21:26,090 --> 01:21:28,174
+Now, nobody saw him coming
+
+1049
+01:21:28,175 --> 01:21:31,053
+and maybe that's how he blasted
+through his bracket.
+
+1050
+01:21:31,679 --> 01:21:34,849
+Please give it up for Joe!
+
+1051
+01:21:37,059 --> 01:21:40,186
+Here he is! That's right. Joe's in town.
+
+1052
+01:21:40,187 --> 01:21:42,440
+The champ has come to party!
+
+1053
+01:21:44,650 --> 01:21:46,193
+Yeah, baby!
+
+1054
+01:21:46,777 --> 01:21:48,404
+Like a little vanilla gumdrop.
+
+1055
+01:21:49,697 --> 01:21:52,992
+And his overrated opponent, Ken Masters.
+
+1056
+01:21:56,829 --> 01:22:01,000
+I said Ken Masters!
+
+1057
+01:22:10,051 --> 01:22:11,052
+Where's Ryu?
+
+1058
+01:22:12,637 --> 01:22:14,096
+You poor...
+
+1059
+01:22:14,722 --> 01:22:17,432
+dumb... beautiful...
+
+1060
+01:22:17,433 --> 01:22:19,560
+fit handsome boy.
+
+1061
+01:22:20,519 --> 01:22:21,686
+I pity you.
+
+1062
+01:22:21,687 --> 01:22:22,772
+Where is he?
+
+1063
+01:22:23,898 --> 01:22:26,483
+I'm obviously looking at him.
+He's right behind you.
+
+1064
+01:22:26,484 --> 01:22:27,818
+Ryu!
+
+1065
+01:22:33,699 --> 01:22:34,909
+What are you doin' to him?
+
+1066
+01:22:35,868 --> 01:22:38,663
+Milking the golden cow, as it were.
+
+1067
+01:22:40,456 --> 01:22:43,584
+The sweet nectar of the Hado.
+
+1068
+01:22:46,212 --> 01:22:49,840
+Just one taste of your power
+was intoxicating.
+
+1069
+01:22:50,341 --> 01:22:51,676
+You're a psycho.
+
+1070
+01:22:55,096 --> 01:23:00,016
+After Ryu... let's see if there's even
+an eensy bit of juice
+
+1071
+01:23:00,017 --> 01:23:02,645
+that can be sucked out of the stupid one.
+
+1072
+01:23:03,396 --> 01:23:05,230
+Now, if you'll excuse me,
+
+1073
+01:23:05,231 --> 01:23:09,026
+I must congratulate the real winner
+in all this... Joe.
+
+1074
+01:23:09,819 --> 01:23:12,071
+Don! Don! Hey, hold on.
+
+1075
+01:23:13,030 --> 01:23:15,407
+- Where the hell is he?
+- I don't know. He's not here.
+
+1076
+01:23:15,408 --> 01:23:16,992
+What do you mean, he's not here? Find him!
+
+1077
+01:23:17,952 --> 01:23:19,869
+Or... I just need a little more time.
+
+1078
+01:23:19,870 --> 01:23:21,955
+- Lord Bison doesn't bend for anybody.
+- Don!
+
+1079
+01:23:21,956 --> 01:23:26,418
+I'm begging you, please, please, Don,
+please postpone.
+
+1080
+01:23:26,419 --> 01:23:27,544
+Okay.
+
+1081
+01:23:27,545 --> 01:23:29,338
+- Let me think about it.
+- All right.
+
+1082
+01:23:30,089 --> 01:23:31,090
+No.
+
+1083
+01:23:33,634 --> 01:23:36,512
+Ken just lost. By forfeit.
+
+1084
+01:23:37,221 --> 01:23:38,972
+He's a loser.
+
+1085
+01:23:38,973 --> 01:23:42,059
+And you're a loser
+for hitching your wagon to him.
+
+1086
+01:23:44,437 --> 01:23:45,688
+So that's how it is?
+
+1087
+01:23:45,813 --> 01:23:46,772
+That's how it is.
+
+1088
+01:23:47,940 --> 01:23:49,400
+- Thanks, Don.
+- Bye-bye.
+
+1089
+01:23:50,484 --> 01:23:51,609
+Toodleoo!
+
+1090
+01:23:51,610 --> 01:23:54,155
+Don't let the door hit you on the way out!
+
+1091
+01:23:55,531 --> 01:23:56,615
+Hey, Dan!
+
+1092
+01:23:57,408 --> 01:23:59,952
+Ken chewed you up and spat you out.
+
+1093
+01:24:02,705 --> 01:24:06,083
+Ladies and gentlemen, I have great news.
+
+1094
+01:24:07,168 --> 01:24:09,587
+The winner, by forfeit, Joe!
+
+1095
+01:24:10,171 --> 01:24:12,380
+- Yeah!
+- Yeah, baby.
+
+1096
+01:24:12,381 --> 01:24:14,424
+Come on. Come give me a kiss!
+
+1097
+01:24:14,425 --> 01:24:15,925
+- Settle down, settle down.
+- Give Daddy a kiss.
+
+1098
+01:24:15,926 --> 01:24:17,635
+Give Daddy a kiss, come on.
+
+1099
+01:24:17,636 --> 01:24:19,722
+Hey, hey, ease up. Ease up there.
+
+1100
+01:24:24,769 --> 01:24:25,770
+Akuma.
+
+1101
+01:24:28,439 --> 01:24:30,357
+I feel his presence.
+
+1102
+01:24:34,612 --> 01:24:36,529
+Let him go!
+
+1103
+01:24:36,530 --> 01:24:38,364
+Let him go, please!
+
+1104
+01:24:38,365 --> 01:24:39,491
+Please!
+
+1105
+01:24:39,492 --> 01:24:41,744
+Please, please, please, please, please.
+
+1106
+01:24:45,831 --> 01:24:48,292
+Out of my way!
+
+1107
+01:24:53,923 --> 01:24:55,799
+Unchaining Asian man.
+
+1108
+01:24:55,800 --> 01:24:58,093
+Hey! Hey, where you going?
+
+1109
+01:25:01,931 --> 01:25:05,391
+You wanna boo the champ?
+Who are you bunch of clowns?
+
+1110
+01:25:05,392 --> 01:25:07,936
+I'll be etched with
+all the bloody legends.
+
+1111
+01:25:07,937 --> 01:25:09,771
+You drongos!
+
+1112
+01:25:09,772 --> 01:25:12,232
+Champ is here. Let's go!
+
+1113
+01:25:12,233 --> 01:25:13,317
+Hey!
+
+1114
+01:25:27,581 --> 01:25:31,210
+Where is my opponent?
+
+1115
+01:25:34,255 --> 01:25:36,006
+There you go, little buddy.
+
+1116
+01:25:37,591 --> 01:25:38,759
+You were right.
+
+1117
+01:25:39,301 --> 01:25:42,762
+Bison lie. I go find Mama.
+
+1118
+01:25:42,763 --> 01:25:47,560
+You flee... that way... to freedom.
+
+1119
+01:25:48,102 --> 01:25:50,145
+Thank you, Blanka.
+
+1120
+01:25:51,021 --> 01:25:51,939
+Jimmy.
+
+1121
+01:25:52,481 --> 01:25:53,315
+Jimmy?
+
+1122
+01:25:53,941 --> 01:25:55,776
+My mama name me Jimmy.
+
+1123
+01:26:02,783 --> 01:26:07,036
+I was wrong to call you a beast, Jimmy.
+
+1124
+01:26:07,037 --> 01:26:08,788
+Is okay. Okay?
+
+1125
+01:26:08,789 --> 01:26:11,166
+Because we're both beasts.
+
+1126
+01:26:12,126 --> 01:26:14,461
+We nature. Yes?
+
+1127
+01:26:15,546 --> 01:26:16,380
+Here.
+
+1128
+01:26:16,881 --> 01:26:19,508
+This sign of friendship, okay? You take.
+
+1129
+01:26:20,009 --> 01:26:21,342
+I... I cannot. I cannot.
+
+1130
+01:26:21,343 --> 01:26:22,802
+- Thank you.
+- Smell good.
+
+1131
+01:26:22,803 --> 01:26:24,929
+- I'm sure it's very good.
+- Yeah. Yeah.
+
+1132
+01:26:24,930 --> 01:26:27,682
+No. Thank you. Sorry.
+
+1133
+01:26:27,683 --> 01:26:29,393
+You keep it. Okay?
+
+1134
+01:26:30,769 --> 01:26:32,187
+What are you doing Friday?
+
+1135
+01:26:32,813 --> 01:26:34,230
+- What?
+- We hang out.
+
+1136
+01:26:34,231 --> 01:26:37,443
+- I show you my favorite tree, okay?
+- No.
+
+1137
+01:26:38,193 --> 01:26:43,198
+Here, Jimmy, we must part ways. Okay?
+
+1138
+01:26:44,658 --> 01:26:46,035
+Me see you.
+
+1139
+01:26:47,494 --> 01:26:48,954
+Me see your pain.
+
+1140
+01:26:50,706 --> 01:26:55,461
+Because you keep running
+from what's inside. Yes?
+
+1141
+01:26:57,296 --> 01:27:02,176
+And Blanka, Jimmy... he run, too.
+
+1142
+01:27:05,095 --> 01:27:09,058
+But... now we are friends.
+
+1143
+01:27:09,558 --> 01:27:10,517
+No more hide.
+
+1144
+01:27:11,518 --> 01:27:14,355
+No more secrets. Okay?
+
+1145
+01:27:18,442 --> 01:27:19,360
+Yes.
+
+1146
+01:27:23,072 --> 01:27:24,073
+Now go.
+
+1147
+01:27:25,032 --> 01:27:27,701
+Okay. Bye, Ryu.
+
+1148
+01:27:28,535 --> 01:27:30,204
+Blanka cartwheel!
+
+1149
+01:27:30,788 --> 01:27:32,622
+Pretty cool, right?
+
+1150
+01:27:32,623 --> 01:27:35,709
+Yes, Jimmy. I guess that's pretty cool.
+
+1151
+01:27:39,421 --> 01:27:42,215
+Ryu! Where are you?
+
+1152
+01:27:42,216 --> 01:27:43,884
+Exit's this way, Ken!
+
+1153
+01:27:49,974 --> 01:27:52,142
+Where is my opponent?
+
+1154
+01:27:53,644 --> 01:27:56,605
+What is going on here? How about this guy?
+
+1155
+01:27:58,732 --> 01:28:01,818
+Oi! You better show this champ
+some respect, mate.
+
+1156
+01:28:01,819 --> 01:28:04,737
+This is no champion.
+
+1157
+01:28:04,738 --> 01:28:06,614
+I'm sick of that chirping.
+
+1158
+01:28:06,615 --> 01:28:07,866
+Look at me!
+
+1159
+01:28:11,787 --> 01:28:12,997
+That don't tickle.
+
+1160
+01:28:15,332 --> 01:28:16,458
+Me guts.
+
+1161
+01:28:21,255 --> 01:28:22,798
+It's in my mouth!
+
+1162
+01:28:26,593 --> 01:28:30,347
+Where is my true opponent?
+
+1163
+01:28:51,243 --> 01:28:53,454
+What the hell was that Brazilian thing?
+
+1164
+01:28:57,833 --> 01:28:59,250
+I have to finish this.
+
+1165
+01:28:59,251 --> 01:29:00,877
+What? No, I'm getting you out of here...
+
+1166
+01:29:00,878 --> 01:29:02,045
+- Ken.
+- ...before you do something stupid.
+
+1167
+01:29:02,046 --> 01:29:03,005
+Leave.
+
+1168
+01:29:03,964 --> 01:29:06,550
+I must face Akuma alone.
+
+1169
+01:29:07,926 --> 01:29:11,597
+No! No, no, see, that is exactly
+what I'm talking about!
+
+1170
+01:29:12,347 --> 01:29:14,265
+You're gonna face Akuma like this?
+
+1171
+01:29:14,266 --> 01:29:15,601
+Look at yourself!
+
+1172
+01:29:16,477 --> 01:29:17,310
+You know what? Fine.
+
+1173
+01:29:17,311 --> 01:29:18,729
+You're going after Akuma?
+
+1174
+01:29:20,898 --> 01:29:21,732
+I'm going with you.
+
+1175
+01:29:23,484 --> 01:29:24,317
+Ken...
+
+1176
+01:29:24,318 --> 01:29:25,611
+I have to.
+
+1177
+01:29:26,820 --> 01:29:29,782
+And I promised Master Gouken
+I would protect you.
+
+1178
+01:29:33,702 --> 01:29:35,454
+I made a promise to Gouken.
+
+1179
+01:29:36,413 --> 01:29:37,706
+And it got him killed.
+
+1180
+01:29:40,250 --> 01:29:41,877
+Did you ever think he was smarter than us?
+
+1181
+01:29:42,544 --> 01:29:44,045
+That he knew something
+that we didn't know?
+
+1182
+01:29:44,046 --> 01:29:48,550
+- I mean, he was wiser than both--
+- Master Gouken didn't tell you everything!
+
+1183
+01:29:54,014 --> 01:29:55,974
+I didn't tell you everything.
+
+1184
+01:29:57,768 --> 01:29:58,644
+What?
+
+1185
+01:29:59,728 --> 01:30:01,730
+You were invited to the first tournament.
+
+1186
+01:30:03,273 --> 01:30:06,109
+<i>You were on the verge
+of unlocking the Hado.</i>
+
+1187
+01:30:06,110 --> 01:30:10,739
+<i>And I told myself that competing
+would be too dangerous for you.</i>
+
+1188
+01:30:11,323 --> 01:30:14,451
+<i>So I destroyed your invitation.</i>
+
+1189
+01:30:15,828 --> 01:30:19,247
+<i>The truth is, Ken, I was jealous of you.</i>
+
+1190
+01:30:19,248 --> 01:30:21,542
+<i>Fighting was all I had.</i>
+
+1191
+01:30:22,334 --> 01:30:24,919
+<i>There was darkness growing within me,</i>
+
+1192
+01:30:24,920 --> 01:30:27,256
+<i>and I was envious of your light.</i>
+
+1193
+01:30:28,590 --> 01:30:30,634
+<i>So I held you down.</i>
+
+1194
+01:30:31,343 --> 01:30:33,595
+<i>And you were never the same after that.</i>
+
+1195
+01:30:35,931 --> 01:30:40,268
+<i>After Gouken died,
+I should have been by your side,</i>
+
+1196
+01:30:40,269 --> 01:30:44,439
+<i>but instead I ran from what I did to you.</i>
+
+1197
+01:30:46,817 --> 01:30:50,028
+<i>And I've been living in shame ever since.</i>
+
+1198
+01:30:51,989 --> 01:30:55,617
+All these years, you've been living a lie.
+
+1199
+01:31:02,166 --> 01:31:05,002
+I'm not worth protecting.
+
+1200
+01:31:09,965 --> 01:31:11,133
+I'm sor--
+
+1201
+01:31:16,096 --> 01:31:16,930
+Why?
+
+1202
+01:31:21,977 --> 01:31:23,562
+Still reckless, brother.
+
+1203
+01:31:33,989 --> 01:31:35,115
+You're not my brother.
+
+1204
+01:32:03,936 --> 01:32:05,394
+Ken, stop!
+
+1205
+01:32:05,395 --> 01:32:07,355
+No! Why?
+
+1206
+01:32:07,356 --> 01:32:10,150
+Why?
+
+1207
+01:32:27,584 --> 01:32:31,088
+All this time I've been living like
+I'm not good enough.
+
+1208
+01:32:33,548 --> 01:32:34,508
+I know.
+
+1209
+01:32:36,593 --> 01:32:38,095
+I failed you.
+
+1210
+01:32:38,679 --> 01:32:40,847
+Just like you failed Master Gouken?
+
+1211
+01:32:43,267 --> 01:32:45,102
+Face me.
+
+1212
+01:32:56,738 --> 01:32:58,365
+Now you're gonna do something?
+
+1213
+01:33:02,995 --> 01:33:04,204
+Do something.
+
+1214
+01:33:07,332 --> 01:33:08,333
+Do it.
+
+1215
+01:33:08,959 --> 01:33:10,084
+Do it!
+
+1216
+01:33:10,085 --> 01:33:12,504
+What are you waiting for? Do it!
+
+1217
+01:33:14,881 --> 01:33:17,551
+- Do it!
+<i>- Hadouken!</i>
+
+1218
+01:33:39,948 --> 01:33:41,450
+I didn't want to hurt you, Ken.
+
+1219
+01:33:43,493 --> 01:33:44,661
+That is why.
+
+1220
+01:33:54,963 --> 01:33:58,424
+<i>When I need a power boost,
+I always turn to Duracell.</i>
+
+1221
+01:33:58,425 --> 01:34:01,345
+Right? Partners, right?
+Through thick and thin.
+
+1222
+01:34:02,888 --> 01:34:04,013
+That's what we are.
+
+1223
+01:34:04,014 --> 01:34:06,390
+You just leave your partner there?
+Abandon him?
+
+1224
+01:34:06,391 --> 01:34:07,934
+By themselves? Nothing?
+
+1225
+01:34:09,227 --> 01:34:10,062
+Fuck!
+
+1226
+01:34:26,495 --> 01:34:27,662
+Akuma.
+
+1227
+01:34:43,470 --> 01:34:44,387
+Oh, shit.
+
+1228
+01:34:44,388 --> 01:34:45,555
+Ken.
+
+1229
+01:34:48,725 --> 01:34:51,395
+<i>Chopper One. An unknown being
+has shown up at the arena.</i>
+
+1230
+01:34:51,937 --> 01:34:53,646
+<i>His energy levels are off the charts.</i>
+
+1231
+01:34:53,647 --> 01:34:55,190
+<i>Describe him to me.</i>
+
+1232
+01:34:55,732 --> 01:34:57,024
+<i>Well, he's weird, sir.</i>
+
+1233
+01:34:57,025 --> 01:34:58,984
+<i>He's, like, very big and strong.</i>
+
+1234
+01:34:58,985 --> 01:35:02,196
+<i>And his hair,
+it might be on fire, or there--</i>
+
+1235
+01:35:02,197 --> 01:35:03,447
+<i>It's kinda like snakes.</i>
+
+1236
+01:35:03,448 --> 01:35:06,200
+<i>Well, not like animals but snakes
+of energy flowing off of him, sir.</i>
+
+1237
+01:35:06,201 --> 01:35:08,369
+<i>He could be even more powerful than Ryu.</i>
+
+1238
+01:35:08,370 --> 01:35:09,578
+My Lord.
+
+1239
+01:35:09,579 --> 01:35:12,416
+My time has finally come,
+my little killer bee.
+
+1240
+01:35:13,083 --> 01:35:15,043
+Prepare the bindings.
+
+1241
+01:35:36,648 --> 01:35:37,941
+Akuma!
+
+1242
+01:35:50,412 --> 01:35:51,788
+Finally.
+
+1243
+01:35:52,664 --> 01:35:54,916
+You've accepted your fate.
+
+1244
+01:35:56,084 --> 01:35:58,502
+This ends now.
+
+1245
+01:35:58,503 --> 01:36:01,464
+It could have ended years ago.
+
+1246
+01:36:01,465 --> 01:36:04,091
+But you chose sentiment over power.
+
+1247
+01:36:04,092 --> 01:36:05,969
+I chose honor!
+
+1248
+01:36:08,597 --> 01:36:09,931
+Gouken's way.
+
+1249
+01:36:48,136 --> 01:36:49,679
+What do we have here?
+
+1250
+01:37:04,277 --> 01:37:05,611
+My Lord, it's too dangerous.
+
+1251
+01:37:05,612 --> 01:37:06,530
+Shut up!
+
+1252
+01:37:21,795 --> 01:37:23,880
+I don't want your death, Ryu.
+
+1253
+01:37:25,382 --> 01:37:28,259
+I want your awakening.
+
+1254
+01:37:28,260 --> 01:37:30,470
+Awaken!
+
+1255
+01:37:31,471 --> 01:37:32,806
+Awaken!
+
+1256
+01:37:34,099 --> 01:37:35,558
+Wake up!
+
+1257
+01:37:35,559 --> 01:37:38,060
+I said awaken!
+
+1258
+01:37:38,061 --> 01:37:40,397
+Ken. Ken! Ken!
+
+1259
+01:37:41,231 --> 01:37:44,234
+You're still holding back.
+
+1260
+01:37:47,445 --> 01:37:49,698
+I am not you.
+
+1261
+01:37:52,993 --> 01:37:56,454
+Then you shall join my brother Gouken...
+
+1262
+01:37:58,707 --> 01:38:00,584
+on the other plane.
+
+1263
+01:38:01,543 --> 01:38:05,505
+Do you want redemption... or not?
+
+1264
+01:38:07,424 --> 01:38:09,884
+Forgive me, Master.
+
+1265
+01:38:39,873 --> 01:38:42,083
+At last.
+
+1266
+01:39:28,922 --> 01:39:29,798
+Give in.
+
+1267
+01:39:48,233 --> 01:39:49,901
+No holding back.
+
+1268
+01:40:20,473 --> 01:40:21,349
+Hurry!
+
+1269
+01:40:21,850 --> 01:40:22,934
+Let's get out of here.
+
+1270
+01:40:28,356 --> 01:40:30,650
+- Ryu!
+- Dude, you did it!
+
+1271
+01:40:34,738 --> 01:40:36,947
+Ryu... please!
+
+1272
+01:40:36,948 --> 01:40:38,491
+You have to fight it.
+
+1273
+01:40:39,492 --> 01:40:40,493
+Fight it!
+
+1274
+01:40:51,004 --> 01:40:52,338
+I'm sorry.
+
+1275
+01:40:54,424 --> 01:40:57,677
+I couldn't... protect you.
+
+1276
+01:41:02,474 --> 01:41:04,267
+Ken!
+
+1277
+01:41:06,436 --> 01:41:07,395
+I got you.
+
+1278
+01:41:07,896 --> 01:41:09,189
+I got you, buddy.
+
+1279
+01:41:14,027 --> 01:41:15,487
+Ken. Ken.
+
+1280
+01:41:31,419 --> 01:41:32,670
+Hands off my best friend.
+
+1281
+01:41:54,192 --> 01:41:57,487
+<i>Once you open the door to that power...</i>
+
+1282
+01:41:59,197 --> 01:42:03,076
+<i>you open a door
+which can never be closed.</i>
+
+1283
+01:42:04,369 --> 01:42:05,328
+<i>I did it!</i>
+
+1284
+01:42:05,870 --> 01:42:09,374
+<i>He's the greatest fighter in the world.
+What can I possibly protect him from?</i>
+
+1285
+01:42:11,709 --> 01:42:13,044
+<i>Himself.</i>
+
+1286
+01:42:15,338 --> 01:42:18,883
+<i>Hadouken!</i>
+
+1287
+01:42:34,190 --> 01:42:35,108
+Ryu!
+
+1288
+01:42:37,443 --> 01:42:38,820
+Hey. Yo.
+
+1289
+01:42:40,071 --> 01:42:42,198
+Ryu. Hey. Hey!
+
+1290
+01:42:44,200 --> 01:42:46,619
+Hey, come on, come on! Come back.
+
+1291
+01:42:48,162 --> 01:42:49,371
+Ri.
+
+1292
+01:42:49,372 --> 01:42:51,582
+Not yet. Wait!
+
+1293
+01:42:51,583 --> 01:42:52,667
+Hold on.
+
+1294
+01:42:53,626 --> 01:42:54,961
+I got this.
+
+1295
+01:42:59,632 --> 01:43:00,465
+<i>Twenty-fi--</i>
+
+1296
+01:43:00,466 --> 01:43:01,384
+Wait.
+
+1297
+01:43:04,929 --> 01:43:05,763
+<i>Twen--</i>
+
+1298
+01:43:07,265 --> 01:43:10,518
+<i>Twenty-five years and my life is still</i>
+
+1299
+01:43:11,978 --> 01:43:16,523
+<i>Tryin' to get up that
+Great big hill of hope</i>
+
+1300
+01:43:16,524 --> 01:43:18,191
+What is happening?
+
+1301
+01:43:18,192 --> 01:43:20,360
+He's singin' him back to life. Obviously.
+
+1302
+01:43:20,361 --> 01:43:22,279
+Just give me a second, would you?
+
+1303
+01:43:22,280 --> 01:43:25,033
+Male friendships are very complex.
+
+1304
+01:43:25,617 --> 01:43:28,660
+<i>I realized quickly when I knew I should</i>
+
+1305
+01:43:28,661 --> 01:43:34,459
+<i>That the world was made up
+Of this brotherhood of man</i>
+
+1306
+01:43:36,878 --> 01:43:38,880
+<i>For whatever that means</i>
+
+1307
+01:43:49,891 --> 01:43:54,771
+<i>And so I wake in the morning
+And I step outside</i>
+
+1308
+01:43:55,855 --> 01:43:57,690
+<i>And I take a deep breath...</i>
+
+1309
+01:43:58,691 --> 01:44:02,277
+<i>And I get real high
+And I--</i>
+
+1310
+01:44:02,278 --> 01:44:03,779
+<i>- ...top of my lungs...
+- And I scream...</i>
+
+1311
+01:44:03,780 --> 01:44:05,364
+<i>...from the top of my lungs...</i>
+
+1312
+01:44:05,365 --> 01:44:06,991
+<i>"What's going on?"</i>
+
+1313
+01:44:09,369 --> 01:44:12,162
+Hey, hey, look at Ken.
+
+1314
+01:44:12,163 --> 01:44:13,581
+What happened?
+
+1315
+01:44:14,207 --> 01:44:15,457
+I <i>Hadoukened</i> you.
+
+1316
+01:44:15,458 --> 01:44:17,584
+No, really, what, what happened?
+
+1317
+01:44:17,585 --> 01:44:19,379
+I <i>Hadoukened</i> the shit out of you.
+
+1318
+01:44:19,921 --> 01:44:22,131
+- No way.
+- Yeah, I did.
+
+1319
+01:44:23,299 --> 01:44:24,257
+Where's Akuma?
+
+1320
+01:44:24,258 --> 01:44:26,176
+- You got him.
+- I got Akuma?
+
+1321
+01:44:26,177 --> 01:44:27,887
+Come on, get up.
+
+1322
+01:44:31,391 --> 01:44:33,142
+To live is to fight.
+
+1323
+01:44:35,937 --> 01:44:37,105
+To fight is to live.
+
+1324
+01:44:41,359 --> 01:44:43,777
+Cut that shit out. Look up there!
+
+1325
+01:44:43,778 --> 01:44:44,946
+He's gone!
+
+1326
+01:44:45,738 --> 01:44:48,073
+- Oh, no.
+- They have Akuma.
+
+1327
+01:44:48,074 --> 01:44:49,784
+- That's bad, right?
+- Let's go!
+
+1328
+01:44:50,368 --> 01:44:52,328
+Guys? Did we make things worse?
+
+1329
+01:44:58,292 --> 01:45:00,586
+Full of Psycho Power.
+
+1330
+01:45:02,672 --> 01:45:04,757
+I'm about to go get mine.
+
+1331
+01:45:05,717 --> 01:45:06,718
+Drive!
+
+1332
+01:45:07,301 --> 01:45:09,012
+Move, move, move!
+
+1333
+01:45:18,688 --> 01:45:20,898
+Well, we tried.
+
+1334
+01:45:21,691 --> 01:45:22,900
+We can go home now, right?
+
+1335
+01:45:25,069 --> 01:45:26,570
+This might sting a little.
+
+1336
+01:45:26,571 --> 01:45:28,405
+Wait, wait, wait, wait, wait. What the...
+
+1337
+01:45:28,406 --> 01:45:29,866
+What's that? A telescope?
+
+1338
+01:45:38,583 --> 01:45:41,294
+Sorry about your ride!
+
+1339
+01:45:47,675 --> 01:45:48,676
+You lose.
+
+1340
+01:45:56,809 --> 01:45:58,477
+- Goddamn it.
+- Chun...
+
+1341
+01:45:58,478 --> 01:46:01,521
+Please don't take this the wrong way,
+'cause I know you're sensitive,
+
+1342
+01:46:01,522 --> 01:46:03,023
+but just use the other hand.
+
+1343
+01:46:03,024 --> 01:46:04,232
+It's freakin' people out.
+
+1344
+01:46:04,233 --> 01:46:06,194
+You know what's freaking people out?
+Your gi!
+
+1345
+01:46:06,986 --> 01:46:08,236
+Who wears a pink gi?
+
+1346
+01:46:08,237 --> 01:46:09,446
+It's not pink, it's white.
+
+1347
+01:46:09,447 --> 01:46:10,989
+I was washing it with Ken's.
+I was doin' his--
+
+1348
+01:46:10,990 --> 01:46:12,909
+- Can you tell her? I was doing the--
+- Guys, just shut up!
+
+1349
+01:46:14,202 --> 01:46:15,286
+Stop fighting.
+
+1350
+01:46:17,121 --> 01:46:17,996
+Hey. Hey.
+
+1351
+01:46:17,997 --> 01:46:19,540
+- Hey.
+- Try the other one.
+
+1352
+01:46:25,463 --> 01:46:26,380
+What'd I tell you?
+
+1353
+01:46:33,387 --> 01:46:35,389
+You losers look like you could use a ride.
+
+1354
+01:46:36,265 --> 01:46:37,725
+We're goin' on a Bison hunt.
+
+1355
+01:46:40,561 --> 01:46:41,437
+You in?
+
+1356
+01:46:43,356 --> 01:46:44,315
+You know I'm in.
+
+1357
+01:46:48,569 --> 01:46:50,362
+Who did that to your face, Guile?
+
+1358
+01:46:50,363 --> 01:46:51,989
+Oh, I don't know, Dan.
+
+1359
+01:46:52,657 --> 01:46:54,991
+You know anybody in this tournament
+who fights with a claw hand?
+
+1360
+01:46:54,992 --> 01:46:56,284
+- Vega's got a claw.
+- Get in the car!
+
+1361
+01:46:56,285 --> 01:46:57,537
+Okay.
+
+1362
+01:46:58,538 --> 01:46:59,580
+What do you think?
+
+1363
+01:47:00,957 --> 01:47:02,125
+I think...
+
+1364
+01:47:02,959 --> 01:47:06,129
+there's still some sunlight left.
+
+1365
+01:47:07,213 --> 01:47:08,464
+I will make it there on foot.
+
+1366
+01:47:11,217 --> 01:47:12,385
+I'll see you there.
+
+1367
+01:47:32,738 --> 01:47:35,157
+Look at this barefoot schmuck.
+
+1368
+01:47:35,158 --> 01:47:37,451
+Turn around. Come on. Turn around.
+
+1369
+01:47:38,661 --> 01:47:39,953
+Told your asses.
+
+1370
+01:47:39,954 --> 01:47:41,454
+- I told you he wouldn't last five minutes.
+- Gentle. Gentle.
+
+1371
+01:47:41,455 --> 01:47:42,707
+Gentle. Gentle!
+
+1372
+01:47:43,499 --> 01:47:45,585
+- You're welcome. Yeah.
+- What, you didn't want to walk?
+
+1373
+01:47:46,544 --> 01:47:48,754
+The distance was too great.
+
+1374
+01:47:49,255 --> 01:47:51,631
+It's too far for Mr. Walks Alone, huh?
+
+1375
+01:47:51,632 --> 01:47:53,508
+Mr. Walks A Lonely Path.
+
+1376
+01:47:53,509 --> 01:47:55,844
+Couldn't make it down
+the big bad road, huh?
+
+1377
+01:47:55,845 --> 01:47:57,012
+Guile, pull over.
+
+1378
+01:47:57,013 --> 01:47:58,138
+I will walk the last part.
+
+1379
+01:47:58,139 --> 01:48:00,599
+- You're not goin' anywhere!
+- You're in for the long haul.
+
+1380
+01:48:00,600 --> 01:48:04,269
+- Put the music on, Chun!
+- Everyone calm down!
+
+1381
+01:48:04,270 --> 01:48:05,353
+Shut up!
+
+1382
+01:48:05,354 --> 01:48:07,981
+- Shut up, I'm putting on the radio.
+<i>- It's raining men!</i>
+
+1383
+01:48:07,982 --> 01:48:11,401
+<i>Hallelujah, it's raining men</i>
+
+1384
+01:48:11,402 --> 01:48:14,530
+<i>Oh, yeah! It's raining men!</i>
+
+1385
+01:48:34,175 --> 01:48:35,134
+<i>Fight!</i>
+
+1386
+01:48:36,469 --> 01:48:37,595
+<i>Japan.</i>
+
+1387
+01:48:38,971 --> 01:48:40,097
+<i>Brazil.</i>
+
+1388
+01:48:41,390 --> 01:48:42,225
+<i>China.</i>
+
+1389
+01:48:43,851 --> 01:48:44,936
+<i>USA.</i>
+
+1390
+01:48:46,187 --> 01:48:47,313
+<i>Thailand.</i>
+
+1391
+01:48:48,648 --> 01:48:49,649
+<i>India.</i>
+
+1392
+01:48:50,233 --> 01:48:51,525
+<i>USSR.</i>
+
+1393
+01:48:52,276 --> 01:48:53,443
+<i>Spain.</i>
+
+1394
+01:48:53,444 --> 01:48:54,528
+<i>Fight!</i>
+
+1395
+01:50:00,761 --> 01:50:01,721
+<i>Fight!</i>
+
+1396
+01:50:43,346 --> 01:50:44,889
+<i>Shoryuken!</i>
+
+1397
+01:50:54,065 --> 01:50:55,316
+<i>Hadouken!</i>
+
+1398
+01:50:57,316 --> 01:51:27,316
+<font color="#ffff00">SUBTITLED BY</font>
+<font color="#ff0000">MOVELOX TEAM</font>
+
